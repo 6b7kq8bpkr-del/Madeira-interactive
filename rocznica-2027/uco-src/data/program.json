@@ -1195,7 +1195,7 @@
      "faza": "Black Friday",
      "co": "Tylko sprawdzić, czy którakolwiek linia wyjątkowo rozszerzyła okres podróży na listopad 2027. Sprawdzone 27.11: Iberia (podróż do 10.06.2027) i Air Europa (do 17.06.2027) odpadają; 28.11 nie znaleziono kampanii LATAM, ITA, Turkish ani Aerolíneas na listopad 2027. W latach 2022–2025 żadna linia nie objęła listopada następnego roku.",
      "automat": "Codzienny raport lotów",
-     "decyzja": "29.11: Black Friday nie obejmuje listopada 2027 w żadnej sprawdzonej linii. Kayak znów nie wycenia kompletu z Mendozą na 5.11; na 4.11 są osobne bilety od 12 920 zł za osobę z wylotem przed 20:00 – odpada. Nie kupować niczego „bo promocja”.",
+     "decyzja": "30.11: Black Friday kończy się bez listopada 2027. Kayak wycenia komplet z Mendozą na 5.11 (107 wyników od 12 371 zł za osobę), ale to osobne bilety z 3 przesiadkami; na 4.11 od 10 693 zł, wylot przed 20:00. Nic nie spełnia zasad – nie kupować.",
      "ton": "sprawdz",
      "szansa": 0.5,
      "kr": "BF"
@@ -2570,10 +2570,10 @@
   "min_oszczednosc": 800,
   "_opis": "sufit na parę; cel 4500 zł/os. (kupujemy od razu; od 26.11.2026, wcześniej 4000); progi kompletnej podróży zł/os. (okazja = cel ≤ 4500, próg ≤ 4800, blisko ≤ 5000, powyżej ≤ 5500, potem drogo; bardzo_dobry = cel, pole zostaje dla zgodności); wyłącznie jeden bilet z Warszawy, podręczny wystarczy.",
   "kursy": {
-   "EUR": 4.46,
-   "USD": 4.06,
-   "data": "2026-11-23",
-   "zrodlo": "NBP, tabela 227/A/NBP/2026",
+   "EUR": 4.47,
+   "USD": 4.1,
+   "data": "2026-11-30",
+   "zrodlo": "NBP, tabela 232/A/NBP/2026",
    "baza_kosztow": 3.7,
    "_opis": "USD to jedyne źródło kursu dla budżetu: noclegi i bus (ceny w USD) oraz koszty na miejscu. Kwoty zł w days[].cost, hotels[].budget.jedzenie/wycieczki_bilety i upgrade.opcje[].zl są zapisane po kursie baza_kosztow – build.py przelicza je na USD przy budowaniu; kwoty w opisach to znaczniki w nawiasach klamrowych (lista w build.py)."
   },

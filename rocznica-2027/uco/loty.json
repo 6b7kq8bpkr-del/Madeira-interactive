@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-11-29",
- "status": "Stan na 29.11.2026: jedyna wczorajsza propozycja kompletu z Warszawy na piątek 5.11 zniknęła – Kayak znów nie znajduje lotów na tę datę. Na czwartek 4.11 jest 13 propozycji od 12 920 zł za osobę (wczoraj od 13 273 zł), ale żadna nie wylatuje po 20:00 i nie daje doby w Buenos Aires. To osobne bilety albo zestawy bez potwierdzonego wspólnego biletu, więc żadna nie spełnia profilu. Black Friday kończy się bez listopada 2027. Skyscanner czwarty dzień żąda CAPTCHA – cena całej podróży pozostaje bez potwierdzenia.",
+ "zaktualizowano": "2026-11-30",
+ "status": "Stan na 30.11.2026: Kayak znów wycenia komplet z Warszawy na piątek 5.11 – 107 propozycji od 12 371 zł za osobę – ale wszystkie to osobne bilety „na ryzyko pasażera” z trzema przesiadkami w drodze do Mendozy. Na czwartek 4.11 jest 13 propozycji od 10 693 zł za osobę (wczoraj od 12 920 zł), żadna z wylotem po 20:00. Żadna oferta nie spełnia profilu jednego biletu z dobą w Buenos Aires, więc cena całej podróży pozostaje bez potwierdzenia. Black Friday kończy się bez listopada 2027; Skyscanner piąty dzień żąda CAPTCHA, a Google Flights nie przyjmuje jeszcze naszych dat.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -486,9 +486,28 @@
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
    "uwaga": "Kayak: komplet z Mendozą na 5.11 znów bez wyników (28.11: 14 112 zł), na 4.11 od 12 920 zł za osobę – osobne bilety, wylot przed 20:00, poza profilem. Bez punktu w seriach."
+  },
+  {
+   "data": "2026-11-30",
+   "zrodlo": "raport dzienny",
+   "faza": "Black Friday",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak pełnego jednego biletu zgodnego z profilem"
+   },
+   "uwaga": "Kayak: komplet z Mendozą na 5.11 znów wyceniony – 107 wyników od 12 371 zł za osobę, wszystkie osobne bilety z 3 przesiadkami; na 4.11 od 10 693 zł, wylot przed 20:00. Poza profilem, bez punktu w seriach."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-11-30",
+   "typ": "Taryfa",
+   "kierunek": "neutralnie",
+   "waga": 2,
+   "opis": "Kayak 30.11, 2 dorosłych: komplet WAW-MDZ 5.11 / MDZ-BUE 12.11 / BUE-WAW 13.11 – 107 wyników od 12 371 zł do 17 918 zł za osobę (29.11: „Nie znaleziono lotów”). Wszystkie oznaczone „przesiadka na ryzyko pasażera” (KAYAK Mix, m.in. Air Europa, BoA, ITA, JetSMART, KLM, LOT, Lufthansa, TAP, Ryanair, Wizz Air), wyloty 10:25 i 17:55, 3 przesiadki do Mendozy. Komplet na 4.11: 13 wyników od 10 693 zł (29.11: od 12 920 zł; Air France + JetSMART, taryfy Basic + Premium Light, wylot 06:35), najpóźniejszy wylot 17:25.",
+   "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
+  },
   {
    "data": "2026-11-29",
    "typ": "Taryfa",
@@ -1001,14 +1020,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-11-29T12:08:16+01:00",
+  "sprawdzono": "2026-11-30T12:22:49+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-29T11:59:30+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1016,58 +1035,59 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(7840 bytes read)"
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 50,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-29T11:59:30+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(27394 bytes read)"
    },
    {
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-29T11:59:30+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(36512 bytes read)"
    },
    {
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "The read operation timed out"
+    "blad": "IncompleteRead(235139 bytes read)"
    },
    {
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
-    "wpisy": 4,
-    "ok": true
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-29T11:59:30+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1075,41 +1095,43 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
-    "wpisy": 31,
-    "ok": true
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(50006 bytes read)"
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(24615 bytes read)"
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
-    "wpisy": 10,
-    "ok": true
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(6232 bytes read)"
    },
    {
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1117,98 +1139,33 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(15986 bytes read)"
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-11-29T12:08:16+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "niepoprawny RSS/Atom"
    }
   ],
   "trafienia": [
    {
-    "zrodlo": "Fly4free.pl",
-    "tytul": "❗Mega❗ Ameryka Południowa w supercenie 2310 PLN😮🔥 Loty do Boliwii + zwiedzanie Madrytu 🦙🏔️",
-    "url": "https://www.fly4free.pl/mega-ameryka-poludniowa-w-supercenie-boliwia-2310pln/",
-    "data": "2026-11-28",
-    "opis": "Świetna okazja na podróż do odległej i zazwyczaj trudno dostępnej Boliwii (a przynajmniej w niskich cenach) ✈️🔥 Zainspiruj się poniższą propozycją, by wyruszyć w podróż poza utartym szlakiem, do Santa Cruz de la Sierra - bramy do pobliskich rezerwatów przyrody i stanowiska archeologicznego Samaipata, wpisanego na listę UNESCO 🌄🧂",
+    "zrodlo": "Fly4free.com",
+    "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
+    "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
+    "data": "2026-11-27",
+    "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient history, dramatic landscapes, world-famous food and some seriously varied scenery.",
     "sila": "slabe",
     "tryb": "eu",
     "status": "trop",
     "kanaly": [
-     "Fly4free.pl",
-     "Fly4free.pl · Ameryka Płd."
-    ]
-   },
-   {
-    "zrodlo": "Promociones Aéreas",
-    "tytul": "Black Friday ¡Último DÍA! 🚨Vuelos Directos a Madrid a partir de U$D 980 🧳 con Carry On desde Buenos Aires",
-    "url": "https://promociones-aereas.com.ar/2026/11/black-friday-ultimo-dia-vuelos-directos-a-madrid-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
-    "data": "2026-11-28",
-    "opis": " Se consigue un buen descuento para vuelos DIRECTOS a Madrid, operados por Aerolíneas Argentinas, aplicando el código BFMADRID26. Les dejamos opciones para que aprovechen el descuento: \n La entrada  Black Friday ¡Último DÍA! 🚨Vuelos Directos a Madrid a partir de U$D 980 🧳 con Carry On desde Buenos Aires  se publicó primero en  Promociones Aéreas . ",
-    "sila": "silne",
-    "tryb": "ar",
-    "status": "trop",
-    "kanaly": [
-     "Promociones Aéreas"
-    ]
-   },
-   {
-    "zrodlo": "Infoviajera",
-    "tytul": "Un pequeño descuento en canjes Iberia Club por el Black Friday (flojo)",
-    "url": "https://www.infoviajera.com/2026/11/un-pequeno-descuento-en-canjes-iberia-club-por-el-black-friday-flojo/",
-    "data": "2026-11-26",
-    "opis": " La aerolínea Iberia arrancó con sus promociones del Black Friday y, aunque no vimos nada muy tentador en la compra de vuelos, sí aparece un pequeño descuento en canjes Iberia Club. Como de costumbre, chequeamos el tramo directo entre Buenos Aires y Madrid y encontramos un descuento del 10 % en la cantidad de Avios requeridos para esa ruta, la mitad del 20 % que se ofrecía en la última promo.... \n",
-    "sila": "silne",
-    "tryb": "ar",
-    "status": "trop",
-    "kanaly": [
-     "Infoviajera"
-    ]
-   },
-   {
-    "zrodlo": "Promociones Aéreas",
-    "tytul": "Black Friday: Vuelos Directos a Roma con Equipaje despachado 🧳 a partir de U$D 1.280 desde Buenos Aires 🍝",
-    "url": "https://promociones-aereas.com.ar/2026/11/black-friday-vuelos-directos-a-roma-con-equipaje-despachado-desde-buenos-aires-ita-rt-p.html",
-    "data": "2026-11-28",
-    "opis": " Hay disponibles vuelos Directos a Roma con Equipaje despachado 🧳 desde Buenos Aires a partir de U$D 1.280 finales, ida y vuelta, abonando con Débito. Les dejamos opciones para que […] \n La entrada  Black Friday: Vuelos Directos a Roma con Equipaje despachado 🧳 a partir de U$D 1.280 desde Buenos Aires 🍝  se publicó primero en  Promociones Aéreas . ",
-    "sila": "slabe",
-    "tryb": "ar",
-    "status": "trop",
-    "kanaly": [
-     "Promociones Aéreas"
-    ]
-   },
-   {
-    "zrodlo": "Infoviajera",
-    "tytul": "Black Friday en Smiles: vuelos a Estados Unidos, el Caribe, Europa y Brasil para reservar ahora y pagar en 2027",
-    "url": "https://www.infoviajera.com/2026/11/black-friday-en-smiles-vuelos-a-estados-unidos-el-caribe-europa-y-brasil-para-reservar-ahora-y-pagar-en-2027/",
-    "data": "2026-11-27",
-    "opis": " Smiles Argentina lanzó su campaña de Black Friday, con promociones para volar desde Buenos Aires a distintos destinos de América y Europa. Una de las ventajas de la propuesta es que se puede aprovechar Viaje Fácil para reservar un vuelo hasta 11 meses antes, congelar su precio y completar el pago más adelante. Las promociones estarán disponibles desde hoy, viernes 27 de noviembre, y durante todo ",
-    "sila": "slabe",
-    "tryb": "ar",
-    "status": "trop",
-    "kanaly": [
-     "Infoviajera"
-    ]
-   },
-   {
-    "zrodlo": "Infoviajera",
-    "tytul": "Copa Airlines cumple 27 años en Argentina: opera 41 vuelos semanales desde Ezeiza y conecta con más de 85 destinos",
-    "url": "https://www.infoviajera.com/2026/11/copa-airlines-cumple-27-anos-en-argentina-opera-41-vuelos-semanales-desde-ezeiza-y-conecta-con-mas-de-85-destinos/",
-    "data": "2026-11-26",
-    "opis": " Copa Airlines cumple 27 años de operaciones en Argentina y nos mandó un comunicado de prensa con buena información sobre su operación desde nuestro país a destinos en el Caribe y los Estados Unidos. Desde su primer vuelo al país, en noviembre de 1999, la compañía mantiene una conexión ininterrumpida entre Buenos Aires y el Aeropuerto Internacional de Tocumen, en Panamá, el Hub de las Américas, de",
-    "sila": "slabe",
-    "tryb": "ar",
-    "status": "trop",
-    "kanaly": [
-     "Infoviajera"
+     "Fly4free.com"
     ]
    }
   ],
@@ -1216,79 +1173,79 @@
   "uwaga": "RSS to tropy, nie potwierdzone oferty. Fora, komentarze, newslettery i ceny linii wymagają osobnego odczytu. Kanały jednego portalu nie są niezależnymi źródłami."
  },
  "raport": {
-  "data": "2026-11-29",
-  "sprawdzono": "2026-11-29T12:15:00+01:00",
+  "data": "2026-11-30",
+  "sprawdzono": "2026-11-30T12:40:00+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy – na 5.11 znów brak kompletu z Mendozą, a czwartkowe propozycje to osobne bilety, prawie trzy razy drożej od celu",
+  "werdykt": "⚪ Jeszcze nie kupujemy – komplet na 5.11 wrócił, ale to wyłącznie osobne bilety, prawie trzy razy drożej od celu",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Kayak nie wycenia dziś kompletu trzech odcinków z Warszawy na piątek 5.11 („Nie znaleziono lotów”; wczoraj jedna propozycja za 14 112 zł od osoby). Na czwartek 4.11 jest 13 propozycji od 12 920 zł za osobę, ale żadna nie startuje po 20:00 i wszystkie poza najtańszym zestawem Air France/JetSMART Kayak oznacza jako przesiadki na ryzyko pasażera. Cel 9 000 zł za parę, super okazja do 8 000 zł – cena całej podróży nadal bez potwierdzenia.",
+  "stan": "Kayak wycenia dziś komplet trzech odcinków z Warszawy na piątek 5.11: 107 propozycji od 12 371 zł za osobę, wszystkie jako osobne bilety „na ryzyko pasażera” z trzema przesiadkami. Na czwartek 4.11 jest 13 propozycji od 10 693 zł, ale żadna nie startuje po 20:00. Cel 4 500 zł za osobę (super okazja do 4 000 zł) – cena całej podróży na jednym bilecie nadal bez potwierdzenia.",
   "punkty": [
    [
     "Od wczoraj:",
-    "Jedyna wczorajsza propozycja kompletu WAW–MDZ / MDZ–BUE / BUE–WAW na piątek 5.11 (14 112 zł za osobę) zniknęła – Kayak znów pisze „Nie znaleziono lotów”. Na czwartek 4.11 nadal 13 wyników, najtańszy 12 920 zł za osobę zamiast 13 273 zł. Odcinek Warszawa–Buenos Aires bez zmian (Swiss i Lufthansa 5 670 zł). Nowych kampanii na listopad 2027 brak."
+    "Komplet Warszawa–Mendoza / Mendoza–Buenos Aires / Buenos Aires–Warszawa na piątek 5.11 znów ma wyniki: 107 propozycji od 12 371 zł za osobę (wczoraj „Nie znaleziono lotów”). Na czwartek 4.11 najtańsza propozycja spadła z 12 920 zł do 10 693 zł za osobę. Obie zmiany dotyczą osobnych biletów, więc nie zmieniają werdyktu. Nowych kampanii na listopad 2027 brak."
    ],
    [
     "Ceny na nasze daty:",
-    "Piątek 5.11 / 12.11 / 13.11: brak wyceny kompletu. Czwartek 4.11: od 12 920 zł do 24 459 zł za osobę, o 8 420 zł powyżej celu 4 500 zł, ale najpóźniejszy wylot z Warszawy to 17:25 (zasada: po 20:00), więc czwartek odpada. Zestaw Air France i JetSMART za 14 014 zł jako jedyny nie ma oznaczenia „przesiadka na ryzyko pasażera”; wczoraj opisany jako dwie taryfy – wspólnego biletu nie potwierdzono. Skyscanner znów żądał CAPTCHA."
+    "Piątek 5.11 / 12.11 / 13.11: od 12 371 zł do 17 918 zł za osobę – najtańsza o 7 871 zł powyżej celu 4 500 zł, ale każda z 107 propozycji to łączenie osobnych biletów (Kayak: „przesiadka na ryzyko pasażera”). Czwartek 4.11: od 10 693 zł (Air France i JetSMART, dwie taryfy), najpóźniejszy wylot 17:25 – zasada mówi „po 20:00”, więc czwartek odpada. Skyscanner żądał CAPTCHA, Google Flights nie przyjmuje dat."
    ],
    [
     "Przesiadki i ochrona:",
-    "Najtańszy wariant 4.11: Warszawa 06:35, 34 h 30 min i 2 przesiadki do Mendozy (5.11 13:05), Mendoza 12.11 22:59 – Ezeiza 13.11 00:40, powrót 13.11 07:25 – w Buenos Aires niecałe 7 godzin zamiast 24. Wariant za 14 014 zł: wylot 17:25, powrót z Ezeizy 13.11 22:40, w Buenos Aires około 22 godzin. Żaden nie spełnia zasad postoju; podręcznego nie potwierdzono."
+    "Najtańszy wariant 5.11: Warszawa 17:55, 27 h 45 min i 3 przesiadki do Mendozy (przylot 6.11 17:40) – limit to 2 przesiadki; Mendoza–Buenos Aires 12.11 bez przesiadek; powrót z Ezeizy 13.11 14:55 – przed wymaganą 18:00. Wariant 4.11 za 10 693 zł: wylot 06:35, przesiadka w Paryżu 1 h 05 min. Żaden nie jest jednym biletem; podręcznego nie potwierdzono. Formularzy linii dziś nie ponawiano (rejestr z 26.11)."
    ],
    [
     "Kampanie i promocje:",
-    "Black Friday kończy się 30.11–1.12 i w żadnej sprawdzonej linii nie obejmuje listopada 2027. Radar RSS odczytał 9 z 15 kanałów (pozostałe przerwały transmisję), 6 tropów – wyłącznie wyloty z Buenos Aires (Aerolíneas do Madrytu od 980 USD, ITA do Rzymu), Boliwia z Madrytu i programy lojalnościowe. Wyszukiwarka nie pokazała strajku ani zmiany tras Europa–Argentyna z ostatnich 48 godzin."
+    "Black Friday kończy się 30.11–1.12 i nie obejmuje listopada 2027. Radar RSS odczytał 5 z 15 kanałów (reszta przerwała transmisję), jedyny trop to KLM Madryt–Lima. Cyber Monday Aerolíneas Argentinas był 2–4.11 i dotyczył wylotów z Argentyny; Air Europa zapowiada Travel Tuesday 1.12 z Buenos Aires – odwrotny kierunek. Strajku ani zmiany tras Europa–Argentyna z ostatnich 48 godzin nie znaleziono."
    ],
    [
     "Kursy:",
-    "Kurs NBP z 27.11.2026 (tabela 231/A): dolar 4,0754 zł, euro 4,4673 zł. Budżet liczymy po 4,06 zł i 4,46 zł z 23.11 – dolar wyżej o 0,4 procent, około 60 zł na parę w wariancie polecanym. Poniżej progu 3 procent, bez przeliczania."
+    "Kurs NBP z 30.11.2026 (tabela 232/A): dolar 4,1031 zł, euro 4,4732 zł. W poniedziałek budżet przeliczono z 4,06 zł i 4,46 zł (23.11) na 4,10 zł i 4,47 zł. Wydatki na miejscu w wariancie polecanym (3 pary, bez lotów) to teraz około 17 270 zł na parę, o 170 zł więcej niż po starym kursie."
    ],
    [
     "Poprawione na stronie:",
-    "Decyzja fazy Black Friday mówi teraz o zniknięciu oferty na 5.11 i nowym minimum czwartkowych osobnych biletów. Zapisano radar promocji (połączenie dwóch przebiegów), sygnał z Kayaka, odczyty Kayaka, Skyscannera i portali, wpis w dzienniku bez wyceny oraz niedzielne podsumowanie dla par. Ankieta par: nadal brak odpowiedzi."
+    "Poniedziałkowa aktualizacja kursu budżetu (dolar 4,10 zł, euro 4,47 zł z 30.11). Decyzja fazy Black Friday mówi o powrocie osobnych biletów na 5.11 i nowym minimum na 4.11. Zapisano radar promocji, sygnał z Kayaka, odczyty Kayaka, Skyscannera, Google Flights i portali oraz wpis w dzienniku bez wyceny. Ankieta par: nadal brak odpowiedzi."
    ]
   ],
   "teraz": [
-   "Dziś i jutro (do 30.11): nie kupować niczego „bo promocja” – Black Friday nie obejmuje listopada 2027.",
-   "Od 1.12: faza pełnego rozkładu – wycenić całą trasę ze stopoverem w formularzach linii (KLM/Air France, Iberia, Aerolíneas); komplet na 5.11 pojawia się i znika w wyszukiwarce.",
-   "W połowie grudnia: ponowna kontrola kalendarza Google Flights, który 27.11 odmawiał dat z listopada 2027.",
+   "Dziś (30.11): nie kupować niczego „bo promocja” – Black Friday nie obejmuje listopada 2027, a dzisiejsze wyniki na 5.11 to osobne bilety.",
+   "Od 1.12: faza pełnego rozkładu – wycenić całą trasę ze stopoverem w formularzach linii (KLM/Air France, Iberia, Aerolíneas); komplet na 5.11 pojawia się w wyszukiwarce, ale bez jednego biletu.",
+   "W połowie grudnia: ponowna kontrola kalendarza Google Flights, który 30.11 nadal odmawiał dat z listopada 2027.",
    "Do 15.01.2027: pary potwierdzają skład, dane z paszportów i wybór wariantu hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
    {
-    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 5.11, 2 dorosłych (29.11)",
+    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 5.11, 2 dorosłych (30.11)",
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 4.11, 2 dorosłych (29.11)",
+    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 4.11, 2 dorosłych (30.11)",
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Kayak – Warszawa–Buenos Aires 5–13.11.2027 (29.11)",
-    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-05/2027-11-13/2adults?sort=price_a"
-   },
-   {
-    "label": "Iberia – warunki Black Friday 2026 (odczyt 27.11)",
-    "url": "https://www.iberia.com/es/ofertas/vuelos/black-friday/"
-   },
-   {
-    "label": "Promociones Aéreas – Aerolíneas Buenos Aires–Madryt, trop radaru (28.11)",
-    "url": "https://promociones-aereas.com.ar/2026/11/black-friday-ultimo-dia-vuelos-directos-a-madrid-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html"
-   },
-   {
-    "label": "Fly4free – Boliwia z Madrytu, trop radaru (28.11)",
-    "url": "https://www.fly4free.pl/mega-ameryka-poludniowa-w-supercenie-boliwia-2310pln/"
-   },
-   {
-    "label": "Skyscanner – weryfikacja antybotowa (29.11)",
+    "label": "Skyscanner – weryfikacja antybotowa (30.11)",
     "url": "https://www.skyscanner.pl/transport/loty/waw/bue/271105/271113/?adultsv2=2"
    },
    {
-    "label": "NBP – tabela A, kursy z 27.11.2026",
+    "label": "Google Flights – data poza kalendarzem (30.11)",
+    "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN&q=Flights%20from%20WAW%20to%20MDZ%20on%202027-11-05"
+   },
+   {
+    "label": "Infoviajera – Cyber Monday Aerolíneas 2–4.11.2026",
+    "url": "https://www.infoviajera.com/?p=178891"
+   },
+   {
+    "label": "Air Europa – Travel Tuesday z Argentyny",
+    "url": "https://www.aireuropa.com/ar/es/aea/ofertas/travel-tuesday.html"
+   },
+   {
+    "label": "Fly4free.com – KLM Madryt–Lima, trop radaru (27.11)",
+    "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/"
+   },
+   {
+    "label": "NBP – tabela A, kursy z 30.11.2026",
     "url": "https://api.nbp.pl/api/exchangerates/tables/A/?format=json"
    }
   ]
@@ -1304,44 +1261,44 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-11-29T12:15:00+01:00",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
    "status": "częściowe",
-   "wynik": "RSS: kanały ogólny, Buenos Aires i Ameryka Płd. odczytane w pierwszym przebiegu, „Argentyna” i Fly4free.com przerwały transmisję. Jedyny trop – Boliwia z Madrytu. Komentarzy i forum nie czytano.",
+   "wynik": "RSS: kanał ogólny, „Argentyna”, „Buenos Aires” i Fly4free.com odczytane (w tym poranny skan), „Ameryka Płd.” przerwał transmisję. Jedyny trop – KLM Madryt–Lima, poza naszą trasą. Forum i komentarzy nie czytano ręcznie.",
    "url": "https://www.fly4free.pl/tag/argentyna/"
   },
   {
    "id": "traveldealz",
-   "sprawdzono": "2026-11-29T12:15:00+01:00",
-   "status": "częściowe",
-   "wynik": "RSS: kanał ogólny i Chile odczytane bez trafień, „Argentyna” przekroczył czas odczytu. Strony nie czytano ręcznie.",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "status": "błąd",
+   "wynik": "RSS: kanały „Argentyna” i „Chile” przerwały transmisję (IncompleteRead) – bez odczytu.",
    "url": "https://travel-dealz.com/destination/argentina/feed/"
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-11-29T12:15:00+01:00",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
    "status": "błąd",
-   "wynik": "RSS przerwał transmisję w obu przebiegach (IncompleteRead) – bez odczytu.",
+   "wynik": "RSS przerwał transmisję (IncompleteRead) – bez odczytu.",
    "url": "https://www.pepper.pl/rss/nowe"
   },
   {
    "id": "argentina",
-   "sprawdzono": "2026-11-29T12:15:00+01:00",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
    "status": "częściowe",
-   "wynik": "Promociones Aéreas i Infoviajera odczytane: Black Friday dotyczy wylotów z Buenos Aires (Aerolíneas do Madrytu, ITA do Rzymu) i programów lojalnościowych. Sir Chandler przerwał transmisję. Nic dla kierunku Europa–Argentyna w listopadzie 2027.",
+   "wynik": "Promociones Aéreas odczytane, Infoviajera i Sir Chandler przerwały transmisję. Wyszukiwarka: Cyber Monday Aerolíneas (10%) trwał 2–4.11 i dotyczył wylotów z Argentyny; Air Europa zapowiada Travel Tuesday 1.12 z Buenos Aires. Brak kampanii z Europy na listopad 2027.",
    "url": "https://www.sirchandler.com.ar/"
   },
   {
    "id": "kayak",
-   "sprawdzono": "2026-11-29T12:15:00+01:00",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
    "status": "sprawdzone",
-   "wynik": "Dla 2 dorosłych: komplet WAW-MDZ/MDZ-BUE/BUE-WAW na 5.11 – „Nie znaleziono lotów”; na 4.11 13 wyników od 12 920 zł, żaden po 20:00. Tło: WAW-BUE, MAD-BUE (częściowo), VIE-BUE i BER-BUE 5–13.11. Ceny bez bagażu, niepotwierdzone u linii.",
-   "url": "https://www.kayak.pl/flights"
+   "wynik": "Dla 2 dorosłych: komplet WAW-MDZ/MDZ-BUE/BUE-WAW na 5.11 – 107 wyników od 12 371 zł za osobę, wszystkie „przesiadka na ryzyko pasażera”, 3 przesiadki do Mendozy; na 4.11 13 wyników od 10 693 zł (Air France + JetSMART, dwie taryfy), żaden po 20:00. Żaden nie spełnia profilu.",
+   "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
   },
   {
    "id": "skyscanner",
-   "sprawdzono": "2026-11-29T12:15:00+01:00",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
    "status": "błąd",
-   "wynik": "Przekierowanie na weryfikację „czy jesteś robotem” (CAPTCHA) – czwarty dzień z rzędu, nie odczytano żadnej ceny.",
+   "wynik": "Przekierowanie na weryfikację „czy jesteś robotem” (CAPTCHA) – piąty dzień z rzędu, nie odczytano żadnej ceny.",
    "url": "https://www.skyscanner.pl/transport/loty/waw/bue/271105/271113/?adultsv2=2"
   },
   {
@@ -1353,9 +1310,9 @@
   },
   {
    "id": "google",
-   "sprawdzono": "2026-11-27T11:50:00+01:00",
+   "sprawdzono": "2026-11-30T12:40:00+01:00",
    "status": "poza kalendarzem",
-   "wynik": "Na zapytanie Warszawa–Buenos Aires 5–13.11.2027 odpowiada „Wybrana data lotu przypada w zbyt odległej przyszłości”. Alertu na nasze daty nadal nie da się ustawić.",
+   "wynik": "Zapytanie Warszawa–Mendoza 5.11.2027: „Wybrana data lotu przypada w zbyt odległej przyszłości”. Brak wyceny.",
    "url": "https://www.google.com/travel/flights"
   }
  ],
