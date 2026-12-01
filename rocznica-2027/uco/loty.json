@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-11-30",
- "status": "Stan na 30.11.2026: Kayak znów wycenia komplet z Warszawy na piątek 5.11 – 107 propozycji od 12 371 zł za osobę – ale wszystkie to osobne bilety „na ryzyko pasażera” z trzema przesiadkami w drodze do Mendozy. Na czwartek 4.11 jest 13 propozycji od 10 693 zł za osobę (wczoraj od 12 920 zł), żadna z wylotem po 20:00. Żadna oferta nie spełnia profilu jednego biletu z dobą w Buenos Aires, więc cena całej podróży pozostaje bez potwierdzenia. Black Friday kończy się bez listopada 2027; Skyscanner piąty dzień żąda CAPTCHA, a Google Flights nie przyjmuje jeszcze naszych dat.",
+ "zaktualizowano": "2026-12-01",
+ "status": "Stan na 01.12.2026: nadal nie ma ani jednej oferty całej trasy z Warszawy na jednym bilecie. Nowość: formularz KLM pokazuje już w listopadzie połączenia Warszawa–Mendoza (26.11 nie było żadnych), ale trwają 45–52 godziny, a pełnej trasy z dobą w Buenos Aires nadal nie wycenia. Kayak na piątek 5.11 ma 469 propozycji od 10 821 zł za osobę (wczoraj od 12 371 zł) – wszystkie sprawdzone to osobne bilety. Na czwartek 4.11 pojawiły się propozycje bez ostrzeżenia o osobnych biletach, od 20 226 zł za osobę i z wylotem przed 20:00. Skyscanner szósty dzień żąda CAPTCHA, Google Flights nie przyjmuje naszych dat. Black Friday kończy się dziś bez listopada 2027.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -497,9 +497,36 @@
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
    "uwaga": "Kayak: komplet z Mendozą na 5.11 znów wyceniony – 107 wyników od 12 371 zł za osobę, wszystkie osobne bilety z 3 przesiadkami; na 4.11 od 10 693 zł, wylot przed 20:00. Poza profilem, bez punktu w seriach."
+  },
+  {
+   "data": "2026-12-01",
+   "zrodlo": "raport dzienny",
+   "faza": "Pełny rozkład: bilet do Mendozy",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak pełnego jednego biletu zgodnego z profilem"
+   },
+   "uwaga": "Kayak: komplet na 5.11 – 469 wyników od 10 821 zł za osobę, osobne bilety z 3 przesiadkami; na 4.11 od 12 803 zł, bez ostrzeżenia od 20 226 zł, wylot przed 20:00. KLM: pełna trasa 5.11 bez lotów. Poza profilem, bez punktu w seriach."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-01",
+   "typ": "Rozkład",
+   "kierunek": "neutralnie",
+   "waga": 2,
+   "opis": "KLM 1.12, 2 dorosłych: formularz po raz pierwszy zwraca połączenia Warszawa–Mendoza na 5.11.2027 (26.11: brak) – pięć, wyloty 13:05–20:15, po 2 przesiadki, 44 h 50 min–52 h, przylot 7.11 o 13:05; klasy ekonomicznej brak, wyższa klasa od 17 748 zł za dwie osoby w zapytaniu 5–12.11 (odcinek diagnostyczny, nie oferta). Pełna trasa WAW-MDZ 5.11 / MDZ-BUE 12.11 / BUE-WAW 13.11: „Przepraszamy, nie mamy lotów w tych terminach”. Kalendarz pozwala wybrać daty do 25.11.2027.",
+   "url": "https://www.klm.pl/search/advanced"
+  },
+  {
+   "data": "2026-12-01",
+   "typ": "Taryfa",
+   "kierunek": "neutralnie",
+   "waga": 2,
+   "opis": "Kayak 1.12, 2 dorosłych: komplet WAW-MDZ 5.11 / MDZ-BUE 12.11 / BUE-WAW 13.11 – 469 wyników od 10 821 zł za osobę (30.11: 107 od 12 371 zł); 50 najtańszych oznaczonych „przesiadka na ryzyko pasażera”, wyloty 06:20–15:45, 3 przesiadki i 32 h 32 min–41 h 57 min do Mendozy, powrót z Ezeizy 14:55. Komplet na 4.11: 11 wyników od 12 803 zł (30.11: 13 od 10 693 zł); dziesięć bez ostrzeżenia o osobnych biletach, 20 226–24 600 zł za osobę (taryfa Basic, przez Paryż i São Paulo), wyloty 13:05 i 17:25.",
+   "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
+  },
   {
    "data": "2026-11-30",
    "typ": "Taryfa",
@@ -1020,22 +1047,23 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-11-30T12:22:49+01:00",
+  "sprawdzono": "2026-12-01T11:33:13+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1043,24 +1071,24 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
-    "wpisy": 50,
-    "ok": true
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(27394 bytes read)"
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "IncompleteRead(36512 bytes read)"
@@ -1069,33 +1097,33 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(235139 bytes read)"
+    "blad": "The read operation timed out"
    },
    {
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
+    "wpisy": 5,
+    "ok": true
    },
    {
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(226436 bytes read)"
    },
    {
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "IncompleteRead(0 bytes read)"
@@ -1104,16 +1132,16 @@
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "blad": "IncompleteRead(43411 bytes read)"
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "IncompleteRead(0 bytes read)"
@@ -1122,16 +1150,16 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(6232 bytes read)"
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1139,16 +1167,15 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-11-30T12:22:49+01:00",
+    "sprawdzono": "2026-12-01T11:33:13+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1156,16 +1183,42 @@
   ],
   "trafienia": [
    {
-    "zrodlo": "Fly4free.com",
-    "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
-    "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
-    "data": "2026-11-27",
-    "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient history, dramatic landscapes, world-famous food and some seriously varied scenery.",
-    "sila": "slabe",
-    "tryb": "eu",
+    "zrodlo": "Sir Chandler",
+    "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
+    "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
+    "data": "2026-11-30",
+    "opis": " Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui entonces para migraciones donde no había máquinas... \n La entrada  Volando a Zagreb en el Embraer 195 E2 de KLM  se publicó primero en  Sir Chandler . ",
+    "sila": "silne",
+    "tryb": "ar",
     "status": "trop",
     "kanaly": [
-     "Fly4free.com"
+     "Sir Chandler"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
+    "url": "https://www.sirchandler.com.ar/2026/11/vuelo-desde-rio-de-janeiro-a-amsterdam-en-la-premium-economy-de-klm/",
+    "data": "2026-11-28",
+    "opis": " A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM. Esa crónica inicial con la pista corta se... \n La entrada  Vuelo de Río a Ámsterdam en Premium Economy de KLM  se publicó primero en  Sir Chandler . ",
+    "sila": "silne",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza",
+    "url": "https://www.sirchandler.com.ar/2026/11/mas-de-240-pasajeros-en-el-primer-vuelo-de-el-al-a-ezeiza/",
+    "data": "2026-11-30",
+    "opis": " Antes del mediodía del 30 de noviembre aterrizará en Ezeiza tras 16 horas de vuelo el Boeing 787-9 de EL AL con 243 pasajeros. Así arrancarán los vuelos regulares entre Tel Aviv y Buenos Aires por primera vez en la historia. La capacidad del 787-9 configurado de El Al es de 271 pasajeros, por lo... \n La entrada  Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza  se publicó primero en  Sir",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
     ]
    }
   ],
@@ -1173,76 +1226,81 @@
   "uwaga": "RSS to tropy, nie potwierdzone oferty. Fora, komentarze, newslettery i ceny linii wymagają osobnego odczytu. Kanały jednego portalu nie są niezależnymi źródłami."
  },
  "raport": {
-  "data": "2026-11-30",
-  "sprawdzono": "2026-11-30T12:40:00+01:00",
+  "data": "2026-12-01",
+  "sprawdzono": "2026-12-01T12:00:00+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy – komplet na 5.11 wrócił, ale to wyłącznie osobne bilety, prawie trzy razy drożej od celu",
+  "werdykt": "⚪ Jeszcze nie kupujemy – KLM pokazuje już loty do Mendozy w listopadzie, ale całej trasy na jednym bilecie nadal nikt nie wycenia",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Kayak wycenia dziś komplet trzech odcinków z Warszawy na piątek 5.11: 107 propozycji od 12 371 zł za osobę, wszystkie jako osobne bilety „na ryzyko pasażera” z trzema przesiadkami. Na czwartek 4.11 jest 13 propozycji od 10 693 zł, ale żadna nie startuje po 20:00. Cel 4 500 zł za osobę (super okazja do 4 000 zł) – cena całej podróży na jednym bilecie nadal bez potwierdzenia.",
+  "stan": "Kayak wycenia dziś komplet trzech odcinków z Warszawy na piątek 5.11: 469 propozycji od 10 821 zł za osobę, sprawdzone 50 najtańszych to osobne bilety „na ryzyko pasażera”. Na czwartek 4.11 jest 11 propozycji, w tym od 20 226 zł bez tego ostrzeżenia, ale z wylotem przed 20:00. Cel 4 500 zł za osobę (super okazja do 4 000 zł) – cena całej podróży na jednym bilecie nadal bez potwierdzenia.",
   "punkty": [
    [
     "Od wczoraj:",
-    "Komplet Warszawa–Mendoza / Mendoza–Buenos Aires / Buenos Aires–Warszawa na piątek 5.11 znów ma wyniki: 107 propozycji od 12 371 zł za osobę (wczoraj „Nie znaleziono lotów”). Na czwartek 4.11 najtańsza propozycja spadła z 12 920 zł do 10 693 zł za osobę. Obie zmiany dotyczą osobnych biletów, więc nie zmieniają werdyktu. Nowych kampanii na listopad 2027 brak."
+    "Formularz KLM zwraca już połączenia Warszawa–Mendoza na 5.11 (26.11 nie było żadnych): pięć, każde 45–52 godziny i z przylotem dopiero 7.11, bez klasy ekonomicznej. Pełnej trasy z Buenos Aires KLM nadal nie wycenia. W Kayaku komplet na piątek 5.11 potaniał z 12 371 zł do 10 821 zł za osobę, a propozycji jest 469 zamiast 107 – to wciąż osobne bilety, werdykt bez zmian."
    ],
    [
     "Ceny na nasze daty:",
-    "Piątek 5.11 / 12.11 / 13.11: od 12 371 zł do 17 918 zł za osobę – najtańsza o 7 871 zł powyżej celu 4 500 zł, ale każda z 107 propozycji to łączenie osobnych biletów (Kayak: „przesiadka na ryzyko pasażera”). Czwartek 4.11: od 10 693 zł (Air France i JetSMART, dwie taryfy), najpóźniejszy wylot 17:25 – zasada mówi „po 20:00”, więc czwartek odpada. Skyscanner żądał CAPTCHA, Google Flights nie przyjmuje dat."
+    "Piątek 5.11 / 12.11 / 13.11: od 10 821 zł za osobę, czyli 6 321 zł powyżej celu 4 500 zł; 50 najtańszych propozycji to łączenie osobnych biletów. Czwartek 4.11: 11 propozycji od 12 803 zł; dziesięć bez ostrzeżenia o osobnych biletach, od 20 226 zł za osobę, lecz z wylotem najpóźniej o 17:25 (zasada: po 20:00) – czwartek odpada. Skyscanner żądał CAPTCHA, Google Flights nie przyjmuje dat."
+   ],
+   [
+    "Sprzedaż na nasze daty:",
+    "Kalendarz KLM pozwala dziś wybrać daty do 25.11.2027 (359 dni, zgodnie z tabelą), więc 5.11 i 13.11 są w zasięgu; mimo to pełna trasa odpowiada „nie mamy lotów w tych terminach”. Według tabeli okna obu kierunków mają otwarte także Air Europa, LOT, Iberia, Lufthansa i ITA; LATAM i Aerolíneas dojdą do wylotu 10.12, do powrotu 18.12. Tych linii dziś w formularzach nie sprawdzano (rejestr z 26.11)."
    ],
    [
     "Przesiadki i ochrona:",
-    "Najtańszy wariant 5.11: Warszawa 17:55, 27 h 45 min i 3 przesiadki do Mendozy (przylot 6.11 17:40) – limit to 2 przesiadki; Mendoza–Buenos Aires 12.11 bez przesiadek; powrót z Ezeizy 13.11 14:55 – przed wymaganą 18:00. Wariant 4.11 za 10 693 zł: wylot 06:35, przesiadka w Paryżu 1 h 05 min. Żaden nie jest jednym biletem; podręcznego nie potwierdzono. Formularzy linii dziś nie ponawiano (rejestr z 26.11)."
+    "Najtańszy wariant 5.11: wylot 15:45, do Mendozy 32 h 32 min i 3 przesiadki (limit: 2 i 30 godzin), powrót z Ezeizy 13.11 o 14:55 – przed wymaganą 18:00. Wariant 4.11 za 20 226 zł: przez Paryż i São Paulo (1 h 45 min na przesiadkę), powrót 22:35 z 50 minutami na przesiadkę w Madrycie; Kayak nie pokazuje, czy to jeden bilet. Podręcznego nie potwierdzono nigdzie. KLM sprawdzono dla 5.11; 4.11 dziś nie ponawiano."
    ],
    [
     "Kampanie i promocje:",
-    "Black Friday kończy się 30.11–1.12 i nie obejmuje listopada 2027. Radar RSS odczytał 5 z 15 kanałów (reszta przerwała transmisję), jedyny trop to KLM Madryt–Lima. Cyber Monday Aerolíneas Argentinas był 2–4.11 i dotyczył wylotów z Argentyny; Air Europa zapowiada Travel Tuesday 1.12 z Buenos Aires – odwrotny kierunek. Strajku ani zmiany tras Europa–Argentyna z ostatnich 48 godzin nie znaleziono."
-   ],
-   [
-    "Kursy:",
-    "Kurs NBP z 30.11.2026 (tabela 232/A): dolar 4,1031 zł, euro 4,4732 zł. W poniedziałek budżet przeliczono z 4,06 zł i 4,46 zł (23.11) na 4,10 zł i 4,47 zł. Wydatki na miejscu w wariancie polecanym (3 pary, bez lotów) to teraz około 17 270 zł na parę, o 170 zł więcej niż po starym kursie."
+    "Black Friday Iberii i Air Europy kończy się dziś; podróże do 10.06 i 17.06.2027, bez listopada. Travel Tuesday Air Europy (1.12) dotyczy wylotów z Argentyny. Radar odczytał 5 z 15 kanałów (reszta przerwała transmisję); tropy to Brazylia za 2 290 zł z Fly4free i trzy relacje z podróży – nic na naszą trasę. Nowego strajku ani zmiany tras Europa–Argentyna z ostatnich 48 godzin nie potwierdzono."
    ],
    [
     "Poprawione na stronie:",
-    "Poniedziałkowa aktualizacja kursu budżetu (dolar 4,10 zł, euro 4,47 zł z 30.11). Decyzja fazy Black Friday mówi o powrocie osobnych biletów na 5.11 i nowym minimum na 4.11. Zapisano radar promocji, sygnał z Kayaka, odczyty Kayaka, Skyscannera, Google Flights i portali oraz wpis w dzienniku bez wyceny. Ankieta par: nadal brak odpowiedzi."
+    "Od dziś faza „Pełny rozkład: bilet do Mendozy” – blok „Teraz” mówi, co wynika z dzisiejszego odczytu, zamiast samych progów. Rejestr kontroli linii: nowa próba KLM z 1.12 (pozostałe linie bez zmian, z 26.11). Zapisano radar promocji, dwa sygnały (Kayak, KLM), odczyty źródeł i wpis w dzienniku bez wyceny. Kurs NBP z 30.11: dolar 4,1031 zł, euro 4,4732 zł – budżet bez przeliczenia. Ankieta par: brak odpowiedzi."
    ]
   ],
   "teraz": [
-   "Dziś (30.11): nie kupować niczego „bo promocja” – Black Friday nie obejmuje listopada 2027, a dzisiejsze wyniki na 5.11 to osobne bilety.",
-   "Od 1.12: faza pełnego rozkładu – wycenić całą trasę ze stopoverem w formularzach linii (KLM/Air France, Iberia, Aerolíneas); komplet na 5.11 pojawia się w wyszukiwarce, ale bez jednego biletu.",
-   "W połowie grudnia: ponowna kontrola kalendarza Google Flights, który 30.11 nadal odmawiał dat z listopada 2027.",
+   "Dziś (1.12): nie kupować – ostatni dzień Black Friday nie obejmuje listopada 2027, a wyniki Kayaka na 5.11 to osobne bilety.",
+   "Do 4.01.2027: codziennie ponawiamy pełną trasę w formularzu KLM i Air France; gdy pojawi się wycena – kontrola podręcznego, jednego biletu i godzin powrotu (13.11 od 18:00).",
+   "Od 10.12 (wylot) i 18.12 (powrót): według tabeli nasze daty wchodzą do kalendarzy LATAM i Aerolíneas – wtedy próba pełnej trasy także u nich.",
+   "W połowie grudnia: ponowna kontrola kalendarza Google Flights, który 1.12 nadal odmawiał dat z listopada 2027.",
    "Do 15.01.2027: pary potwierdzają skład, dane z paszportów i wybór wariantu hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
    {
-    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 5.11, 2 dorosłych (30.11)",
+    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 5.11, 2 dorosłych (1.12)",
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 4.11, 2 dorosłych (30.11)",
+    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 4.11, 2 dorosłych (1.12)",
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Skyscanner – weryfikacja antybotowa (30.11)",
+    "label": "KLM – formularz podróży złożonej i Warszawa–Mendoza (1.12)",
+    "url": "https://www.klm.pl/search/advanced"
+   },
+   {
+    "label": "Skyscanner – weryfikacja antybotowa (1.12)",
     "url": "https://www.skyscanner.pl/transport/loty/waw/bue/271105/271113/?adultsv2=2"
    },
    {
-    "label": "Google Flights – data poza kalendarzem (30.11)",
+    "label": "Google Flights – data poza kalendarzem (1.12)",
     "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN&q=Flights%20from%20WAW%20to%20MDZ%20on%202027-11-05"
    },
    {
-    "label": "Infoviajera – Cyber Monday Aerolíneas 2–4.11.2026",
-    "url": "https://www.infoviajera.com/?p=178891"
+    "label": "Iberia – Black Friday, podróż do 10.06.2027",
+    "url": "https://www.iberia.com/es/ofertas/vuelos/black-friday/"
    },
    {
     "label": "Air Europa – Travel Tuesday z Argentyny",
     "url": "https://www.aireuropa.com/ar/es/aea/ofertas/travel-tuesday.html"
    },
    {
-    "label": "Fly4free.com – KLM Madryt–Lima, trop radaru (27.11)",
-    "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/"
+    "label": "Fly4free.pl – Brazylia za 2 290 zł, trop radaru (30.11)",
+    "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/"
    },
    {
     "label": "NBP – tabela A, kursy z 30.11.2026",
@@ -1261,63 +1319,63 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "częściowe",
-   "wynik": "RSS: kanał ogólny, „Argentyna”, „Buenos Aires” i Fly4free.com odczytane (w tym poranny skan), „Ameryka Płd.” przerwał transmisję. Jedyny trop – KLM Madryt–Lima, poza naszą trasą. Forum i komentarzy nie czytano ręcznie.",
+   "wynik": "RSS 1.12: odczytane kanały „Argentyna” i „Buenos Aires”; kanał ogólny, „Ameryka Płd.” i Fly4free.com przerwały transmisję (nocny skan odczytał je w całości). Jedyny trop – Brazylia (Rio de Janeiro i São Paulo) za 2 290 zł, poza naszą trasą. Forum i komentarzy nie czytano ręcznie.",
    "url": "https://www.fly4free.pl/tag/argentyna/"
   },
   {
    "id": "traveldealz",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
-   "status": "błąd",
-   "wynik": "RSS: kanały „Argentyna” i „Chile” przerwały transmisję (IncompleteRead) – bez odczytu.",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
+   "status": "częściowe",
+   "wynik": "RSS 1.12: kanał „Chile” odczytany bez tropów; kanały ogólny i „Argentyna” przerwały transmisję.",
    "url": "https://travel-dealz.com/destination/argentina/feed/"
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "błąd",
    "wynik": "RSS przerwał transmisję (IncompleteRead) – bez odczytu.",
    "url": "https://www.pepper.pl/rss/nowe"
   },
   {
    "id": "argentina",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "częściowe",
-   "wynik": "Promociones Aéreas odczytane, Infoviajera i Sir Chandler przerwały transmisję. Wyszukiwarka: Cyber Monday Aerolíneas (10%) trwał 2–4.11 i dotyczył wylotów z Argentyny; Air Europa zapowiada Travel Tuesday 1.12 z Buenos Aires. Brak kampanii z Europy na listopad 2027.",
+   "wynik": "Promociones Aéreas i Sir Chandler odczytane, Infoviajera przerwała transmisję. Tropy Sir Chandler to relacje z podróży (KLM, EL AL w Ezeizie), nie promocje. Wyszukiwarka: Travel Tuesday Air Europy 1.12 dotyczy wylotów z Argentyny. Brak kampanii z Europy na listopad 2027.",
    "url": "https://www.sirchandler.com.ar/"
   },
   {
    "id": "kayak",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "sprawdzone",
-   "wynik": "Dla 2 dorosłych: komplet WAW-MDZ/MDZ-BUE/BUE-WAW na 5.11 – 107 wyników od 12 371 zł za osobę, wszystkie „przesiadka na ryzyko pasażera”, 3 przesiadki do Mendozy; na 4.11 13 wyników od 10 693 zł (Air France + JetSMART, dwie taryfy), żaden po 20:00. Żaden nie spełnia profilu.",
+   "wynik": "Dla 2 dorosłych: komplet WAW-MDZ/MDZ-BUE/BUE-WAW na 5.11 – 469 wyników od 10 821 zł za osobę, 50 najtańszych „przesiadka na ryzyko pasażera”, 3 przesiadki do Mendozy; na 4.11 11 wyników od 12 803 zł, dziesięć bez tego ostrzeżenia od 20 226 zł (taryfa Basic), żaden po 20:00. Żaden nie spełnia profilu.",
    "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
   },
   {
    "id": "skyscanner",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "błąd",
-   "wynik": "Przekierowanie na weryfikację „czy jesteś robotem” (CAPTCHA) – piąty dzień z rzędu, nie odczytano żadnej ceny.",
+   "wynik": "Przekierowanie na weryfikację „czy jesteś robotem” (CAPTCHA) – szósty dzień z rzędu, nie odczytano żadnej ceny.",
    "url": "https://www.skyscanner.pl/transport/loty/waw/bue/271105/271113/?adultsv2=2"
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-11-26T20:26:10+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "częściowe",
-   "wynik": "6 przewoźników sprawdzono do 16:47; uzupełniono Lufthansę i Aerolíneas do 20:26. Lufthansa 4.11: brak pełnej oferty. Próby odcinkowe wskazują na brak wyceny połączeń z Mendozą i niezgodne godziny powrotów Lufthansa/SWISS. Marcowe kontrole działają. Nie sprawdzono wszystkich linii ani warunków biletu.",
+   "wynik": "1.12 sprawdzono tylko KLM: Warszawa–Mendoza 5.11 ma już 5 połączeń (45–52 h, przylot 7.11), pełna trasa 5.11 / 12.11 / 13.11 dla 2 dorosłych – brak lotów; 4.11 nie ponawiano. Air France, Iberia, Aerolíneas, Lufthansa i Air Europa: ostatni odczyt 26.11, bez pełnej wyceny.",
    "url": "https://www.klm.pl/"
   },
   {
    "id": "google",
-   "sprawdzono": "2026-11-30T12:40:00+01:00",
+   "sprawdzono": "2026-12-01T12:00:00+01:00",
    "status": "poza kalendarzem",
    "wynik": "Zapytanie Warszawa–Mendoza 5.11.2027: „Wybrana data lotu przypada w zbyt odległej przyszłości”. Brak wyceny.",
    "url": "https://www.google.com/travel/flights"
   }
  ],
  "kontrolaListopada": {
-  "sprawdzono": "2026-11-26T20:26:10+01:00",
+  "sprawdzono": "2026-12-01T12:00:00+01:00",
   "profil": "waw-jeden-podreczny-v1",
   "dorosli": 2,
   "wyloty": [
@@ -1326,18 +1384,18 @@
   ],
   "buenosOd": "2027-11-12",
   "buenosDo": "2027-11-13",
-  "zakres": "26.11: sześć formularzy sprawdzono do 16:47; o 20:26 uzupełniono wyłącznie Lufthansę i Aerolíneas. Pełna trasa dla 2 dorosłych oraz osobne odcinki diagnostyczne, bez API. Próba pełnej trasy 4.11 bez filtra godziny; dopuszczalny wynik musiałby zaczynać się po 20:00.",
-  "wynik": "Lufthansa 4.11: próba zakończona, brak pełnej oferty. Listopadowe odcinki transatlantyckie mają wyniki, połączenia z Mendozą nie. Dodatkowa przeszkoda: znalezione powroty Lufthansa/SWISS 13.11 przed 18:00.",
-  "nastepny": "Przy kolejnym odczycie najpierw sprawdzić dostępność połączeń z Mendozą, a po jej zmianie ponowić pełną trasę na jednym bilecie. Powrót musi startować 13.11 od 18:00, z lądowaniem w WAW do 14.11. Nie powtarzać tych samych pustych prób bez nowej przesłanki. Brak potwierdzonej daty udostępnienia oferty.",
+  "zakres": "1.12 około 12:00 sprawdzono wyłącznie KLM: połączenia Warszawa–Mendoza na 5.11 (diagnostycznie) i pełną trasę 5.11 / 12.11 / 13.11 dla 2 dorosłych; wylotu 4.11 nie ponawiano. Pozostałe linie: odczyty z 26.11 (do 16:47; Lufthansa i Aerolíneas 20:26). Bez API.",
+  "wynik": "KLM zwraca już w listopadzie połączenia Warszawa–Mendoza (26.11: brak): pięć na 5.11, po 2 przesiadki, 44 h 50 min–52 h, przylot 7.11 – poza limitem 30 godzin i planem. Pełna trasa z Buenos Aires nadal „nie mamy lotów w tych terminach”. U pozostałych linii stan z 26.11: brak pełnej wyceny; powroty Lufthansa/SWISS 13.11 przed 18:00.",
+  "nastepny": "Ponawiać pełną trasę w KLM i Air France (także 4.11 po 20:00), aż pojawi się połączenie do Mendozy z przylotem 6.11 i powrót 13.11 od 18:00. Od 10.12 i 18.12 sprawdzić LATAM i Aerolíneas, gdy daty wejdą do ich kalendarzy. Nie powtarzać pustych prób u pozostałych linii bez nowej przesłanki. Brak potwierdzonej daty udostępnienia oferty.",
   "linie": [
    {
     "linia": "KLM",
-    "termin": "4 lub 5.11 / 12.11 / 13.11.2027",
-    "trasa": "WAW-MDZ / MDZ-AEP lub EZE / EZE-WAW",
+    "termin": "5.11 / 12.11 / 13.11.2027",
+    "trasa": "WAW-MDZ / MDZ-BUE / BUE-WAW",
     "status": "Brak pełnej wyceny",
-    "wynik": "Sprawdzono 4 kombinacje dla 2 dorosłych: oba dni wylotu i oba lotniska przylotu do Buenos Aires. Za każdym razem formularz zwrócił komunikat o braku lotów w tych terminach. Kalendarz pozwalał wybierać daty do 20.11.2027. Sama możliwość wyboru daty nie potwierdza dostępności wszystkich odcinków.",
+    "wynik": "1.12: pełna trasa dla 2 dorosłych (Buenos Aires – wszystkie lotniska) – „Przepraszamy, nie mamy lotów w tych terminach”. Diagnostycznie Warszawa–Mendoza 5.11: 5 połączeń, 2 przesiadki, 44 h 50 min–52 h, przylot 7.11 o 13:05, bez klasy ekonomicznej (26.11 nie było żadnych). Kalendarz pozwalał wybierać daty do 25.11.2027. Wylotu 4.11 dziś nie ponawiano (26.11: brak lotów).",
     "url": "https://www.klm.pl/",
-    "sprawdzono": "2026-11-26T16:47:58+01:00"
+    "sprawdzono": "2026-12-01T12:00:00+01:00"
    },
    {
     "linia": "Air France",
