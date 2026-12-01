@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-11-30T09:15:13.206224+01:00",
+ "sprawdzono": "2026-12-01T02:58:34.547115+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -78,7 +78,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-27",
    "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 90,
+   "priorytet": 84,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji",
     "Dotyczy Argentyny lub Buenos Aires"
@@ -100,7 +100,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-27",
    "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 90,
+   "priorytet": 84,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji",
     "Dotyczy Argentyny lub Buenos Aires"
@@ -156,7 +156,29 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "cfabcd42300d1baa",
+   "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
+   "opis": "Nie tak łatwo dostępna i nietania (zazwyczaj) Brazylia teraz dostępna jest w świetnej cenie 🔥 Zainspiruj się poniższą wskazówką, by do Ameryki Południowej wybrać się bez konieczności rozbijania skarbonki 🤑 i na własną rękę odkrywać atrakcje",
+   "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/",
+   "zrodlo": "Fly4free.pl",
+   "data": "2026-11-30",
+   "kategoria": "Inne huby",
+   "priorytet": 70,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "potrzebny dalszy lot do Mendozy"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "adf9e595c03d06f7",
@@ -199,70 +221,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
-  },
-  {
-   "id": "fc08e1b018814568",
-   "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
-   "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient ",
-   "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
-   "zrodlo": "Fly4free.com",
-   "data": "2026-11-27",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 60,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
-  },
-  {
-   "id": "22d61386b5f0efa9",
-   "tytul": "Black Friday: ¿Te vas a Europa? 🌍 Esta es la Asistencia al Viajero que necesitas y con hasta 70 % OFF 🚑",
-   "opis": "Si aprovechaste este Black Friday para comprar tu próximo vuelo a Europa, te recomendamos que sumes esta Asistencia Al Viajero que tiene ¡TRIPLE descuento! 🚑 Mirá todos los detalles acá […] La entrada Black Friday: ¿Te vas a Europa? 🌍 Esta",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-te-vas-a-europa-esta-es-la-asistencia-al-viajero-que-necesitas-av-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-27",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 60,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
-  },
-  {
-   "id": "757bb530095ac1e2",
-   "tytul": "Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando el cupón BFHOTELESMAD26 🏟",
-   "opis": "Hay un cupón de descuento para aplicar en el proceso de compra de Hoteles en Madrid, qué también tiene descuento de hasta 15% abonando con Astro Pay y se pueden […] La entrada Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando e",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-en-madrid-con-off-y-aplicando-el-cupon-ho-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-27",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 60,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "55c85a863959bd75",
@@ -284,7 +243,70 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "fc08e1b018814568",
+   "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
+   "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient",
+   "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
    "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+  },
+  {
+   "id": "22d61386b5f0efa9",
+   "tytul": "Black Friday: ¿Te vas a Europa? 🌍 Esta es la Asistencia al Viajero que necesitas y con hasta 70 % OFF 🚑",
+   "opis": "Si aprovechaste este Black Friday para comprar tu próximo vuelo a Europa, te recomendamos que sumes esta Asistencia Al Viajero que tiene ¡TRIPLE descuento! 🚑 Mirá todos los detalles acá […] La entrada Black Friday: ¿Te vas a Europa? 🌍 Esta",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-te-vas-a-europa-esta-es-la-asistencia-al-viajero-que-necesitas-av-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "757bb530095ac1e2",
+   "tytul": "Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando el cupón BFHOTELESMAD26 🏟",
+   "opis": "Hay un cupón de descuento para aplicar en el proceso de compra de Hoteles en Madrid, qué también tiene descuento de hasta 15% abonando con Astro Pay y se pueden […] La entrada Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando e",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-en-madrid-con-off-y-aplicando-el-cupon-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
   },
   {
    "id": "3779f31fb999c115",
@@ -329,16 +351,18 @@
    "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
   },
   {
-   "id": "5b1ad63b01c316fb",
-   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
-   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
-   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
-   "zrodlo": "Pepper.pl",
-   "data": "2026-11-27",
-   "kategoria": "Inne huby",
+   "id": "43adce8601536818",
+   "tytul": "Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza",
+   "opis": "Antes del mediodía del 30 de noviembre aterrizará en Ezeiza tras 16 horas de vuelo el Boeing 787-9 de EL AL con 243 pasajeros. Así arrancarán los vuelos regulares entre Tel Aviv y Buenos Aires por primera vez en la historia. La capacidad de",
+   "url": "https://www.sirchandler.com.ar/2026/11/mas-de-240-pasajeros-en-el-primer-vuelo-de-el-al-a-ezeiza/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-30",
+   "kategoria": "Buenos Aires / Argentyna",
    "priorytet": 30,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o listopadzie"
    ],
    "braki": [
     "znaczenie informacji dla planowanego połączenia"
@@ -346,8 +370,8 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "48c535e59f6e246c",
@@ -369,7 +393,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "603bf047d8f87741",
@@ -391,7 +415,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "922bab8b0596eca7",
@@ -413,7 +437,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "a2a6fde3cb653293",
@@ -549,6 +573,27 @@
    "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
   },
   {
+   "id": "5b1ad63b01c316fb",
+   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
+   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
+   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-11-27",
+   "kategoria": "Inne huby",
+   "priorytet": 29,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
    "id": "8e8d0812a9a230a7",
    "tytul": "Finalmente, Plus Ultra anuncia la suspensión total de sus operaciones aéreas",
    "opis": "La aerolínea Plus Ultra finalmente anunció la suspensión total de sus operaciones aéreas a partir de hoy, 23 de noviembre de 2026. Los puntos salientes de su comunicado son los siguientes: Plus Ultra Líneas Aéreas suspende sus operaciones a",
@@ -571,6 +616,48 @@
    "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
   },
   {
+   "id": "5d37a8a4394fea6d",
+   "tytul": "Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg",
+   "opis": "69,98zł - Media Expert Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg. Cena z kodem obowiązuje do 20.12.2026 r. do godz. 23:59. DALLMAYR Crema d'Oro S",
+   "url": "https://www.pepper.pl/promocje/kawa-ziarnista-dallmayr-crema-doro-1-kg-darmowa-dostawa-inpost-paczkomat-opis-doro-selektion-sudamerika-1-kg-prodomo-crema-1-kg-1405932",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-01",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "e6fd09f480974ccd",
+   "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
+   "opis": "Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui",
+   "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-30",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
    "id": "46b0d26fd6604834",
    "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
    "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
@@ -589,7 +676,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "a4d92438631ffbf3",
@@ -674,7 +761,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "dc3494e32c02b420",
@@ -744,7 +831,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "bde8170c5b98bff3",
@@ -974,9 +1061,9 @@
   }
  },
  "limity": {
-  "miesiac": "2026-11",
-  "dzien": "2026-11-30",
-  "miesiacZapytania": 15,
+  "miesiac": "2026-12",
+  "dzien": "2026-12-01",
+  "miesiacZapytania": 0,
   "dzienZapytania": 0
  },
  "konfiguracjaLimitow": {
@@ -1016,14 +1103,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-11-30T09:15:13+01:00",
+  "sprawdzono": "2026-12-01T02:58:34+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1031,7 +1118,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1039,7 +1126,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1047,7 +1134,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1055,7 +1142,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1063,7 +1150,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1072,15 +1159,15 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
-    "wpisy": 4,
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
+    "wpisy": 5,
     "ok": true
    },
    {
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1088,23 +1175,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
-    "wpisy": 27,
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
+    "wpisy": 26,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
-    "wpisy": 9,
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
+    "wpisy": 40,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1112,7 +1199,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1120,7 +1207,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1128,7 +1215,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1136,7 +1223,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-11-30T09:15:13+01:00",
+    "sprawdzono": "2026-12-01T02:58:34+01:00",
     "wpisy": 20,
     "ok": true
    }
