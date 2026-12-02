@@ -1338,7 +1338,7 @@
    ]
   ],
   "teraz": [
-   "Porównać jeden bilet z zaakceptowanym wariantem dwóch biletów: WAW-BUE-WAW oraz BUE-MDZ-BUE. Dla osobnych biletów doliczyć podręczny, transfery i ewentualny hotel oraz sprawdzić zapas po przylocie do Buenos. Zachować MDZ 6.11, stopover 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00 i WAW do 14.11. Ponowić Air France; LATAM po udostępnieniu wszystkich dat. Bez API.",
+   "Najpierw wycenić bilet WAW-MDZ / BUE-WAW i osobny MDZ-BUE 12.11 - zachowuje wspólny bilet w drodze do Mendozy. Porównać z WAW-BUE-WAW + BUE-MDZ-BUE oraz wariantem przez Santiago: WAW-SCL / BUE-WAW + SCL-MDZ + MDZ-BUE. Osobny dolot do Europy tylko przy wyraźnej oszczędności. Doliczyć podręczny, transfery i ewentualne noclegi; sprawdzić niechronione przesiadki. Zachować MDZ 6.11, stopover 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00 i WAW do 14.11. To warianty do wyceny, nie oferty. Bez API.",
    "Nie ma potwierdzonej oferty do zakupu. Brak wyniku formularza nie rozstrzyga dostępności u wszystkich przewoźników."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
@@ -1479,7 +1479,7 @@
   "buenosDo": "2027-11-13",
   "zakres": "2.12 do 12:12: Aerolíneas - pełne próby 4 i 5.11; Iberia - ponowienie pełnej próby 5.11. Po 2 dorosłych, lot krajowy 12.11, powrót 13.11. LATAM - kontrola formularza i kalendarza; listopada nie można wybrać, wyszukiwania nie wysłano. KLM, Lufthansa, Air France i Iberia 4.11 zachowują dzisiejsze odczyty do 11:58, Air Europa odczyt z 26.11. Przeszukiwano całe dni; wynik wymaga jeszcze kontroli ustalonych godzin.",
   "wynik": "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów.",
-  "nastepny": "Porównać jeden bilet z zaakceptowanym wariantem dwóch biletów: WAW-BUE-WAW oraz BUE-MDZ-BUE. Dla osobnych biletów doliczyć podręczny, transfery i ewentualny hotel oraz sprawdzić zapas po przylocie do Buenos. Zachować MDZ 6.11, stopover 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00 i WAW do 14.11. Ponowić Air France; LATAM po udostępnieniu wszystkich dat. Bez API.",
+  "nastepny": "Najpierw wycenić bilet WAW-MDZ / BUE-WAW i osobny MDZ-BUE 12.11 - zachowuje wspólny bilet w drodze do Mendozy. Porównać z WAW-BUE-WAW + BUE-MDZ-BUE oraz wariantem przez Santiago: WAW-SCL / BUE-WAW + SCL-MDZ + MDZ-BUE. Osobny dolot do Europy tylko przy wyraźnej oszczędności. Doliczyć podręczny, transfery i ewentualne noclegi; sprawdzić niechronione przesiadki. Zachować MDZ 6.11, stopover 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00 i WAW do 14.11. To warianty do wyceny, nie oferty. Bez API.",
   "linie": [
    {
     "linia": "KLM",
