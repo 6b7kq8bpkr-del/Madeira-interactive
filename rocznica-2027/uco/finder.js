@@ -122,7 +122,7 @@
       values.forEach(([title,value,note]) => { const group = el('div'); group.append(el('dt',title),el('dd',value),el('span',note,'finder-note')); stats.append(group); });
       box.append(stats);
       if (checks) {
-        const last = el('p', 'Ostatnia kontrola: ' + date(checks.sprawdzono) + ' · ' + checks.linie.length + ' przewoźników · bez API', 'finder-note');
+        const last = el('p', 'Aktualizacja rejestru: ' + date(checks.sprawdzono) + ' · bez API', 'finder-note');
         const more = el('a', 'Zobacz wyniki '+checks.linie.length+' linii ↓', 'finder-primary'); more.href = '#finder-shortlist';
         more.addEventListener('click', () => { shortlistMode = 'november'; shortlist(data, 'november'); });
         box.append(last, more);
@@ -213,9 +213,9 @@
           const scope=el('details',null,'finder-check-scope'); scope.append(el('summary','Zakres tej kontroli'),el('p',checks.zakres,'finder-note'));
           checks.linie.forEach(r=>{
             const row=el('details',null,'finder-check');
-            row.dataset.state = /niepełny|niedostępna/.test(r.status) ? 'gap' : 'checked';
+            row.dataset.state = /niepełny|niedostępna|błąd/i.test(r.status) ? 'gap' : 'checked';
             const title=el('summary'); title.append(el('strong',r.linia),el('span',r.status,'finder-check-status'));
-            row.append(title,el('p',r.termin+' · '+r.trasa,'finder-note'),el('p',r.wynik,'finder-note'),link('Formularz '+r.linia+' ↗',r.url));
+            row.append(title,el('p','Sprawdzono: '+date(r.sprawdzono || checks.sprawdzono),'finder-note'),el('p',r.termin+' · '+r.trasa,'finder-note'),el('p',r.wynik,'finder-note'),link('Formularz '+r.linia+' ↗',r.url));
             section.append(row);
           });
           const next=el('div',null,'finder-next'); next.append(el('strong','Następny ruch'),el('p',checks.nastepny,'finder-note'));

@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-02",
- "status": "Stan na 02.12.2026: nadal nie ma ani jednej oferty całej trasy z Warszawy na jednym bilecie. KLM dla wylotu 5.11 i 4.11 odpowiada „nie mamy lotów w tych terminach”, a formularz Air France zwraca błąd techniczny. Kayak na piątek 5.11 ma 375 propozycji od 11 272 zł za osobę (wczoraj od 10 821 zł) – wszystkie sprawdzone to osobne bilety. Na czwartek 4.11 jest już 436 propozycji od 10 695 zł, ale 50 najtańszych wylatuje przed 20:00. Skyscanner siódmy dzień żąda CAPTCHA, Google Flights nie przyjmuje naszych dat. Radar promocji (13 z 15 kanałów) nie pokazał nic na naszą trasę.",
+ "status": "Stan na 02.12.2026, 11:58: świeże próby bez API u KLM, Lufthansy, Iberii i Air France nie dały ceny całej trasy z Warszawy na jednym bilecie. KLM sprawdzono dla obu dni i obu lotnisk Buenos Aires, Lufthansę dla obu dni: brak oferty. Iberia 4.11 zgłosiła brak dostępności, 5.11 błąd; Air France 5.11 błąd po ponowieniu. Błędy nie dowodzą braku lotów. Starsze odczyty Aerolíneas i Air Europy zachowują datę 26.11. Nadal nie ma pełnej oferty pozwalającej potwierdzić podręczny, przesiadki i stopover.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1303,30 +1303,30 @@
  },
  "raport": {
   "data": "2026-12-02",
-  "sprawdzono": "2026-12-02T09:25:00+01:00",
+  "sprawdzono": "2026-12-02T11:58:28+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy – KLM i Air France nie wyceniają całej trasy na jednym bilecie, a Kayak pokazuje tylko osobne bilety",
+  "werdykt": "⚪ Jeszcze nie kupujemy - świeże próby u czterech linii bez pełnej ceny",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Kayak wycenia dziś komplet trzech odcinków z Warszawy na piątek 5.11: 375 propozycji od 11 272 zł za osobę, sprawdzone 50 najtańszych to osobne bilety „na ryzyko pasażera”. Na czwartek 4.11 jest 436 propozycji od 10 695 zł, ale 50 najtańszych wylatuje przed 20:00. Cel 4 500 zł za osobę (super okazja do 4 000 zł) – cena całej podróży na jednym bilecie nadal bez potwierdzenia.",
+  "stan": "Nadal brak pełnej ceny: KLM (4 warianty) i Lufthansa (oba dni) bez oferty. Iberia 4.11: brak dostępności; 5.11: błąd wyszukiwania. Air France 5.11: błąd po obu próbach. Błędy techniczne nie dowodzą braku lotów. Cel 9000 zł za parę, super okazja do 8000 zł. Bez ceny całego jednego biletu nie ma podstaw do trendu ani prognozy szans.",
   "punkty": [
    [
-    "Od wczoraj:",
-    "Werdykt bez zmian. W Kayaku komplet na piątek 5.11 podrożał z 10 821 zł do 11 272 zł za osobę (375 propozycji zamiast 469), a na czwartek 4.11 przybyło wyników: 436 zamiast 11, od 10 695 zł zamiast 12 803 zł. Najtańszy czwartkowy (Air France i JetSMART) nie ma ostrzeżenia o osobnych biletach, ale wylatuje o 06:35 i leci 34 h 30 min – poza zasadami. KLM nadal nie wycenia pełnej trasy, formularz Air France zwrócił błąd."
+    "Nowa kontrola u linii:",
+    "2.12 do 11:58: świeże próby bezpośrednio u czterech linii, bez API. KLM: 4 i 5.11, każdy z przylotem krajowym do AEP lub EZE, powrót z EZE. Lufthansa: 4 i 5.11, BUE wszystkie lotniska. Iberia: 4 i 5.11, MDZ-BUE i EZE-WAW. Air France: dwie próby 5.11, MDZ-AEP i BUE-WAW. Zawsze 2 dorosłych, lot krajowy 12.11, powrót 13.11. Aerolíneas i Air Europa zachowują odczyty z 26.11. Przeszukiwano całe dni; ewentualny wynik musiałby spełniać ustalone godziny."
    ],
    [
-    "Ceny na nasze daty:",
-    "Piątek 5.11 / 12.11 / 13.11: od 11 272 zł za osobę, czyli 6 772 zł powyżej celu 4 500 zł; wszystkie 50 najtańszych propozycji to osobne bilety „na ryzyko pasażera”. Czwartek 4.11: od 10 695 zł, lecz żadna z 50 najtańszych propozycji nie wylatuje po 20:00 (najpóźniej o 14:40) – czwartek odpada. Skyscanner siódmy dzień żąda CAPTCHA, Google Flights nie przyjmuje dat."
+    "Ceny całej trasy:",
+    "Nadal brak pełnej ceny: KLM (4 warianty) i Lufthansa (oba dni) bez oferty. Iberia 4.11: brak dostępności; 5.11: błąd wyszukiwania. Air France 5.11: błąd po obu próbach. Błędy techniczne nie dowodzą braku lotów."
    ],
    [
-    "Sprzedaż na nasze daty:",
-    "Kalendarze KLM i Air France pozwalają dziś wybrać daty do 26.11.2027 (359 dni, zgodnie z tabelą). KLM na pełną trasę odpowiada „nie mamy lotów w tych terminach” dla wylotu 5.11 i 4.11; Air France dla 5.11 – „coś poszło nie tak” (błąd formularza, nie brak lotów). Według tabeli LATAM i Aerolíneas dojdą do wylotu 10.12, do powrotu 18.12. Iberii, Lufthansy i Air Europy dziś nie sprawdzano (rejestr z 26.11)."
+    "Jeden bilet i stopover:",
+    "Nie uzyskano rozkładu i taryfy, więc nie potwierdzono ochrony całego biletu, bagażu podręcznego ani sensownych przesiadek. Pozostają wymagania MDZ 6.11, Buenos 12-13.11 min. 24 h, wylot z Buenos od 18:00 i WAW do 14.11."
    ],
    [
-    "Przesiadki i ochrona:",
-    "Najtańszy wariant 5.11: wylot 15:45, do Mendozy 32 h 32 min i 3 przesiadki (limit: 2 i 30 godzin), powrót z Ezeizy 13.11 o 14:55 – przed wymaganą 18:00. Wariant 4.11 za 10 695 zł: wylot 06:35, 2 przesiadki, 34 h 30 min, w Mendozie już 5.11 o 13:05; lot do Buenos Aires 12.11 o 09:00, powrót z Ezeizy 13.11 o 22:40 z 1 przesiadką. Kayak nie pokazuje, czy to jeden bilet; podręcznego nie potwierdzono nigdzie."
+    "Wcześniejszy odczyt portali, 09:25:",
+    "Zachowany poranny raport Kayaka: wyniki na 5.11 od 11 272 zł za osobę dotyczyły osobnych biletów, a sprawdzone najtańsze wyniki na 4.11 startowały przed 20:00. Nie są ofertą zgodną z profilem. W tej kontroli portali nie ponawiano."
    ],
    [
     "Kampanie i promocje:",
@@ -1334,15 +1334,12 @@
    ],
    [
     "Poprawione na stronie:",
-    "Blok „Teraz” mówi o dzisiejszym odczycie (Kayak od 11 272 zł, KLM bez wyceny dla obu dni, błąd formularza Air France). Rejestr kontroli linii: próby KLM (5.11 i 4.11) i Air France (5.11) z 2.12; pozostałe linie z 26.11. Zapisano radar promocji, sygnał Kayaka, odczyty źródeł i wpis w dzienniku bez wyceny. Kurs NBP z 1.12: dolar 4,0779 zł, euro 4,4522 zł – 0,5% poniżej kursu budżetu, bez przeliczenia. Ankieta par: brak odpowiedzi."
+    "Uzupełniono cztery linie o nowe próby, rozdzielono brak dostępności i błędy techniczne. Każda linia pokazuje własną datę sprawdzenia. Ceny z porównywarki i pojedynczych odcinków nie zasilają najlepszej oferty ani trendu."
    ]
   ],
   "teraz": [
-   "Dziś (2.12): nie kupować – nikt nie wycenia całej trasy na jednym bilecie, a wyniki Kayaka to osobne bilety albo wyloty poza zasadami.",
-   "Do 4.01.2027: codziennie ponawiamy pełną trasę w formularzu KLM i Air France dla obu dni wylotu; gdy pojawi się wycena – kontrola podręcznego, jednego biletu i godzin powrotu (13.11 od 18:00).",
-   "Od 10.12 (wylot) i 18.12 (powrót): według tabeli nasze daty wchodzą do kalendarzy LATAM i Aerolíneas – wtedy próba pełnej trasy także u nich.",
-   "W połowie grudnia: ponowna kontrola kalendarza Google Flights, który 2.12 nadal odmawiał dat z listopada 2027.",
-   "Do 15.01.2027: pary potwierdzają skład, dane z paszportów i wybór wariantu hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi."
+   "Przy kolejnej kontroli ponowić błędne próby Iberii 5.11 i Air France oraz sprawdzić zmianę dostępności Mendozy. Po pojawieniu się pełnej taryfy potwierdzić jeden chroniony bilet, przylot MDZ 6.11, stopover min. 24 h, powrót z Buenos 13.11 od 18:00 i WAW do 14.11, podręczny oraz przesiadki. Połowa grudnia to punkt kontroli, nie gwarantowana data otwarcia.",
+   "Nie ma potwierdzonej oferty do zakupu. Brak wyniku formularza nie rozstrzyga dostępności u wszystkich przewoźników."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
@@ -1385,6 +1382,14 @@
    {
     "label": "NBP – tabela A nr 233, kursy z 1.12.2026",
     "url": "https://api.nbp.pl/api/exchangerates/tables/A/?format=json"
+   },
+   {
+    "label": "Iberia - pełna trasa, 2.12.2026",
+    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/"
+   },
+   {
+    "label": "Lufthansa - pełna trasa, 2.12.2026",
+    "url": "https://www.lufthansa.com/pl/en/homepage"
    }
   ]
  },
@@ -1441,9 +1446,9 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-02T09:25:00+01:00",
+   "sprawdzono": "2026-12-02T11:58:28+01:00",
    "status": "częściowe",
-   "wynik": "2.12 sprawdzono KLM i Air France, 2 dorosłych: KLM pełna trasa 5.11 / 12.11 / 13.11 oraz 4.11 / 12.11 / 13.11 – „nie mamy lotów w tych terminach”; Air France 5.11 / 12.11 / 13.11 – „Sorry, something went wrong” (błąd formularza), 4.11 nie próbowano. Iberia, Aerolíneas, Lufthansa i Air Europa: ostatni odczyt 26.11, bez pełnej wyceny.",
+   "wynik": "Nadal brak pełnej ceny: KLM (4 warianty) i Lufthansa (oba dni) bez oferty. Iberia 4.11: brak dostępności; 5.11: błąd wyszukiwania. Air France 5.11: błąd po obu próbach. Błędy techniczne nie dowodzą braku lotów. Nowe próby: 4 linie do 11:58; Aerolíneas i Air Europa z 26.11.",
    "url": "https://www.klm.pl/"
   },
   {
@@ -1455,7 +1460,7 @@
   }
  ],
  "kontrolaListopada": {
-  "sprawdzono": "2026-12-02T09:25:00+01:00",
+  "sprawdzono": "2026-12-02T11:58:28+01:00",
   "profil": "waw-jeden-podreczny-v1",
   "dorosli": 2,
   "wyloty": [
@@ -1464,36 +1469,36 @@
   ],
   "buenosOd": "2027-11-12",
   "buenosDo": "2027-11-13",
-  "zakres": "2.12 około 09:25 sprawdzono KLM (pełna trasa dla wylotu 5.11 i 4.11) oraz Air France (pełna trasa dla wylotu 5.11), każdorazowo 2 dorosłych, Buenos Aires – wszystkie lotniska. Pozostałe linie: odczyty z 26.11 (do 16:47; Lufthansa i Aerolíneas 20:26). Bez API.",
-  "wynik": "KLM dla obu dni wylotu: „Przepraszamy, nie mamy lotów w tych terminach” – bez zmian od 1.12. Air France: formularz przyjął trasę i daty, ale wyszukiwanie zakończyło się komunikatem o błędzie technicznym – to luka odczytu, nie brak lotów. Kalendarze obu linii pozwalają wybrać daty do 26.11.2027. U pozostałych linii stan z 26.11: brak pełnej wyceny; powroty Lufthansa/SWISS 13.11 przed 18:00.",
-  "nastepny": "Ponawiać pełną trasę w KLM i Air France (oba dni wylotu), aż pojawi się połączenie do Mendozy z przylotem 6.11 i powrót 13.11 od 18:00. Od 10.12 i 18.12 sprawdzić LATAM i Aerolíneas, gdy daty wejdą do ich kalendarzy. Nie powtarzać pustych prób u pozostałych linii bez nowej przesłanki. Brak potwierdzonej daty udostępnienia oferty.",
+  "zakres": "2.12 do 11:58: świeże próby bezpośrednio u czterech linii, bez API. KLM: 4 i 5.11, każdy z przylotem krajowym do AEP lub EZE, powrót z EZE. Lufthansa: 4 i 5.11, BUE wszystkie lotniska. Iberia: 4 i 5.11, MDZ-BUE i EZE-WAW. Air France: dwie próby 5.11, MDZ-AEP i BUE-WAW. Zawsze 2 dorosłych, lot krajowy 12.11, powrót 13.11. Aerolíneas i Air Europa zachowują odczyty z 26.11. Przeszukiwano całe dni; ewentualny wynik musiałby spełniać ustalone godziny.",
+  "wynik": "Nadal brak pełnej ceny: KLM (4 warianty) i Lufthansa (oba dni) bez oferty. Iberia 4.11: brak dostępności; 5.11: błąd wyszukiwania. Air France 5.11: błąd po obu próbach. Błędy techniczne nie dowodzą braku lotów.",
+  "nastepny": "Przy kolejnej kontroli ponowić błędne próby Iberii 5.11 i Air France oraz sprawdzić zmianę dostępności Mendozy. Po pojawieniu się pełnej taryfy potwierdzić jeden chroniony bilet, przylot MDZ 6.11, stopover min. 24 h, powrót z Buenos 13.11 od 18:00 i WAW do 14.11, podręczny oraz przesiadki. Połowa grudnia to punkt kontroli, nie gwarantowana data otwarcia.",
   "linie": [
    {
     "linia": "KLM",
     "termin": "4 lub 5.11 / 12.11 / 13.11.2027",
-    "trasa": "WAW-MDZ / MDZ-BUE / BUE-WAW",
+    "trasa": "WAW-MDZ / MDZ-AEP lub EZE / EZE-WAW",
     "status": "Brak pełnej wyceny",
-    "wynik": "2.12: pełna trasa dla 2 dorosłych (Buenos Aires – wszystkie lotniska), wylot 5.11 i osobno 4.11 – „Przepraszamy, nie mamy lotów w tych terminach”. Kalendarz pozwalał wybierać daty do 26.11.2027. Odcinka Warszawa–Mendoza dziś osobno nie badano (1.12: pięć połączeń na 5.11, 44 h 50 min–52 h, przylot 7.11, bez klasy ekonomicznej).",
+    "wynik": "2.12 do 11:58: 4 próby pełnej trasy dla 2 dorosłych w Economy: wyloty 4 i 5.11, każdy z przylotem do AEP lub EZE 12.11 i powrotem z EZE 13.11. Wszystkie zwróciły „Przepraszamy, nie mamy lotów w tych terminach”. Kalendarz pozwalał wybrać daty do 26.11.2027; 27-30.11 były zablokowane. Nie uzyskano ceny ani rozkładu całej podróży.",
     "url": "https://www.klm.pl/",
-    "sprawdzono": "2026-12-02T09:25:00+01:00"
+    "sprawdzono": "2026-12-02T11:58:28+01:00"
    },
    {
     "linia": "Air France",
     "termin": "5.11 / 12.11 / 13.11.2027",
-    "trasa": "WAW-MDZ / MDZ-BUE / BUE-WAW",
+    "trasa": "WAW-MDZ / MDZ-AEP / BUE-WAW",
     "status": "Błąd formularza",
-    "wynik": "2.12: formularz wieloodcinkowy przyjął trasę, daty i 2 dorosłych (kalendarz do 26.11.2027), ale wyszukiwanie zwróciło „Sorry, something went wrong... Please try again” – brak odpowiedzi wynikowej, nie dowód braku lotów. Wylotu 4.11 dziś nie próbowano. Poprzedni odczyt 26.11: oba dni wylotu bez lotów w tych terminach. KLM i Air France należą do jednej rodziny przewoźników.",
+    "wynik": "2.12 do 11:58: dwie próby pełnej trasy z wylotem 5.11, dla 2 dorosłych w Economy, MDZ-AEP 12.11 i BUE-WAW 13.11. Obie zwróciły „Sorry, something went wrong... Please try again”. To błąd techniczny, nie dowód braku lotów. Wylotu 4.11 w tej kontroli nie sprawdzano. KLM i Air France należą do jednej rodziny przewoźników.",
     "url": "https://wwws.airfrance.pl/",
-    "sprawdzono": "2026-12-02T09:25:00+01:00"
+    "sprawdzono": "2026-12-02T11:58:28+01:00"
    },
    {
     "linia": "Iberia",
     "termin": "4 lub 5.11 / 12.11 / 13.11.2027",
     "trasa": "WAW-MDZ / MDZ-BUE / EZE-WAW",
-    "status": "Brak pełnej wyceny",
-    "wynik": "Formularz wieloodcinkowy przyjął listopadowe daty i 2 dorosłych. Obie próby zwróciły brak dostępności dla wybranego wyszukiwania. Nie był to wcześniejszy komunikat o przekroczeniu 359 dni. Nie potwierdzono rozkładu, ceny ani ochrony całej trasy.",
+    "status": "4.11 brak wyceny; 5.11 błąd",
+    "wynik": "2.12 do 11:58: pełna trasa dla 2 dorosłych, MDZ-BUE 12.11 i EZE-WAW 13.11. Wylot 4.11: „No availability has been found for the selected search”. Wylot 5.11: „For reasons beyond the control of Iberia, we can’t show you the flights available at this time”. Drugiego wyniku nie traktujemy jako braku dostępności. Nie uzyskano ceny ani warunków wspólnego biletu.",
     "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/",
-    "sprawdzono": "2026-11-26T16:47:58+01:00"
+    "sprawdzono": "2026-12-02T11:58:28+01:00"
    },
    {
     "linia": "Aerolíneas Argentinas",
@@ -1506,12 +1511,12 @@
    },
    {
     "linia": "Lufthansa",
-    "termin": "4 lub 5.11 / 12.11 / 13.11.2027; kontrola 4.03.2027",
-    "trasa": "4.11: WAW-MDZ / MDZ-BUE / BUE-WAW; 5.11: powrót z EZE",
+    "termin": "4 lub 5.11 / 12.11 / 13.11.2027",
+    "trasa": "WAW-MDZ / MDZ-BUE / BUE-WAW",
     "status": "Brak pełnej wyceny",
-    "wynik": "Uzupełniona pełna próba 4.11 dla 2 dorosłych: „No offer found”; wcześniejsza próba 5.11 także bez oferty. Diagnostycznie WAW-MDZ 4.11: brak lotów, kalendarz 1-7.11 bez wyników. WAW-BUE 4.11: 8 propozycji, wszystkie przed 20:00. BUE-WAW 13.11: 15 propozycji, wyloty wyłącznie o 14:40 lub 17:45, więc przed wymaganym 18:00. Kontrola WAW-MDZ 4.03.2027 pokazała 9 propozycji z partnerami GOL/LATAM. Formularz potrafi wycenić Mendozę na wcześniejszy termin; przyczyna braku listopada nie jest potwierdzona. Osobne wyniki nie stanowią oferty całej podróży.",
+    "wynik": "2.12 do 11:58: oba pełne wyszukiwania dla 2 dorosłych w Economy zwróciły „No offer found” dla Warszawa-Mendoza-Buenos Aires-Warszawa. Daty 4 lub 5.11 / 12.11 / 13.11.2027 zostały przyjęte. Nie uzyskano ceny ani rozkładu. Diagnostyka odcinkowa z 26.11 (nieponawiana dziś) wskazywała na brak listopadowej wyceny połączeń z Mendozą i powroty przed 18:00; kontrola marcowa wtedy działała.",
     "url": "https://www.lufthansa.com/pl/en/homepage",
-    "sprawdzono": "2026-11-26T20:26:10+01:00"
+    "sprawdzono": "2026-12-02T11:58:28+01:00"
    },
    {
     "linia": "Air Europa",

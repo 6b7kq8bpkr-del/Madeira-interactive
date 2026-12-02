@@ -1206,7 +1206,7 @@
      "faza": "Pełny rozkład: bilet do Mendozy",
      "co": "Ręcznie sprawdzać formularze linii i dostępność całej trasy ze stopoverem. Połowa grudnia to orientacyjny termin pełnego rozkładu, bez gwarancji dostępności. Porównać wyloty 4.11 po 20:00 i 5.11 dla dwóch dorosłych. Potwierdzić wszystkie odcinki na jednym bilecie, podręczny i przesiadki. Większą liczbę miejsc dla pozostałych par sprawdzić osobno przed zakupem. Nie używać API cen.",
      "automat": "Codzienny raport lotów",
-     "decyzja": "2.12: nie kupować – wciąż brak całej trasy na jednym bilecie. KLM nie wycenia pełnej trasy dla 4 ani 5.11, formularz Air France zwraca błąd; Kayak daje osobne bilety od 11 272 zł za osobę. Gdy pojawi się potwierdzona oferta: do 4 500 zł kupować od razu, 4 500–4 800 zł – tylko gdy tania klasa się kończy.",
+     "decyzja": "2.12, 11:58: nadal brak ceny całej trasy na jednym bilecie. KLM i Lufthansa: oba dni bez oferty. Iberia: 4.11 bez dostępności, 5.11 błąd. Air France: błąd po ponowieniu. Cel 9000 zł za parę; szczegóły i daty kontroli na pulpicie.",
      "ton": "kupuj",
      "szansa": 1.5,
      "kr": "Mendoza"
