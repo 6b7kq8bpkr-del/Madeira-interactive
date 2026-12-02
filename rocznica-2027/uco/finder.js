@@ -121,6 +121,12 @@
       const values = [['Najlepsza cena · listopad', b ? money(b.cena*2)+' zł' : c ? money(c.cena*2)+' zł' : 'Brak wyceny', b ? 'Potwierdzona · bez odstępstw' : c ? 'Super okazja z kompromisem' : 'Cała trasa na jednym bilecie'], ['Cel dla pary', money(data.target)+' zł', 'Podręczny · wszystkie odcinki'], ['Super okazja', budgetMoney('super_okazja'), 'Mały kompromis w komforcie'], ['Wcześniejszy test · inne daty', data.tests.length ? money(data.tests[0].cenaPara)+' zł' : 'Brak danych', data.tests.length ? data.tests[0].linia+' · '+data.tests[0].termin : 'Brak historycznej ceny']];
       values.forEach(([title,value,note]) => { const group = el('div'); group.append(el('dt',title),el('dd',value),el('span',note,'finder-note')); stats.append(group); });
       box.append(stats);
+      if (monitorState?.porownanieRozbic) {
+        const more = el('a', 'Porównanie osobnych biletów: ceny częściowe i braki ↓', 'finder-primary');
+        more.href = '#finder-splits';
+        more.addEventListener('click', () => { shortlistMode = 'november'; shortlist(data, 'november'); });
+        box.append(more);
+      }
       if (checks) {
         const last = el('p', 'Aktualizacja rejestru: ' + date(checks.sprawdzono) + ' · bez API', 'finder-note');
         const more = el('a', 'Zobacz wyniki '+checks.linie.length+' linii ↓', 'finder-primary'); more.href = '#finder-shortlist';
@@ -199,6 +205,21 @@
       box.append(group);
       if(mode==='november') {
         const checks = latestChecks(monitorState, rules);
+        const splits = monitorState?.porownanieRozbic;
+        if (splits?.dorosli === 2 && Array.isArray(splits.warianty)) {
+          const section = el('section', null, 'finder-checks'); section.id = 'finder-splits';
+          section.append(el('h4', 'Osobne bilety - porównanie kosztów dla pary'), el('p', 'Sprawdzono: '+date(splits.sprawdzono)+' · bez API', 'finder-note'), el('p', splits.uwaga, 'finder-note'));
+          splits.warianty.forEach(r => {
+            const row = el('article', null, 'finder-split');
+            const partial = Number.isFinite(r.cenaCzesciPara) && r.cenaCzesciPara > 0 ? r.cenaCzesciPara.toLocaleString('pl-PL', {minimumFractionDigits:2, maximumFractionDigits:2})+' zł' : 'Brak wyceny';
+            row.append(el('h5', r.nazwa), el('p', 'Potwierdzona część: '+partial+' · '+r.zakresCeny), el('strong', 'Pełny koszt: nieznany'), el('p', 'Brakuje: '+r.braki, 'finder-note'));
+            const details = el('details');
+            details.append(el('summary', 'Trasa, godziny i wynik sprawdzenia'), el('p', r.trasa, 'finder-note'), el('p', r.wynik, 'finder-note'), link('Formularz linii ↗', r.url));
+            row.append(details); section.append(row);
+          });
+          const gaps = el('details'); gaps.append(el('summary', 'Dlaczego nie ma ceny lotów regionalnych?'), el('p', splits.krajowe, 'finder-note'));
+          section.append(gaps, el('p', splits.nastepny, 'finder-note')); box.append(section);
+        }
         if(!data.available || data.ranked.length) box.append(el('p',data.available?'Pełna trasa dla dwóch osób. Kolejność: oferty zgodne, kompromisy, pozostałe wyceny.':'Nie udało się odczytać ofert. Odśwież zapisane wyniki.','finder-note'));
         if(data.available && !data.ranked.length && !checks) box.append(el('p','Brak zapisanej pełnej oferty na listopad. Otwórz formularz linii lub porównaj wcześniejsze testy.','finder-empty'));
         data.ranked.slice(0,3).forEach(r=>{

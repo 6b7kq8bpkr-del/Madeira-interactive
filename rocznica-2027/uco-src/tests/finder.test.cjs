@@ -105,3 +105,7 @@ assert.equal(latestChecks(null,rules),null);
 assert.equal(dashboardData({oferty:[],kontrolaListopada:checked},rules,budget,{},now).best,null);
 assert.equal(dashboardData({oferty:[],kontrolaListopada:checked},rules,budget,{},now).points.length,0);
 console.log('OK: kontrole linii nie udają cen ani innego profilu podróży');
+const partialMonitor = {oferty:[],porownanieRozbic:{dorosli:2,warianty:[{cenaCzesciPara:1000}]}};
+assert.equal(overview(partialMonitor,rules,budget,rank,now).best,null);
+assert.equal(dashboardData(partialMonitor,rules,budget,{},now).points.length,0);
+console.log('OK: tania część rozbicia nie staje się pełną ofertą ani trendem');

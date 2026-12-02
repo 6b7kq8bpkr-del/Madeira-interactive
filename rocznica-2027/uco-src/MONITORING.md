@@ -1,5 +1,11 @@
 # Monitoring lotów: pełna podróż i Buenos Aires
 
+## Rozszerzenie zakresu przez użytkownika - 2.12.2026
+
+Użytkownik zaakceptował porównywanie osobnych biletów z jednym chronionym biletem. Priorytet: WAW-MDZ / BUE-WAW plus MDZ-BUE 12.11; następnie WAW-BUE-WAW plus krajowe, wariant przez Santiago i osobny dolot do europejskiego portu. To rozszerzenie zastępuje poniższy zakaz wyszukiwania rozbić, ale nie zmienia dat, stopoveru, limitów komfortu ani zakazu API. Pełny koszt musi obejmować wszystkie bilety, podręczny i dodatkowe koszty rozbicia. Nie dodawać drugi raz hotelu i transferów już ujętych w planowanym stopoverze.
+
+Wyniki rozbić zapisuj w `loty.json.porownanieRozbic`, z czasem odczytu, zakresem potwierdzonej ceny i brakami. Brakująca cena nie jest zerem. Kwoty częściowe nie trafiają do `oferty`, trendu ani `raport.calosc`; obecny ranking nadal ocenia jeden chroniony bilet. Porównanie rozbić jest osobną sekcją dashboardu. Nie przedstawiaj osobnych biletów jako chronionych między sobą.
+
 Zasady dotyczą kolejnych raportów, radaru i ręcznych odczytów. Przeczytaj przed każdą aktualizacją. Źródłem dat i roboczych buforów jest `data/program.json` → `loty.monitoring.reguly`, a cen `budzet`. Nie zmieniaj reguł w codziennym raporcie.
 
 ## Wyniki wyszukiwarki okazji

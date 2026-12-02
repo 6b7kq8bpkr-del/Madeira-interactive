@@ -1206,7 +1206,7 @@
      "faza": "Pełny rozkład: bilet do Mendozy",
      "co": "Ręcznie sprawdzać formularze linii i dostępność całej trasy ze stopoverem. Połowa grudnia to orientacyjny termin pełnego rozkładu, bez gwarancji dostępności. Porównać wyloty 4.11 po 20:00 i 5.11 dla dwóch dorosłych. Potwierdzić wszystkie odcinki na jednym bilecie, podręczny i przesiadki. Większą liczbę miejsc dla pozostałych par sprawdzić osobno przed zakupem. Nie używać API cen.",
      "automat": "Codzienny raport lotów",
-     "decyzja": "2.12, 12:12: brak pełnej ceny. Aerolíneas 4/5.11 i ponowiona Iberia 5.11 bez dostępności. LATAM: kalendarz do 28.10.2027. Zaakceptowano porównanie dwóch biletów z kosztem hotelu, transferów i zapasem na przesiadkę; wycena jeszcze niepotwierdzona.",
+     "decyzja": "2.12, 12:32: rozbicia sprawdzone, brak kompletnej wyceny. Warszawa-Buenos-Warszawa 12 263,30 zł za parę z podręcznym, jeszcze bez obu krajowych. Przez Santiago 12 281,30 zł plus regionalne. Do Mendozy brak zgodnych wyników. Nie kupować samych składników.",
      "ton": "kupuj",
      "szansa": 1.5,
      "kr": "Mendoza"

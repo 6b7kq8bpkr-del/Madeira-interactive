@@ -160,3 +160,4 @@
   .finder-trend svg text { font-size: 22px; }
   .finder-trend svg .chart-label { display: none; }
 }
+.finder-split{padding:1rem 0;border-top:1px solid currentColor}.finder-split h5{font-size:1rem;margin:0 0 .45rem}.finder-split p{margin:.4rem 0}.finder-split details{margin-top:.5rem}

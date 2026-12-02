@@ -510,6 +510,16 @@ async function withLoty(mutate, hash, fn) {
   await pg.locator('#finder-checks').waitFor();
   if(await pg.getByRole('button',{name:'Listopad 2027',exact:true}).getAttribute('aria-pressed')!=='true') fail('kontrola linii','aktualne próby ukryte za historycznymi testami');
   if(await pg.locator('#finder-checks .finder-check').count()!==loty.kontrolaListopada.linie.length || await pg.locator('#finder-shortlist .finder-offer').count()) fail('kontrola linii','braki wyników pomylono z ofertami');
+  if(loty.porownanieRozbic) {
+    if(await pg.locator('#finder-splits .finder-split').count()!==loty.porownanieRozbic.warianty.length) fail('rozbicia','brak wariantów porównania');
+    if(await pg.locator('#finder-splits .finder-split > strong').filter({hasText:'Pełny koszt: nieznany'}).count()!==loty.porownanieRozbic.warianty.length) fail('rozbicia','cena częściowa wygląda jak pełna');
+    await pg.getByRole('button',{name:'Wcześniejsze testy',exact:true}).click();
+    await pg.locator('#finder-overview a[href="#finder-splits"]').click();
+    if(!await pg.locator('#finder-splits').isVisible()) fail('rozbicia','skrót nie przywraca porównania');
+    await pg.locator('#finder-splits summary').first().click();
+    if(!await pg.locator('#finder-splits details a').first().isVisible()) fail('rozbicia','szczegóły niedostępne');
+    if(await pg.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) fail('rozbicia','poziome przewijanie na telefonie');
+  }
   await pg.locator('#finder-checks summary').first().click();
   if(!await pg.locator('#finder-checks details a').first().isVisible()) fail('kontrola linii','szczegóły odczytu nie otwierają się');
   await pg.getByRole('button',{name:'Wcześniejsze testy',exact:true}).click();

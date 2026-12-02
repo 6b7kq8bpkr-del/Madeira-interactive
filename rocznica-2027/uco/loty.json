@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-02",
- "status": "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów. Za zgodą użytkownika porównujemy też dwa bilety z pełnym kosztem dodatkowym i zapasem na przesiadkę; wycena tego wariantu jeszcze niepotwierdzona.",
+ "status": "Stan na 02.12.2026, 12:32: sprawdzono rozbicia bez API. Brak kompletnej ceny zgodnej z datami i stopoverem. KLM wycenił WAW-EZE-WAW na 12 263,30 zł za parę, a WAW-SCL / EZE-WAW na 12 281,30 zł, z podręcznym, ale bez odcinków do/z Mendozy. Iberia nie wyceniła otwartej trasy do Mendozy dla 4 i 5.11; KLM pokazał niezgodne godziny lub dzień przylotu. Koszt brakujących lotów i dodatków pozostaje nieznany.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1303,43 +1303,43 @@
  },
  "raport": {
   "data": "2026-12-02",
-  "sprawdzono": "2026-12-02T12:15:57+01:00",
+  "sprawdzono": "2026-12-02T12:32:07+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy - brak pełnej ceny; porównamy też dwa bilety",
+  "werdykt": "⚪ Jeszcze nie kupujemy - rozbicia mają ceny częściowe, brak kompletu",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów. Za zgodą użytkownika porównujemy też dwa bilety z pełnym kosztem dodatkowym i zapasem na przesiadkę; wycena tego wariantu jeszcze niepotwierdzona. Cel 9000 zł za parę, super okazja do 8000 zł. Bez porównywalnych pełnych cen nie wyznaczamy trendu ani szans.",
+  "stan": "Stan na 02.12.2026, 12:32: sprawdzono rozbicia bez API. Brak kompletnej ceny zgodnej z datami i stopoverem. KLM wycenił WAW-EZE-WAW na 12 263,30 zł za parę, a WAW-SCL / EZE-WAW na 12 281,30 zł, z podręcznym, ale bez odcinków do/z Mendozy. Iberia nie wyceniła otwartej trasy do Mendozy dla 4 i 5.11; KLM pokazał niezgodne godziny lub dzień przylotu. Koszt brakujących lotów i dodatków pozostaje nieznany.",
   "punkty": [
    [
-    "Nowa kontrola u linii:",
-    "2.12 do 12:12: Aerolíneas - pełne próby 4 i 5.11; Iberia - ponowienie pełnej próby 5.11. Po 2 dorosłych, lot krajowy 12.11, powrót 13.11. LATAM - kontrola formularza i kalendarza; listopada nie można wybrać, wyszukiwania nie wysłano. KLM, Lufthansa, Air France i Iberia 4.11 zachowują dzisiejsze odczyty do 11:58, Air Europa odczyt z 26.11. Przeszukiwano całe dni; wynik wymaga jeszcze kontroli ustalonych godzin."
+    "Do Mendozy, powrót z Buenos:",
+    "Iberia 4/5.11: brak dostępności. KLM 4.11: wszystkie pokazane wyloty przed 20:00; 5.11: podróż 44 h 50 min lub dłużej, MDZ dopiero 7.11. Wymagane 6.11. Oddzielny MDZ-BUE 12.11 w Aerolíneas bez dostępności."
    ],
    [
-    "Ceny całej trasy:",
-    "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów."
+    "Przez Buenos - cena częściowa:",
+    "KLM/Air France: 12 263,30 zł za parę, podręczny w Light. WAW 5.11 16:55, EZE 6.11 07:45; powrót EZE 13.11 22:40, WAW 14.11 22:05. Przesiadki 2 h 50 min i 4 h 10 min. Brakuje obu krajowych, ich godzin i ewentualnych dodatkowych kosztów."
    ],
    [
-    "Jeden bilet i stopover:",
-    "Nie uzyskano rozkładu i taryfy, więc nie potwierdzono ochrony całego biletu, bagażu podręcznego ani sensownych przesiadek. Pozostają wymagania MDZ 6.11, Buenos 12-13.11 min. 24 h, wylot z Buenos od 18:00 i WAW do 14.11."
+    "Przez Santiago i Madryt:",
+    "WAW-SCL / EZE-WAW: 12 281,30 zł za parę z podręcznym, ale jeszcze bez SCL-MDZ i MDZ-BUE. Dolot do SCL przez Amsterdam z dodatkowym lądowaniem w EZE; do Mendozy 6.11 niepotwierdzone. Iberia MAD-MDZ 5.11 / EZE-MAD 13.11 bez dostępności."
    ],
    [
-    "Dwa bilety - pierwsze próby, 12:15:",
-    "Zaakceptowano porównanie WAW-BUE-WAW z osobnym biletem do Mendozy. Aerolíneas: WAW-BUE 5-13.11.2027 oraz EZE-MDZ 6-12.11.2027, po 2 dorosłych w Economy - oba bez dostępności. To próby jednej linii, nie wycena całego wariantu. Nie potwierdzono kosztów podręcznego, hotelu i transferów ani zapasu między biletami."
+    "Luki lotów krajowych:",
+    "Aerolíneas MDZ-BUE 12.11: brak dostępności. Flybondi: błąd strony DNS 1016 po ponowieniu. JetSMART: nie udało się ukończyć wyboru trasy, brak wysłanego wyszukiwania. LATAM zachowuje odczyt 12:12: kalendarz do 28.10.2027. Błędy formularzy nie dowodzą braku lotów."
    ],
    [
-    "Wcześniejszy odczyt portali, 09:25:",
-    "Zachowany poranny raport Kayaka: wyniki na 5.11 od 11 272 zł za osobę dotyczyły osobnych biletów, a sprawdzone najtańsze wyniki na 4.11 startowały przed 20:00. Nie są ofertą zgodną z profilem. W tej kontroli portali nie ponawiano."
+    "Zakres kontroli:",
+    "Bezpośrednie formularze linii, bez API. Nie ponawiano portali, RSS, promocji ani wszystkich pełnych tras na jednym bilecie; ich dotychczasowe daty odczytu pozostają. Ceny po wybraniu obu kierunków, przed danymi pasażerów i płatnością. Niczego nie zarezerwowano."
    ],
    [
-    "Kampanie i promocje:",
-    "Black Friday Iberii i Air Europy zakończył się 1.12 bez listopada 2027. Radar odczytał 13 z 15 kanałów (po kilku ponowieniach): Brazylia za 2 290 zł z Fly4free, Lizbona i Madryt z Buenos Aires – odwrotny kierunek, reszta to relacje. Strona Travel-dealz o Argentynie pokazuje same rejsy statkiem. Forum Fly4free blokuje weryfikacja antybotowa. Nowego strajku ani zmiany tras Europa–Argentyna z ostatnich 48 godzin nie potwierdzono."
+    "Poprawione na stronie:",
+    "Dodano porównanie czterech rozbić, ceny potwierdzonych części i brakujące składniki. Pełny koszt pozostaje nieznany. Ceny częściowe nie zasilają najlepszego kompletnego biletu ani trendu."
    ]
   ],
   "teraz": [
-   "Najpierw wycenić bilet WAW-MDZ / BUE-WAW i osobny MDZ-BUE 12.11 - zachowuje wspólny bilet w drodze do Mendozy. Porównać z WAW-BUE-WAW + BUE-MDZ-BUE oraz wariantem przez Santiago: WAW-SCL / BUE-WAW + SCL-MDZ + MDZ-BUE. Osobny dolot do Europy tylko przy wyraźnej oszczędności. Doliczyć podręczny, transfery i ewentualne noclegi; sprawdzić niechronione przesiadki. Zachować MDZ 6.11, stopover 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00 i WAW do 14.11. To warianty do wyceny, nie oferty. Bez API.",
-   "Nie ma potwierdzonej oferty do zakupu. Brak wyniku formularza nie rozstrzyga dostępności u wszystkich przewoźników."
+   "Priorytet: uzyskać działającą wycenę lotów do/z Mendozy, następnie złożyć koszt kompletu. Obecne wyceny międzykontynentalne są ponad celem jeszcze przed dodaniem lotów regionalnych. Nie kupować żadnego składnika bez sprawdzenia pozostałych.",
+   "Porównać pełne kwoty dla dwóch osób dopiero po uzyskaniu wszystkich lotów, podręcznego i ewentualnych kosztów rozbicia. Nie dodawać drugi raz zaplanowanego hotelu i transferów stopoveru."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
@@ -1398,6 +1398,14 @@
    {
     "label": "LATAM - kontrola 2.12.2026",
     "url": "https://www.latamairlines.com/cl/es"
+   },
+   {
+    "label": "Flybondi - próba formularza 2.12",
+    "url": "https://flybondi.com/"
+   },
+   {
+    "label": "JetSMART - próba formularza 2.12",
+    "url": "https://jetsmart.com/ar/es/"
    }
   ]
  },
@@ -1479,7 +1487,7 @@
   "buenosDo": "2027-11-13",
   "zakres": "2.12 do 12:12: Aerolíneas - pełne próby 4 i 5.11; Iberia - ponowienie pełnej próby 5.11. Po 2 dorosłych, lot krajowy 12.11, powrót 13.11. LATAM - kontrola formularza i kalendarza; listopada nie można wybrać, wyszukiwania nie wysłano. KLM, Lufthansa, Air France i Iberia 4.11 zachowują dzisiejsze odczyty do 11:58, Air Europa odczyt z 26.11. Przeszukiwano całe dni; wynik wymaga jeszcze kontroli ustalonych godzin.",
   "wynik": "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów.",
-  "nastepny": "Najpierw wycenić bilet WAW-MDZ / BUE-WAW i osobny MDZ-BUE 12.11 - zachowuje wspólny bilet w drodze do Mendozy. Porównać z WAW-BUE-WAW + BUE-MDZ-BUE oraz wariantem przez Santiago: WAW-SCL / BUE-WAW + SCL-MDZ + MDZ-BUE. Osobny dolot do Europy tylko przy wyraźnej oszczędności. Doliczyć podręczny, transfery i ewentualne noclegi; sprawdzić niechronione przesiadki. Zachować MDZ 6.11, stopover 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00 i WAW do 14.11. To warianty do wyceny, nie oferty. Bez API.",
+  "nastepny": "Priorytet: uzyskać działającą wycenę lotów do/z Mendozy, następnie złożyć koszt kompletu. Obecne wyceny międzykontynentalne są ponad celem jeszcze przed dodaniem lotów regionalnych. Nie kupować żadnego składnika bez sprawdzenia pozostałych.",
   "linie": [
    {
     "linia": "KLM",
@@ -1545,5 +1553,54 @@
     "sprawdzono": "2026-12-02T12:12:24+01:00"
    }
   ]
+ },
+ "porownanieRozbic": {
+  "sprawdzono": "2026-12-02T12:32:07+01:00",
+  "dorosli": 2,
+  "uwaga": "Ceny poniżej dotyczą tylko sprawdzonych biletów międzykontynentalnych dla pary, z podręcznym. Brak ceny odcinka nie oznacza 0 zł. Nie ma jeszcze pełnej wyceny żadnego rozbicia. Wymagania: Mendoza 6.11, Buenos 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00, Warszawa do 14.11. Noc i transfery zaplanowanego stopoveru są już w budżecie pobytu; dodatkowe koszty rozbicia trzeba wycenić osobno.",
+  "warianty": [
+   {
+    "id": "mdz-openjaw",
+    "nazwa": "Do Mendozy, powrót z Buenos + osobny krajowy",
+    "trasa": "Bilet A: WAW-MDZ 4 lub 5.11 / EZE-WAW 13.11. Bilet B: MDZ-BUE 12.11.2027.",
+    "cenaCzesciPara": null,
+    "zakresCeny": "Brak zgodnej wyceny biletu A",
+    "braki": "Cena biletu A i lotu MDZ-BUE z podręcznym; godziny i ochrona poszczególnych biletów.",
+    "wynik": "Iberia: oba wyloty 4 i 5.11, 2 dorosłych - brak dostępności. KLM: 4.11 / 13.11 pokazane wyloty 06:35, 13:05 i 17:25, wszystkie przed 20:00. 5.11 / 13.11: pięć wyników, 44 h 50 min do 52 h, przylot MDZ 7.11 zamiast 6.11. Kwota 12 692 zł przy wyborze lotu tam nie jest sumą podróży; nie wybrano niezgodnego rejsu. Aerolíneas MDZ-BUE 12.11 dla 2 dorosłych: brak dostępności.",
+    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/"
+   },
+   {
+    "id": "bue-return",
+    "nazwa": "Warszawa-Buenos-Warszawa + dwa krajowe",
+    "trasa": "Bilet A: WAW-EZE 5.11 / EZE-WAW 13.11. Bilet B: BUE-MDZ 6.11 / MDZ-BUE 12.11.2027.",
+    "cenaCzesciPara": 12263.3,
+    "zakresCeny": "WAW-EZE-WAW, Light, 2 dorosłych",
+    "braki": "Oba loty krajowe z podręcznym, ich godziny, zapas na samodzielną przesiadkę 6.11 oraz ewentualna zmiana lotniska i dodatkowe koszty.",
+    "wynik": "Podsumowanie KLM: 12 263,30 zł dla 2 osób. Wylot 5.11 16:55 WAW, Amsterdam 2 h 50 min, EZE 6.11 07:45; podróż 18 h 50 min. Powrót Air France 13.11 22:40 EZE, Paryż 4 h 10 min, WAW 14.11 22:05; 19 h 25 min. Light w obu kierunkach: mała torba 40×30×15 cm i kabinowy 55×35×25 cm, łącznie 12 kg/os. Cena przed danymi pasażerów i płatnością, bez blokowania taryfy. Same te bilety przekraczają cel 9000 zł o 3263,30 zł. Nie potwierdzono jeszcze możliwości dotarcia do Mendozy 6.11.",
+    "url": "https://www.klm.pl/search/advanced"
+   },
+   {
+    "id": "scl-openjaw",
+    "nazwa": "Przez Santiago, powrót z Buenos + dwa regionalne",
+    "trasa": "Bilet A: WAW-SCL 5.11 / EZE-WAW 13.11. Osobno SCL-MDZ 6.11 i MDZ-BUE 12.11.2027.",
+    "cenaCzesciPara": 12281.3,
+    "zakresCeny": "WAW-SCL / EZE-WAW, Light, 2 dorosłych",
+    "braki": "SCL-MDZ i MDZ-BUE z podręcznym, ich godziny i dodatkowe koszty. Przylot do Mendozy 6.11 niepotwierdzony.",
+    "wynik": "Podsumowanie KLM: 12 281,30 zł dla 2 osób. WAW 5.11 16:55, Amsterdam 2 h 50 min, dodatkowe lądowanie w EZE z obowiązkowym czasowym wyjściem z samolotu, SCL 6.11 11:40; 22 h 45 min. Powrót Air France EZE 13.11 22:40 przez Paryż (4 h 10 min), WAW 14.11 22:05. Light: torba 40×30×15 cm i kabinowy 55×35×25 cm, łącznie 12 kg/os. Alternatywa Air France do SCL przez Paryż (3 h 20 min), przylot 6.11 09:50: 13 046,80 zł za ten sam zakres biletu. Obie kwoty bez regionalnych; nie potwierdzono najtańszego kompletnego wariantu.",
+    "url": "https://www.klm.pl/search/advanced"
+   },
+   {
+    "id": "mad-position",
+    "nazwa": "Osobny dolot do Madrytu + bilet do Argentyny",
+    "trasa": "Próba biletu A: MAD-MDZ 5.11 / EZE-MAD 13.11. Do tego WAW-MAD-WAW i MDZ-BUE 12.11.2027.",
+    "cenaCzesciPara": null,
+    "zakresCeny": "Brak wyceny biletu z Madrytu",
+    "braki": "Cena głównego biletu, dolotów, krajowego, ewentualnych noclegów i transferów oraz zgodność wszystkich godzin.",
+    "wynik": "Iberia, 2 dorosłych: MAD-MDZ 5.11 / EZE-MAD 13.11 zwróciła brak dostępności. Bez tego biletu nie składano pozornej sumy z cen dolotów. Innych portów europejskich w tej kontroli nie sprawdzano.",
+    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/"
+   }
+  ],
+  "krajowe": "Aerolíneas: MDZ-BUE 12.11, 2 dorosłych - brak dostępności. Wcześniejsza dzisiejsza próba EZE-MDZ 6-12.11 też bez dostępności (12:15). Flybondi: strona główna dwukrotnie zwróciła błąd DNS 1016, brak odczytu. JetSMART: po odświeżeniu formularz nie pozwolił ukończyć wyboru trasy; wyszukiwania nie wysłano, brak wyceny. LATAM: wcześniejsza kontrola dziś 12:12 wskazała kalendarz do 28.10.2027; nie ponawiano go w tej sesji.",
+  "nastepny": "Priorytet: uzyskać działającą wycenę lotów do/z Mendozy, następnie złożyć koszt kompletu. Obecne wyceny międzykontynentalne są ponad celem jeszcze przed dodaniem lotów regionalnych. Nie kupować żadnego składnika bez sprawdzenia pozostałych."
  }
 }
