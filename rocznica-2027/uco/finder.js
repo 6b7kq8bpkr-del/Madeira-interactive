@@ -213,7 +213,7 @@
           const scope=el('details',null,'finder-check-scope'); scope.append(el('summary','Zakres tej kontroli'),el('p',checks.zakres,'finder-note'));
           checks.linie.forEach(r=>{
             const row=el('details',null,'finder-check');
-            row.dataset.state = /niepełny|niedostępna|błąd/i.test(r.status) ? 'gap' : 'checked';
+            row.dataset.state = /niepełny|niedostępn|błąd|poza kalendarzem/i.test(r.status) ? 'gap' : 'checked';
             const title=el('summary'); title.append(el('strong',r.linia),el('span',r.status,'finder-check-status'));
             row.append(title,el('p','Sprawdzono: '+date(r.sprawdzono || checks.sprawdzono),'finder-note'),el('p',r.termin+' · '+r.trasa,'finder-note'),el('p',r.wynik,'finder-note'),link('Formularz '+r.linia+' ↗',r.url));
             section.append(row);
