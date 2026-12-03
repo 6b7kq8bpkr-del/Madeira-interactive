@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-03T08:12:23.410531+01:00",
+ "sprawdzono": "2026-12-03T14:46:02.666588+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -67,6 +67,64 @@
    "kayak": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a",
    "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
    "wspolnaOferta": true
+  },
+  {
+   "id": "buenos-2027-11-05",
+   "nazwa": "Priorytet: Warszawa-Buenos-Warszawa",
+   "scenariusz": "buenos",
+   "odcinki": [
+    {
+     "z": "WAW",
+     "do": "EZE",
+     "data": "2027-11-05"
+    },
+    {
+     "z": "EZE",
+     "do": "WAW",
+     "data": "2027-11-13"
+    }
+   ],
+   "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
+   "dorosli": 2,
+   "braki": [
+    "cel 6000 zł za parę z podręcznym",
+    "jeden chroniony bilet główny",
+    "Mendoza osobno: cena, dostępność i bufor"
+   ],
+   "priorytet": 0,
+   "kayak": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/EZE-WAW/2027-11-13/2adults?sort=price_a",
+   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "wspolnaOferta": true,
+   "manualOnly": true
+  },
+  {
+   "id": "buenos-2027-11-04",
+   "nazwa": "Priorytet: Warszawa-Buenos-Warszawa",
+   "scenariusz": "buenos",
+   "odcinki": [
+    {
+     "z": "WAW",
+     "do": "EZE",
+     "data": "2027-11-04"
+    },
+    {
+     "z": "EZE",
+     "do": "WAW",
+     "data": "2027-11-13"
+    }
+   ],
+   "trasa": "WAW-EZE 2027-11-04 / EZE-WAW 2027-11-13",
+   "dorosli": 2,
+   "braki": [
+    "cel 6000 zł za parę z podręcznym",
+    "jeden chroniony bilet główny",
+    "Mendoza osobno: cena, dostępność i bufor"
+   ],
+   "priorytet": 0,
+   "kayak": "https://www.kayak.pl/flights/WAW-EZE/2027-11-04/EZE-WAW/2027-11-13/2adults?sort=price_a",
+   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "wspolnaOferta": true,
+   "manualOnly": true
   }
  ],
  "tropy": [
@@ -166,7 +224,7 @@
    "zrodlo": "Fly4free.pl · Ameryka Płd.",
    "data": "2026-11-30",
    "kategoria": "Inne huby",
-   "priorytet": 70,
+   "priorytet": 64,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -178,7 +236,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -199,7 +257,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "f02b896d1f1b3ffb",
@@ -263,7 +321,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -394,6 +452,28 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "de03560554c75be3",
+   "tytul": "Cayó bastante la salida de argentinos al exterior, con la excepción de Europa, ¿por qué?",
+   "opis": "En el informe sobre turismo internacional del INDEC del mes de octubre/2026, se observa que cayó la salida de argentinos al exterior; pero hay un destino que es la excepción, Europa, que registró un incremento del 12,8 %. Brasil, el princip",
+   "url": "https://www.infoviajera.com/2026/12/cayo-bastante-la-salida-de-argentinos-al-exterior-con-una-excepcion-europa-por-que/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-01",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T14:46:02.666588+01:00",
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
+  },
+  {
    "id": "43adce8601536818",
    "tytul": "Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza",
    "opis": "Antes del mediodía del 30 de noviembre aterrizará en Ezeiza tras 16 horas de vuelo el Boeing 787-9 de EL AL con 243 pasajeros. Así arrancarán los vuelos regulares entre Tel Aviv y Buenos Aires por primera vez en la historia. La capacidad de",
@@ -414,7 +494,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "6c7ff3c4087e1237",
@@ -437,7 +517,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "63b94a96840b08c2",
@@ -481,7 +561,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "603bf047d8f87741",
@@ -700,7 +780,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "5d37a8a4394fea6d",
@@ -742,28 +822,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
-  },
-  {
-   "id": "e6fd09f480974ccd",
-   "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
-   "opis": "Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui",
-   "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-30",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 25,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "8e8d0812a9a230a7",
@@ -788,6 +847,27 @@
    "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
   },
   {
+   "id": "e6fd09f480974ccd",
+   "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
+   "opis": "Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui",
+   "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-30",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
+  },
+  {
    "id": "46b0d26fd6604834",
    "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
    "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
@@ -806,7 +886,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "635958536e40eddc",
@@ -871,7 +951,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "8de2018865acd841",
@@ -1055,48 +1135,6 @@
    "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
   },
   {
-   "id": "501e162c293fc305",
-   "tytul": "El limbo de los pasajes de Plus Ultra desde el 15 de diciembre",
-   "opis": "Ayer se conoció oficialmente que Plus Ultra cortaba las operaciones entre Madrid y Ezeiza, además de Lima. Básicamente sólo volarán a Caracas. En el comunicado que pusieron inicialmente, la suspensión era por tiempo indefinido. Pero lectore",
-   "url": "https://www.sirchandler.com.ar/2026/11/el-limbo-de-los-pasajes-de-plus-ultra-desde-el-15-de-diciembre/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-18",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
-  },
-  {
-   "id": "9813bc91a5ec741e",
-   "tytul": "Área de espera gratis en Ezeiza – EDITADO: volvió a funcionar",
-   "opis": "En Ezeiza hace ya varios años hay un área de espera gratuito DENTRO DEL AEROPUERTO. Esto lo mostré cuando se inauguró, hice el video con la ubicación, tratando de combatir el peligroso espacio que usan muchos autos para esperar que llegue a",
-   "url": "https://www.sirchandler.com.ar/2026/11/area-de-espera-gratis-en-ezeiza-cerrada-temporalmente-por-un-incidente/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-18",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
-  },
-  {
    "id": "b9ef291833dbfbe2",
    "tytul": "Black Friday: ¡Hermoso! ✈️ Vuelos a Madrid desde Córdoba a partir de U$D 920 con Carry On 🥘 y financiamiento en Cuotas",
    "opis": "Hay Vuelos a Madrid desde Córdoba a partir de U$D 920 finales, ida y vuelta, con Carry On incluido, ó a partir de U$D 1.043 con equipaje en Bodega de […] La entrada Black Friday: ¡Hermoso! ✈️ Vuelos a Madrid desde Córdoba a partir de U$D 92",
@@ -1104,7 +1142,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-25",
    "kategoria": "Doloty / informacje",
-   "priorytet": 14,
+   "priorytet": 10,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -1139,6 +1177,48 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "501e162c293fc305",
+   "tytul": "El limbo de los pasajes de Plus Ultra desde el 15 de diciembre",
+   "opis": "Ayer se conoció oficialmente que Plus Ultra cortaba las operaciones entre Madrid y Ezeiza, además de Lima. Básicamente sólo volarán a Caracas. En el comunicado que pusieron inicialmente, la suspensión era por tiempo indefinido. Pero lectore",
+   "url": "https://www.sirchandler.com.ar/2026/11/el-limbo-de-los-pasajes-de-plus-ultra-desde-el-15-de-diciembre/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-18",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "9813bc91a5ec741e",
+   "tytul": "Área de espera gratis en Ezeiza – EDITADO: volvió a funcionar",
+   "opis": "En Ezeiza hace ya varios años hay un área de espera gratuito DENTRO DEL AEROPUERTO. Esto lo mostré cuando se inauguró, hice el video con la ubicación, tratando de combatir el peligroso espacio que usan muchos autos para esperar que llegue a",
+   "url": "https://www.sirchandler.com.ar/2026/11/area-de-espera-gratis-en-ezeiza-cerrada-temporalmente-por-un-incidente/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-18",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
   }
  ],
  "wyceny": [],
@@ -1234,6 +1314,14 @@
   "calosc-osobne-2027-11-04": {
    "status": "oczekuje na kalendarz",
    "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "buenos-2027-11-05": {
+   "status": "sprawdzanie ręczne",
+   "opis": "Wyszukaj całą trasę w bezpłatnym formularzu linii lub porównywarki."
+  },
+  "buenos-2027-11-04": {
+   "status": "sprawdzanie ręczne",
+   "opis": "Wyszukaj całą trasę w bezpłatnym formularzu linii lub porównywarki."
   }
  },
  "limity": {
@@ -1279,14 +1367,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-03T08:12:23+01:00",
+  "sprawdzono": "2026-12-03T14:46:02+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1294,7 +1382,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1302,7 +1390,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1310,7 +1398,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1318,7 +1406,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1326,7 +1414,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1335,7 +1423,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1343,7 +1431,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1352,7 +1440,7 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 25,
     "ok": true
    },
@@ -1360,15 +1448,15 @@
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
-    "wpisy": 51,
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
+    "wpisy": 47,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1376,7 +1464,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1384,7 +1472,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1392,7 +1480,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1400,7 +1488,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-03T08:12:23+01:00",
+    "sprawdzono": "2026-12-03T14:46:02+01:00",
     "wpisy": 20,
     "ok": true
    }
