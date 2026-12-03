@@ -173,3 +173,28 @@
 .finder-buenos article { padding: 14px 0; border-top: 1px solid var(--line); }
 .finder-buenos .finder-links { display:flex; flex-wrap:wrap; gap:12px; }
 .finder-buenos[data-state="ready"] { border-color: var(--poplar); }
+
+/* Bilet główny: oferta, logistyka i decyzja w jednym widoku. */
+.finder-buenos { border:1px solid var(--line); border-top:5px solid var(--malbec); background:var(--paper); }
+.finder-buenos > .finder-stats > div:first-child dd { color:var(--malbec); font-size:clamp(1.6rem,3vw,2.4rem); }
+.finder-buenos .finder-stats { align-items:start; }
+.buenos-ticket { border-block:1px solid var(--line); padding:20px 0; }
+.buenos-ticket h5 { font:700 1.2rem var(--f-body); margin:0; }
+.buenos-legs { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:18px 0; }
+.buenos-leg { border-left:3px solid var(--line); padding-left:16px; min-width:0; }
+.buenos-leg > span, .buenos-leg > strong { display:block; }
+.buenos-leg strong { font:600 1.4rem var(--f-body); margin-top:5px; }
+.buenos-leg p { margin:6px 0 !important; font-variant-numeric:tabular-nums; }
+.buenos-leg small { color:var(--ink-2); }
+.buenos-primary { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:10px 18px; background:var(--malbec); color:var(--on-malbec); font-weight:600; text-decoration:none; border-radius:5px; }
+.buenos-primary:hover { text-decoration:underline; }
+.finder-buenos .buenos-check { border:0; border-top:1px solid var(--line); border-radius:0; margin:0; }
+.finder-buenos .buenos-check summary { font-size:.95rem; }
+.finder-comparison-head { margin:44px 0 16px; border-top:2px solid var(--line); padding-top:24px; }
+.finder-comparison-head h4 { font-size:1.4rem; }
+.finder-comparison-head p { color:var(--ink-2); max-width:70ch; }
+@media(max-width:600px) { .buenos-legs { grid-template-columns:1fr; gap:18px; } .buenos-primary { width:100%; } .buenos-leg p { font-size:.88rem; } }
+
+.finder .finder-comparison { padding:16px 20px; margin:24px 0; border:1px solid var(--line); background:var(--paper); }
+.finder-comparison > summary { font-size:1.05rem; min-height:44px; }
+.finder-comparison-head { margin-top:12px; border-top:0; padding-top:0; }

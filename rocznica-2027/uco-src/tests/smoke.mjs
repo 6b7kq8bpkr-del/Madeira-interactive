@@ -539,6 +539,8 @@ for (const width of [375, 1440]) {
   let outage=false;
   await pg.route('**/okazje.json', r => outage ? r.abort() : r.fulfill({status:200,contentType:'application/json',body:JSON.stringify(base)}));
   await pg.goto(BASE+'#wyszukiwarka',{waitUntil:'load'});
+  if(await pg.locator('#finder-comparison').getAttribute('open') !== null) fail('hierarchia','pełna trasa powinna być zwinięta na starcie');
+  await pg.locator('#finder-comparison > summary').click();
   await pg.locator('#finder-checks').waitFor();
   if(await pg.getByRole('button',{name:'Listopad 2027',exact:true}).getAttribute('aria-pressed')!=='true') fail('kontrola linii','aktualne próby ukryte za historycznymi testami');
   if(await pg.locator('#finder-checks .finder-check').count()!==loty.kontrolaListopada.linie.length || await pg.locator('#finder-shortlist .finder-offer').count()) fail('kontrola linii','braki wyników pomylono z ofertami');
@@ -572,7 +574,8 @@ for (const width of [375, 1440]) {
   await pg.locator('#finder-refresh').click();
   await pg.waitForFunction(()=>document.getElementById('finder-status').textContent.includes('Nie udało'));
   if(await pg.locator('#finder-leads li').count()!==1) fail('wyszukiwarka','awaria skasowała ostatnie wyniki');
-  await pg.locator('.finder-plan summary').click();
+  await pg.locator('.lnav a[href="#finder-plan"]').click();
+  await pg.locator('#finder-scenario').waitFor();
   await pg.locator('#finder-scenario').selectOption('stopover');
   if(await pg.locator('#finder-routes article').count()!==2) fail('wyszukiwarka','brak obu dozwolonych dat wylotu');
   await pg.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__finderCopied=text;}}}));
