@@ -10,13 +10,20 @@ Konfiguracja nowego produktu: `program.json.loty.monitoring.buenos`. Aktualne wy
 
 Nadal porównuj pełny chroniony WAW-MDZ / MDZ-BUE / BUE-WAW oraz rozbicia open-jaw. Pełne oferty zachowują `loty.json.oferty` i istniejące progi: 9000 zł cel, 9600 zł próg, 8000 zł super okazja za parę. Nie przenoś ceny samego Buenos do tych wskaźników ani `raport.calosc`. Rozbicia pozostają w `porownanieRozbic`.
 
-Dwa odczyty dziennie 9:00 i 18:00, bez API cen. Pierwszeństwo mają formularze KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, Turkish, Ethiopian; sprawdzaj obie dopuszczalne daty. Partnerzy sprzedający te same rejsy nie są niezależnymi potwierdzeniami. CAPTCHA, błąd lub brak odczytu są luką, nie dowodem braku lotów. Nie obchodź blokad. Ostatnie sprawdzenie musi mówić, jakie daty i kombinacje rzeczywiście odczytano.
+## Intensywny harmonogram od 3.12.2026
+
+Jeden istniejący monitoring, cztery kontrole codziennie: **9:00, 13:00, 18:00 i 21:00 Europe/Warsaw**. Rano pełny przegląd formularzy KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas, dla obu dopuszczalnych wylotów. Pozostałe kontrole: odświeżenie najlepszej zgodnej oferty, nowych tropów oraz luk. Nie powtarzaj niezgodnego rozkładu ani blokady w kółko bez przesłanki zmiany.
+
+Każdy przebieg sprawdza nowe promocje linii oraz publiczne wpisy i komentarze opisanych niżej portali i forów od ostatniego odczytu. Rano pełne pokrycie, później nowe treści; po przerwie uzupełnij pominięty okres. Sprawdź okres podróży i sprzedaży, dostępność kodu rabatowego dla użytkownika, bagaż i dwa miejsca. Ceny potwierdzaj bezpośrednio u linii, bez API cen. Porównywarki tylko pomocniczo dla konkretnego tropu, bez obowiązku dwóch rodzin. Partnerzy sprzedający te same rejsy nie są niezależnymi potwierdzeniami.
+
+Po każdym rzeczywistym przebiegu aktualizuj i publikuj dashboard zgodnie z RAPORT.md, zachowując historię i czasy nieodświeżonych źródeł. Przed zapisem porównaj aktualny main; nie nadpisuj nowszych wyników innych zadań. Nie twórz drugiego harmonogramu. Publiczny skaner RSS nadal działa osobno co 6 h. Ustawienie harmonogramu nie jest odczytem cen ani dowodem działania przeglądarki. CAPTCHA, błąd lub brak dostępu to luka; nie obchodź blokad. Zapisuj dokładnie sprawdzone daty, kombinacje i brakujące źródła. Nie odnawiaj ceny ani daty starego raportu dla samego zaliczenia testu.
+
 
 ## Wyniki wyszukiwarki okazji
 
 Na początku odczytaj [bieżący skan](https://raw.githubusercontent.com/6b7kq8bpkr-del/Madeira-interactive/uco-monitor-data/okazje.json) i [zasady skanera](WYSZUKIWARKA.md). Sprawdź datę, awarie źródeł oraz kolejkę nieodczytanych tras. Przejrzyj nowe tropy od ostatniej kontroli i sprawdź obiecujące wyceny u linii. Punktacja tropów nie jest oceną pewności oferty, a `cenaWyniku` bez potwierdzonej jednostki nie jest ceną za osobę. Nie zmieniaj historii na podstawie daty skanu. Zachowaj osobne odczyty forów i komentarzy; skrzynka nie jest częścią stałego monitoringu.
 
-Skaner nie zastępuje kontroli dwóch rodzin wyszukiwarek. Używaj go do szybszego znalezienia kandydatów i luk. Nie przepisuj do raportu tokenów, kluczy ani prywatnych linków.
+Skaner nie zastępuje potwierdzenia ceny bezpośrednio u linii. Używaj go do szybszego znalezienia kandydatów i luk. Nie przepisuj do raportu tokenów, kluczy ani prywatnych linków.
 
 ## Co sprawdzać
 
@@ -34,7 +41,7 @@ Zapisz kandydata w `loty.json.oferty`. `UcoFlights.rank` wyznacza `compromise` o
 
 **Zakaz API cen od 26.11.2026:** nie wywołuj SerpApi, nie uruchamiaj rzeczywistych testów, nie podnoś limitów i nie włączaj `serpapi.enabled`. Zakaz dotyczy wszystkich dat i nie wygasa po otwarciu listopada. Dozwolone: bezpłatne formularze, portale, RSS i fora. Testy kodu wyłącznie offline z atrapami dostawców.
 
-Minimum dwie rodziny wyszukiwarek, jeśli dostępne; Kayak/Momondo liczą się jako jedna. Obiecujące wyniki potwierdzaj u linii. Brak dostępu lub wyceny zapisuj jako lukę. Na wcześniejsze daty można sprawdzać działanie formularza, lecz nie traktować ceny jako oferty na rocznicę.
+Porównywarki są pomocnicze; Kayak/Momondo liczą się jako jedna rodzina. Obiecujące wyniki potwierdzaj bezpośrednio u linii. Brak dostępu lub wyceny zapisuj jako lukę. Na wcześniejsze daty można sprawdzać działanie formularza, lecz nie traktować ceny jako oferty na rocznicę.
 
 ## Portale, promocje, fora i alerty
 

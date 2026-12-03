@@ -1554,14 +1554,14 @@
      "n": "Skyscanner",
      "typ": "Ceny",
      "url": "https://www.skyscanner.pl/transport/multi-city/",
-     "jak": "Drugie źródło cen; w formularzu sprawdzić 2 osoby, bagaż i self-transfer."
+     "jak": "Pomocniczo dla konkretnego tropu; cenę, 2 miejsca, kabinowy i ochronę potwierdza linia."
     },
     {
      "id": "linie",
      "n": "Linie i reguły taryf",
      "typ": "Potwierdzenie",
-     "url": "https://matrix.itasoftware.com/",
-     "jak": "Iberia, Air Europa, Aerolíneas, LATAM, AF/KLM, ITA, Lufthansa/SWISS, Turkish, Ethiopian. Matrix pomaga z taryfą, ostateczną cenę potwierdza linia."
+     "url": "https://www.klm.pl/search/advanced",
+     "jak": "Wyceny obu kierunków dla 2 dorosłych bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Bez API cen."
     },
     {
      "id": "fly4free",
@@ -1614,7 +1614,7 @@
     }
    ],
    "frazy": "Mendoza / MDZ, Buenos Aires / BUE / EZE / AEP, Argentina / Argentyna, Santiago / SCL, São Paulo / GRU; listopad / November / noviembre 2027; multidestino, stopover, open-jaw, error fare. Sprawdzać datę wpisu, kierunek podróży i okres obowiązywania.",
-   "rytm": "Publiczne źródła sprawdzamy o 9:00 i 18:00, a skaner RSS uruchamia się co 6 godzin. Newslettery są osobnym kanałem dla użytkownika. Data ostatniego odczytu pokazuje faktyczne wykonanie; harmonogram i lista źródeł nie dowodzą uzyskania pełnej wyceny.",
+   "rytm": "Monitoring zaplanowany codziennie o 9:00, 13:00, 18:00 i 21:00 czasu Europe/Warsaw. Rano pełny przegląd linii, później najlepsze oferty, nowe promocje i luki. Publiczny skaner RSS działa osobno co 6 godzin, bez API cen. Harmonogram nie potwierdza wykonania: daty przy cenach i źródłach pokazują rzeczywiste odczyty.",
    "buenos": {
     "wylot": "2027-11-05",
     "wylotAlternatywny": "2027-11-04",
@@ -1629,6 +1629,13 @@
     "profil": "waw-bue-return-podreczny-v1",
     "celPara": 6000,
     "przylot": "2027-11-06"
+   },
+   "harmonogram": {
+    "tytul": "Monitoring zaplanowany - 4 razy dziennie",
+    "ustawiono": "3.12.2026",
+    "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
+    "sygnaly": "Sygnały do decyzji: zgodna oferta do 6000 zł za parę, spadek ceny tego samego biletu o co najmniej 600 zł lub istotna zmiana dostępności. Cena musi obejmować obie strony i podręczny dla dwóch osób.",
+    "ograniczenia": "Odczyt formularzy zależy od dostępności przeglądarki i stron linii. CAPTCHA lub brak dostępu oznacza lukę, nie brak lotów. Ustawienie harmonogramu nie odświeża cen."
    }
   },
   "uslugi": [

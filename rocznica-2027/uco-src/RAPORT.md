@@ -17,6 +17,10 @@ W „Co dalej” nie odtwarzaj usuniętych zadań zapisów, kont i abonamentów.
 Podróż: Warszawa → Mendoza → Buenos Aires → Warszawa, wylot 4.11 po 20:00 albo 5.11.2027, powrót z Buenos Aires 13.11.2027, 2–4 pary.
 Cel 4 500 zł (od 26.11.2026; wcześniej 4 000 zł), próg 4 800 zł na osobę za kompletną podróż z podręcznym i wszystkimi odcinkami na jednym bilecie (reguły decyzji: `loty.skala` w `data/program.json`).
 
+## Kontrole w ciągu dnia od 3.12.2026
+
+Istniejący monitoring publikuje wyniki o 9:00, 13:00, 18:00 i 21:00 Europe/Warsaw. Rano pełny przegląd, później nowe tropy, najlepsza oferta i luki według MONITORING.md. Ceny bezpośrednio u linii; porównywarki pomocnicze, bez obowiązku minimum dwóch rodzin. Przy częściowym przebiegu aktualizuj tylko rzeczywiście sprawdzony zakres, nie zastępuj całego raportu ani dat pozostałych ofert. Nie traktuj zmiany harmonogramu jako nowego skanu cen.
+
 ## Co wolno zmieniać
 
 Strona ma codziennie odpowiadać obecnej sytuacji w lotach – nie tylko blok raportu, ale każde miejsce, które ją opisuje.

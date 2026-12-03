@@ -128,6 +128,11 @@
       }
       if(b && b.waluta!=='PLN') box.append(el('p','Cena u linii: '+b.kwotaPara+' '+b.waluta+' za parę. PLN po kursie '+b.kurs+' z '+b.kursData+'; kurs karty i opłaty mogą się różnić.','finder-note'),link('Źródło kursu ↗',b.kursZrodlo));
       box.append(el('p',data.goalReached?'Cel cenowy osiągnięty dla biletu głównego. Przed decyzją ponownie wyceń bilet i sprawdź krajowe.':'Szansa na osiągnięcie celu: brak podstaw do wiarygodnego procentu. Obecne odczyty nie potwierdzają takiej oferty.','finder-note'));
+      const schedule=program.loty.monitoring.harmonogram;
+      if(schedule) {
+        const monitoring=el('section',null,'finder-buenos-next');monitoring.id='finder-monitoring';
+        monitoring.append(el('h4',schedule.tytul),el('p',program.loty.monitoring.rytm),el('p',schedule.zakres,'finder-note'),el('p',schedule.sygnaly,'finder-note'),el('p','Ustawiono: '+schedule.ustawiono+'. '+schedule.ograniczenia,'finder-note'));box.append(monitoring);
+      }
       const domestic=el('div',null,'finder-buenos-next');domestic.append(el('h4','Mendoza później - koszt pozostaje otwarty'),el('p',monitorState?.buenos?.mendoza || 'Przed zakupem głównego biletu trzeba sprawdzić dostępność krajowych 6 i 12.11 oraz bufor na osobne bilety. Brak ceny nie oznacza 0 zł.'));
       domestic.append(el('p','Główny bilet nie zabezpiecza osobnych krajowych. Pobyt w Buenos 12-13.11 zostaje w planie, ale wymaga odpowiedniego MDZ-BUE 12.11. Nie oznaczamy zakupu Buenos jako zakupu całej podróży.','finder-note'));box.append(domestic);
       const plan=el('details');plan.open=!!opened[0];plan.append(el('summary','Sprawdź sam bilet Warszawa-Buenos-Warszawa'));
