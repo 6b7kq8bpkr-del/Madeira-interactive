@@ -55,8 +55,19 @@ const BASE = `http://127.0.0.1:${srv.address().port}/`;
 
 // ---------- przeglądarka ----------
 const browser = await chromium.launch();
+// Wszystkie scenariusze korzystają wyłącznie z lokalnej strony. CDN fontów,
+// Leaflet i kafelki map nie mogą blokować publikacji ani kontaktować się z API.
+// Trasy pg.route() w scenariuszach mają pierwszeństwo przed tą regułą kontekstu.
+async function newLocalPage(options = {}) {
+  const pg = await browser.newPage({ ...options, serviceWorkers: 'block' });
+  await pg.context().route('**/*', route => {
+    const url = new URL(route.request().url());
+    return url.origin === new URL(BASE).origin ? route.continue() : route.abort('blockedbyclient');
+  });
+  return pg;
+}
 async function open(width, scheme, hash = '') {
-  const pg = await browser.newPage({ viewport: { width, height: 900 }, colorScheme: scheme });
+  const pg = await newLocalPage({ viewport: { width, height: 900 }, colorScheme: scheme });
   const log = { errs: [], bad: [] };
   pg.on('pageerror', e => log.errs.push(e.message));
   pg.on('response', r => { if (r.status() >= 400 && r.url().startsWith(BASE)) log.bad.push(r.status() + ' ' + r.url().slice(BASE.length)); });
@@ -256,15 +267,15 @@ for (const h of ['decyzje', 'plan', 'd10-11', 'budzet', 'upgrade', 'hotele', 'lo
   await pg.close();
 }
 {
-  const pg = await browser.newPage({ javaScriptEnabled: false });
+  const pg = await newLocalPage({ javaScriptEnabled: false });
   await pg.goto(BASE);
   if (!(await pg.locator('#app').innerText()).replace(/\s+/g, ' ').includes('3 noce') || await pg.locator('#app li').count() !== 8) fail('tryb awaryjny', 'brak statycznych ośmiu dni');
   await pg.close();
-  const broken = await browser.newPage();
+  const broken = await newLocalPage();
   await broken.route('**/data.js*', r => r.abort()); await broken.goto(BASE);
   if (!(await broken.locator('#app').innerText()).includes('Spróbuj ponownie')) fail('tryb awaryjny', 'brak planu po awarii danych');
   await broken.close();
-  const feed = await browser.newPage();
+  const feed = await newLocalPage();
   await feed.route('**/loty.json', r => r.fulfill({ status: 503, body: '' }));
   await feed.goto(BASE + '#kalk');
   await feed.waitForFunction(() => document.getElementById('monst')?.textContent.includes('Nie udało'));
@@ -275,7 +286,7 @@ for (const h of ['decyzje', 'plan', 'd10-11', 'budzet', 'upgrade', 'hotele', 'lo
 // kalkulator: polski zapis liczb i reguła osobnych biletów (≥ min_oszczednosc wobec najlepszego jednego biletu)
 async function withLoty(mutate, hash, fn) {
   const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'loty.json'), 'utf8')); mutate(M);
-  const pg = await browser.newPage({ viewport: { width: 1300, height: 900 } }); const errs = [];
+  const pg = await newLocalPage({ viewport: { width: 1300, height: 900 } }); const errs = [];
   pg.on('pageerror', e => errs.push(e.message));
   await pg.route('**/loty.json', r => r.fulfill({ contentType: 'application/json', body: JSON.stringify(M) }));
   await pg.goto(BASE + 'index.html' + hash, { waitUntil: 'load' }); await pg.waitForTimeout(1000);
@@ -325,7 +336,7 @@ async function withLoty(mutate, hash, fn) {
   if (!new RegExp('Koszt: ok\\. ' + h100(R0.razem) + ' zł na parę przy 3 parach').test(t) || !new RegExp('celujemy w 4\\s500 – wtedy ok\\. ' + h100(R0.razem - R0.d) + ' zł').test(t) || !new RegExp('Piedra Infinita \\+' + R0.pi + ' zł').test(t) || !pairTaskList.test(t) || !/github\.io/.test(t) || t.split('\n').some(l => l.length > 400)) fail('podsumowanie', 'brak kosztu, celu, listy dla par albo linku: ' + t.slice(0, 160));
   // trwająca faza zostaje widoczna na osi w domyślnym zakresie (zegar w środku fazy „Pełny rozkład”)
   await pg.close();
-  const p2 = await browser.newPage({ viewport: { width: 390, height: 800 } }); const e2 = []; p2.on('pageerror', e => e2.push(e.message));
+  const p2 = await newLocalPage({ viewport: { width: 390, height: 800 } }); const e2 = []; p2.on('pageerror', e => e2.push(e.message));
   await p2.addInitScript(() => { const RD = Date; const fixed = new RD(2026, 11, 15, 12, 0, 0).getTime(); class FD extends RD { constructor(...a) { super(...(a.length ? a : [fixed])); } static now() { return fixed; } } globalThis.Date = FD; });
   await p2.goto(BASE + 'index.html#decyzje', { waitUntil: 'load' }); await p2.waitForTimeout(800);
   // W grudniu najbliższe zadanie par przypada w kolejnym roku: podsumowanie musi zachować rok.
@@ -340,7 +351,7 @@ async function withLoty(mutate, hash, fn) {
   if (r.pig !== 8 || !r.pigLinks) fail('plan w pigułce', `wierszy ${r.pig}, linki do dni ${r.pigLinks}`);
   if (r.ug < 5 || r.ugN !== r.uw) fail('warto wiedzieć', `grup ${r.ug}, notatek w grupach ${r.ugN} z ${r.uw}`);
   // wybór na karcie decyzji przestawia budżet i odwrotnie; macierz, postęp i płatności liczą się z budżetu; zadanie „pary” nie dubluje decyzji na osi
-  const p4 = await browser.newPage({ viewport: { width: 1300, height: 900 } }); const e4 = []; p4.on('pageerror', e => e4.push(e.message));
+  const p4 = await newLocalPage({ viewport: { width: 1300, height: 900 } }); const e4 = []; p4.on('pageerror', e => e4.push(e.message));
   await p4.goto(BASE + 'index.html#decyzje', { waitUntil: 'load' }); await p4.waitForTimeout(1000);
   const q0 = await p4.evaluate(() => ({ mx: document.querySelectorAll('#mx td.n').length, sel: document.querySelector('#mx td.sel button')?.textContent.replace(/\D/g, ''), pay: document.querySelectorAll('#payl li').length, prog: document.getElementById('dprog').innerText.replace(/\s+/g, ' '), tprog: document.querySelector('[data-tprog]').textContent, paryRows: [...document.querySelectorAll('#os li.osi')].filter(l => /Ustalić liczbę par/.test(l.textContent)).length, dupDec: [...document.querySelectorAll('#os li.osi')].filter(l => /Ile par jedzie/.test(l.textContent)).length }));
   if (q0.mx !== 15 || q0.sel !== String(R0.razem) || q0.pay !== 5 || !/Decyzje 3 \/ \d+/i.test(q0.prog) || !/Decyzje 3\/\d+ · zadania/.test(q0.tprog) || q0.paryRows !== 0 || q0.dupDec !== 1) fail('decyzje – budżet', JSON.stringify(q0));
@@ -486,7 +497,7 @@ async function withLoty(mutate, hash, fn) {
 
 // ekran dotykowy: przyciski i rozwijane nagłówki co najmniej 44 px wysokości
 {
-  const pg = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const pg = await newLocalPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   await pg.goto(BASE + 'index.html', { waitUntil: 'load' }); await pg.waitForTimeout(800);
   await pg.evaluate(() => { document.querySelectorAll('details').forEach(d => { d.open = true; }); });
   const low = await pg.evaluate(() => [...document.querySelectorAll('summary, button:not(.ks)')].filter(e => e.getClientRects().length && e.getBoundingClientRect().height < 43.5).map(e => `${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]} ${Math.round(e.getBoundingClientRect().height)}px`));
@@ -501,7 +512,7 @@ async function withLoty(mutate, hash, fn) {
 
 // Wyszukiwarka: źródła jako tekst, filtry, zapis lokalny, awaria odczytu.
 {
-  const pg = await browser.newPage({viewport:{width:375,height:812}});
+  const pg = await newLocalPage({viewport:{width:375,height:812}});
   const base = JSON.parse(fs.readFileSync(path.join(ROOT,'okazje.json'),'utf8'));
   base.tropy = [{id:'finder-synthetic',rodzaj:'oferta',tytul:'Mendoza <img src=x onerror=alert(1)>',opis:'Iberia bagaż',url:'https://example.com/test',data:new Date().toISOString().slice(0,10),zrodlo:'TEST',kategoria:'Mendoza',priorytet:70,dlaczego:['Mendoza'],braki:['potwierdzenie']}, {id:'finder-other',rodzaj:'oferta',tytul:'Buenos Aires',opis:'Air Europa',url:'https://example.com/other',data:new Date().toISOString().slice(0,10),zrodlo:'TEST',kategoria:'Buenos Aires / Argentyna',priorytet:60,braki:[]}];
   let outage=false;
@@ -575,7 +586,7 @@ async function withLoty(mutate, hash, fn) {
 
 // Skrót: stare werdykty nie zachęcają do zakupu, kod nie trafia do URL ani pamięci.
 {
-  const pg = await browser.newPage({viewport:{width:375,height:812}});
+  const pg = await newLocalPage({viewport:{width:375,height:812}});
   const calls=[];
   await pg.route('**/api/uco-ankieta*', r=>{ calls.push(r.request()); return r.fulfill({status:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:'{"pary":{}}'}); });
   await pg.addInitScript(()=>localStorage.setItem('uco-kod','synthetic-old-code'));

@@ -49,6 +49,7 @@ błędy JS, brakujące pliki, poziome przewijanie (każda zakładka pulpitu lot�
 tekst mniejszy niż 11 px, kontrast poniżej WCAG AA, sierotki, linki głębokie (`#budzet`, `#kalendarz`…), przeliczanie budżetu z upgrade’ami,
 kalkulator (polski zapis liczb, reguła osobnych biletów), odporność na dane od agentów (historia nie po kolei, brakujące pola, wstrzyknięty HTML),
 pola do kliknięcia ≥ 44 px na ekranie dotykowym i wymiary zdjęć.
+Testy przeglądarkowe dopuszczają tylko serwer lokalny; zewnętrzne fonty, CDN Leaflet, kafelki map i API są blokowane przed nawigacją we wszystkich scenariuszach. Sprawdzają stronę z fontami zastępczymi i mapą schematyczną, bez zależności od dostępności usług zewnętrznych. Atrapy odpowiedzi w poszczególnych testach mają pierwszeństwo.
 Przy błędzie zrzuty ekranu trafiają do `tests/out/`.
 
 GitHub Actions (`.github/workflows/uco-tests.yml`) uruchamia `build.py --check` i testy przy każdym PR i każdym commicie na `main`, który dotyka strony.
