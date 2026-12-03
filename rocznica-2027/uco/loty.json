@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-03",
- "status": "3.12, aktualizacja Buenos 16:50: Turkish 10 013,40 zł za parę w obie strony, lecz poza kryteriami (4.11 wylot 19:10, długie przesiadki, WAW dopiero 15.11). Dla 5.11 najwcześniejszy przylot do EZE dopiero 6.11 22:25. Brak nowej zgodnej oferty do 6000 zł. Najlepszy wcześniej potwierdzony zgodny bilet KLM/AF: 11 951,10 zł za parę, odczyt 16:25. Cen innych linii nie odświeżono. Bez API.",
+ "status": "3.12, aktualizacja Buenos 17:06: brak nowej zgodnej okazji do 6000 zł za parę. British Airways: 14 034,72 zł, powrót z Buenos 15:10; SWISS/Lufthansa: 11 308,70 zł, powrót 17:45. Oba wyniki poza wymaganym oknem od 18:00; na 4.11 brak wylotów po 20:00. TAP bez wyceny dla 4-13 i 5-13.11. Najlepszy wcześniej potwierdzony zgodny bilet KLM/AF: 11 951,10 zł za parę, odczyt 16:25; tej ceny teraz nie odświeżono. Bez API.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1348,7 +1348,7 @@
    ],
    [
     "Poprawione na stronie:",
-    "Aktualizacja Buenos 3.12 16:50: Turkish wycenia obie strony na 10 013,40 zł za parę z podręcznym 8 kg, ale wylot 4.11 19:10, długie przesiadki i powrót dopiero 15.11 wykluczają wariant. Wyloty 5.11 docierają do EZE za późno. Wynik zapisano poza rankingiem i trendem. Zachowano wcześniejsze ceny i godziny odczytu pozostałych linii. Bez API."
+    "Aktualizacja Buenos 3.12 17:06: dodano BA 14 034,72 zł i SWISS/Lufthansa 11 308,70 zł za parę z podręcznym. Powroty przed 18:00 wykluczają oba warianty; 4.11 brak wylotów po 20:00. TAP bez wyceny dla 4-13 i 5-13.11. Wyniki poza rankingiem i trendem. Zachowano poprzednie odczyty KLM/AF, Turkish oraz innych linii. Bez API."
    ]
   ],
   "teraz": [
@@ -1406,6 +1406,18 @@
    {
     "label": "Turkish - wycena obu kierunków i odrzucenie, 3.12 16:50",
     "url": "https://www.turkishairlines.com/en-int/"
+   },
+   {
+    "label": "British Airways - kontrola 4/5-13.11, 3.12 17:06",
+    "url": "https://www.britishairways.com/content/flights"
+   },
+   {
+    "label": "SWISS (sprzedaż bezpośrednia) / Lufthansa - kontrola 4/5-13.11, 3.12 17:06",
+    "url": "https://www.swiss.com/pl/en/homepage"
+   },
+   {
+    "label": "TAP Air Portugal - kontrola 4/5-13.11, 3.12 17:06",
+    "url": "https://www.flytap.com/en-pl"
    }
   ]
  },
@@ -1620,7 +1632,7 @@
   "nastepny": "Priorytet od 3.12: WAW-BUE-WAW do 6000 zł za parę z podręcznym, Mendoza później. Cel dotyczy tylko głównego biletu. Przed zakupem sprawdzić krajowe 6 i 12.11, dodatkowe transfery, bufor i ryzyko zmiany rozkładu. Dziś brak super okazji."
  },
  "buenos": {
-  "sprawdzono": "2026-12-03T16:50:35+01:00",
+  "sprawdzono": "2026-12-03T17:06:46+01:00",
   "oferty": [
    {
     "id": "bue-klm-20261203-1625",
@@ -1765,6 +1777,27 @@
   ],
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa dzisiejszej wyceny. Sam bilet główny za docelowe 6000 zł z obecnymi krajowymi dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
+   {
+    "linia": "British Airways",
+    "status": "14 034,72 zł za parę; powrót z Buenos za wcześnie",
+    "sprawdzono": "2026-12-03T17:06:46+01:00",
+    "url": "https://www.britishairways.com/content/flights",
+    "wynik": "Formularz linii, 2 dorosłych, 5-13.11.2027: podsumowanie obu kierunków 14 034,72 PLN w Economy Basic, przed danymi pasażerów. WAW 5.11 12:30 → LHR (4 h) → EZE 6.11 05:25, 20 h 55 min (BA845/BA245). Powrót EZE 13.11 15:10 → LHR (7 h 55 min) → WAW 14.11 19:00, 23 h 50 min (BA244/BA848). Oba pokazane powroty startują o 15:10, przed wymaganym 18:00. Podsumowanie potwierdza kabinowy i małą torbę dla każdej osoby w obie strony, bez dopłaty; limitów wymiarów i masy tu nie potwierdzono. Dla 4.11 trzy wyloty: 07:00, 12:30 i 19:45, brak po 20:00; wariant 19:45 trwa 37 h 40 min. Ceny 3652/3367 zł na etapach wyboru nie były sumą za parę. Wynik poza rankingiem, bez zakupu i bez API."
+   },
+   {
+    "linia": "SWISS (sprzedaż bezpośrednia) / Lufthansa",
+    "status": "11 308,70 zł za parę; powrót 17:45 przed wymaganym 18:00",
+    "sprawdzono": "2026-12-03T17:06:46+01:00",
+    "url": "https://www.swiss.com/pl/en/homepage",
+    "wynik": "Formularz SWISS, WAW-BUE-WAW, 2 dorosłych, 5-13.11.2027. Po wyborze obu kierunków: 11 308,70 PLN łącznie z podatkami i opłatami w Economy Light, przed danymi pasażerów; ewentualna opłata za metodę płatności niezweryfikowana. WAW 5.11 14:30 → ZRH (5 h 55 min) → EZE 6.11 11:50, 25 h 20 min; LX1349/LX92, postój GRU 2 h 15 min na rejsie LX92. Powrót Lufthansa EZE 13.11 17:45 → FRA (5 h 10 min) → WAW 14.11 17:50, 20 h 05 min. Obie wybrane taryfy: kabinowy 8 kg 55×40×23 cm i torba 40×30×15 cm. Wszystkie 8 pokazanych powrotów startuje o 14:40 lub 17:45, przed wymaganym 18:00. Dla 4.11 osiem wylotów, najpóźniejszy 18:35; brak po 20:00. To wycena u sprzedawcy SWISS, nie niezależne potwierdzenie rynku wobec wcześniej oglądanych rejsów tej samej grupy. Poza rankingiem i trendem, bez API."
+   },
+   {
+    "linia": "TAP Air Portugal",
+    "status": "Brak wyceny dla obu dopuszczalnych terminów",
+    "sprawdzono": "2026-12-03T17:06:46+01:00",
+    "url": "https://www.flytap.com/en-pl",
+    "wynik": "Formularz rozpoznał WAW i Buenos Aires (BUE). Dwa osobne wyszukiwania w obie strony dla 2 dorosłych: 5-13.11.2027 oraz 4-13.11.2027. Daty wpisane i przyjęte przez formularz; oba ekrany wyników wyświetliły „No flights available” dla wybranego zakresu. Nie uzyskano ceny ani rozkładu, więc bagaż, przesiadki i ochrona niepotwierdzone. Kwota 0,00 PLN w pustym podsumowaniu nie jest ofertą. Brak wyniku nie dowodzi zamkniętej sprzedaży ani braku połączeń na rynku. Bez API."
+   },
    {
     "linia": "Turkish Airlines",
     "status": "10 013,40 zł za parę; poza terminami i limitami przesiadek",
