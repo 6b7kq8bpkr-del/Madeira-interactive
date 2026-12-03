@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-03",
- "status": "3.12, kontrola wieczorna 20:38: 0 nowych pełnych wycen; nie udało się ponownie odczytać interaktywnych formularzy linii. Ostatni zgodny bilet główny KLM/AF pozostaje z odczytu 16:25: 11 951,10 zł za parę, o 5951,10 zł powyżej celu; nie odświeżono jego ceny ani daty. Radar 20:37 odczytał 14/15 kanałów, uzupełniono forum i publiczne kampanie. Brak nowej potwierdzonej okazji; luki obejmują formularze dla obu wylotów, część komentarzy oraz ogólny RSS Travel-Dealz. Bez API cen.",
+ "status": "3.12, kontrola 21:06: 0 nowych pełnych wycen; formularze cenowe pozostały niedostępne w tym przebiegu. Ostatni zgodny bilet główny KLM/AF: 11 951,10 zł za parę, odczyt 16:25, o 5951,10 zł powyżej celu 6000 zł; nie odświeżono ceny ani jej daty. Radar 21:05 odczytał 14/15 kanałów, bez nowych tropów wobec 20:37; przejrzano aktualne listy forum, Secret Flying i kampanii Turkish. Luki: oba dopuszczalne wyloty w formularzach, krajowe i porównania z Mendozą, ogólny RSS Travel-Dealz oraz część komentarzy. Bez API cen.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1093,14 +1093,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-03T20:37:19+01:00",
+  "sprawdzono": "2026-12-03T21:05:49+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1108,7 +1108,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1116,7 +1116,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1124,7 +1124,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1132,7 +1132,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1140,7 +1140,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 7,
     "ok": true
    },
@@ -1148,7 +1148,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1156,7 +1156,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1165,7 +1165,7 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 28,
     "ok": true
    },
@@ -1173,7 +1173,7 @@
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 40,
     "ok": true
    },
@@ -1181,7 +1181,7 @@
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1189,7 +1189,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1197,7 +1197,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1205,7 +1205,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1213,7 +1213,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-03T20:37:19+01:00",
+    "sprawdzono": "2026-12-03T21:05:49+01:00",
     "wpisy": 20,
     "ok": true
    }
@@ -1272,19 +1272,6 @@
     ]
    },
    {
-    "zrodlo": "Fly4free.pl · Ameryka Płd.",
-    "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
-    "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/",
-    "data": "2026-11-30",
-    "opis": "Nie tak łatwo dostępna i nietania (zazwyczaj) Brazylia teraz dostępna jest w świetnej cenie 🔥 Zainspiruj się poniższą wskazówką, by do Ameryki Południowej wybrać się bez konieczności rozbijania skarbonki 🤑 i na własną rękę odkrywać atrakcje najpopularniejszych brazylijskich miast 😎",
-    "sila": "slabe",
-    "tryb": "eu",
-    "status": "trop",
-    "kanaly": [
-     "Fly4free.pl · Ameryka Płd."
-    ]
-   },
-   {
     "zrodlo": "Infoviajera",
     "tytul": "Llegó al aeropuerto de Ezeiza el vuelo inaugural de EL AL desde Tel Aviv (Israel)",
     "url": "https://www.infoviajera.com/2026/11/llego-al-aeropuerto-de-ezeiza-el-vuelo-inaugural-de-el-al-desde-tel-aviv-israel/",
@@ -1330,11 +1317,11 @@
    ],
    [
     "Kampanie i promocje:",
-    "Radar 3.12 20:37: 14/15 kanałów, 6 tropów bez potwierdzenia naszej trasy. Odczytano najnowsze komentarze Turkish i UA+LH; nie wskazują nowej okazji na listopad. Secret Flying: Portugalia-Fortaleza dotyczy kwietnia 2027. Ogólny RSS Travel-Dealz nadal błędny, komentarze części portali nieodczytane. NBP 3.12: USD 4,1002, EUR 4,4418; bez zmiany kursów budżetu."
+    "Radar 3.12 21:05: 14/15 kanałów, 5 znanych tropów, bez nowego kandydata wobec 20:37. Lista forum linii tradycyjnych i publiczne listy Secret Flying oraz kampanii Turkish bez nowej pasującej pozycji. Szczegóły i komentarze Turkish/UA+LH pozostają odczytem 20:38. Ogólny RSS Travel-Dealz nadal błędny; komentarze części portali nieodczytane."
    ],
    [
     "Poprawione na stronie:",
-    "Kontrola 3.12 20:38: opublikowano świeży radar, zakres odczytu portali i lukę w formularzach. Zero nowych pełnych wycen. KLM/AF 11 951,10 zł za parę pozostaje odczytem z 16:25, o 5951,10 zł powyżej celu 6000 zł. Zachowano daty pozostałych linii, krajowych i porównań; żadnej ceny nie odświeżono samym skanem RSS. Bez API cen."
+    "Kontrola 3.12 21:06: świeży radar i zapis niedostępnych formularzy. Zero nowych pełnych wycen. KLM/AF 11 951,10 zł za parę pozostaje odczytem z 16:25, o 5951,10 zł powyżej celu 6000 zł. Nie zmieniono cen, historii ani dat wcześniejszych odczytów linii, krajowych i porównań z Mendozą. Bez API cen."
    ]
   ],
   "teraz": [
@@ -1438,30 +1425,30 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Radar 20:37: wszystkie pięć kanałów Fly4free odczytane. Powtórzony trop Brazylia 2290 zł z 30.11 pozostaje poza naszym produktem. Komentarzy do artykułów nie odczytano; forum zapisano oddzielnie.",
+   "wynik": "Radar 21:05: pięć kanałów Fly4free odczytanych, bez nowego pasującego tropu wobec 20:37. Komentarzy do artykułów w tym przebiegu nie odczytano; stan forum zapisano oddzielnie.",
    "url": "https://www.fly4free.pl/tag/argentyna/"
   },
   {
    "id": "traveldealz",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Radar 20:37 odczytał kanały Argentyna i Chile; wcześniejszy błąd kanału Argentyna nie wystąpił ponownie. Ogólny kanał nadal zwraca niepoprawny RSS. Bezpośredni odczyt portalu był niedostępny; nowych komentarzy nie odczytano.",
+   "wynik": "Radar 21:05: kanały Argentyna i Chile odczytane, bez nowego tropu. Ogólny kanał nadal zwraca niepoprawny RSS. Nie ponawiano bezpośrednio portalu zablokowanego w poprzednim przebiegu; komentarze pozostają nieodczytane.",
    "url": "https://travel-dealz.com/destination/argentina/"
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Radar 20:37 odczytał 30 wpisów RSS bez pasującego tropu. Bezpośrednie strony Pepper były niedostępne, a wyszukiwanie publiczne nie uzupełniło komentarzy. Brak wyniku nie wyklucza nieodczytanych promocji.",
+   "wynik": "Radar 21:05 odczytany, bez nowego dopasowanego tropu. Nie ponawiano bezpośredniej blokady portalu; komentarze pozostają nieodczytane. Brak trafienia nie wyklucza nieodczytanych promocji.",
    "url": "https://www.pepper.pl/rss/nowe"
   },
   {
    "id": "argentina",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Radar 20:37 odczytał Infoviajera, Promociones Aéreas, Sir Chandler i Aeroroutes. Nowy wpis Sir Chandler o czterech lotach dziennie do Miami nie jest ceną z Warszawy do Buenos. Pełny artykuł i komentarze były niedostępne. Nie potwierdzono nowej oferty na nasze daty.",
+   "wynik": "Radar 21:05 odczytał Infoviajera, Promociones Aéreas, Sir Chandler i Aeroroutes. Brak nowych trafień względem 20:37. Komentarzy nie odczytano; wcześniejsze artykuły nie są ceną WAW-BUE dla pary.",
    "url": "https://www.sirchandler.com.ar/2026/12/american-airlines-volvio-a-los-cuatro-vuelos-diarios-a-miami/"
   },
   {
@@ -1480,9 +1467,9 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Wieczorem nie uzyskano dostępu do formularzy cenowych; dotyczy obu wylotów, krajowych i porównań z Mendozą. Publicznie sprawdzono kampanie Turkish, Air Europa i stronę Flash Offers Iberii. Turkish Eastern Europe obejmuje wiosnę 2027 i nie wymienia Warszawy; Air Europa Time to Fly to zakończona kampania do czerwca 2027. KLM przez odczyt tekstowy niedostępny. Brak świeżej wyceny, nie brak lotów.",
+   "wynik": "Formularze niedostępne w kontroli 21:00; oba wyloty i krajowe bez nowej wyceny. Publiczna lista kampanii Turkish bez nowej pozycji pasującej do naszej trasy. Warunki Turkish, Air Europa i strona Iberii pozostają odczytem 20:38. Nie odświeżano znanych niezgodnych rozkładów i zablokowanych kalendarzy bez nowej przesłanki.",
    "url": "https://www.turkishairlines.com/en/flight-deals-discover-the-world-from-eastern-europe"
   },
   {
@@ -1494,16 +1481,16 @@
   },
   {
    "id": "forum",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Odczytano indeks promocji, dział linii tradycyjnych i najnowsze komentarze w wątkach Turkish oraz UA+LH. Turkish #91 z 2.12 15:13: DREAMTRUETR, według wpisu podróże do 31.05.2027, poza listopadem. UA+LH #899 z 1.12 22:57 dotyczy przebookowania i mil, nie nowej taryfy. Nie jest to pełny odczyt wszystkich działów forum.",
+   "wynik": "Ponownie odczytano indeks promocji. Ostatni post w dziale linii tradycyjnych nadal z 2.12 15:13, long haul z 30.11 17:58, składaki z 30.11 19:38. Komentarze Turkish #91 i UA+LH #899 odczytano w poprzednim przebiegu 20:38; teraz nie odczytywano ich ponownie. Nie jest to pełny przegląd wszystkich działów.",
    "url": "https://forum.fly4free.pl/viewtopic.php?f=232&p=1845897"
   },
   {
    "id": "secret",
-   "sprawdzono": "2026-12-03T20:38:34+01:00",
+   "sprawdzono": "2026-12-03T21:06:09+01:00",
    "status": "częściowe",
-   "wynik": "Odczytano publiczne wpisy europejskie z 3.12 oraz szczegóły Portugalia-Fortaleza od 492 EUR: wyłącznie kwiecień 2027, inny port wylotu i cel, poza naszym produktem. Nie wyceniano tej trasy dla pary; komentarzy i treści płatnych nie czytano.",
+   "wynik": "Lista publicznych europejskich promocji z 3.12 bez nowego pasującego wpisu wobec 20:38. Szczegóły Portugalia-Fortaleza z kwietniem 2027 odczytano wcześniej; teraz nie wyceniano tej oferty. Komentarze i treści płatne nie były czytane.",
    "url": "https://www.secretflying.com/posts/porto-or-lisbon-portugal-to-fortaleza-brazil-from-only-e492-roundtrip/"
   }
  ],
@@ -1797,6 +1784,13 @@
   ],
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa dzisiejszej wyceny. Sam bilet główny za docelowe 6000 zł z obecnymi krajowymi dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
+   {
+    "linia": "Kontrola 21:00 - formularze",
+    "status": "Brak dostępu do nowej wyceny",
+    "sprawdzono": "2026-12-03T21:06:09+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "wynik": "Próba niezależnej przeglądarki do KLM nie powiodła się. Alternatywna sesja gościa wymagała konfiguracji przeglądarki; nie zmieniano ustawień użytkownika. Nie wysłano nowych wyszukiwań 5-13.11.2027 ani 4.11 po 20:00-13.11.2027. Nie odświeżono krajowych, pełnej trasy ani otwartego powrotu przez Mendozę. Zachowano wszystkie poprzednie kwoty i czasy ich odczytów. Brak odczytu nie oznacza braku lotów ani zamknięcia sprzedaży. Zero nowych pełnych wycen; bez API cen."
+   },
    {
     "linia": "Kontrola wieczorna formularzy",
     "status": "Brak nowej wyceny - przerwana próba odczytu",
