@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-03",
- "status": "3.12, aktualizacja Buenos 16:29: nie znaleziono okazji do 6000 zł za parę. KLM/AF ponownie 11 951,10 zł z podręcznym, bez zmiany od południa. Iberia: 4070,74 EUR za dwa kierunki dla pary, z niepotwierdzonymi przesiadkami. Ethiopian nie pozwala wybrać powrotu 13.11. W KLM i Iberii nie znaleziono wylotu 4.11 po 20:00 w pokazanych wynikach. Ceny krajowych i porównanie całej podróży zachowują wcześniejsze godziny kontroli. Bez API.",
+ "status": "3.12, aktualizacja Buenos 16:41: bez nowej wyceny z Turkish i LATAM. LATAM: kalendarz kończy się na 29.10.2027; listopad niewybieralny. Turkish: CAPTCHA wymaga ręcznej weryfikacji. Najlepszy wcześniej potwierdzony zgodny bilet KLM/AF kosztował 11 951,10 zł za parę o 16:25, wobec celu 6000 zł. Nie odświeżono ceny KLM ani innych wcześniej sprawdzonych linii. Bez API.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1348,7 +1348,7 @@
    ],
    [
     "Poprawione na stronie:",
-    "Aktualizacja Buenos 3.12 16:29: ponowiono KLM/AF, dodano Iberię (4070,74 EUR za parę, przesiadki niepotwierdzone) i lukę Ethiopian (powrót 13.11 niewybieralny). Sprawdzono także 4.11 w KLM i Iberii: brak wylotu po 20:00 w pokazanych wynikach. Zachowano historię KLM i wcześniejsze czasy kontroli pozostałych danych. Bez API."
+    "Aktualizacja Buenos 3.12 16:41: dodano kontrolę LATAM (kalendarz do 29.10.2027) i ponowiono Turkish (CAPTCHA do ręcznej weryfikacji). Obie próby bez wyceny listopada. Zachowano wcześniejsze ceny i godziny odczytu KLM/AF, Iberii, pozostałych linii oraz krajowych. To uzupełnienie rejestru prób, nie nowy skan wszystkich ofert. Bez API."
    ]
   ],
   "teraz": [
@@ -1402,6 +1402,10 @@
    {
     "label": "Ethiopian - kalendarz powrotu, 3.12 po południu",
     "url": "https://www.ethiopianairlines.com/pl"
+   },
+   {
+    "label": "Turkish - ponowna próba, CAPTCHA 3.12 16:41",
+    "url": "https://www.turkishairlines.com/en-int/"
    }
   ]
  },
@@ -1616,7 +1620,7 @@
   "nastepny": "Priorytet od 3.12: WAW-BUE-WAW do 6000 zł za parę z podręcznym, Mendoza później. Cel dotyczy tylko głównego biletu. Przed zakupem sprawdzić krajowe 6 i 12.11, dodatkowe transfery, bufor i ryzyko zmiany rozkładu. Dziś brak super okazji."
  },
  "buenos": {
-  "sprawdzono": "2026-12-03T16:29:00+01:00",
+  "sprawdzono": "2026-12-03T16:41:02+01:00",
   "oferty": [
    {
     "id": "bue-klm-20261203-1625",
@@ -1762,6 +1766,13 @@
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa dzisiejszej wyceny. Sam bilet główny za docelowe 6000 zł z obecnymi krajowymi dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
    {
+    "linia": "LATAM",
+    "status": "Listopad poza kalendarzem formularza",
+    "sprawdzono": "2026-12-03T16:41:02+01:00",
+    "url": "https://www.latamairlines.com/es/en",
+    "wynik": "Formularz rozpoznał WAW i Buenos Aires (BUE, wszystkie lotniska), wybrano podróż w obie strony, Economy i 2 dorosłych. Ostatni aktywny dzień kalendarza to 29.10.2027; 30-31.10 oraz przejście do listopada są wyłączone. Nie można wybrać 4 lub 5.11 ani powrotu 13.11.2027, więc nie wysłano wyszukiwania na nasze daty i nie uzyskano ceny. Link zmiany kraju na Polskę przekierował do wersji es/en z EUR. To ograniczenie sprawdzonego formularza, nie dowód braku połączeń."
+   },
+   {
     "linia": "Iberia / LOT",
     "status": "Drogo; przesiadki niepotwierdzone",
     "sprawdzono": "2026-12-03T16:18:00+01:00",
@@ -1791,10 +1802,10 @@
    },
    {
     "linia": "Turkish Airlines",
-    "status": "Niezweryfikowane - CAPTCHA",
-    "sprawdzono": "2026-12-03T14:34:36+01:00",
+    "status": "Czeka na ręczną weryfikację CAPTCHA",
+    "sprawdzono": "2026-12-03T16:41:02+01:00",
     "url": "https://www.turkishairlines.com/en-int/",
-    "wynik": "Formularz rozpoznał WAW i EZE. Przy wyborze dat pojawiła się CAPTCHA; nie wysłano kompletnego wyszukiwania i nie uzyskano ceny. Wymaga ręcznej weryfikacji użytkownika, jeśli chcemy kontynuować tę linię."
+    "wynik": "Ponowne wejście na oficjalny formularz zatrzymała CAPTCHA „Naciśnij i przytrzymaj” przed wypełnieniem i wysłaniem wyszukiwania. Po zgodzie użytkownika próba użycia przycisku nie powiodła się: narzędzie przeglądarki nie obsługuje tego elementu. Potrzebne ręczne przytrzymanie przycisku przez użytkownika. Nie uzyskano cen dla 4/5-13.11.2027; bagaż i przesiadki pozostają niezweryfikowane. Brak ceny nie oznacza braku lotów."
    },
    {
     "linia": "KLM / Air France",
