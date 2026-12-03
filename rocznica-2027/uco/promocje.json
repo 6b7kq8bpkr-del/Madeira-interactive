@@ -1,7 +1,7 @@
 {
  "zaktualizowano": "2026-12-03",
  "nastepny": "2026-12-04",
- "status": "3.12 12:43: radar odczytał 13/15 kanałów i znalazł 7 słabych tropów. Nie potwierdzono promocji na naszą trasę w listopadzie 2027; nie odczytano forum i komentarzy. Braki Travel-dealz nie pozwalają wykluczyć nieodczytanych ofert.",
+ "status": "3.12 20:38: radar odczytał 14/15 kanałów; brak nowej potwierdzonej promocji na naszą podróż. Uzupełniono forum Turkish i UA+LH, publiczne kampanie linii oraz Secret Flying; znalezione promocje dotyczą wcześniejszych miesięcy lub innych portów. Ogólny RSS Travel-Dealz i część komentarzy pozostają nieodczytane; ceny u linii nie zostały w tym przebiegu odświeżone.",
  "zrodla": [
   "fly4free.pl (tag argentyna, Ameryka Południowa)",
   "forum fly4free.pl",
@@ -15,6 +15,30 @@
   "hotele: Mr & Mrs Smith (Casa de Uco), Chozos, Lares de Chacras, La Morada, Legado Mítico"
  ],
  "wpisy": [
+  {
+   "data": "2026-12-03",
+   "zrodlo": "Turkish Airlines",
+   "tytul": "Eastern Europe - kampania do 4 grudnia",
+   "url": "https://www.turkishairlines.com/en/flight-deals-discover-the-world-from-eastern-europe",
+   "cena": "według konkretnej wyceny; brak ceny na nasze daty",
+   "trasa": "wybrane miasta Europy Wschodniej, bez Warszawy w tabeli kampanii",
+   "terminy": "zakup 24.11-4.12.2026; podróże zależnie od miasta do 30.04 lub 31.05.2027",
+   "bagaz": "do potwierdzenia w taryfie",
+   "pasuje": "nie",
+   "ocena": "Sprawdzono oficjalne warunki 3.12 wieczorem. Kampania nie obejmuje listopada 2027. Nie jest ofertą do Buenos dla dwóch osób i nie uzasadnia ponawiania odrzuconego rozkładu."
+  },
+  {
+   "data": "2026-12-03",
+   "zrodlo": "Secret Flying",
+   "tytul": "Porto lub Lizbona - Fortaleza od 492 EUR",
+   "url": "https://www.secretflying.com/posts/porto-or-lisbon-portugal-to-fortaleza-brazil-from-only-e492-roundtrip/",
+   "cena": "nagłówek od 492 EUR w obie strony, niepotwierdzony dla pary",
+   "trasa": "OPO/LIS-MAD-FOR i powrót, Iberia",
+   "terminy": "kwiecień 2027; publikacja 3.12.2026",
+   "bagaz": "brak potwierdzenia w odczytanym wpisie",
+   "pasuje": "nie",
+   "ocena": "Inny miesiąc, miasto wylotu i cel. Odczytano treść z przykładowymi datami kwietniowymi; nie sprawdzano ceny u linii dla pary. Nie jest tropem na listopadowe WAW-BUE."
+  },
   {
    "data": "2026-11-27",
    "zrodlo": "Iberia",
