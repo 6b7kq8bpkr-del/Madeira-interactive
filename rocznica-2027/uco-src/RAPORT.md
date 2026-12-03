@@ -4,7 +4,9 @@
 
 Raport to blok „Raport lotów” na wierzchu sekcji [Loty](https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/#loty).
 Odpowiada na jedno pytanie: **czy dziś kupujemy bilety, a jeśli nie – co się zmieniło od wczoraj i co dalej.**
-**Od 26.11.2026 obowiązuje profil `waw-jeden-podreczny-v1`: cała trasa z Warszawy na jednym bilecie, podręczny dopuszczony, zakaz API cen. Starych raportów nie przepisywać na nowy profil bez nowego odczytu.**
+**Od 3.12.2026 priorytet: WAW-BUE-WAW do 6000 zł za parę, Mendoza później. Aktualizuj `loty.json.buenos` według MONITORING.md, zachowując oddzielne ceny, historię, luki i czas rzeczywistego odczytu. Nie wpisuj tej częściowej ceny do `raport.calosc`.**
+
+**Dla porównania pełnej podróży obowiązuje profil `waw-jeden-podreczny-v1`: cała trasa z Warszawy na jednym bilecie, podręczny dopuszczony, zakaz API cen. Starych raportów nie przepisywać na nowy profil bez nowego odczytu.**
 
 **Super okazje z kompromisem:** do 8000 zł za parę dopuszczamy ograniczone odstępstwa komfortu według MONITORING.md i `reguly.superOkazje`. Zapisuj pełną ofertę, cenę oraz konkretne odstępstwa. W raporcie wyróżnij ją jako „do rozważenia”, bez werdyktu kupna i bez wpisywania jej ceny do `calosc`. Obecność takiej oferty nie oznacza spełnienia standardowych kryteriów.
 
@@ -49,9 +51,9 @@ Nie ruszasz: `nastepny`, `skrzynka`, `template.html`, `skrot.html`, testów, wor
 1. Zacznij od aktualnego `main`.
 2. `python3 -I ../uco/tools/raport_fakty.py` – kurs NBP, odchylenie od kursu budżetu, które linie sprzedają dziś nasze daty, faza, terminy. Tych liczb nie licz z pamięci.
 3. Przeczytaj w `loty.json`: wczorajszy `raport`, `status`, ostatni wpis `historia`, `sygnaly` z 7 dni, `rss.trafienia`, `skrzynka`; w `promocje.json`: `status` i wpisy z 7 dni.
-4. Sprawdź ceny na nasze daty (5–13.11.2027 i 4–13.11.2027), w minimum dwóch rodzinach wyszukiwarek i u linii dla obiecujących ofert; dla 2 dorosłych, bez kończenia po pierwszym źródle:
+4. Najpierw sprawdź bilet główny WAW-EZE-WAW do 6000 zł za parę i realność krajowych. Następnie porównaj pełną trasę. Sprawdź ceny na nasze daty (5–13.11.2027 i 4–13.11.2027), w minimum dwóch rodzinach wyszukiwarek i u linii dla obiecujących ofert; dla 2 dorosłych, bez kończenia po pierwszym źródle:
    - KAYAK: trzy części WAW-MDZ / MDZ-BUE / BUE-WAW, dwie osoby, daty z `loty.monitoring.reguly`. Powtórz dla wylotu 4.11 po 20:00.
-   - Google Flights, Skyscanner i dostępne formularze linii: ten sam pełny profil. Nie szukaj osobnych krajowych, osobnych dolotów ani VIE/BER jako oferty do zakupu.
+   - Google Flights, Skyscanner i dostępne formularze linii: ten sam pełny profil. Najpierw sprawdź WAW-BUE-WAW i krajowe osobno zgodnie z MONITORING.md.
    - Kontrola u linii: jedna chroniona taryfa, stopover, sensowne przesiadki, podręczny na każdym rejsie. Nie dodawaj ryczałtu za rejestrowany. Brak wyniku nie dowodzi zamkniętej sprzedaży.
    - Wyłącznie bezpłatne formularze. Nie wywołuj API cen i nie zmieniaj blokady `serpapi.enabled`.
 

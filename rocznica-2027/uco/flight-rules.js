@@ -159,7 +159,41 @@
       reduction: comparison ? gap/comparison.price*100 : null,
       goalReached: !!best && best.cena*2 <= target};
   }
-  const api = {assess, rank, reportState, dashboardData};
+  // Osobny produkt: bilet główny WAW-BUE-WAW. Nie zasila rankingu pełnej trasy.
+  function assessBuenos(o, rules, now = Date.now()) {
+    const reasons = [], directions = o?.kierunki;
+    const age = (now - stamp(o?.sprawdzono)) / 36e5;
+    if (!(age >= 0 && age <= rules.waznosc_h)) reasons.push('Cena wymaga ponownego sprawdzenia.');
+    if (o?.profil !== rules.profil || o.dorosli !== 2 || o.potwierdzonaULinii !== true || !safeURL(o.url)) reasons.push('Brak potwierdzonej oferty dla pary.');
+    const fxAge=(stamp(o?.sprawdzono)-Date.parse(o?.kursData+'T00:00:00Z'))/864e5;
+    const currency=o?.waluta==='PLN' || /^[A-Z]{3}$/.test(o?.waluta || '') && finite(o?.kwotaPara) && o.kwotaPara>0 && finite(o?.kurs) && o.kurs>0 && fxAge>=0 && fxAge<=8 && safeURL(o?.kursZrodlo) && Math.abs(o.cenaPara-o.kwotaPara*o.kurs)<0.02;
+    if (!finite(o?.cenaPara) || o.cenaPara <= 0 || !currency || o.pelnaCenaBiletu !== true) reasons.push('Brak końcowej ceny biletu lub udokumentowanego przeliczenia.');
+    if (o?.jedenBilet !== true || o?.ochronaPotwierdzona !== true || o?.kabinowy !== true || !o?.bagaz) reasons.push('Niepotwierdzona ochrona lub bagaż.');
+    const valid = Array.isArray(directions) && directions.length === 2 && directions.every(d => d && hours(d.wylot,d.przylot)>0 && Array.isArray(d.przesiadki) && d.przesiadki.every(p=>p && finite(p.h) && /^[A-Z]{3}$/.test(p.lotnisko || '')));
+    if (!valid) reasons.push('Brak godzin i przesiadek w obu kierunkach.');
+    else {
+      const [out, back] = directions;
+      if (out.z !== 'WAW' || !BUE(out.do) || !BUE(back.z) || back.do !== 'WAW') reasons.push('Inna trasa niż Warszawa-Buenos-Warszawa.');
+      const dep = date(out.wylot,'Europe/Warsaw');
+      if (!(dep === rules.wylot || dep === rules.wylotAlternatywny && hour(out.wylot,'Europe/Warsaw')>=20)) reasons.push('Niezgodny wylot z Warszawy.');
+      if (date(out.przylot,'America/Argentina/Buenos_Aires') !== rules.przylot || hour(out.przylot,'America/Argentina/Buenos_Aires')>=12) reasons.push('Wymagany przylot do Buenos rano 6.11.');
+      if (date(back.wylot,'America/Argentina/Buenos_Aires') !== rules.buenosDo || hour(back.wylot,'America/Argentina/Buenos_Aires')<rules.buenosWylotMin || date(back.przylot,'Europe/Warsaw')>rules.powrot) reasons.push('Powrót narusza terminy pobytu.');
+      if (directions.some(d => hours(d.wylot,d.przylot)>rules.max_podroz_h || d.przesiadki.length>rules.max_przesiadki || d.przesiadki.some(p=>p.h<rules.przesiadkaH || p.h>rules.max_przesiadka_h))) reasons.push('Poza standardem czasu lub przesiadek.');
+      if (directions.some(d=>d.zmianaLotniska !== false)) reasons.push('Niepotwierdzony brak zmiany lotniska.');
+    }
+    return {offer:o, ready:reasons.length===0, reasons};
+  }
+  function buenosDashboard(monitor, rules, now = Date.now()) {
+    const source=monitor?.buenos;
+    const offers=Array.isArray(source?.oferty)?source.oferty:[];
+    const ranked=offers.map(o=>assessBuenos(o,rules,now)).filter(x=>x.ready).sort((a,b)=>a.offer.cenaPara-b.offer.cenaPara);
+    const best=ranked[0]?.offer || null;
+    const history=[...(Array.isArray(source?.historia)?source.historia:[]),...offers].filter(o=>stamp(o?.sprawdzono)<=now && now-stamp(o.sprawdzono)<=30*864e5 && assessBuenos(o,rules,stamp(o.sprawdzono)).ready);
+    const same=best && best.porownanieId ? history.filter(o=>o.porownanieId===best.porownanieId).sort((a,b)=>stamp(a.sprawdzono)-stamp(b.sprawdzono)):[];
+    const previous=same.filter(o=>stamp(o.sprawdzono)<stamp(best.sprawdzono)).at(-1);
+    return {available:Array.isArray(source?.oferty),best,ranked,target:rules.celPara,gap:best?Math.max(0,best.cenaPara-rules.celPara):null,change:previous?Math.round((best.cenaPara-previous.cenaPara)*100)/100:null,previous,goalReached:!!best && best.cenaPara<=rules.celPara};
+  }
+  const api = {assess, rank, reportState, dashboardData, assessBuenos, buenosDashboard};
   if (typeof module !== 'undefined' && module.exports) module.exports=api;
   else root.UcoFlights=api;
 })(typeof window !== 'undefined' ? window : globalThis);

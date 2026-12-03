@@ -1,6 +1,10 @@
+## Aktualny priorytet - 3.12.2026
+
+Najpierw WAW-BUE-WAW do 6000 zł za parę, z podręcznym; Mendoza później. Plan zawiera dwa ręczne wyszukiwania Buenos (4.11 po 20:00 i 5.11, powrót 13.11) oraz dwa porównania pełnej trasy. API cen pozostaje wyłączone. Zasady dat, ceny i zapisu: [MONITORING.md](MONITORING.md). Ranking pełnej trasy nie przyjmuje ceny samego Buenos.
+
 # Wyszukiwarka okazji - tryb bez API
 
-Od decyzji użytkownika 26.11.2026 wyszukujemy wyłącznie pełną trasę z Warszawy na jednym chronionym bilecie, ze stopoverem w Buenos Aires. Podręczny wystarczy. Daty, bufory i pozostałe warunki: [MONITORING.md](MONITORING.md) oraz `data/program.json` -> `loty.monitoring.reguly`.
+Od 3.12.2026 pierwszeństwo ma bilet WAW-BUE-WAW do 6000 zł za parę; pełna trasa z Mendozą i rozbicia pozostają porównaniem. Podręczny wystarczy. Daty, bufory i pozostałe warunki: [MONITORING.md](MONITORING.md) oraz `data/program.json` -> `loty.monitoring.reguly`.
 
 Przy pełnej cenie do 8000 zł za parę uwzględniaj również „super okazje z kompromisem” zgodnie z [MONITORING.md](MONITORING.md): do dwóch niewielkich odstępstw w czasie przesiadek lub długości podróży. Warszawa, jeden chroniony bilet, podręczny, daty i pobyt w Buenos pozostają wymagane. Plan kopiowany ze strony zawiera obie warstwy kryteriów. Przed odrzuceniem taniej trasy za sam czas sprawdź reguły wyjątków; nie obchodź zakazu API.
 

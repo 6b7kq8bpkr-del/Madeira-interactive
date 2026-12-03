@@ -1005,7 +1005,7 @@
     "linie": "Sprawdzamy faktycznie oferowany zestaw przewoźników, bilety i warunki taryfy. Nazwa linii ani sojuszu nie potwierdza ochrony.",
     "czas": "do 30 h w stronę, bez pobytu BUE",
     "cena": "cel 4 500 zł/os., próg 4 800 zł/os.",
-    "plus": "Jedyny zakres do zakupu: wszystkie odcinki na jednym chronionym bilecie od Warszawy do Warszawy. Sprawdź także 4.11 po 20:00; dopuszczony sam podręczny.",
+    "plus": "Wariant porównawczy: cała trasa z Mendozą na jednym bilecie. Priorytetem jest teraz WAW-BUE-WAW do 6000 zł za parę, z osobno kupowanymi krajowymi. Daty bez zmian.",
     "minus": "Cena i dostępność dla dwóch osób, podręczny, ochrona oraz stopover wymagają potwierdzenia u sprzedającej linii.",
     "rek": true
    }
@@ -1060,7 +1060,7 @@
     "Hotel 12-13.11, przechowalnię i transfer AEP/EZE sprawdź przed zakupem. Są w budżecie pobytu - nie doliczaj ich drugi raz do ceny biletu.",
     "Po wystawieniu sprawdzić wszystkie odcinki i numery biletów, a po zmianie rozkładu ponownie policzyć nocleg i bufory. Nie pomijać żadnego odcinka. Alternatywny lot MDZ-BUE 12.11 to plan awaryjny do sprawdzenia, nie gwarantowane miejsce."
    ],
-   "kiedy_warto": "Wymagany jeden chroniony bilet ze stopoverem. Nie akceptujemy osobnych odcinków za oszczędność. Cel 4500 zł/os., próg 4800 zł/os. {regula:bagaz} Nie zakładamy benefitów Visit Buenos Aires na listopad - wymagają potwierdzenia odpowiedniej edycji.",
+   "kiedy_warto": "Porównujemy pełny chroniony bilet ze stopoverem oraz Buenos kupione najpierw i krajowe osobno. Cel 4500 zł/os., próg 4800 zł/os. {regula:bagaz} Nie zakładamy benefitów Visit Buenos Aires na listopad - wymagają potwierdzenia odpowiedniej edycji.",
    "linki": [
     [
      "Google Flights – multi-city WAW→MDZ 5.11 · MDZ→EZE 12.11 · EZE→WAW 13.11",
@@ -1092,7 +1092,7 @@
     {
      "n": "1. Jeden bilet z nocą w Buenos Aires",
      "trasa": "WAW-MDZ 5.11 / MDZ-AEP lub EZE 12.11 / EZE-WAW 13.11",
-     "jak": "Jedyny zakres do zakupu: wszystkie odcinki na jednym chronionym bilecie od Warszawy do Warszawy. Sprawdź także 4.11 po 20:00; dopuszczony sam podręczny.",
+     "jak": "Wariant porównawczy: cała trasa z Mendozą na jednym bilecie. Priorytetem jest teraz WAW-BUE-WAW do 6000 zł za parę, z osobno kupowanymi krajowymi. Daty bez zmian.",
      "wygrywa": "Po sprawdzeniu całej podróży dla 2 osób, z nocą 12-13.11 w Buenos Aires.",
      "ryzyko": "Multi-city u pośrednika może oznaczać osobne bilety; taki wynik odrzucamy.",
      "rek": true
@@ -1106,7 +1106,7 @@
     },
     {
      "t": "Porównaj pełne bilety.",
-     "opis": "WAW-MDZ / MDZ-BUE / BUE-WAW na jednym chronionym bilecie. Porównaj oba dni wylotu, dostępne linie i huby bez zmiany noclegów. Osobne odcinki są wykluczone."
+     "opis": "WAW-MDZ / MDZ-BUE / BUE-WAW na jednym chronionym bilecie. Porównaj oba dni wylotu, dostępne linie i huby bez zmiany noclegów. Osobne krajowe są dopuszczone, z jawnym kosztem i buforem."
     },
     {
      "t": "Sprawdź sens podróży.",
@@ -1118,7 +1118,7 @@
     },
     {
      "t": "Przed zapłatą decyzja i ostatnia kontrola.",
-     "opis": "Cel 4500 zł/os.; próg 4800 zł zgodnie ze skalą. Wyłącznie jeden chroniony bilet. Sprawdzić hotel, transfery i pozostałe pary; zakup po decyzji użytkownika."
+     "opis": "Cel 4500 zł/os.; próg 4800 zł zgodnie ze skalą. Progi tej skali dotyczą całej podróży; osobny cel biletu WAW-BUE-WAW to 6000 zł za parę. Sprawdzić hotel, transfery i pozostałe pary; zakup po decyzji użytkownika."
     }
    ],
    "narzedzia": [
@@ -1203,13 +1203,13 @@
     {
      "od": "2026-12-01",
      "do": "2027-01-04",
-     "faza": "Pełny rozkład: bilet do Mendozy",
-     "co": "Ręcznie sprawdzać formularze linii i dostępność całej trasy ze stopoverem. Połowa grudnia to orientacyjny termin pełnego rozkładu, bez gwarancji dostępności. Porównać wyloty 4.11 po 20:00 i 5.11 dla dwóch dorosłych. Potwierdzić wszystkie odcinki na jednym bilecie, podręczny i przesiadki. Większą liczbę miejsc dla pozostałych par sprawdzić osobno przed zakupem. Nie używać API cen.",
+     "faza": "Buenos najpierw: cel 6000 zł za parę",
+     "co": "Najpierw WAW-BUE-WAW, jeden chroniony bilet główny z podręcznym, do 6000 zł za parę. Mendoza osobno na 6 i 12.11; przed zakupem głównego sprawdzić dostępność, koszt i bufor krajowych. Równolegle porównywać całą trasę. Bez API.",
      "automat": "Codzienny raport lotów",
-     "decyzja": "3.12: samo Buenos KLM/AF 11 951,10 zł za parę. JetSMART wycenia oba krajowe; suma biletów około 16 818,66 zł, jeszcze bez dodatkowego transferu i opłat. Jeden bilet do Mendozy nadal bez wyceny. Buenos najpierw tylko przy prawdziwej okazji; dzisiejszych cen nie kupować.",
-     "ton": "kupuj",
+     "decyzja": "3.12: brak okazji do 6000 zł za parę. Najlepszy zgodny bilet WAW-Buenos-WAW: KLM/AF 11 951,10 zł. Mendoza osobno: dzisiejsze krajowe około 4868 zł plus dodatki. Polujemy na tańszy główny bilet; daty i stopover bez zmian.",
+     "ton": "sprawdz",
      "szansa": 1.5,
-     "kr": "Mendoza"
+     "kr": "Buenos"
     },
     {
      "od": "2027-01-05",
@@ -1237,7 +1237,7 @@
      "od": "2027-05-21",
      "do": "2027-07-02",
      "faza": "Okno statystyczne",
-     "co": "18-24 tygodnie przed wylotem to robocze okno obserwacji, bez gwarancji najniższej ceny. Nadal porównujemy wyłącznie pełny jeden bilet z Warszawy ze stopoverem i podręcznym. Promocje z innych lotnisk są tropami rynkowymi; ich ceny nie zastępują kosztu naszej trasy.",
+     "co": "18-24 tygodnie przed wylotem to robocze okno obserwacji, bez gwarancji najniższej ceny. Najpierw polujemy na WAW-BUE-WAW do 6000 zł za parę, równolegle porównując pełny bilet z Mendozą i rozbicia. Promocje z innych lotnisk są tropami rynkowymi; ich ceny nie zastępują kosztu naszej trasy.",
      "automat": "Codzienny raport lotów",
      "decyzja": "Potwierdzoną ofertę do celu rozpatrzyć szybko. Każda cena ponad 4800 zł/os. wymaga decyzji o budżecie i ponownego przeliczenia całej podróży.",
      "ton": "szczyt",
@@ -1508,22 +1508,29 @@
      "maxOdstepstwa": 2
     }
    },
-   "intro": "Dwie osoby, cała trasa z Warszawy na jednym chronionym bilecie. Stopover w Buenos Aires 12-13.11.2027. Cel 4500 zł/os., próg 4800 zł/os. {regula:bagaz} Wyszukanie ceny nie oznacza rezerwacji.",
+   "intro": "Priorytet: Warszawa-Buenos-Warszawa do 6000 zł za parę, jeden chroniony bilet z podręcznym. Mendoza osobno, w drugim kroku. Porównujemy także kompletny bilet z Mendozą i inne rozbicia. Daty i stopover pozostają bez zmian. Cena biletu głównego nie jest ceną całej podróży.",
    "kryteria": [
-    "{regula:profil}",
+    "Najpierw WAW-BUE-WAW: 5.11 (albo 4.11 po 20:00), przylot Buenos rano 6.11, wylot 13.11 od 18:00, WAW do 14.11.2027. Mendoza 6-12.11, Buenos 12-13.11.",
     "{regula:przesiadki}",
     "{regula:bagaz}",
     "{regula:super_okazje}",
-    "Jedna rezerwacja w portalu nie dowodzi jednego biletu ani ochrony. Wykluczamy self-transfer, Hacker Fare i osobny bilet krajowy.",
+    "Jeden chroniony bilet dla WAW-BUE-WAW; krajowe można kupić oddzielnie. Brak wzajemnej ochrony osobnych biletów wymaga bufora i planu awaryjnego. Nie dopuszczamy self-transferu wewnątrz biletu głównego.",
     "Potwierdzić hotel, przechowalnię i transfery podczas stopoveru. Nie są automatycznie rezerwowane.",
     "Oferta dla dwóch osób wymaga finalnej ceny u linii i potwierdzenia wszystkich kosztów. Ważność 24 h; ponowna kontrola przed zapłatą."
    ],
    "scenariusze": [
     {
+     "id": "buenos",
+     "n": "1. Buenos najpierw, Mendoza później",
+     "trasa": "WAW-EZE 5.11 / EZE-WAW 13.11.2027; alternatywa wylotu 4.11 po 20:00",
+     "co": "Cel 6000 zł za parę z podręcznym. Krajowe BUE-MDZ 6.11 i MDZ-BUE 12.11 kupowane osobno, z zapasem. Przed zakupem głównego sprawdź ich realną dostępność i koszt.",
+     "url": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/2027-11-13/2adults?sort=price_a"
+    },
+    {
      "id": "stopover",
-     "n": "1. Jeden bilet z nocą w Buenos Aires",
+     "n": "2. Porównanie: jeden bilet z Mendozą",
      "trasa": "WAW-MDZ 5.11 / MDZ-AEP lub EZE 12.11 / EZE-WAW 13.11",
-     "co": "Jedyny zakres do zakupu: wszystkie odcinki na jednym chronionym bilecie od Warszawy do Warszawy. Sprawdź także 4.11 po 20:00; dopuszczony sam podręczny.",
+     "co": "Wariant porównawczy: cała trasa z Mendozą na jednym bilecie. Priorytetem jest teraz WAW-BUE-WAW do 6000 zł za parę, z osobno kupowanymi krajowymi. Daty bez zmian.",
      "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
     }
    ],
@@ -1607,15 +1614,30 @@
     }
    ],
    "frazy": "Mendoza / MDZ, Buenos Aires / BUE / EZE / AEP, Argentina / Argentyna, Santiago / SCL, São Paulo / GRU; listopad / November / noviembre 2027; multidestino, stopover, open-jaw, error fare. Sprawdzać datę wpisu, kierunek podróży i okres obowiązywania.",
-   "rytm": "Publiczne źródła sprawdzamy o 9:00 i 18:00, a skaner RSS uruchamia się co 6 godzin. Newslettery są osobnym kanałem dla użytkownika. Data ostatniego odczytu pokazuje faktyczne wykonanie; harmonogram i lista źródeł nie dowodzą uzyskania pełnej wyceny."
+   "rytm": "Publiczne źródła sprawdzamy o 9:00 i 18:00, a skaner RSS uruchamia się co 6 godzin. Newslettery są osobnym kanałem dla użytkownika. Data ostatniego odczytu pokazuje faktyczne wykonanie; harmonogram i lista źródeł nie dowodzą uzyskania pełnej wyceny.",
+   "buenos": {
+    "wylot": "2027-11-05",
+    "wylotAlternatywny": "2027-11-04",
+    "buenosDo": "2027-11-13",
+    "powrot": "2027-11-14",
+    "waznosc_h": 24,
+    "buenosWylotMin": 18,
+    "max_podroz_h": 30,
+    "max_przesiadki": 2,
+    "przesiadkaH": 2,
+    "max_przesiadka_h": 8,
+    "profil": "waw-bue-return-podreczny-v1",
+    "celPara": 6000,
+    "przylot": "2027-11-06"
+   }
   },
   "uslugi": [
    {
     "id": "monitor",
-    "n": "Monitoring całej trasy",
+    "n": "Monitoring Buenos i porównanie całej trasy",
     "status": "Harmonogram aktywny",
-    "data": "2026-11-26",
-    "opis": "Kontrola publicznych źródeł o 9:00 i 18:00. Dwie osoby, jeden chroniony bilet z Warszawy i stopover w Buenos. Wynik ostatniej kontroli pokazuje raport; harmonogram nie gwarantuje uzyskania ceny.",
+    "data": "2026-12-03",
+    "opis": "Kontrola publicznych źródeł o 9:00 i 18:00. Dwie osoby, priorytet WAW-BUE-WAW do 6000 zł za parę. Mendoza osobno, stopover 12-13.11 bez zmian. Wynik ostatniej kontroli pokazuje raport; harmonogram nie gwarantuje uzyskania ceny.",
     "url": "#wyszukiwarka"
    },
    {
@@ -1645,7 +1667,7 @@
   ],
   "uslugi_info": "Uruchomione usługi i data potwierdzenia. Newslettery trafiają do skrzynki użytkownika; stały monitoring korzysta z publicznych źródeł.",
   "uslugi_oczekujace": "Google Flights: 26.11 kalendarz nie udostępniał 5 i 13.11.2027. Ponowna kontrola w połowie grudnia w ramach istniejącego monitoringu; alert dopiero po udostępnieniu dat i funkcji śledzenia właściwej trasy. Nie jest jeszcze aktywny. KAYAK: w sprawdzonej pełnej trasie multi-city nie było przełącznika alertu. Zachowujemy go jako wyszukiwarkę, bez obietnicy powiadomień.",
-  "uslugi_rezygnacje": "Usunięto z planu ExpertFlyer Premium, płatne abonamenty portali, masowe zapisy do ogólnych newsletterów, zakładanie Iberia Club dla każdej pary oraz alerty na osobne bilety. Promocje Iberii i pozostałych linii nadal sprawdzamy publicznie. Newslettera Iberii nie aktywowano: formularz nie pojawił się na sprawdzonych stronach ofert; konto nie jest potrzebne do przeglądania promocji."
+  "uslugi_rezygnacje": "Usunięto z planu ExpertFlyer Premium, płatne abonamenty portali, masowe zapisy do ogólnych newsletterów, zakładanie Iberia Club dla każdej pary. Promocje Iberii i pozostałych linii nadal sprawdzamy publicznie. Newslettera Iberii nie aktywowano: formularz nie pojawił się na sprawdzonych stronach ofert; konto nie jest potrzebne do przeglądania promocji."
  },
  "hotele_karty": [
   {

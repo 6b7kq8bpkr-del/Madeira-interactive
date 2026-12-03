@@ -132,6 +132,11 @@ def build_plan(program, legacy=False):
         plan = [q for q in plan if q['id'] in ('calosc-' + r['wylot'], 'calosc-' + r['wylotAlternatywny'])]
         for q in plan:
             q['braki'] = ['bagaż podręczny dla każdej osoby na każdym odcinku', 'jeden chroniony bilet WAW-MDZ-BUE-WAW', 'hotel i transfery w Buenos Aires']
+        for day in (r['wylot'], r['wylotAlternatywny']):
+            add('buenos-' + day, 'Priorytet: Warszawa-Buenos-Warszawa', 'buenos',
+                [('WAW', 'EZE', day), ('EZE', 'WAW', r['buenosDo'])],
+                ['cel 6000 zł za parę z podręcznym', 'jeden chroniony bilet główny', 'Mendoza osobno: cena, dostępność i bufor'], 0)
+            plan[-1].update(wspolnaOferta=True, manualOnly=True)
     return plan
 
 
@@ -584,7 +589,7 @@ def collect(output, config, program, previous=None, rss_result=None, key=None, n
     result = rss_result if rss_result is not None else rss.scan(config['rssDni'])
     state['rss'] = {k: result[k] for k in ('sprawdzono', 'stan', 'kanaly')}
     state['tropy'] = merge_leads(state['tropy'], result['trafienia'], now, config)
-    eligible = [q for q in plan if calendar_allows(q, config)]
+    eligible = [q for q in plan if not q.get('manualOnly') and calendar_allows(q, config)]
     boundary = config['serpapi'].get('kalendarzPotwierdzonyDo', 'brak potwierdzenia')
     waiting = ('Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do ' + boundary + '). '
                'Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal.')

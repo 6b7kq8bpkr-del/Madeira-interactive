@@ -1,12 +1,16 @@
 # Monitoring lotów: pełna podróż i Buenos Aires
 
-## Rozszerzenie zakresu przez użytkownika - 2.12.2026
+## Priorytet od 3.12.2026: Buenos najpierw
 
-Użytkownik zaakceptował porównywanie osobnych biletów z jednym chronionym biletem. Priorytet: WAW-MDZ / BUE-WAW plus MDZ-BUE 12.11; następnie WAW-BUE-WAW plus krajowe, wariant przez Santiago i osobny dolot do europejskiego portu. To rozszerzenie zastępuje poniższy zakaz wyszukiwania rozbić, ale nie zmienia dat, stopoveru, limitów komfortu ani zakazu API. Pełny koszt musi obejmować wszystkie bilety, podręczny i dodatkowe koszty rozbicia. Nie dodawać drugi raz hotelu i transferów już ujętych w planowanym stopoverze.
+Główny cel użytkownika: **WAW-BUE-WAW do 6000 zł za parę**, 2 dorosłych, jeden chroniony bilet główny i kabinowy na wszystkich odcinkach. Mendoza może być kupiona później na osobnych biletach. Nie zmieniaj dat: WAW 5.11.2027 lub 4.11 po 20:00; Buenos rano 6.11 (przed 12:00), MDZ 6.11, MDZ-BUE 12.11 do 15:59, BUE 13.11 od 18:00, WAW najpóźniej 14.11. Stopover co najmniej 24 h. Standard: do 2 przesiadek, 30 h/kierunek i przesiadki 2-8 h, bez zmiany lotniska wewnątrz biletu głównego.
 
-Wyniki rozbić zapisuj w `loty.json.porownanieRozbic`, z czasem odczytu, zakresem potwierdzonej ceny i brakami. Brakująca cena nie jest zerem. Kwoty częściowe nie trafiają do `oferty`, trendu ani `raport.calosc`; obecny ranking nadal ocenia jeden chroniony bilet. Porównanie rozbić jest osobną sekcją dashboardu. Nie przedstawiaj osobnych biletów jako chronionych między sobą.
+Konfiguracja nowego produktu: `program.json.loty.monitoring.buenos`. Aktualne wyceny i pełne migawki historyczne: `loty.json.buenos.oferty` i `.historia`, w osobnym profilu `waw-bue-return-podreczny-v1`. Pola ceny, bagażu, ochrony i obu kierunków ocenia `UcoFlights.assessBuenos`; `buenosDashboard` wybiera świeżą cenę i liczy różnicę do celu. Dane niepełne lub niezgodne godziny trafiają wyłącznie do `.kontrole`, z datą rzeczywistego odczytu. Dla kompletnego biletu w obcej walucie zachowaj `waluta`, `kwotaPara`, `kurs`, `kursData` i publiczne `kursZrodlo`; `cenaPara` to ich przeliczenie w PLN. Kurs nie starszy niż 8 dni od odczytu. Pulpit oznacza takie PLN jako orientacyjne i pokazuje oryginalną kwotę. Nie nazywaj przeliczenia potwierdzoną kwotą obciążenia karty. Trend tylko dla tego samego `porownanieId` (rejsy, daty, taryfa, 2 miejsca, bagaż); zachowaj pełną migawkę zastępowanej oferty, bez odświeżania jej daty.
 
-Zasady dotyczą kolejnych raportów, radaru i ręcznych odczytów. Przeczytaj przed każdą aktualizacją. Źródłem dat i roboczych buforów jest `data/program.json` → `loty.monitoring.reguly`, a cen `budzet`. Nie zmieniaj reguł w codziennym raporcie.
+**6000 zł nie obejmuje Mendozy.** Przed rekomendacją zakupu głównego biletu sprawdź realne krajowe 6 i 12.11, bagaż, dodatkowe transfery, zapas na opóźnienie i plan awaryjny. Podaj nieznane koszty, nie zeruj ich. Nie zakładaj, że krajowe stanieją. Zmiana EZE/AEP na osobnych biletach wymaga osobnego transferu i dużego bufora; dotychczasowe 8 h w sprawdzonym wariancie nie gwarantuje ochrony. Nie doliczaj ponownie hotelu i transferów już ujętych w stopoverze. Odróżnij zgodność głównego biletu od gotowości całej podróży do zakupu.
+
+Nadal porównuj pełny chroniony WAW-MDZ / MDZ-BUE / BUE-WAW oraz rozbicia open-jaw. Pełne oferty zachowują `loty.json.oferty` i istniejące progi: 9000 zł cel, 9600 zł próg, 8000 zł super okazja za parę. Nie przenoś ceny samego Buenos do tych wskaźników ani `raport.calosc`. Rozbicia pozostają w `porownanieRozbic`.
+
+Dwa odczyty dziennie 9:00 i 18:00, bez API cen. Pierwszeństwo mają formularze KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, Turkish, Ethiopian; sprawdzaj obie dopuszczalne daty. Partnerzy sprzedający te same rejsy nie są niezależnymi potwierdzeniami. CAPTCHA, błąd lub brak odczytu są luką, nie dowodem braku lotów. Nie obchodź blokad. Ostatnie sprawdzenie musi mówić, jakie daty i kombinacje rzeczywiście odczytano.
 
 ## Wyniki wyszukiwarki okazji
 
@@ -16,7 +20,7 @@ Skaner nie zastępuje kontroli dwóch rodzin wyszukiwarek. Używaj go do szybsze
 
 ## Co sprawdzać
 
-Wyłącznie pełny chroniony bilet WAW-MDZ / MDZ-BUE / BUE-WAW dla dwóch dorosłych. Sprawdź wylot 5.11 i 4.11 po 20:00. Osobny dolot, krajowy, open-jaw wymagający dokupienia odcinka i wylot spoza Warszawy są wykluczone niezależnie od ceny. Porównuj linie i huby w ramach tego samego biletu.
+Najpierw bilet WAW-BUE-WAW zgodnie z nowym priorytetem powyżej. Pełny bilet z Mendozą i rozbicia są porównaniem. Dalszy schemat `oferty` i reguły super okazji 8000 zł odnoszą się do pełnego biletu, nie produktu Buenos.
 
 Podręczny na każdym odcinku wystarczy. Potwierdź rodzaj, wymiary i masę; rejestrowany jest opcjonalny i nie podnosi automatycznie ceny o ryczałt. Najwyżej 2 przesiadki i 30 h w stronę, przesiadki 2-8 h, w BUE minimum 3 h. Reguły w `loty.monitoring.reguly` są nadrzędne wobec historycznych opisów.
 
@@ -46,7 +50,7 @@ Minimum dwie rodziny wyszukiwarek, jeśli dostępne; Kayak/Momondo liczą się j
 
 Newsletter KLM aktywowany, zapisano Warszawę Chopina jako preferowane lotnisko. Air Europa aktywowana i potwierdzona linkiem z e-maila. Nie ponawiaj zapisów. Newslettera Iberii nie aktywowano: sprawdzone strony ofert nie udostępniły formularza; promocje Iberii nadal czytamy publicznie. Rezygnujemy z zadania zakładania Iberia Club dla każdej pary, ExpertFlyer Premium, płatnych abonamentów portali i masowych zapisów do newsletterów powielających publiczny radar.
 
-Google Flights nie udostępniał naszych listopadowych dat; ponowna kontrola kalendarza w połowie grudnia należy do istniejącego monitoringu. KAYAK nie pokazał przełącznika śledzenia pełnej trasy multi-city. Nie deklaruj aktywnego alertu ani gwarantowanej daty uruchomienia; nie zastępuj całej trasy alertem na osobny bilet. Nie dodawaj tych pozycji jako zaległych zadań użytkownika. Linki do wyszukiwania są już w panelu wyszukiwarki.
+Google Flights nie udostępniał naszych listopadowych dat; ponowna kontrola kalendarza w połowie grudnia należy do istniejącego monitoringu. KAYAK nie pokazał przełącznika śledzenia pełnej trasy multi-city. Nie deklaruj aktywnego alertu ani gwarantowanej daty uruchomienia; alert na WAW-BUE-WAW jest teraz zgodny z priorytetem, ale wymaga rzeczywistego potwierdzenia aktywacji. Nie dodawaj tych pozycji jako zaległych zadań użytkownika. Linki do wyszukiwania są już w panelu wyszukiwarki.
 
 ## Zabezpieczenie Buenos Aires
 
@@ -54,7 +58,7 @@ Plan jest stały: MDZ 6.11, MDZ-BUE 12.11, BUE-Europa 13.11, WAW do 14.11. Roboc
 
 Dopuszczamy AEP przy przylocie i EZE przy wylocie **podczas noclegu**; nie dopuszczamy zmiany lotniska w krótkiej przesiadce. Godziny odpraw i transferów sprawdzaj przed zakupem. Hotele i transport BUE wspólne dla wariantów są już w budżecie pobytu - nie doliczaj ich drugi raz do biletów. Osobne pozycjonowanie do Madrytu jest poza profilem.
 
-Jeden koszyk, kod rezerwacji ani multi-city nie dowodzą ochrony. Potwierdź wystawienie wspólnego biletu i zakres odpowiedzialności linii, regułę stopoveru oraz odbiór/nadanie bagażu. Osobne bilety są wykluczone. Jeden PNR lub koszyk nie zastępuje potwierdzenia jednego biletu.
+Jeden koszyk, kod rezerwacji ani multi-city nie dowodzą ochrony. Potwierdź wystawienie wspólnego biletu i zakres odpowiedzialności linii, regułę stopoveru oraz odbiór/nadanie bagażu. Osobne bilety krajowe są dopuszczone, lecz nie mają wzajemnej ochrony. Jeden PNR lub koszyk nie zastępuje potwierdzenia jednego biletu.
 
 Oficjalne warunki Visit Buenos Aires odczytane 26.11.2026: benefity tylko dla pobytów do 30.04.2027, wymagają ponad 24 h i kwalifikującego biletu. **Listopad 2027 jest poza obecną edycją.** Nową edycję sprawdzaj w regulaminie: https://stopover.visitbue.app/bases-y-condiciones?lang=en. Planowanego pobytu nie uzależniaj od darmowego stopoveru ani benefitów.
 
@@ -83,7 +87,7 @@ Po zmianie `data/`: `python3 -I build.py` i `python3 -I build.py --check`. Testy
 
 ### Czytelny status i badania bez API
 
-Pierwszy panel w Lotach bierze ofertę wyłącznie z `loty.json.oferty`, przez wspólny `UcoFlights.rank`. RSS ani wycena z wcześniejszego terminu nie podnoszą statusu listopada. Błąd odczytu ofert ma status nieznany; błąd RSS nie blokuje ofert ani formularzy ręcznych. Kwoty w skrócie są dla dwóch osób.
+Pierwszy panel w Lotach pokazuje Buenos z `loty.json.buenos`. Niżej panel pełnej podróży bierze oferty z `loty.json.oferty`, przez `UcoFlights.rank`. RSS ani wycena z wcześniejszego terminu nie podnoszą statusu listopada. Błąd odczytu ofert ma status nieznany; błąd RSS nie blokuje ofert ani formularzy ręcznych. Kwoty w skrócie są dla dwóch osób.
 
 Wyniki ręcznych testów u linii zapisujemy także w `data/badania-lotow.json`, z datą badania, terminem podróży, pełną ceną dla pary (lub null), wynikiem, brakami i następnym krokiem. Po zmianie uruchamiamy `build.py`. Dane techniczne pozostają w `diagnostics/`; publiczny rejestr nie zawiera identyfikatorów sesji, danych pasażerów ani sekretów. Testy są historyczne i nie są automatycznie odświeżanymi ofertami.
 

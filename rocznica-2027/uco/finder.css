@@ -161,3 +161,15 @@
   .finder-trend svg .chart-label { display: none; }
 }
 .finder-split{padding:1rem 0;border-top:1px solid currentColor}.finder-split h5{font-size:1rem;margin:0 0 .45rem}.finder-split p{margin:.4rem 0}.finder-split details{margin-top:.5rem}
+
+/* Bilet główny ma osobny cel i nie miesza się z pełną trasą. */
+.finder-buenos { border: 2px solid var(--malbec); border-top-width: 6px; padding: clamp(16px,3vw,28px); margin: 20px 0 32px; scroll-margin-top: 85px; }
+.finder-buenos h4 { font-size: clamp(1.15rem,2.4vw,1.7rem); }
+.finder-buenos .finder-stats { margin: 24px 0; }
+.finder-buenos .finder-status-badge, .finder-buenos .finder-stats > div:nth-child(2) dd { color: var(--ink); }
+.finder-buenos .finder-stats dt { color: var(--ink-2); }
+.finder-buenos-next { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+.finder-buenos-next h4, .finder-buenos article h4 { font-size: 1rem; }
+.finder-buenos article { padding: 14px 0; border-top: 1px solid var(--line); }
+.finder-buenos .finder-links { display:flex; flex-wrap:wrap; gap:12px; }
+.finder-buenos[data-state="ready"] { border-color: var(--poplar); }

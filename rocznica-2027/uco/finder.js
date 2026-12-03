@@ -89,6 +89,7 @@
     let monitorState = null, state = null, saved = get('saved'), hidden = get('hidden');
     host.className = 'finder';
     host.innerHTML = '<header class="finder-head"><div><p class="eyebrow">Listopad 2027 · 2 dorosłych · jeden bilet</p><h3>Pulpit lotów</h3></div><button type="button" id="finder-refresh">Odśwież zapisane wyniki</button></header><ol class="finder-itinerary" id="finder-itinerary" aria-label="Planowana trasa"></ol>' +
+      '<section id="finder-buenos" class="finder-buenos" aria-live="polite"><h4>Wczytuję ceny Warszawa-Buenos-Warszawa…</h4></section><p class="eyebrow">Porównanie: cała trasa z Mendozą na jednym bilecie</p>' +
       '<section id="finder-overview" class="finder-overview" aria-live="polite"><h4>Wczytuję status listopada…</h4></section>' +
       '<div id="finder-dashboard-actions" class="finder-dashboard-actions"></div><div class="finder-main"><section class="finder-best"><p class="eyebrow">Wyniki poszukiwań</p><h4>Co udało się sprawdzić</h4><div id="finder-shortlist"></div></section><aside id="finder-insights" class="finder-insights" aria-label="Cena i cel"></aside></div>' +
       '<section id="finder-research" class="finder-research"><h4>Co dały wcześniejsze testy?</h4><div id="finder-research-results"></div></section>' +
@@ -106,7 +107,27 @@
     Object.entries(labels).forEach(([value, label]) => { const o = el('option', label); o.value = value; $('scenario').append(o); });
     ['Mendoza', 'Buenos Aires / Argentyna', 'Inne huby', 'Doloty / informacje'].forEach(value => { const o = el('option', value); o.value = value; $('category').append(o); });
 
+    function buenosPanel() {
+      const box=$('buenos'), opened=[...box.querySelectorAll('details')].map(d=>d.open); box.replaceChildren();
+      const r=program.loty.monitoring.buenos, data=root.UcoFlights.buenosDashboard(monitorState,r), b=data.best;
+      box.dataset.state=data.goalReached?'ready':'search';
+      box.append(el('p','PRIORYTET: BUENOS NAJPIERW','finder-status-badge'),el('h4',data.goalReached?(b.waluta==='PLN'?'Jest okazja do '+money(data.target)+' zł za parę':'Oferta w celu po przeliczeniu - sprawdź kurs płatności'):data.available?'Czekamy na okazję do '+money(data.target)+' zł za parę':'Nie udało się odczytać cen Buenos'));
+      box.append(el('p','Warszawa-Buenos-Warszawa na jednym chronionym bilecie. Mendoza do kupienia osobno. Wylot 5.11 (lub 4.11 po 20:00), Buenos rano 6.11; powrót z Buenos 13.11 od 18:00, Warszawa do 14.11.2027.'));
+      const stats=el('dl',null,'finder-stats');
+      [['Najlepszy zgodny bilet dla pary',b?(b.waluta==='PLN'?'':'około ')+money(b.cenaPara)+' zł':'Brak aktualnej wyceny',b?b.nazwa:'Brak wyceny nie oznacza braku lotów'],['Cel: sam bilet główny',money(data.target)+' zł','2 dorosłych · podręczny'],['Do celu',data.gap===null?'Brak porównania':money(data.gap)+' zł',data.goalReached?'Cel osiągnięty':'Potrzebny spadek ceny'],['Zmiana tej samej oferty',data.change===null?'Za mało danych':(data.change>0?'+':'')+money(data.change)+' zł',data.previous?'Wobec odczytu '+date(data.previous.sprawdzono):'Nie mieszamy dat, taryf i tras']].forEach(([title,value,note])=>{const group=el('div');group.append(el('dt',title),el('dd',value),el('span',note,'finder-note'));stats.append(group);});
+      box.append(stats);
+      if(b) box.append(el('p',b.opis),el('p','Bagaż: '+b.bagaz+'. Odczyt: '+date(b.sprawdzono)+'. Ważność 24 h; odświeżenie strony nie sprawdza ponownie ceny u linii.','finder-note'),link('Sprawdź bilet główny u linii ↗',b.url));
+      if(b && b.waluta!=='PLN') box.append(el('p','Cena u linii: '+b.kwotaPara+' '+b.waluta+' za parę. PLN po kursie '+b.kurs+' z '+b.kursData+'; kurs karty i opłaty mogą się różnić.','finder-note'),link('Źródło kursu ↗',b.kursZrodlo));
+      box.append(el('p',data.goalReached?'Cel cenowy osiągnięty dla biletu głównego. Przed decyzją ponownie wyceń bilet i sprawdź krajowe.':'Szansa na osiągnięcie celu: brak podstaw do wiarygodnego procentu. Obecne odczyty nie potwierdzają takiej oferty.','finder-note'));
+      const domestic=el('div',null,'finder-buenos-next');domestic.append(el('h4','Mendoza później - koszt pozostaje otwarty'),el('p',monitorState?.buenos?.mendoza || 'Przed zakupem głównego biletu trzeba sprawdzić dostępność krajowych 6 i 12.11 oraz bufor na osobne bilety. Brak ceny nie oznacza 0 zł.'));
+      domestic.append(el('p','Główny bilet nie zabezpiecza osobnych krajowych. Pobyt w Buenos 12-13.11 zostaje w planie, ale wymaga odpowiedniego MDZ-BUE 12.11. Nie oznaczamy zakupu Buenos jako zakupu całej podróży.','finder-note'));box.append(domestic);
+      const plan=el('details');plan.open=!!opened[0];plan.append(el('summary','Sprawdź sam bilet Warszawa-Buenos-Warszawa'));
+      const links=el('div',null,'finder-links');[['KLM / Air France','https://www.klm.pl/search/advanced'],['Iberia','https://www.iberia.com/'],['Air Europa','https://www.aireuropa.com/ot/en/home'],['ITA','https://www.ita-airways.com/'],['Turkish','https://www.turkishairlines.com/'],['Ethiopian','https://www.ethiopianairlines.com/']].forEach(([name,url])=>links.append(link(name+' ↗',url)));plan.append(links,el('p','Formularze linii: tam i z powrotem, WAW-EZE, 2 dorosłych, 5-13.11.2027. Alternatywa 4.11 tylko po 20:00. Linki nie przenoszą dat. Maks. 2 przesiadki, 30 h w stronę, przesiadki 2-8 h; bez self-transferu.','finder-note'));box.append(plan);
+      const checks=el('details');checks.open=!!opened[1];checks.append(el('summary','Wyniki kontroli innych linii i luki'));
+      (monitorState?.buenos?.kontrole || []).forEach(x=>{const row=el('article',null,'finder-source');row.append(el('h4',x.linia+' · '+x.status),el('p',x.wynik),el('p','Sprawdzono: '+date(x.sprawdzono),'finder-note'),link('Formularz linii ↗',x.url));checks.append(row);});box.append(checks);
+    }
     function dashboard() {
+      buenosPanel();
       const box = $('overview'); box.replaceChildren();
       const actions = $('dashboard-actions'); actions.replaceChildren();
       const summary = overview(monitorState, rules, program.budzet, root.UcoFlights.rank);

@@ -41,7 +41,10 @@ class Tests(unittest.TestCase):
             self.assertIn('/2adults', q['kayak'])
             if q['scenariusz'] == 'stopover':
                 self.assertEqual([l['data'] for l in q['odcinki']][1:], ['2027-11-12','2027-11-13'])
-        self.assertEqual(len(plan), 2)
+        self.assertEqual(len(plan), 4)
+        buenos = [q for q in plan if q['scenariusz'] == 'buenos']
+        self.assertEqual(len(buenos), 2)
+        self.assertTrue(all(q['manualOnly'] and len(q['odcinki']) == 2 and q['odcinki'][-1]['data'] == '2027-11-13' for q in buenos))
         self.assertTrue(all(q['wspolnaOferta'] and q['odcinki'][0]['z']=='WAW' and q['odcinki'][-1]['do']=='WAW' for q in plan))
 
     def test_earlier_departure_and_return_times_are_sent(self):
