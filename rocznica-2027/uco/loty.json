@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-03",
- "status": "Stan na 03.12.2026: nadal nie ma oferty całej trasy Warszawa–Mendoza–Buenos Aires–Warszawa na jednym bilecie, więc nie kupujemy. Kayak dla wylotu 5.11.2027 pokazał dziś tylko 52 wyniki (wczoraj 375), najtańszy 14 105 zł za osobę – z przylotem do Mendozy 7.11.2027 i bez postoju w Buenos Aires. Dla 4.11.2027 jest 470 wyników od 10 646 zł za osobę, ale wszystkie najtańsze wylatują przed 20:00. Google Flights nie przyjmuje jeszcze tak odległej daty, Skyscanner żąda weryfikacji antybotowej. Radar promocji nie znalazł kampanii obejmującej listopad 2027, a w ankiecie par wciąż nie ma odpowiedzi.",
+ "status": "3.12: KLM/AF do Buenos i oba krajowe JetSMART mają wycenę dla pary. Suma samych biletów to około 16 818,66 zł z podręcznym, przed dodatkowym transferem i kosztami płatności; brak potwierdzonego jednego biletu do Mendozy. Buenos najpierw pozostaje strategią na przyszłą super okazję, nie rekomendacją zakupu dzisiejszych cen. Pełna cena ze wszystkimi dodatkami pozostaje nieznana. API cen nie użyto.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -529,10 +529,18 @@
     "cena": null,
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
-   "uwaga": "Kayak: komplet na 5.11 – 52 wyniki od 14 105 zł za osobę (przylot MDZ 7.11, powrót 17:00), reszta osobne bilety; na 4.11 – 470 wyników od 10 646 zł (Air France i JetSMART, wylot 06:35). Poza profilem, bez punktu w seriach."
+   "uwaga": "Kayak: komplet na 5.11 – 52 wyniki od 14 105 zł za osobę (przylot MDZ 7.11, powrót 17:00), reszta osobne bilety; na 4.11 – 470 wyników od 10 646 zł (Air France i JetSMART, wylot 06:35). Poza profilem, bez punktu w seriach. Kontrola 12:57: KLM/AF samo Buenos 11 951,10 zł za parę; oba krajowe JetSMART po 964 255,12 ARS. Suma biletów około 16 818,66 zł, bez dodatkowego transferu i opłat płatniczych. Bez punktu w serii jednego biletu."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-03",
+   "typ": "Dostępność krajowych",
+   "kierunek": "neutralnie",
+   "waga": 2,
+   "opis": "JetSMART wycenia AEP-MDZ 6.11 i MDZ-AEP 12.11.2027, każdy 964 255,12 ARS za parę z podręcznym i podatkami. To potwierdzenie dostępności konkretnych lotów, nie tania oferta całej podróży.",
+   "url": "https://booking.jetsmart.com/V2/Flight"
+  },
   {
    "data": "2026-12-03",
    "typ": "Taryfa",
@@ -1085,14 +1093,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-03T09:02:51+01:00",
+  "sprawdzono": "2026-12-03T12:43:44+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1100,16 +1108,15 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(36512 bytes read)"
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1117,16 +1124,15 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(16032 bytes read)"
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1134,7 +1140,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1143,7 +1149,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1151,7 +1157,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1160,32 +1166,31 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 26,
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 23,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 50,
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 48,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(5698 bytes read)"
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 30,
+    "ok": true
    },
    {
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1193,7 +1198,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1201,19 +1206,17 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(15986 bytes read)"
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-03T09:02:51+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "niepoprawny RSS/Atom"
+    "sprawdzono": "2026-12-03T12:43:44+01:00",
+    "wpisy": 20,
+    "ok": true
    }
   ],
   "trafienia": [
@@ -1244,6 +1247,32 @@
     ]
    },
    {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
+    "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
+    "data": "2026-12-02",
+    "opis": " La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego implementar el ETIAS. Este 1 de diciembre el Consejo de la Unión... \n La entrada  Europa sigue probando que hacer en migraciones y lanzará una aplicación para ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Tienda León metió Starlink en su servicio a Mar del Plata ¿Ya es un básico de los micros?",
+    "url": "https://www.sirchandler.com.ar/2026/12/tienda-leon-metio-starlink-en-su-servicio-a-mar-del-plata-ya-es-un-basico-de-los-micros/",
+    "data": "2026-12-01",
+    "opis": " Ayer en Ezeiza me crucé con un micro de Tienda León que llegaba de Mar del Plata. Para mi sorpresa, porque no lo sabía aun, tenía el logo de Starlink como ya habían puesto muchas otras empresas. No se si lo pusieron también en el servicio desde Rosario, pero estimo que debe estar en camino... \n La entrada  Tienda León metió Starlink en su servicio a Mar del Plata ¿Ya es un básico de los micros?  ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   },
+   {
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
     "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/",
@@ -1268,6 +1297,19 @@
     "kanaly": [
      "Infoviajera"
     ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza",
+    "url": "https://www.sirchandler.com.ar/2026/11/mas-de-240-pasajeros-en-el-primer-vuelo-de-el-al-a-ezeiza/",
+    "data": "2026-11-30",
+    "opis": " Antes del mediodía del 30 de noviembre aterrizará en Ezeiza tras 16 horas de vuelo el Boeing 787-9 de EL AL con 243 pasajeros. Así arrancarán los vuelos regulares entre Tel Aviv y Buenos Aires por primera vez en la historia. La capacidad del 787-9 configurado de El Al es de 271 pasajeros, por lo... \n La entrada  Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza  se publicó primero en  Sir",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
    }
   ],
   "stan": "czesciowy",
@@ -1275,83 +1317,83 @@
  },
  "raport": {
   "data": "2026-12-03",
-  "sprawdzono": "2026-12-03T09:00:00+01:00",
+  "sprawdzono": "2026-12-03T12:57:05+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy – wciąż brak całej trasy na jednym bilecie z postojem w Buenos Aires",
+  "werdykt": "⚪ Jeszcze nie kupujemy - rozbicie jest możliwe rozkładowo, ale obecne ceny są za wysokie",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Stan na 03.12.2026, 9:00: nasze daty nadal nie mają wyceny zgodnej z zasadami. Kayak na 5.11.2027: 52 wyniki od 14 105 zł za osobę, wszystkie niezgodne (przylot do Mendozy 7.11.2027, za krótki postój lub osobne bilety); na 4.11.2027: 470 wyników od 10 646 zł, wyloty przed 20:00. Ceny częściowe rozbić z 2.12 pozostają bez kompletu.",
+  "stan": "3.12: KLM/AF do Buenos i oba krajowe JetSMART mają wycenę dla pary. Suma samych biletów to około 16 818,66 zł z podręcznym, przed dodatkowym transferem i kosztami płatności; brak potwierdzonego jednego biletu do Mendozy. Buenos najpierw pozostaje strategią na przyszłą super okazję, nie rekomendacją zakupu dzisiejszych cen.",
   "punkty": [
    [
     "Od wczoraj:",
-    "Kayak na wylot 5.11.2027 skurczył się z 375 do 52 wyników, a najtańsza cena wzrosła z 11 272 do 14 105 zł za osobę. Na 4.11.2027: 470 wyników (wczoraj 436), najtańszy 10 646 zł (wczoraj 10 695 zł). Formularzy linii dziś nie ponawiano – wczorajsze próby KLM, Air France, Iberii, Aerolíneas, Lufthansy i LATAM bez zmiany rozkładu nie dają nowej przesłanki."
+    "KLM/AF Warszawa-Buenos-Warszawa: 11 951,10 zł za parę, spadek o 312,20 zł względem 2.12 za te same loty i Light. JetSMART po raz pierwszy w naszej kontroli wycenia oba krajowe na 6 i 12.11. To nie jest trend ceny całej podróży."
    ],
    [
     "Ceny na nasze daty:",
-    "Brak ceny pełnego biletu zgodnego z zasadami, więc nie ma odległości od celu 4 500 zł za osobę. 5.11.2027: jedyny wynik bez ostrzeżenia o osobnych biletach – 14 105 zł za osobę, wylot 13:05, 52 h, Mendoza dopiero 7.11.2027, lot do Buenos Aires 12.11 o 23:50, powrót 13.11 o 17:00. Pozostałe 49 najtańszych od 14 859 zł to osobne bilety. Czwartek 4.11.2027 nie daje wariantu po 20:00, więc różnicy nie zgłaszam."
-   ],
-   [
-    "Sprzedaż na nasze daty:",
-    "Według kalendarzy linii Air Europa, LOT, Iberia, Lufthansa, Air France/KLM i ITA mają już otwarte okno obu kierunków, ale żadna nie wyceniła wczoraj całej trasy z Mendozą. LATAM i Aerolíneas otwierają wylot 10.12, Ethiopian 9.12. Kayak ostrzega, że przy wyszukiwaniu ponad 330 dni naprzód oferta może być ograniczona; Google Flights odrzuca datę jako zbyt odległą."
+    "KLM/AF 11 951,10 zł + dwa krajowe JetSMART po 964 255,12 ARS za parę z podręcznym i podatkami. Łącznie około 16 818,66 zł według NBP 048/B z 2.12, przed transferem EZE-AEP i opłatami płatniczymi. Lufthansa: samo Buenos 12 398,24 zł, powrót 17:45. Żaden wynik nie jest super okazją do 8000 zł."
    ],
    [
     "Przesiadki i ochrona:",
-    "Najtańszy wynik na 4.11.2027 (Air France i JetSMART, 10 646 zł za osobę) wylatuje o 06:35, leci 34 h 30 min, a lot z Mendozy 12.11 o 22:59 ląduje 13.11 o 00:40 – postój w Buenos Aires byłby krótszy niż 24 h. Na 5.11.2027 najtańsze trasy mają 2–3 przesiadki i powrót o 14:55, przed wymaganą 18:00. Ochrony jednego biletu nie potwierdzono u żadnej linii."
+    "KLM: EZE 6.11 07:45, JetSMART z AEP 15:45 do MDZ 17:40. Osiem godzin na samodzielny transfer między lotniskami; całość do Mendozy 28 h 45 min. MDZ-AEP 12.11 09:00-10:41, AF z EZE 13.11 22:40, WAW 14.11 22:05. Postój 35 h 59 min. Osobne bilety nie zapewniają wspólnej ochrony."
+   ],
+   [
+    "Sprzedaż na nasze daty:",
+    "Iberia i Lufthansa: pełne 5/12/13.11 bez oferty. Iberia i KLM: otwarty powrót przez MDZ 4 lub 5.11 bez zgodnej wyceny. Aerolíneas: dwa osobne krajowe bez dostępności. LATAM: kalendarz do 29.10.2027. Nie ma podstaw twierdzić, że cała Mendoza czeka na otwarcie - JetSMART już wycenia listopad."
    ],
    [
     "Kampanie i promocje:",
-    "Radar 3.12 (8 z 15 kanałów, awarie m.in. Pepper, Sir Chandler, kanały Argentyna Fly4free i Travel-Dealz): cztery słabe tropy – hotele w Rzymie i Madryt+Rzym z Buenos Aires, Brazylia za 2 290 zł z Polski, pierwszy lot EL AL do Ezeizy. Żaden nie obejmuje naszej trasy ani listopada 2027. Kurs dolara 4,08 zł, 0,5% poniżej budżetu – bez przeliczania."
+    "Radar 3.12 12:43: 13/15 kanałów odczytanych, 7 słabych tropów, bez potwierdzonej oferty naszej podróży. Travel-dealz: dwa błędy. Forum i komentarzy nie odczytano. Poranny odczyt Kayak/Google/Skyscanner z 9:00 zachowano osobno w pokryciu źródeł. NBP 3.12: USD 4,1002, EUR 4,4418; bez zmiany kursów budżetu."
    ],
    [
     "Poprawione na stronie:",
-    "Zaktualizowano pole „Teraz” bieżącej fazy, pokrycie źródeł (Kayak, Skyscanner, Google, portale RSS), radar promocji i status promocji. Porównanie rozbić i rejestr kontroli linii zachowują odczyty z 2.12."
+    "Uzupełniono rozbicia, daty kontroli każdej wyceny, działające krajowe JetSMART i porównanie Lufthansy. Odświeżono rejestr linii, radar i pole Teraz. Dodano ocenę strategii Buenos najpierw: robocze 2000 zł rezerwy na krajowe jest dziś za małe. Bez użycia API cen."
    ]
   ],
   "teraz": [
-   "Dziś: nie kupować żadnego składnika – brak oferty całej trasy na jednym bilecie z postojem w Buenos Aires.",
-   "Od 10.12.2026: LATAM i Aerolíneas obejmą kalendarzem wylot 5.11.2027 – wtedy ponowić pełną trasę z Mendozą w ich formularzach.",
-   "Połowa grudnia: sprawdzić, czy Google Flights przyjmuje już daty z listopada 2027.",
-   "Do 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – ankieta wciąż bez odpowiedzi."
+   "Dziś: nie kupować znalezionych cen. Samo Buenos w KLM/AF jest powyżej celu całej trasy.",
+   "Od dziś: polować równolegle na wyjątkowo tanie WAW-Buenos-WAW. Przed decyzją ponownie wycenić krajowe, transfer i ryzyko osobnych biletów. Próg 6000 zł za parę to propozycja robocza, nie zaakceptowany nowy limit.",
+   "10-18.12: ponowić kalendarze LATAM i Aerolíneas; to orientacyjne okno, nie gwarancja dostępności.",
+   "Do 15.01.2027: pary potwierdzają skład i wariant hoteli; w tym skanie nie sprawdzano ankiety."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
    {
-    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 5.11.2027, 2 dorosłych (3.12)",
-    "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
-   },
-   {
-    "label": "Kayak – komplet WAW-MDZ-BUE-WAW, wylot 4.11.2027, 2 dorosłych (3.12)",
-    "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
-   },
-   {
-    "label": "Google Flights – data poza kalendarzem (3.12)",
-    "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN&q=Flights%20from%20WAW%20to%20MDZ%20on%202027-11-05"
-   },
-   {
-    "label": "Skyscanner – weryfikacja antybotowa (3.12)",
-    "url": "https://www.skyscanner.pl/transport/loty/waw/bue/271105/271113/?adultsv2=2"
-   },
-   {
-    "label": "KLM – formularz podróży złożonej, próby 2.12",
+    "label": "KLM/AF - podsumowanie dwóch osób, 3.12",
     "url": "https://www.klm.pl/search/advanced"
    },
    {
-    "label": "Promociones Aéreas – Madryt i Rzym z Buenos Aires, odwrotny kierunek (2.12)",
-    "url": "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html"
+    "label": "JetSMART - krajowe 6 i 12.11, 3.12",
+    "url": "https://booking.jetsmart.com/V2/Flight"
    },
    {
-    "label": "Fly4free.pl – Brazylia za 2 290 zł, trop radaru (30.11)",
+    "label": "Lufthansa - pełny bilet i samo Buenos, 3.12",
+    "url": "https://www.lufthansa.com/pl/en/homepage"
+   },
+   {
+    "label": "Iberia - pełna trasa i otwarty powrót, 3.12",
+    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/"
+   },
+   {
+    "label": "Aerolíneas - krajowe, 3.12",
+    "url": "https://www.aerolineas.com.ar/en-us"
+   },
+   {
+    "label": "LATAM - kalendarz, 3.12",
+    "url": "https://www.latamairlines.com/cl/es"
+   },
+   {
+    "label": "NBP - ARS, tabela 048/B z 2.12",
+    "url": "https://rss.nbp.pl/kursy/TabRss.aspx?n=2026%2Fb%2F26b048"
+   },
+   {
+    "label": "NBP - tabela A",
+    "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+   },
+   {
+    "label": "Fly4free - trop Brazylia, poza naszą trasą",
     "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/"
-   },
-   {
-    "label": "Infoviajera – pierwszy lot EL AL do Ezeizy (30.11)",
-    "url": "https://www.infoviajera.com/2026/11/llego-al-aeropuerto-de-ezeiza-el-vuelo-inaugural-de-el-al-desde-tel-aviv-israel/"
-   },
-   {
-    "label": "NBP – tabela A nr 234, kursy z 2.12.2026",
-    "url": "https://api.nbp.pl/api/exchangerates/tables/A/?format=json"
    }
   ]
  },
@@ -1366,30 +1408,30 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-12-03T09:00:00+01:00",
+   "sprawdzono": "2026-12-03T12:43:44+01:00",
    "status": "częściowe",
-   "wynik": "RSS 3.12: kanały ogólny, Ameryka Południowa i fly4free.com odczytane; kanały Argentyna i Buenos Aires przerwały transmisję. Jedyny trop – Brazylia za 2 290 zł, poza naszą trasą. Forum i komentarzy nie odczytano.",
+   "wynik": "Odczytano kanały RSS Fly4free, w tym Argentyna i Buenos Aires. Trop Brazylia 2290 zł nie jest naszą ofertą. Forum i komentarzy nie odczytano.",
    "url": "https://www.fly4free.pl/tag/argentyna/"
   },
   {
    "id": "traveldealz",
-   "sprawdzono": "2026-12-03T09:00:00+01:00",
+   "sprawdzono": "2026-12-03T12:43:44+01:00",
    "status": "częściowe",
-   "wynik": "RSS 3.12: kanał „Chile” odczytany; kanał „Argentyna” przekroczył czas, ogólny zwrócił niepoprawny RSS. Brak tropów lotniczych do Argentyny.",
+   "wynik": "Kanał Chile odczytany. Argentyna: limit czasu, ogólny: niepoprawny RSS. Nie można wykluczyć nieodczytanych promocji.",
    "url": "https://travel-dealz.com/destination/argentina/feed/"
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-12-03T09:00:00+01:00",
-   "status": "błąd",
-   "wynik": "RSS 3.12 przerwał transmisję (IncompleteRead); komentarzy nie czytano.",
+   "sprawdzono": "2026-12-03T12:43:44+01:00",
+   "status": "częściowe",
+   "wynik": "RSS odczytany. Brak dopasowanego tropu w radarze; komentarzy nie czytano.",
    "url": "https://www.pepper.pl/rss/nowe"
   },
   {
    "id": "argentina",
-   "sprawdzono": "2026-12-03T09:00:00+01:00",
+   "sprawdzono": "2026-12-03T12:43:44+01:00",
    "status": "częściowe",
-   "wynik": "RSS 3.12: Promociones Aéreas i Infoviajera odczytane, Sir Chandler przerwał transmisję. Tropy: Madryt+Rzym z Buenos Aires od 1 172 USD (odwrotny kierunek), hotele w Rzymie, pierwszy lot EL AL do Ezeizy. Wyszukiwarka: brak nowych kampanii z Europy na listopad 2027 i nowych tras do Mendozy.",
+   "wynik": "Odczytano RSS Promociones Aéreas, Infoviajera i Sir Chandler. Tropy hoteli w Rzymie, Europy z Buenos i komunikatów nie są ofertami naszej trasy.",
    "url": "https://www.sirchandler.com.ar/"
   },
   {
@@ -1408,9 +1450,9 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-02T12:12:24+01:00",
+   "sprawdzono": "2026-12-03T12:57:05+01:00",
    "status": "częściowe",
-   "wynik": "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów. Daty poszczególnych linii w szczegółach.",
+   "wynik": "Iberia i Lufthansa: pełny bilet 5/12/13.11 nadal bez dostępności. KLM/AF i Lufthansa wyceniają samo Buenos. JetSMART ma już oba odcinki krajowe na nasze daty, ale drogo. LATAM kończy kalendarz na 29.10.2027. Brak ceny u jednej linii nie dowodzi braku lotów u innych.",
    "url": "https://www.klm.pl/"
   },
   {
@@ -1422,7 +1464,7 @@
   }
  ],
  "kontrolaListopada": {
-  "sprawdzono": "2026-12-02T12:12:24+01:00",
+  "sprawdzono": "2026-12-03T12:57:05+01:00",
   "profil": "waw-jeden-podreczny-v1",
   "dorosli": 2,
   "wyloty": [
@@ -1431,9 +1473,9 @@
   ],
   "buenosOd": "2027-11-12",
   "buenosDo": "2027-11-13",
-  "zakres": "2.12 do 12:12: Aerolíneas - pełne próby 4 i 5.11; Iberia - ponowienie pełnej próby 5.11. Po 2 dorosłych, lot krajowy 12.11, powrót 13.11. LATAM - kontrola formularza i kalendarza; listopada nie można wybrać, wyszukiwania nie wysłano. KLM, Lufthansa, Air France i Iberia 4.11 zachowują dzisiejsze odczyty do 11:58, Air Europa odczyt z 26.11. Przeszukiwano całe dni; wynik wymaga jeszcze kontroli ustalonych godzin.",
-  "wynik": "Nadal brak pełnej ceny jednego biletu. Aerolíneas 4 i 5.11 oraz ponowiona Iberia 5.11: brak dostępności. LATAM: kalendarz kończy się 28.10.2027, więc listopadowej trasy nie wysłano. Wcześniejsze dzisiejsze wyniki KLM i Lufthansy: bez oferty; Air France: błąd techniczny. Ograniczenie kalendarza i błąd nie dowodzą braku lotów.",
-  "nastepny": "Priorytet: uzyskać działającą wycenę lotów do/z Mendozy, następnie złożyć koszt kompletu. Obecne wyceny międzykontynentalne są ponad celem jeszcze przed dodaniem lotów regionalnych. Nie kupować żadnego składnika bez sprawdzenia pozostałych.",
+  "zakres": "3.12: pełne 3 odcinki Iberii i Lufthansy z wylotem 5.11; otwarty powrót Iberii i KLM 4 i 5.11; same Buenos KLM/AF i Lufthansa 5-13.11; osobne krajowe Aerolíneas i JetSMART 6 i 12.11. Po 2 dorosłych. LATAM: tylko kalendarz. Pozostałe pełne próby mają zachowane starsze daty.",
+  "wynik": "Iberia i Lufthansa: pełny bilet 5/12/13.11 nadal bez dostępności. KLM/AF i Lufthansa wyceniają samo Buenos. JetSMART ma już oba odcinki krajowe na nasze daty, ale drogo. LATAM kończy kalendarz na 29.10.2027. Brak ceny u jednej linii nie dowodzi braku lotów u innych.",
+  "nastepny": "Buenos najpierw ma sens przy wyjątkowo tanim bilecie głównym i świadomie przyjętym ryzyku ceny krajowych. Robocze 6000 zł za parę + 2000 zł rezerwy to cel do polowania, nie obecna wycena: dziś same krajowe to około 4868 zł. Obecnych cen nie rekomendujemy do zakupu. Utrzymać porównanie jednego biletu i rozbić.",
   "linie": [
    {
     "linia": "KLM",
@@ -1455,12 +1497,12 @@
    },
    {
     "linia": "Iberia",
-    "termin": "4 lub 5.11 / 12.11 / 13.11.2027",
+    "termin": "5.11 / 12.11 / 13.11.2027",
     "trasa": "WAW-MDZ / MDZ-BUE / EZE-WAW",
     "status": "Brak pełnej wyceny",
-    "wynik": "2.12 do 12:12: ponowiona pełna trasa z wylotem 5.11 dla 2 dorosłych, MDZ-BUE 12.11 i EZE-WAW 13.11 zwróciła „No availability has been found for the selected search”. Poprzedni błąd techniczny zastąpiono konkretnym wynikiem tej próby. Wylot 4.11 sprawdzony dziś do 11:58 również bez dostępności. Brak ceny i warunków wspólnego biletu.",
+    "wynik": "3.12: pełna trasa dla 2 dorosłych WAW-MDZ 5.11 / MDZ-BUE 12.11 / EZE-WAW 13.11: brak dostępności. Dodatkowo WAW-MDZ 4 i 5.11 / EZE-WAW 13.11 bez dostępności. Pełnej trasy 4.11 dziś nie ponawiano.",
     "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/",
-    "sprawdzono": "2026-12-02T12:12:24+01:00"
+    "sprawdzono": "2026-12-03T12:57:05+01:00"
    },
    {
     "linia": "Aerolíneas Argentinas",
@@ -1473,12 +1515,12 @@
    },
    {
     "linia": "Lufthansa",
-    "termin": "4 lub 5.11 / 12.11 / 13.11.2027",
+    "termin": "5.11 / 12.11 / 13.11.2027",
     "trasa": "WAW-MDZ / MDZ-BUE / BUE-WAW",
     "status": "Brak pełnej wyceny",
-    "wynik": "2.12 do 11:58: oba pełne wyszukiwania dla 2 dorosłych w Economy zwróciły „No offer found” dla Warszawa-Mendoza-Buenos Aires-Warszawa. Daty 4 lub 5.11 / 12.11 / 13.11.2027 zostały przyjęte. Nie uzyskano ceny ani rozkładu. Diagnostyka odcinkowa z 26.11 (nieponawiana dziś) wskazywała na brak listopadowej wyceny połączeń z Mendozą i powroty przed 18:00; kontrola marcowa wtedy działała.",
+    "wynik": "3.12: pełna trasa WAW-MDZ-BUE-WAW dla 2 dorosłych 5/12/13.11: No offer found. Kontrola samego WAW-EZE-WAW 5-13.11 działa, 12 398,24 zł za parę Light z podręcznym. Wybrany powrót 17:45 jest przed granicą 18:00. Nie potwierdzono możliwości dołączenia Mendozy do wspólnego biletu. Pełnej trasy 4.11 dziś nie ponawiano.",
     "url": "https://www.lufthansa.com/pl/en/homepage",
-    "sprawdzono": "2026-12-02T11:58:28+01:00"
+    "sprawdzono": "2026-12-03T12:57:05+01:00"
    },
    {
     "linia": "Air Europa",
@@ -1494,16 +1536,16 @@
     "termin": "Plan: 4 lub 5.11 / 12.11 / 13.11.2027",
     "trasa": "WAW-MDZ / MDZ-BUE / BUE-WAW",
     "status": "Poza kalendarzem",
-    "wynik": "2.12 do 12:12: polski adres zwrócił odmowę dostępu, główna strona otworzyła działający formularz chilijski. Formularz wieloodcinkowy rozpoznał WAW, MDZ i BUE dla wszystkich trzech odcinków. Ostatni dostępny dzień kalendarza to 28.10.2027; 29-31.10 i przejście do listopada były zablokowane. Nie wysłano listopadowego wyszukiwania i nie uzyskano ceny. To ograniczenie kalendarza, nie wynik „brak lotów”.",
+    "wynik": "3.12: formularz chilijski SCL-MDZ, kontrola kalendarza bez wyceny. Ostatni dostępny dzień 29.10.2027; 30-31.10 i przejście dalej zablokowane. Listopadowego wyszukiwania nie wysłano. Względem 2.12 kalendarz przesunął się o dzień. Daty 10 i 18 grudnia są tylko prognozą otwarcia, nie potwierdzeniem sprzedaży.",
     "url": "https://www.latamairlines.com/cl/es",
-    "sprawdzono": "2026-12-02T12:12:24+01:00"
+    "sprawdzono": "2026-12-03T12:57:05+01:00"
    }
   ]
  },
  "porownanieRozbic": {
-  "sprawdzono": "2026-12-02T12:32:07+01:00",
+  "sprawdzono": "2026-12-03T12:57:05+01:00",
   "dorosli": 2,
-  "uwaga": "Ceny poniżej dotyczą tylko sprawdzonych biletów międzykontynentalnych dla pary, z podręcznym. Brak ceny odcinka nie oznacza 0 zł. Nie ma jeszcze pełnej wyceny żadnego rozbicia. Wymagania: Mendoza 6.11, Buenos 12-13.11 min. 24 h, wylot z Buenos 13.11 od 18:00, Warszawa do 14.11. Noc i transfery zaplanowanego stopoveru są już w budżecie pobytu; dodatkowe koszty rozbicia trzeba wycenić osobno.",
+  "uwaga": "Porównanie dla 2 dorosłych z podręcznym. Kwoty w PLN za loty krajowe są przeliczeniem ceny w ARS, nie kwotą obciążenia karty. Brakujący koszt nie oznacza 0 zł. Osobne bilety nie chronią wzajemnie przesiadek. Planowany hotel i transfery stopoveru są już w budżecie pobytu; dodatkową zmianę lotniska 6.11 liczymy osobno. Starsze odczyty mają własną datę.",
   "warianty": [
    {
     "id": "mdz-openjaw",
@@ -1511,19 +1553,33 @@
     "trasa": "Bilet A: WAW-MDZ 4 lub 5.11 / EZE-WAW 13.11. Bilet B: MDZ-BUE 12.11.2027.",
     "cenaCzesciPara": null,
     "zakresCeny": "Brak zgodnej wyceny biletu A",
-    "braki": "Cena biletu A i lotu MDZ-BUE z podręcznym; godziny i ochrona poszczególnych biletów.",
-    "wynik": "Iberia: oba wyloty 4 i 5.11, 2 dorosłych - brak dostępności. KLM: 4.11 / 13.11 pokazane wyloty 06:35, 13:05 i 17:25, wszystkie przed 20:00. 5.11 / 13.11: pięć wyników, 44 h 50 min do 52 h, przylot MDZ 7.11 zamiast 6.11. Kwota 12 692 zł przy wyborze lotu tam nie jest sumą podróży; nie wybrano niezgodnego rejsu. Aerolíneas MDZ-BUE 12.11 dla 2 dorosłych: brak dostępności.",
-    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/"
+    "braki": "Zgodny bilet WAW-MDZ / EZE-WAW, jego cena, godziny i ochrona. Krajowy jest już wyceniony osobno.",
+    "wynik": "3.12: Iberia, WAW-MDZ 4 i 5.11 / EZE-WAW 13.11, 2 dorosłych: brak dostępności. KLM 5.11: brak lotów po wyborze dnia. Dla 4.11 pokazane wyloty 06:05, 06:35, 13:05 i 17:25 - wszystkie przed 20:00; najdłuższe warianty ponad 45 h. JetSMART wycenia osobny MDZ-AEP 12.11 09:00-10:41: 964 255,12 ARS za parę, Light z podręcznym i podatkami. Nadal brakuje zgodnego biletu głównego.",
+    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/",
+    "sprawdzono": "2026-12-03T12:57:05+01:00"
    },
    {
     "id": "bue-return",
     "nazwa": "Warszawa-Buenos-Warszawa + dwa krajowe",
     "trasa": "Bilet A: WAW-EZE 5.11 / EZE-WAW 13.11. Bilet B: BUE-MDZ 6.11 / MDZ-BUE 12.11.2027.",
-    "cenaCzesciPara": 12263.3,
-    "zakresCeny": "WAW-EZE-WAW, Light, 2 dorosłych",
-    "braki": "Oba loty krajowe z podręcznym, ich godziny, zapas na samodzielną przesiadkę 6.11 oraz ewentualna zmiana lotniska i dodatkowe koszty.",
-    "wynik": "Podsumowanie KLM: 12 263,30 zł dla 2 osób. Wylot 5.11 16:55 WAW, Amsterdam 2 h 50 min, EZE 6.11 07:45; podróż 18 h 50 min. Powrót Air France 13.11 22:40 EZE, Paryż 4 h 10 min, WAW 14.11 22:05; 19 h 25 min. Light w obu kierunkach: mała torba 40×30×15 cm i kabinowy 55×35×25 cm, łącznie 12 kg/os. Cena przed danymi pasażerów i płatnością, bez blokowania taryfy. Same te bilety przekraczają cel 9000 zł o 3263,30 zł. Nie potwierdzono jeszcze możliwości dotarcia do Mendozy 6.11.",
-    "url": "https://www.klm.pl/search/advanced"
+    "cenaCzesciPara": 11951.1,
+    "zakresCeny": "KLM/AF WAW-EZE-WAW, Light, 2 dorosłych, odczyt 3.12",
+    "braki": "Cena dodatkowego transferu EZE-AEP 6.11, kurs i opłaty płatności zagraniczną kartą, ostateczne warunki bagażu i ryzyko osobnych biletów. Całkowity koszt nie jest jeszcze potwierdzony.",
+    "wynik": "3.12: podsumowanie KLM/AF 11 951,10 zł za parę, o 312,20 zł mniej niż 2.12 za identyczny zakres. WAW 5.11 16:55, AMS 2 h 50 min, EZE 6.11 07:45; powrót EZE 13.11 22:40, CDG 4 h 10 min, WAW 14.11 22:05. Light: torba 40×30×15 i kabinowy 55×35×25 cm, łącznie 12 kg/os. JetSMART: AEP-MDZ 6.11 15:45-17:40 oraz MDZ-AEP 12.11 09:00-10:41; każdy osobny odcinek 964 255,12 ARS za 2 osoby w Light z kabinowym, małą torbą i podatkami. Dolot daje 8 h między EZE a AEP; całość WAW-MDZ 28 h 45 min. Postój do lotu AF: 35 h 59 min. Dwa krajowe przeliczone po 0,002524 PLN/ARS, NBP 048/B z 2.12; kurs karty może być inny. Wybrane taryfy przed danymi pasażerów, bez zakupu ani blokowania ceny.",
+    "url": "https://www.klm.pl/search/advanced",
+    "sprawdzono": "2026-12-03T12:57:05+01:00",
+    "podsumowanieKosztu": "Suma samych biletów: około 16 818,66 zł za parę. W tym 11 951,10 zł KLM/AF + 1 928 510,24 ARS JetSMART (około 4867,56 zł). Do tego dodatkowy transfer EZE-AEP 6.11 i ewentualne opłaty płatnicze. To przeliczenie, nie pełna cena do zapłaty."
+   },
+   {
+    "id": "bue-lufthansa",
+    "nazwa": "Buenos w Lufthansie + dwa krajowe",
+    "sprawdzono": "2026-12-03T12:57:05+01:00",
+    "trasa": "WAW-EZE 5.11 / EZE-WAW 13.11. Osobno krajowe 6 i 12.11.",
+    "cenaCzesciPara": 12398.24,
+    "zakresCeny": "Tylko WAW-EZE-WAW, Economy Light, 2 dorosłych",
+    "braki": "Doliczenie krajowych i transferu. Wylot EZE 17:45 nie spełnia granicy 18:00; cena nie uzasadnia kompromisu.",
+    "wynik": "3.12, podsumowanie linii z podatkami: 12 398,24 zł. WAW 5.11 14:40, FRA 5 h 35 min, EZE 6.11 07:55 (21 h 15 min). Powrót EZE 13.11 17:45, FRA 5 h 10 min, WAW 14.11 17:50 (20 h 05 min). Light: 1 kabinowy 8 kg 55×40×23 i mała torba 40×30×15 cm/os. Drożej od KLM/AF i powrót za wcześnie. Nie kupowano.",
+    "url": "https://www.lufthansa.com/pl/en/homepage"
    },
    {
     "id": "scl-openjaw",
@@ -1533,7 +1589,8 @@
     "zakresCeny": "WAW-SCL / EZE-WAW, Light, 2 dorosłych",
     "braki": "SCL-MDZ i MDZ-BUE z podręcznym, ich godziny i dodatkowe koszty. Przylot do Mendozy 6.11 niepotwierdzony.",
     "wynik": "Podsumowanie KLM: 12 281,30 zł dla 2 osób. WAW 5.11 16:55, Amsterdam 2 h 50 min, dodatkowe lądowanie w EZE z obowiązkowym czasowym wyjściem z samolotu, SCL 6.11 11:40; 22 h 45 min. Powrót Air France EZE 13.11 22:40 przez Paryż (4 h 10 min), WAW 14.11 22:05. Light: torba 40×30×15 cm i kabinowy 55×35×25 cm, łącznie 12 kg/os. Alternatywa Air France do SCL przez Paryż (3 h 20 min), przylot 6.11 09:50: 13 046,80 zł za ten sam zakres biletu. Obie kwoty bez regionalnych; nie potwierdzono najtańszego kompletnego wariantu.",
-    "url": "https://www.klm.pl/search/advanced"
+    "url": "https://www.klm.pl/search/advanced",
+    "sprawdzono": "2026-12-02T12:32:07+01:00"
    },
    {
     "id": "mad-position",
@@ -1543,10 +1600,11 @@
     "zakresCeny": "Brak wyceny biletu z Madrytu",
     "braki": "Cena głównego biletu, dolotów, krajowego, ewentualnych noclegów i transferów oraz zgodność wszystkich godzin.",
     "wynik": "Iberia, 2 dorosłych: MAD-MDZ 5.11 / EZE-MAD 13.11 zwróciła brak dostępności. Bez tego biletu nie składano pozornej sumy z cen dolotów. Innych portów europejskich w tej kontroli nie sprawdzano.",
-    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/"
+    "url": "https://www.iberia.com/es/flight-search-engine/multiple-legs/",
+    "sprawdzono": "2026-12-02T12:32:07+01:00"
    }
   ],
-  "krajowe": "Aerolíneas: MDZ-BUE 12.11, 2 dorosłych - brak dostępności. Wcześniejsza dzisiejsza próba EZE-MDZ 6-12.11 też bez dostępności (12:15). Flybondi: strona główna dwukrotnie zwróciła błąd DNS 1016, brak odczytu. JetSMART: po odświeżeniu formularz nie pozwolił ukończyć wyboru trasy; wyszukiwania nie wysłano, brak wyceny. LATAM: wcześniejsza kontrola dziś 12:12 wskazała kalendarz do 28.10.2027; nie ponawiano go w tej sesji.",
-  "nastepny": "Priorytet: uzyskać działającą wycenę lotów do/z Mendozy, następnie złożyć koszt kompletu. Obecne wyceny międzykontynentalne są ponad celem jeszcze przed dodaniem lotów regionalnych. Nie kupować żadnego składnika bez sprawdzenia pozostałych."
+  "krajowe": "3.12: JetSMART rzeczywiście wycenia listopad: AEP-MDZ 6.11 15:45-17:40 i MDZ-AEP 12.11 09:00-10:41. Każdy odcinek: 813 284 ARS taryfa Light dla pary + 150 971,12 ARS podatki = 964 255,12 ARS (około 2433,78 zł według NBP 2.12), w tym 2 podręczne i 2 małe torby. Aerolíneas: osobne próby EZE-MDZ 6.11 oraz MDZ-BUE 12.11 po 2 dorosłych zwróciły brak dostępności. LATAM: ostatnia wybieralna data 29.10.2027, listopada nie wysłano. Flybondi nie ponawiano - ostatni błąd DNS z 2.12.",
+  "nastepny": "Buenos najpierw ma sens przy wyjątkowo tanim bilecie głównym i świadomie przyjętym ryzyku ceny krajowych. Robocze 6000 zł za parę + 2000 zł rezerwy to cel do polowania, nie obecna wycena: dziś same krajowe to około 4868 zł. Obecnych cen nie rekomendujemy do zakupu. Utrzymać porównanie jednego biletu i rozbić."
  }
 }

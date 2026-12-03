@@ -213,11 +213,13 @@
             const row = el('article', null, 'finder-split');
             const partial = Number.isFinite(r.cenaCzesciPara) && r.cenaCzesciPara > 0 ? r.cenaCzesciPara.toLocaleString('pl-PL', {minimumFractionDigits:2, maximumFractionDigits:2})+' zł' : 'Brak wyceny';
             row.append(el('h5', r.nazwa), el('p', 'Potwierdzona część: '+partial+' · '+r.zakresCeny), el('strong', 'Pełny koszt: nieznany'), el('p', 'Brakuje: '+r.braki, 'finder-note'));
+            if (r.sprawdzono) row.append(el('p', 'Odczyt tej wyceny: '+date(r.sprawdzono), 'finder-note'));
+            if (r.podsumowanieKosztu) row.append(el('p', r.podsumowanieKosztu));
             const details = el('details');
             details.append(el('summary', 'Trasa, godziny i wynik sprawdzenia'), el('p', r.trasa, 'finder-note'), el('p', r.wynik, 'finder-note'), link('Formularz linii ↗', r.url));
             row.append(details); section.append(row);
           });
-          const gaps = el('details'); gaps.append(el('summary', 'Dlaczego nie ma ceny lotów regionalnych?'), el('p', splits.krajowe, 'finder-note'));
+          const gaps = el('details'); gaps.append(el('summary', 'Loty regionalne - ceny i dostępność'), el('p', splits.krajowe, 'finder-note'));
           section.append(gaps, el('p', splits.nastepny, 'finder-note')); box.append(section);
         }
         if(!data.available || data.ranked.length) box.append(el('p',data.available?'Pełna trasa dla dwóch osób. Kolejność: oferty zgodne, kompromisy, pozostałe wyceny.':'Nie udało się odczytać ofert. Odśwież zapisane wyniki.','finder-note'));
