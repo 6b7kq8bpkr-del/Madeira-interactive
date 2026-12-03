@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-03",
- "status": "3.12: KLM/AF do Buenos i oba krajowe JetSMART mają wycenę dla pary. Suma samych biletów to około 16 818,66 zł z podręcznym, przed dodatkowym transferem i kosztami płatności; brak potwierdzonego jednego biletu do Mendozy. Buenos najpierw pozostaje strategią na przyszłą super okazję, nie rekomendacją zakupu dzisiejszych cen. Pełna cena ze wszystkimi dodatkami pozostaje nieznana. API cen nie użyto.",
+ "status": "3.12, aktualizacja Buenos 16:29: nie znaleziono okazji do 6000 zł za parę. KLM/AF ponownie 11 951,10 zł z podręcznym, bez zmiany od południa. Iberia: 4070,74 EUR za dwa kierunki dla pary, z niepotwierdzonymi przesiadkami. Ethiopian nie pozwala wybrać powrotu 13.11. W KLM i Iberii nie znaleziono wylotu 4.11 po 20:00 w pokazanych wynikach. Ceny krajowych i porównanie całej podróży zachowują wcześniejsze godziny kontroli. Bez API.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1348,12 +1348,12 @@
    ],
    [
     "Poprawione na stronie:",
-    "Uzupełniono rozbicia, daty kontroli każdej wyceny, działające krajowe JetSMART i porównanie Lufthansy. Odświeżono rejestr linii, radar i pole Teraz. Dodano ocenę strategii Buenos najpierw: robocze 2000 zł rezerwy na krajowe jest dziś za małe. Bez użycia API cen."
+    "Aktualizacja Buenos 3.12 16:29: ponowiono KLM/AF, dodano Iberię (4070,74 EUR za parę, przesiadki niepotwierdzone) i lukę Ethiopian (powrót 13.11 niewybieralny). Sprawdzono także 4.11 w KLM i Iberii: brak wylotu po 20:00 w pokazanych wynikach. Zachowano historię KLM i wcześniejsze czasy kontroli pozostałych danych. Bez API."
    ]
   ],
   "teraz": [
-   "Dziś: nie kupować znalezionych cen. Samo Buenos w KLM/AF jest powyżej celu całej trasy.",
-   "Od dziś: polować równolegle na wyjątkowo tanie WAW-Buenos-WAW. Przed decyzją ponownie wycenić krajowe, transfer i ryzyko osobnych biletów. Próg 6000 zł za parę to propozycja robocza, nie zaakceptowany nowy limit.",
+   "Dziś: nie kupować znalezionych cen. Samo Buenos w KLM/AF kosztuje 11 951,10 zł za parę wobec celu 6000 zł; ponowny odczyt o 16:25 bez zmiany.",
+   "Polować na WAW-Buenos-WAW do zaakceptowanego celu 6000 zł za parę, z podręcznym i zachowaniem dat. Przed zakupem ponownie wycenić Mendozę, transfer i ryzyko osobnych biletów.",
    "10-18.12: ponowić kalendarze LATAM i Aerolíneas; to orientacyjne okno, nie gwarancja dostępności.",
    "Do 15.01.2027: pary potwierdzają skład i wariant hoteli; w tym skanie nie sprawdzano ankiety."
   ],
@@ -1394,6 +1394,14 @@
    {
     "label": "Fly4free - trop Brazylia, poza naszą trasą",
     "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/"
+   },
+   {
+    "label": "Iberia - Buenos 5-13.11 i próba 4.11, 3.12 po południu",
+    "url": "https://www.iberia.com/es/"
+   },
+   {
+    "label": "Ethiopian - kalendarz powrotu, 3.12 po południu",
+    "url": "https://www.ethiopianairlines.com/pl"
    }
   ]
  },
@@ -1608,14 +1616,14 @@
   "nastepny": "Priorytet od 3.12: WAW-BUE-WAW do 6000 zł za parę z podręcznym, Mendoza później. Cel dotyczy tylko głównego biletu. Przed zakupem sprawdzić krajowe 6 i 12.11, dodatkowe transfery, bufor i ryzyko zmiany rozkładu. Dziś brak super okazji."
  },
  "buenos": {
-  "sprawdzono": "2026-12-03T14:34:36+01:00",
+  "sprawdzono": "2026-12-03T16:29:00+01:00",
   "oferty": [
    {
-    "id": "bue-klm-20261203",
+    "id": "bue-klm-20261203-1625",
     "profil": "waw-bue-return-podreczny-v1",
     "nazwa": "KLM / Air France · Light",
     "dorosli": 2,
-    "sprawdzono": "2026-12-03T12:57:05+01:00",
+    "sprawdzono": "2026-12-03T16:25:00+01:00",
     "url": "https://www.klm.pl/search/advanced",
     "potwierdzonaULinii": true,
     "cenaPara": 11951.1,
@@ -1703,10 +1711,70 @@
       "zmianaLotniska": false
      }
     ]
+   },
+   {
+    "id": "bue-klm-20261203",
+    "profil": "waw-bue-return-podreczny-v1",
+    "nazwa": "KLM / Air France · Light",
+    "dorosli": 2,
+    "sprawdzono": "2026-12-03T12:57:05+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "potwierdzonaULinii": true,
+    "cenaPara": 11951.1,
+    "waluta": "PLN",
+    "pelnaCenaBiletu": true,
+    "jedenBilet": true,
+    "ochronaPotwierdzona": true,
+    "kabinowy": true,
+    "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
+    "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
+    "opis": "WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min. Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min. Cena z podsumowania linii przed danymi pasażerów. Bez Mendozy i bez zakupu.",
+    "kierunki": [
+     {
+      "z": "WAW",
+      "do": "EZE",
+      "wylot": "2027-11-05T16:55:00+01:00",
+      "przylot": "2027-11-06T07:45:00-03:00",
+      "przesiadki": [
+       {
+        "lotnisko": "AMS",
+        "h": 2.8333333333333335
+       }
+      ],
+      "zmianaLotniska": false
+     },
+     {
+      "z": "EZE",
+      "do": "WAW",
+      "wylot": "2027-11-13T22:40:00-03:00",
+      "przylot": "2027-11-14T22:05:00+01:00",
+      "przesiadki": [
+       {
+        "lotnisko": "CDG",
+        "h": 4.166666666666667
+       }
+      ],
+      "zmianaLotniska": false
+     }
+    ]
    }
   ],
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa dzisiejszej wyceny. Sam bilet główny za docelowe 6000 zł z obecnymi krajowymi dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
+   {
+    "linia": "Iberia / LOT",
+    "status": "Drogo; przesiadki niepotwierdzone",
+    "sprawdzono": "2026-12-03T16:18:00+01:00",
+    "url": "https://www.iberia.com/es/",
+    "wynik": "5-13.11.2027, 2 dorosłych: 4070,74 EUR po wybraniu obu kierunków, przed danymi pasażerów. WAW 5.11 10:45 → EZE 6.11 08:40 (25 h 55 min, 1 przesiadka); EZE 13.11 19:05 → WAW 14.11 19:10 (20 h 05 min, 1 przesiadka). Optimal pokazał kabinowy 10 kg i torbę; długości przesiadek i zasady bagażu u partnera niepotwierdzone. Nie kwalifikujemy do zgodnych ofert. 4.11 pokazano tylko wylot 10:45, poza oknem po 20:00. Kwota 2300,12 EUR na etapie wylotu była ceną częściową, nie sumą za obie strony."
+   },
+   {
+    "linia": "Ethiopian Airlines",
+    "status": "Powrót 13.11 niewybieralny w kalendarzu",
+    "sprawdzono": "2026-12-03T16:22:00+01:00",
+    "url": "https://www.ethiopianairlines.com/pl",
+    "wynik": "Formularz rozpoznał WAW-EZE, wybrano 2 dorosłych w Economy oraz wylot 5.11.2027. W kalendarzu powrotu ostatni aktywny dzień to 8.11.2027; 13.11 jest wyłączony. Nie dało się wysłać kompletnego wyszukiwania 5-13.11, brak ceny. To ograniczenie sprawdzonego formularza, nie dowód braku połączeń. Wariantu 4.11 nie wyceniono."
+   },
    {
     "linia": "Air Europa",
     "status": "Poza kryteriami; brak końcowej ceny",
@@ -1731,9 +1799,9 @@
    {
     "linia": "KLM / Air France",
     "status": "Potwierdzona cena biletu głównego",
-    "sprawdzono": "2026-12-03T12:57:05+01:00",
+    "sprawdzono": "2026-12-03T16:29:00+01:00",
     "url": "https://www.klm.pl/search/advanced",
-    "wynik": "WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min. Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min. Cena z podsumowania linii przed danymi pasażerów. Bez Mendozy i bez zakupu."
+    "wynik": "Ponowne podsumowanie 5-13.11.2027, 2 dorosłych: 11 951,10 zł za oba kierunki w Light, bez zmiany od 12:57. WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min. Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min. Cena z podsumowania linii przed danymi pasażerów. Bez Mendozy i bez zakupu. Kabinowy i torba łącznie 12 kg/os. Osobna kontrola 4.11: 15 wyników, najpóźniejszy wylot 19:40; brak wylotu po 20:00 w pokazanej liście. Ceny z kalendarza i wyboru wylotu nie są sumą za podróż w obie strony."
    },
    {
     "linia": "Lufthansa",
