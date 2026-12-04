@@ -275,6 +275,8 @@ class SerpApi:
             raise ProviderError('nie udało się odczytać źródła; poprzednie wyniki zachowane') from None
         if result.get('error'):
             # Nie publikujemy surowego błędu: może zawierać URL z kluczem.
+            if result['error'] == "Google Flights hasn't returned any results for this query.":
+                raise ProviderError('Google Flights nie zwrócił wyników dla tego zapytania; nie oznacza to braku lotów u linii.', empty_results=True)
             raise ProviderError('źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit',
                                 empty_results=result['error'] == "Google Flights hasn't returned any results for this query.")
         return result
@@ -601,6 +603,8 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     resume = stamp(state['ceny'].get('ponowPo'))
     if not key:
         state['ceny'].update(status='wymaga podłączenia', opis='Brak klucza SerpApi w środowisku skanera; bez zapytań.')
+    elif not any(calendar_allows(q, config) for q in plan) and limits.get('sondaPozaKalendarzem') is not True:
+        state['ceny'].update(status='oczekuje na kalendarz', opis='API włączone, ale listopad czeka na dostępność w Google Flights. Potwierdzony kalendarz do '+limits['kalendarzPotwierdzonyDo']+'. Bez nowych zapytań; linie i promocje są sprawdzane dalej.')
     elif resume and now < resume:
         state['ceny']['opis'] = 'Przerwa po błędzie dostawcy do ' + resume.isoformat() + '. Formularze linii i RSS działają niezależnie.'
     elif quota.state['dzienZapytania'] > 0 or (last and (now-last).total_seconds() < limits['minPrzerwaMinuty']*60):
@@ -608,7 +612,8 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     elif not quota.available():
         state['ceny'].update(status='limit', opis='Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.')
     else:
-        query = min(plan, key=lambda q: state['zapytania'].get(q['id'], {}).get('sprawdzono', ''))
+        permitted = [q for q in plan if calendar_allows(q, config) or limits.get('sondaPozaKalendarzem') is True]
+        query = min(permitted, key=lambda q: state['zapytania'].get(q['id'], {}).get('sprawdzono', ''))
         if not calendar_allows(query, config) and limits.get('sondaPozaKalendarzem') is not True:
             state['ceny'].update(status='oczekuje na kalendarz', opis='Brak potwierdzenia kalendarza; bez zapytań API.')
             atomic(output, state)

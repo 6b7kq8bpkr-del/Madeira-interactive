@@ -5,8 +5,8 @@
  "maxTropy": 150,
  "koniec": "2027-08-31",
  "serpapi": {
-  "kalendarzPotwierdzonyDo": "2027-10-21",
-  "kalendarzSprawdzono": "2026-11-26",
+  "kalendarzPotwierdzonyDo": "2027-10-29",
+  "kalendarzSprawdzono": "2026-12-04",
   "limitDzien": 3,
   "limitMiesiac": 60,
   "limitPrzebieg": 3,
@@ -15,7 +15,7 @@
   "enabled": true,
   "tryb": "buenos-oszczedny",
   "progRozwinieciaPara": 6600,
-  "sondaPozaKalendarzem": true,
+  "sondaPozaKalendarzem": false,
   "ponowienieBleduDni": 7
  },
  "zrodlaReczne": [

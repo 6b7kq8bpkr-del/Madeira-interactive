@@ -404,6 +404,8 @@ class Tests(unittest.TestCase):
 
     def mixed_run(self, replies, previous=None, now=NOW):
         calls=[]
+        config=copy.deepcopy(PRODUCTION_CONFIG)
+        config['serpapi']['sondaPozaKalendarzem']=True  # tylko atrapy listopada
         class Fake:
             def __init__(self,key,quota,checkpoint): self.quota,self.checkpoint=quota,checkpoint
             def search(self,params):
@@ -412,7 +414,7 @@ class Tests(unittest.TestCase):
                 if isinstance(reply,Exception): raise reply
                 return reply
         with tempfile.TemporaryDirectory() as d:
-            state=finder.collect(Path(d)/'out.json',copy.deepcopy(PRODUCTION_CONFIG),PROGRAM,
+            state=finder.collect(Path(d)/'out.json',config,PROGRAM,
                                  copy.deepcopy(previous or {}),RSS,'FAKE',now,Path(d)/'quota.json',Fake)
         return state,calls
 
@@ -480,6 +482,13 @@ class Tests(unittest.TestCase):
         old={'limity':dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,dzienZapytania=1,miesiacZapytania=1)}
         state,calls=self.mixed_run([],old)
         self.assertEqual(calls,[])
+
+    def test_mixed_closed_calendar_blocks_api_until_free_verification(self):
+        with tempfile.TemporaryDirectory() as d:
+            state=finder.collect(Path(d)/'out.json',PRODUCTION_CONFIG,PROGRAM,rss_result=RSS,key='FAKE',now=NOW,
+                                 client_factory=lambda *a:self.fail('Closed calendar must not cost queries'))
+            self.assertEqual(state['ceny']['status'],'oczekuje na kalendarz')
+            self.assertEqual(state['limity']['dzienZapytania'],0)
 
 
 if __name__=='__main__': unittest.main()

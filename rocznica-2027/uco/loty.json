@@ -1348,8 +1348,8 @@
     "Radar 13:11: 13/15 kanałów, bez nowych pasujących tropów. Forum UA/LH nadal kończy się wpisem #900. Travel-Dealz dostępny w przeglądarce: stara oferta United ma status expired, ostatnie komentarze z października. Pepper: 0 okazji i dyskusji „Buenos Aires”. Lista Secret Flying i odczytane kampanie bez nowej okazji."
    ],
    [
-    "Poprawione na stronie:",
-    "Kontrola 13:00: jedna nowa wycena głównego biletu KLM/AF, historia i zakres odczytu źródeł. Pozostałe wyniki linii z rana lub 3.12 zachowano z datami. Krajowych, pełnej trasy i open-jaw nie odświeżano. Dwa kanały RSS Travel-Dealz i część komentarzy pozostają lukami. Bez API cen i zmian planu."
+    "Tryb mieszany:",
+    "4.12: włączono oszczędne API Buenos. Test zużył 1 zapytanie, bez wyników. Bezpłatny kalendarz Google kończy się 29.10.2027; kolejne API czekają na dostępność 13.11. Cel 6000 zł za parę, daty i podręczny bez zmian. Limit 3/dzień i 60/miesiąc. Kontrole u linii trwają; ceny nie odświeżono tym testem."
    ]
   ],
   "teraz": [
@@ -1423,6 +1423,10 @@
    {
     "label": "Travel-Dealz - wygasła oferta United i komentarze",
     "url": "https://travel-dealz.com/deal/united-multicity-latin-america/"
+   },
+   {
+    "label": "Test oszczędnego API 4.12 - 1 zapytanie",
+    "url": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/47348686447"
    }
   ]
  },
@@ -1935,6 +1939,13 @@
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa wyceny z 3.12. Sam bilet główny za docelowe 6000 zł z krajowymi w cenie z 3.12 dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
    {
+    "linia": "Google Flights / SerpApi - test trybu mieszanego",
+    "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
+    "status": "1 zapytanie, brak wyników; listopad poza kalendarzem Google",
+    "wynik": "Test WAW-EZE-WAW 5-13.11.2027, 2 dorosłych, 2 podręczne, powrót od 18:00. Google Flights nie zwrócił wyników. Bezpłatny kalendarz sprawdzony 4.12 po teście: ostatnia wybieralna data 29.10.2027; 30-31.10 bez przycisków, listopad niedostępny. Nie dowodzi to braku lotów u linii. Zużycie skanera: 1 zapytanie dziś i w grudniu. Dalsze API zablokowane do potwierdzenia dostępności naszych dat w kalendarzu; kontrole u linii trwają.",
+    "url": "https://www.google.com/travel/flights?hl=en&curr=PLN"
+   },
+   {
     "linia": "Kontrola 13:00 - KLM / Air France",
     "status": "12 040,76 zł za parę; bez zmiany od 11:48",
     "sprawdzono": "2026-12-04T13:10:00+01:00",
@@ -2053,6 +2064,14 @@
     "url": "https://www.lufthansa.com/pl/en/homepage",
     "wynik": "12 398,24 zł za parę, Light z kabinowym 8 kg. WAW 5.11 14:40 → EZE 6.11 07:55, FRA 5 h 35 min; EZE 13.11 17:45 → WAW 14.11 17:50, FRA 5 h 10 min. Wylot z Buenos przed wymaganym 18:00."
    }
-  ]
+  ],
+  "monitoringApi": {
+   "sprawdzono": "2026-12-04T14:58:46+01:00",
+   "test": "2026-12-04T14:56:29.802638+01:00",
+   "zapytania": 1,
+   "kalendarzDo": "2027-10-29",
+   "status": "oczekuje na kalendarz",
+   "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/47348686447"
+  }
  }
 }

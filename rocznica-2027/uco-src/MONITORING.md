@@ -2,7 +2,7 @@
 
 ## Tryb mieszany od 4.12.2026
 
-Nowa zgoda użytkownika zastępuje wcześniejszy zakaz API. Warszawa-Buenos-Warszawa: jedna sonda dziennie, naprzemiennie oba dopuszczalne wyloty, maks. 3 zapytania dziennie i 60 miesięcznie. Tylko wynik do 6600 zł za parę rozwijamy o powrót i wspólną ofertę linii; cel nadal 6000 zł. Po błędzie pierwszej sondy 7 dni przerwy API. Formularze linii, fora i promocje pozostają w rytmie czterech kontroli dziennie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
+Nowa zgoda użytkownika zastępuje wcześniejszy zakaz API. Warszawa-Buenos-Warszawa: jedna sonda dziennie, naprzemiennie oba dopuszczalne wyloty, maks. 3 zapytania dziennie i 60 miesięcznie. Tylko wynik do 6600 zł za parę rozwijamy o powrót i wspólną ofertę linii; cel nadal 6000 zł. Test 4.12: 1 zapytanie bez wyników; bezpłatny kalendarz Google kończy się 29.10.2027. API czeka na potwierdzenie wszystkich listopadowych dat w kalendarzu. Sprawdź kalendarz bezpłatnie, a po rzeczywistym otwarciu dat zaktualizuj granicę w wyszukiwarka.json i opublikuj. Nie włączaj sond poza kalendarzem. Po błędzie pierwszej sondy 7 dni przerwy API. Formularze linii, fora i promocje pozostają w rytmie czterech kontroli dziennie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
 
 ## Priorytet od 3.12.2026: Buenos najpierw
 

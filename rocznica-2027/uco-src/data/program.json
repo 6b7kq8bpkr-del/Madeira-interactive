@@ -1614,7 +1614,7 @@
     }
    ],
    "frazy": "Mendoza / MDZ, Buenos Aires / BUE / EZE / AEP, Argentina / Argentyna, Santiago / SCL, São Paulo / GRU; listopad / November / noviembre 2027; multidestino, stopover, open-jaw, error fare. Sprawdzać datę wpisu, kierunek podróży i okres obowiązywania.",
-   "rytm": "Monitoring mieszany: kontrole u linii, promocji i forów codziennie o 9:00, 13:00, 18:00 i 21:00 (Europe/Warsaw). API: jeden skan dziennie, naprzemiennie wylot 5 lub 4.11; do 3 zapytań dziennie i 60 miesięcznie. Dodatkowe zapytania tylko dla wstępnej ceny do 6600 zł za parę; cel zakupu nadal 6000 zł. RSS co 6 h. Po błędzie API przerwa 7 dni; kontrole u linii trwają. Daty przy wynikach pokazują rzeczywiste odczyty.",
+   "rytm": "Monitoring mieszany: kontrole u linii, promocji i forów codziennie o 9:00, 13:00, 18:00 i 21:00 (Europe/Warsaw). API po otwarciu dat w Google: jeden skan dziennie, naprzemiennie wylot 5 lub 4.11; do 3 zapytań dziennie i 60 miesięcznie. Dodatkowe zapytania tylko dla wstępnej ceny do 6600 zł za parę; cel zakupu nadal 6000 zł. RSS co 6 h. Po błędzie API przerwa 7 dni; kontrole u linii trwają. Daty przy wynikach pokazują rzeczywiste odczyty.",
    "buenos": {
     "wylot": "2027-11-05",
     "wylotAlternatywny": "2027-11-04",
@@ -1635,7 +1635,7 @@
     "ustawiono": "4.12.2026",
     "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
     "sygnaly": "Sygnały do decyzji: zgodna oferta do 6000 zł za parę, spadek ceny tego samego biletu o co najmniej 600 zł lub istotna zmiana dostępności. Cena musi obejmować obie strony i podręczny dla dwóch osób.",
-    "ograniczenia": "Odczyt formularzy zależy od dostępności przeglądarki i stron linii. CAPTCHA lub brak dostępu oznacza lukę, nie brak lotów. Ustawienie harmonogramu nie odświeża cen."
+    "ograniczenia": "Test API 4.12: 1 zapytanie, brak wyników. Kalendarz Google kończy się 29.10.2027, więc dalsze API czekają na potwierdzone otwarcie listopada. Kontrole u linii trwają. CAPTCHA lub brak dostępu to luka, nie brak lotów. Harmonogram nie odświeża starych cen."
    }
   },
   "uslugi": [

@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-11-26T11:03:15.709322+01:00",
+ "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -26,66 +26,15 @@
    "trasa": "WAW-MDZ 2027-11-05 / MDZ-BUE 2027-11-12 / BUE-WAW 2027-11-13",
    "dorosli": 2,
    "braki": [
-    "23 kg na każdym odcinku",
-    "wystawienie jednego chronionego biletu",
+    "bagaż podręczny dla każdej osoby na każdym odcinku",
+    "jeden chroniony bilet WAW-MDZ-BUE-WAW",
     "hotel i transfery w Buenos Aires"
    ],
    "priorytet": 0,
    "kayak": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "openjaw-2027-11-05",
-   "nazwa": "Do Mendozy, powrót z Buenos Aires - 05.11",
-   "scenariusz": "openjaw",
-   "odcinki": [
-    {
-     "z": "WAW",
-     "do": "MDZ",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "WAW",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "WAW-MDZ 2027-11-05 / EZE-WAW 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "lot MDZ-BUE 12.11",
-    "bagaż i ochrona",
-    "porównanie ceny całości"
-   ],
-   "priorytet": 1,
-   "kayak": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/EZE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "eze-2027-11-05",
-   "nazwa": "Atlantyk z Warszawy - 05.11",
-   "scenariusz": "osobne",
-   "odcinki": [
-    {
-     "z": "WAW",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "WAW",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "EZE-MDZ 6.11 i MDZ-BUE 12.11",
-    "bagaż, bufor i koszt całości"
-   ],
-   "priorytet": 1,
-   "kayak": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/EZE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "wspolnaOferta": true,
+   "manualOnly": true
   },
   {
    "id": "calosc-2027-11-04",
@@ -111,23 +60,25 @@
    "trasa": "WAW-MDZ 2027-11-04 / MDZ-BUE 2027-11-12 / BUE-WAW 2027-11-13",
    "dorosli": 2,
    "braki": [
-    "23 kg na każdym odcinku",
-    "wystawienie jednego chronionego biletu",
+    "bagaż podręczny dla każdej osoby na każdym odcinku",
+    "jeden chroniony bilet WAW-MDZ-BUE-WAW",
     "hotel i transfery w Buenos Aires"
    ],
-   "priorytet": 0,
+   "priorytet": 1,
    "kayak": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "wspolnaOferta": true,
+   "manualOnly": true
   },
   {
-   "id": "openjaw-2027-11-04",
-   "nazwa": "Do Mendozy, powrót z Buenos Aires - 04.11",
-   "scenariusz": "openjaw",
+   "id": "buenos-2027-11-05",
+   "nazwa": "Priorytet: Warszawa-Buenos-Warszawa",
+   "scenariusz": "buenos",
    "odcinki": [
     {
      "z": "WAW",
-     "do": "MDZ",
-     "data": "2027-11-04"
+     "do": "EZE",
+     "data": "2027-11-05"
     },
     {
      "z": "EZE",
@@ -135,21 +86,22 @@
      "data": "2027-11-13"
     }
    ],
-   "trasa": "WAW-MDZ 2027-11-04 / EZE-WAW 2027-11-13",
+   "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "braki": [
-    "lot MDZ-BUE 12.11",
-    "bagaż i ochrona",
-    "porównanie ceny całości"
+    "cel 6000 zł za parę z podręcznym",
+    "jeden chroniony bilet główny",
+    "Mendoza osobno: cena, dostępność i bufor"
    ],
-   "priorytet": 1,
-   "kayak": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/EZE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+   "priorytet": 0,
+   "kayak": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/EZE-WAW/2027-11-13/2adults?sort=price_a",
+   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "wspolnaOferta": true
   },
   {
-   "id": "eze-2027-11-04",
-   "nazwa": "Atlantyk z Warszawy - 04.11",
-   "scenariusz": "osobne",
+   "id": "buenos-2027-11-04",
+   "nazwa": "Priorytet: Warszawa-Buenos-Warszawa",
+   "scenariusz": "buenos",
    "odcinki": [
     {
      "z": "WAW",
@@ -165,427 +117,114 @@
    "trasa": "WAW-EZE 2027-11-04 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "braki": [
-    "EZE-MDZ 6.11 i MDZ-BUE 12.11",
-    "bagaż, bufor i koszt całości"
+    "cel 6000 zł za parę z podręcznym",
+    "jeden chroniony bilet główny",
+    "Mendoza osobno: cena, dostępność i bufor"
    ],
-   "priorytet": 1,
+   "priorytet": 0,
    "kayak": "https://www.kayak.pl/flights/WAW-EZE/2027-11-04/EZE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "krajowe",
-   "nazwa": "Dwa odcinki krajowe",
-   "scenariusz": "osobne",
-   "odcinki": [
-    {
-     "z": "EZE",
-     "do": "MDZ",
-     "data": "2027-11-06"
-    },
-    {
-     "z": "MDZ",
-     "do": "BUE",
-     "data": "2027-11-12"
-    }
-   ],
-   "trasa": "EZE-MDZ 2027-11-06 / MDZ-BUE 2027-11-12",
-   "dorosli": 2,
-   "braki": [
-    "bagaż 23 kg",
-    "zgodność z lotem przez Atlantyk"
-   ],
-   "priorytet": 1,
-   "kayak": "https://www.kayak.pl/flights/EZE-MDZ/2027-11-06/MDZ-BUE/2027-11-12/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "mdz-bue",
-   "nazwa": "Mendoza do Buenos Aires 12.11",
-   "scenariusz": "openjaw",
-   "odcinki": [
-    {
-     "z": "MDZ",
-     "do": "BUE",
-     "data": "2027-11-12"
-    }
-   ],
-   "trasa": "MDZ-BUE 2027-11-12",
-   "dorosli": 2,
-   "braki": [
-    "przylot do 15:59",
-    "bagaż 23 kg"
-   ],
-   "priorytet": 1,
-   "kayak": "https://www.kayak.pl/flights/MDZ-BUE/2027-11-12/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "mad-stopover",
-   "nazwa": "Chroniony bilet z Madrytu",
-   "scenariusz": "mad",
-   "odcinki": [
-    {
-     "z": "MAD",
-     "do": "MDZ",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "MDZ",
-     "do": "BUE",
-     "data": "2027-11-12"
-    },
-    {
-     "z": "BUE",
-     "do": "MAD",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "MAD-MDZ 2027-11-05 / MDZ-BUE 2027-11-12 / BUE-MAD 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "doloty WAW-MAD-WAW",
-    "noc przed Atlantykiem i bufory",
-    "bagaż i koszt całości"
-   ],
-   "priorytet": 2,
-   "kayak": "https://www.kayak.pl/flights/MAD-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-MAD/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "mad-doloty",
-   "nazwa": "Doloty do Madrytu",
-   "scenariusz": "mad",
-   "odcinki": [
-    {
-     "z": "WAW",
-     "do": "MAD",
-     "data": "2027-11-04"
-    },
-    {
-     "z": "MAD",
-     "do": "WAW",
-     "data": "2027-11-14"
-    }
-   ],
-   "trasa": "WAW-MAD 2027-11-04 / MAD-WAW 2027-11-14",
-   "dorosli": 2,
-   "braki": [
-    "wylot 4.11 po 20:00",
-    "noc i minimum 12 h przed Atlantykiem",
-    "powrót zgodny z przylotem z EZE"
-   ],
-   "priorytet": 2,
-   "kayak": "https://www.kayak.pl/flights/WAW-MAD/2027-11-04/MAD-WAW/2027-11-14/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "mad-eze",
-   "nazwa": "MAD - Buenos Aires",
-   "scenariusz": "mad",
-   "odcinki": [
-    {
-     "z": "MAD",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "MAD",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "MAD-EZE 2027-11-05 / EZE-MAD 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/MAD-EZE/2027-11-05/EZE-MAD/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "vie-eze",
-   "nazwa": "VIE - Buenos Aires",
-   "scenariusz": "vie",
-   "odcinki": [
-    {
-     "z": "VIE",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "VIE",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "VIE-EZE 2027-11-05 / EZE-VIE 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/VIE-EZE/2027-11-05/EZE-VIE/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "ber-eze",
-   "nazwa": "BER - Buenos Aires",
-   "scenariusz": "vie",
-   "odcinki": [
-    {
-     "z": "BER",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "BER",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "BER-EZE 2027-11-05 / EZE-BER 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/BER-EZE/2027-11-05/EZE-BER/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "fco-eze",
-   "nazwa": "FCO - Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "FCO",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "FCO",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "FCO-EZE 2027-11-05 / EZE-FCO 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/FCO-EZE/2027-11-05/EZE-FCO/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "cdg-eze",
-   "nazwa": "CDG - Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "CDG",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "CDG",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "CDG-EZE 2027-11-05 / EZE-CDG 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/CDG-EZE/2027-11-05/EZE-CDG/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "ams-eze",
-   "nazwa": "AMS - Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "AMS",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "AMS",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "AMS-EZE 2027-11-05 / EZE-AMS 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/AMS-EZE/2027-11-05/EZE-AMS/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "fra-eze",
-   "nazwa": "FRA - Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "FRA",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "FRA",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "FRA-EZE 2027-11-05 / EZE-FRA 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/FRA-EZE/2027-11-05/EZE-FRA/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "zrh-eze",
-   "nazwa": "ZRH - Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "ZRH",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "ZRH",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "ZRH-EZE 2027-11-05 / EZE-ZRH 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/ZRH-EZE/2027-11-05/EZE-ZRH/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "ist-eze",
-   "nazwa": "IST - Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "IST",
-     "do": "EZE",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "IST",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "IST-EZE 2027-11-05 / EZE-IST 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "dojazd lub doloty z Polski i powrót do 14.11",
-    "loty krajowe, noclegi buforowe i bagaż",
-    "koszt całości i osobna decyzja dla planu B"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/IST-EZE/2027-11-05/EZE-IST/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "scl-openjaw",
-   "nazwa": "Przylot przez SCL, powrót z Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "WAW",
-     "do": "SCL",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "WAW",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "WAW-SCL 2027-11-05 / EZE-WAW 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "SCL-MDZ z przylotem 6.11",
-    "MDZ-BUE 12.11",
-    "bagaż i odpowiednie bufory"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/WAW-SCL/2027-11-05/EZE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-  },
-  {
-   "id": "gru-openjaw",
-   "nazwa": "Przylot przez GRU, powrót z Buenos Aires",
-   "scenariusz": "huby",
-   "odcinki": [
-    {
-     "z": "WAW",
-     "do": "GRU",
-     "data": "2027-11-05"
-    },
-    {
-     "z": "EZE",
-     "do": "WAW",
-     "data": "2027-11-13"
-    }
-   ],
-   "trasa": "WAW-GRU 2027-11-05 / EZE-WAW 2027-11-13",
-   "dorosli": 2,
-   "braki": [
-    "GRU-MDZ z przylotem 6.11",
-    "MDZ-BUE 12.11",
-    "bagaż i odpowiednie bufory"
-   ],
-   "priorytet": 3,
-   "kayak": "https://www.kayak.pl/flights/WAW-GRU/2027-11-05/EZE-WAW/2027-11-13/2adults?sort=price_a",
-   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+   "google": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "wspolnaOferta": true
   }
  ],
  "tropy": [
   {
-   "id": "adf9e595c03d06f7",
-   "tytul": "BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Madrid to Sao Paulo for €587",
-   "opis": "Experience comfort, reliability, and direct service to one of Brazil’s most exciting destinations! LATAM is offering discounted flights to Sao Paulo starting at only €587 for a round trip.",
-   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e587/",
-   "zrodlo": "Fly4free.com",
-   "data": "2026-11-23",
+   "id": "db49c41472767aee",
+   "tytul": "Black Friday: 📢 Vuelos a Lisboa a partir de U$D 889 con Carry On incluido 🔥🔥en Primavera de Europa desde Aeroparque",
+   "opis": "Hay disponibles Lindos vuelos a Lisboa desde Buenos Aires a partir de U$D 889 finales, ida y vuelta, con Carry On y operados por Gol con conexión en Río de […] La entrada Black Friday: 📢 Vuelos a Lisboa a partir de U$D 889 con Carry On incl",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-vuelos-a-lisboa-con-carry-on-incluido-en-primavera-desde-buenos-aires-gol-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 84,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
+  },
+  {
+   "id": "c8aa623d1db683d4",
+   "tytul": "Black Friday: Hoteles RIU en Europa, Estados Unidos o Caribe con Hasta 15 % de descuento 🏨",
+   "opis": "Hay hasta 15% de descuento en Hoteles de la cadena Riu en Ciudades de Estados Unidos, Europa o Caribe. El descuento puede ser pagando en dólares o pesos argentinos, aplicando […] La entrada Black Friday: Hoteles RIU en Europa, Estados Unido",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-riu-en-europa-estados-unidos-o-caribe-con-descuento-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 84,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "da294839ed879eff",
+   "tytul": "Black Friday: Tokio a partir de U$D 1.642 desde Buenos Aires 🍣🏯 con una sola escala y carry on",
+   "opis": "Hay disponibles vuelos a Tokio desde Buenos Aires a partir de U$D 1.642 finales, ida y vuelta con carry on incluido y una sola escala en Madrid. Les dejamos opciones […] La entrada Black Friday: Tokio a partir de U$D 1.642 desde Buenos Aire",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-tokio-desde-buenos-aires-con-una-sola-escala-y-carry-on-iberia-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-26",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 80,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T22:29:06.022588+01:00",
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "547d957fb5a17b75",
+   "tytul": "Un pequeño descuento en canjes Iberia Club por el Black Friday (flojo)",
+   "opis": "La aerolínea Iberia arrancó con sus promociones del Black Friday y, aunque no vimos nada muy tentador en la compra de vuelos, sí aparece un pequeño descuento en canjes Iberia Club. Como de costumbre, chequeamos el tramo directo entre Buenos",
+   "url": "https://www.infoviajera.com/2026/11/un-pequeno-descuento-en-canjes-iberia-club-por-el-black-friday-flojo/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-26",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 80,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "cfabcd42300d1baa",
+   "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
+   "opis": "Nie tak łatwo dostępna i nietania (zazwyczaj) Brazylia teraz dostępna jest w świetnej cenie 🔥 Zainspiruj się poniższą wskazówką, by do Ameryki Południowej wybrać się bez konieczności rozbijania skarbonki 🤑 i na własną rękę odkrywać atrakcje",
+   "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/",
+   "zrodlo": "Fly4free.pl · Ameryka Płd.",
+   "data": "2026-11-30",
    "kategoria": "Inne huby",
-   "priorytet": 70,
+   "priorytet": 64,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -596,16 +235,16 @@
    "status": "trop",
    "rodzaj": "oferta",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
   },
   {
-   "id": "9413d7833d478fdc",
-   "tytul": "Exotic combination of flights 😎 🌴 Cape Verde + Recife, Brazil in one tropical trip from Amsterdam for €526",
-   "opis": "Why settle for one tropical destination when you can explore two? This exotic flight combination from Amsterdam lets you discover the beautiful beaches and volcanic landscapes of Cape Verde before heading to Recife, Brazil, for a taste of S",
-   "url": "https://www.fly4free.com/flight-deals/europe/trip-from-amsterdam-to-cape-verde-and-recife-e526/",
-   "zrodlo": "Fly4free.com",
-   "data": "2026-11-23",
+   "id": "e9cf2a93989ec496",
+   "tytul": "Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta 3 cuotas o super recomendados con muy buena ubicación",
+   "opis": "Les dejamos los mejores precios que encontramos de 2 hoteles muy bien ubicados en Roma que se pueden abonar en cuotas. Tienen tarifa con impuestos incluidos, hay otros precios más […] La entrada Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-02",
    "kategoria": "Doloty / informacje",
    "priorytet": 60,
    "dlaczego": [
@@ -617,16 +256,16 @@
    "status": "trop",
    "rodzaj": "oferta",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
-   "id": "55c85a863959bd75",
-   "tytul": "Ameryka Południowa na ferie za 2308 PLN! 😮🌍 Brazylia 2w1: Rio de Janeiro i Sao Paulo w jednej podróży 🇧🇷🦜",
-   "opis": "Świetna cena za loty w dalekim (i zazwyczaj drogim) kierunku, jakim jest Brazylia 😍 Zainspiruj się poniższą propozycją, by wybrać się tam w szczycie sezonu ☀️ który przypada na nasze ferie zimowe ☃️ Co powiesz na propozycję, by sanki i trad",
-   "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-na-ferie-2308-pln/",
-   "zrodlo": "Fly4free.pl · Ameryka Płd.",
-   "data": "2026-11-17",
+   "id": "adf9e595c03d06f7",
+   "tytul": "BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Madrid to Sao Paulo for €587",
+   "opis": "Experience comfort, reliability, and direct service to one of Brazil’s most exciting destinations! LATAM is offering discounted flights to Sao Paulo starting at only €587 for a round trip.",
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e587/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-11-23",
    "kategoria": "Inne huby",
    "priorytet": 60,
    "dlaczego": [
@@ -640,19 +279,279 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-26T15:17:13.255646+01:00"
   },
   {
-   "id": "8e8d0812a9a230a7",
-   "tytul": "Finalmente, Plus Ultra anuncia la suspensión total de sus operaciones aéreas",
-   "opis": "La aerolínea Plus Ultra finalmente anunció la suspensión total de sus operaciones aéreas a partir de hoy, 23 de noviembre de 2026. Los puntos salientes de su comunicado son los siguientes: Plus Ultra Líneas Aéreas suspende sus operaciones a",
-   "url": "https://www.infoviajera.com/2026/11/finamente-plus-ultra-anuncia-la-suspension-total-de-sus-operaciones-aereas/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-11-24",
+   "id": "f02b896d1f1b3ffb",
+   "tytul": "New York: €595 Non-Stop LEVEL Premium Economy from Barcelona (€735 with Luggage)",
+   "opis": "Budget airline LEVEL is part of the International Airlines Group (Iberia & British Airways) and offers long-haul flights between Barcelona and North and South America. Currently, premium economy tickets to New York are quite affordable. Non",
+   "url": "https://travel-dealz.com/deal/level-premium-economy-boston/",
+   "zrodlo": "Travel-dealz",
+   "data": "2026-12-01",
    "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
+   "ostatniOdczyt": "2026-12-02T03:20:20.558129+01:00"
+  },
+  {
+   "id": "dbb170fe90377212",
+   "tytul": "❗Mega❗ Ameryka Południowa w supercenie 2310 PLN😮🔥 Loty do Boliwii + zwiedzanie Madrytu 🦙🏔️",
+   "opis": "Świetna okazja na podróż do odległej i zazwyczaj trudno dostępnej Boliwii (a przynajmniej w niskich cenach) ✈️🔥 Zainspiruj się poniższą propozycją, by wyruszyć w podróż poza utartym szlakiem, do Santa Cruz de la Sierra - bramy do pobliskich",
+   "url": "https://www.fly4free.pl/mega-ameryka-poludniowa-w-supercenie-boliwia-2310pln/",
+   "zrodlo": "Fly4free.pl · Ameryka Płd.",
+   "data": "2026-11-28",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "fc08e1b018814568",
+   "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
+   "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient",
+   "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+  },
+  {
+   "id": "22d61386b5f0efa9",
+   "tytul": "Black Friday: ¿Te vas a Europa? 🌍 Esta es la Asistencia al Viajero que necesitas y con hasta 70 % OFF 🚑",
+   "opis": "Si aprovechaste este Black Friday para comprar tu próximo vuelo a Europa, te recomendamos que sumes esta Asistencia Al Viajero que tiene ¡TRIPLE descuento! 🚑 Mirá todos los detalles acá […] La entrada Black Friday: ¿Te vas a Europa? 🌍 Esta",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-te-vas-a-europa-esta-es-la-asistencia-al-viajero-que-necesitas-av-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "757bb530095ac1e2",
+   "tytul": "Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando el cupón BFHOTELESMAD26 🏟",
+   "opis": "Hay un cupón de descuento para aplicar en el proceso de compra de Hoteles en Madrid, qué también tiene descuento de hasta 15% abonando con Astro Pay y se pueden […] La entrada Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando e",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-en-madrid-con-off-y-aplicando-el-cupon-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "3779f31fb999c115",
+   "tytul": "Excellent deal! ✌️ Cheap flights from Madrid to Costa Rica, Panama, Peru & Bolivia from €390",
+   "opis": "Discover the incredible diversity of Central and South America with cheap Avianca flights from just €390 return! Whether you're after tropical beaches, lush rainforests, ancient civilisations or breathtaking mountain landscapes, these desti",
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-central-south-america-e390/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-11-26",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 50,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T12:14:54.449318+01:00",
+   "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
+  },
+  {
+   "id": "9413d7833d478fdc",
+   "tytul": "Exotic combination of flights 😎 🌴 Cape Verde + Recife, Brazil in one tropical trip from Amsterdam for €526",
+   "opis": "Why settle for one tropical destination when you can explore two? This exotic flight combination from Amsterdam lets you discover the beautiful beaches and volcanic landscapes of Cape Verde before heading to Recife, Brazil, for a taste of S",
+   "url": "https://www.fly4free.com/flight-deals/europe/trip-from-amsterdam-to-cape-verde-and-recife-e526/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-11-23",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 50,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
+  },
+  {
+   "id": "55c85a863959bd75",
+   "tytul": "Ameryka Południowa na ferie za 2308 PLN! 😮🌍 Brazylia 2w1: Rio de Janeiro i Sao Paulo w jednej podróży 🇧🇷🦜",
+   "opis": "Świetna cena za loty w dalekim (i zazwyczaj drogim) kierunku, jakim jest Brazylia 😍 Zainspiruj się poniższą propozycją, by wybrać się tam w szczycie sezonu ☀️ który przypada na nasze ferie zimowe ☃️ Co powiesz na propozycję, by sanki i trad",
+   "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-na-ferie-2308-pln/",
+   "zrodlo": "Fly4free.pl · Ameryka Płd.",
+   "data": "2026-11-17",
+   "kategoria": "Inne huby",
+   "priorytet": 40,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "potrzebny dalszy lot do Mendozy",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "8e977a4fb8078036",
+   "tytul": "LATAM Chile NS27 Auckland Service Increases",
+   "opis": "Published at 1800PCT 03DEC26 / 0100GMT 04DEC26 LATAM Airlines Chile in Northern summer 2027 season plans to increase service on Santiago de Chile – Auckland route, with the addition of 4th weekly flight from the week of 28MAR27, compared to",
+   "url": "https://www.aeroroutes.com/eng/261203-lans27akl",
+   "zrodlo": "Aeroroutes",
+   "data": "2026-12-04",
+   "kategoria": "Inne huby",
    "priorytet": 30,
    "dlaczego": [
     "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "d357593a43806565",
+   "tytul": "Aerolineas Argentinas NS27 Europe Frequency Changes",
+   "opis": "Published at 1701PCT 03DEC26 / 0001GMT 04DEC26 Aerolineas Argentinas in recent schedule update filed frequency changes to Europe for Northern summer 2027 season. Planned changes as follows. Buenos Aires Ezeiza – Madrid eff 08MAY27 Increase ",
+   "url": "https://www.aeroroutes.com/eng/261203-arns27eu",
+   "zrodlo": "Aeroroutes",
+   "data": "2026-12-04",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "1b2810a7f0fda7e3",
+   "tytul": "American Airlines volvió a los cuatro vuelos diarios a Miami",
+   "opis": "American tiene desde hoy, tal como sucedió el verano pasado, un total de seis vuelos en un mismo día desde Ezeiza hacia los Estados Unidos, de los cuales cuatro son a Miami. Es una operación importante para una sola aerolínea en la Argentin",
+   "url": "https://www.sirchandler.com.ar/2026/12/american-airlines-volvio-a-los-cuatro-vuelos-diarios-a-miami/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-03",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "de03560554c75be3",
+   "tytul": "Cayó bastante la salida de argentinos al exterior, con la excepción de Europa, ¿por qué?",
+   "opis": "En el informe sobre turismo internacional del INDEC del mes de octubre/2026, se observa que cayó la salida de argentinos al exterior; pero hay un destino que es la excepción, Europa, que registró un incremento del 12,8 %. Brasil, el princip",
+   "url": "https://www.infoviajera.com/2026/12/cayo-bastante-la-salida-de-argentinos-al-exterior-con-una-excepcion-europa-por-que/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-01",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T14:46:02.666588+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "43adce8601536818",
+   "tytul": "Más de 240 pasajeros en el primer vuelo de EL AL a Ezeiza",
+   "opis": "Antes del mediodía del 30 de noviembre aterrizará en Ezeiza tras 16 horas de vuelo el Boeing 787-9 de EL AL con 243 pasajeros. Así arrancarán los vuelos regulares entre Tel Aviv y Buenos Aires por primera vez en la historia. La capacidad de",
+   "url": "https://www.sirchandler.com.ar/2026/11/mas-de-240-pasajeros-en-el-primer-vuelo-de-el-al-a-ezeiza/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-30",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires",
     "Wzmianka o listopadzie"
    ],
    "braki": [
@@ -661,8 +560,119 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "6c7ff3c4087e1237",
+   "tytul": "Llegó al aeropuerto de Ezeiza el vuelo inaugural de EL AL desde Tel Aviv (Israel)",
+   "opis": "El aeropuerto internacional de Ezeiza (Buenos Aires, Argentina) recibió hoy, 30 de noviembre de 2026, el vuelo inaugural de la aerolínea EL AL desde Tel Aviv, Israel. De acuerdo con el comunicado oficial enviado por Aeropuertos Argentina, s",
+   "url": "https://www.infoviajera.com/2026/11/llego-al-aeropuerto-de-ezeiza-el-vuelo-inaugural-de-el-al-desde-tel-aviv-israel/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-30",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o listopadzie"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "63b94a96840b08c2",
+   "tytul": "Atención: volvieron a aparecer vuelos de Plus Ultra a Buenos Aires, pero no recomendamos comprar",
+   "opis": "Después de anunciar la suspensión total de sus operaciones aéreas, Plus Ultra volvió a mostrar sus supuestos vuelos disponibles hacia Buenos Aires en su página web. Recordemos que recientemente la compañía había anunciado la suspensión de s",
+   "url": "https://www.infoviajera.com/2026/11/atencion-volvieron-a-aparecer-vuelos-de-plus-ultra-a-buenos-aires-pero-no-recomendamos-comprar/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-29",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
+   "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
+  },
+  {
+   "id": "48c535e59f6e246c",
+   "tytul": "Copa Airlines: casi 100 vuelos semanales a la Argentina",
+   "opis": "Copa Airlines se acerca a los 100 vuelos semanales a la Argentina distribuidos entre seis aeropuertos del país. Actualmente tiene 41 frecuencias semanales en Ezeiza, al borde de los seis vuelos diarios. Antes no podían llegar a eso porque s",
+   "url": "https://www.sirchandler.com.ar/2026/11/copa-airlines-casi-100-vuelos-semanales-a-la-argentina/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-27",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "603bf047d8f87741",
+   "tytul": "Copa Airlines cumple 27 años en Argentina: opera 41 vuelos semanales desde Ezeiza y conecta con más de 85 destinos",
+   "opis": "Copa Airlines cumple 27 años de operaciones en Argentina y nos mandó un comunicado de prensa con buena información sobre su operación desde nuestro país a destinos en el Caribe y los Estados Unidos. Desde su primer vuelo al país, en noviemb",
+   "url": "https://www.infoviajera.com/2026/11/copa-airlines-cumple-27-anos-en-argentina-opera-41-vuelos-semanales-desde-ezeiza-y-conecta-con-mas-de-85-destinos/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-26",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "922bab8b0596eca7",
+   "tytul": "Black Millas del banco BBVA: vuelos a Madrid, Miami y Río de Janeiro con buenos descuentos",
+   "opis": "El programa de millas del banco BBVA está ofreciendo un 30 % de descuento en vuelos a Madrid, Miami y Río de Janeiro para una amplia variedad de fechas. De acuerdo con las condiciones, podemos optar por un 30 % de descuento en la cantidad d",
+   "url": "https://www.infoviajera.com/2026/11/black-millas-del-banco-bbva-vuelos-a-madrid-miami-y-rio-de-janeiro-con-buenos-descuentos/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-25",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "a2a6fde3cb653293",
@@ -685,7 +695,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
   },
   {
    "id": "2be40396b1d1beb7",
@@ -707,7 +717,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
   },
   {
    "id": "d31ab7de7d020dc6",
@@ -729,64 +739,19 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
   },
   {
-   "id": "7ca0feb84ebe905a",
-   "tytul": "Avianca cubre a los pasajeros de Plus Ultra que ya hayan arrancado el viaje",
-   "opis": "Ante la suspensión de los vuelos de Plus Ultra entre Madrid y Buenos Aires, y también con Lima, Avianca anunció que ayudará a los pasajeros afectados a regresar a sus destinos, utilizando sus vuelos con conexión en Bogotá. La aerolínea colo",
-   "url": "https://www.sirchandler.com.ar/2026/11/avianca-cubre-a-los-pasajeros-de-plus-ultra-que-ya-hayan-arrancado-el-viaje/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-19",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
-  },
-  {
-   "id": "b2fd2a97b09ebf3d",
-   "tytul": "Córdoba, Tucumán y Rosario los que más crecieron en pasajeros internacionales este año",
-   "opis": "Los aeropuertos argentinos registraron un crecimiento del 10% en el movimiento de pasajeros internacionales durante los primeros diez meses de 2026, pero el dato más interesante aparece al separar los aeropuertos de Buenos Aires de los del",
-   "url": "https://www.sirchandler.com.ar/2026/11/cordoba-tucuman-y-rosario-los-que-mas-crecieron-en-pasajeros-internacionales-este-ano/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-19",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
-  },
-  {
-   "id": "651592428c28ffcc",
-   "tytul": "KLM bajará una frecuencia semanal durante tres meses de 2027",
-   "opis": "KLM dejará el vuelo diario entre Amsterdam y Ezeiza, con la continuación a Santiago de Chile durante poco más de tres meses de 2027. Esto será en la temporada alta del hemisferio norte y sería por limitación de flota. Las fechas informadas",
-   "url": "https://www.sirchandler.com.ar/2026/11/klm-bajara-una-frecuencia-semanal-durante-tres-meses-de-2027/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-19",
+   "id": "5b1ad63b01c316fb",
+   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
+   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
+   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-11-27",
    "kategoria": "Inne huby",
-   "priorytet": 30,
+   "priorytet": 29,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
    ],
    "braki": [
     "znaczenie informacji dla planowanego połączenia"
@@ -794,16 +759,16 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
   },
   {
-   "id": "786db17835563deb",
-   "tytul": "Plus Ultra habría operado su último vuelo y podría cerrar definitivamente",
-   "opis": "Esta mañana española habría aterrizado el último vuelo de Plus Ultra, proveniente de Caracas, el último destino que había dejado operativo la aerolínea. Si bien se informó que la aerolínea cortaba los vuelos de Lima y Ezeiza, pero que mante",
-   "url": "https://www.sirchandler.com.ar/2026/11/plus-ultra-habria-operado-su-ultimo-vuelo-y-podria-cerrar-definitivamente/",
+   "id": "14c46c0949ebae8f",
+   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
+   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego ",
+   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
    "zrodlo": "Sir Chandler",
-   "data": "2026-11-23",
+   "data": "2026-12-02",
    "kategoria": "Doloty / informacje",
    "priorytet": 25,
    "dlaczego": [
@@ -815,16 +780,60 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
   },
   {
-   "id": "a4d92438631ffbf3",
-   "tytul": "Plus Ultra suspendió sus vuelos entre Madrid y Ezeiza oficialmente",
-   "opis": "Anoche Plus Ultra envió un comunicado informando la suspensión total de los vuelos entre Madrid y Ezeiza desde el 17 de noviembre. Es «Hasta nuevo aviso» y ponen un link para los reclamos de las compras directas, aclarando que si fue por ag",
-   "url": "https://www.sirchandler.com.ar/2026/11/plus-ultra-suspendio-sus-vuelos-entre-madrid-y-ezeiza-oficialmente/",
+   "id": "7ca0feb84ebe905a",
+   "tytul": "Avianca cubre a los pasajeros de Plus Ultra que ya hayan arrancado el viaje",
+   "opis": "Ante la suspensión de los vuelos de Plus Ultra entre Madrid y Buenos Aires, y también con Lima, Avianca anunció que ayudará a los pasajeros afectados a regresar a sus destinos, utilizando sus vuelos con conexión en Bogotá. La aerolínea colo",
+   "url": "https://www.sirchandler.com.ar/2026/11/avianca-cubre-a-los-pasajeros-de-plus-ultra-que-ya-hayan-arrancado-el-viaje/",
    "zrodlo": "Sir Chandler",
-   "data": "2026-11-17",
+   "data": "2026-11-19",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
+  },
+  {
+   "id": "b2fd2a97b09ebf3d",
+   "tytul": "Córdoba, Tucumán y Rosario los que más crecieron en pasajeros internacionales este año",
+   "opis": "Los aeropuertos argentinos registraron un crecimiento del 10% en el movimiento de pasajeros internacionales durante los primeros diez meses de 2026, pero el dato más interesante aparece al separar los aeropuertos de Buenos Aires de los del",
+   "url": "https://www.sirchandler.com.ar/2026/11/cordoba-tucuman-y-rosario-los-que-mas-crecieron-en-pasajeros-internacionales-este-ano/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-19",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
+  },
+  {
+   "id": "8e8d0812a9a230a7",
+   "tytul": "Finalmente, Plus Ultra anuncia la suspensión total de sus operaciones aéreas",
+   "opis": "La aerolínea Plus Ultra finalmente anunció la suspensión total de sus operaciones aéreas a partir de hoy, 23 de noviembre de 2026. Los puntos salientes de su comunicado son los siguientes: Plus Ultra Líneas Aéreas suspende sus operaciones a",
+   "url": "https://www.infoviajera.com/2026/11/finamente-plus-ultra-anuncia-la-suspension-total-de-sus-operaciones-aereas/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-24",
    "kategoria": "Doloty / informacje",
    "priorytet": 23,
    "dlaczego": [
@@ -838,7 +847,316 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
+  },
+  {
+   "id": "5d37a8a4394fea6d",
+   "tytul": "Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg",
+   "opis": "69,98zł - Media Expert Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg. Cena z kodem obowiązuje do 20.12.2026 r. do godz. 23:59. DALLMAYR Crema d'Oro S",
+   "url": "https://www.pepper.pl/promocje/kawa-ziarnista-dallmayr-crema-doro-1-kg-darmowa-dostawa-inpost-paczkomat-opis-doro-selektion-sudamerika-1-kg-prodomo-crema-1-kg-1405932",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-01",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "d447926fc2702b75",
+   "tytul": "Tienda León metió Starlink en su servicio a Mar del Plata ¿Ya es un básico de los micros?",
+   "opis": "Ayer en Ezeiza me crucé con un micro de Tienda León que llegaba de Mar del Plata. Para mi sorpresa, porque no lo sabía aun, tenía el logo de Starlink como ya habían puesto muchas otras empresas. No se si lo pusieron también en el servicio d",
+   "url": "https://www.sirchandler.com.ar/2026/12/tienda-leon-metio-starlink-en-su-servicio-a-mar-del-plata-ya-es-un-basico-de-los-micros/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-01",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "e6fd09f480974ccd",
+   "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
+   "opis": "Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui",
+   "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-30",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "46b0d26fd6604834",
+   "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
+   "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
+   "url": "https://www.sirchandler.com.ar/2026/11/vuelo-desde-rio-de-janeiro-a-amsterdam-en-la-premium-economy-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-28",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
+   "ostatniOdczyt": "2026-12-04T14:56:29.802638+01:00"
+  },
+  {
+   "id": "79f971e9dfa31e00",
+   "tytul": "Madrid + Roma a partir de U$D 1.172 desde Buenos Aires con Carry On y 2 de 3 tramos directos 🎉🥳",
+   "opis": "Hay muy buenas tarifas de vuelos desde Buenos Aires a Madrid, Madrid a Roma y Roma a Buenos Aires a partir de U$D 1.172, ida y vuelta. MUY IMPORTANTE: cuando […] La entrada Madrid + Roma a partir de U$D 1.172 desde Buenos Aires con Carry On",
+   "url": "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-02",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
+  },
+  {
+   "id": "8de2018865acd841",
+   "tytul": "Lisboa + Madrid a partir de U$D 1.120 desde Buenos Aires con Carry On 🛄🌍",
+   "opis": "Hay muy buenas tarifas de vuelos desde Buenos Aires a Lisboa, Lisboa a Madrid y Madrid a Buenos Aires a partir de U$D 1.120, ida y vuelta. MUY IMPORTANTE: cuando […] La entrada Lisboa + Madrid a partir de U$D 1.120 desde Buenos Aires con Ca",
+   "url": "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-md-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-01",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
+   "ostatniOdczyt": "2026-12-02T03:20:20.558129+01:00"
+  },
+  {
+   "id": "dc3494e32c02b420",
+   "tytul": "Black Friday: Vuelos Directos a Roma con Equipaje despachado 🧳 a partir de U$D 1.280 desde Buenos Aires 🍝",
+   "opis": "Hay disponibles vuelos Directos a Roma con Equipaje despachado 🧳 desde Buenos Aires a partir de U$D 1.280 finales, ida y vuelta, abonando con Débito. Les dejamos opciones para que […] La entrada Black Friday: Vuelos Directos a Roma con Equi",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-vuelos-directos-a-roma-con-equipaje-despachado-desde-buenos-aires-ita-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-28",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
+   "ostatniOdczyt": "2026-11-29T21:29:01.975706+01:00"
+  },
+  {
+   "id": "d69a4828a8caa781",
+   "tytul": "Black Friday ¡Último DÍA! 🚨Vuelos Directos a Madrid a partir de U$D 980 🧳 con Carry On desde Buenos Aires",
+   "opis": "Se consigue un buen descuento para vuelos DIRECTOS a Madrid, operados por Aerolíneas Argentinas, aplicando el código BFMADRID26. Les dejamos opciones para que aprovechen el descuento: La entrada Black Friday ¡Último DÍA! 🚨Vuelos Directos a",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-ultimo-dia-vuelos-directos-a-madrid-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-28",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-11-29T08:23:07.016813+01:00",
+   "ostatniOdczyt": "2026-11-29T21:29:01.975706+01:00"
+  },
+  {
+   "id": "01168d606d9ad9dc",
+   "tytul": "Black Friday en Smiles: vuelos a Estados Unidos, el Caribe, Europa y Brasil para reservar ahora y pagar en 2027",
+   "opis": "Smiles Argentina lanzó su campaña de Black Friday, con promociones para volar desde Buenos Aires a distintos destinos de América y Europa. Una de las ventajas de la propuesta es que se puede aprovechar Viaje Fácil para reservar un vuelo has",
+   "url": "https://www.infoviajera.com/2026/11/black-friday-en-smiles-vuelos-a-estados-unidos-el-caribe-europa-y-brasil-para-reservar-ahora-y-pagar-en-2027/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-27",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "635958536e40eddc",
+   "tytul": "Black Friday: Las mejores actividades para hacer en París desde U$D 20 con descuentos 🥐👨‍🎨",
+   "opis": "En este post les dejamos las visitas guiadas y excursiones en Español más populares que se pueden hacer en París, con precios a partir de U$D 20 por persona. Es […] La entrada Black Friday: Las mejores actividades para hacer en París desde",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-las-mejores-actividades-para-hacer-en-paris-con-descuentos.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-26",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T15:10:49.811669+01:00",
+   "ostatniOdczyt": "2026-11-26T15:17:13.255646+01:00"
+  },
+  {
+   "id": "6c42d56997fbc500",
+   "tytul": "Okazja zbiorcza: piłki marki Adidas l Tango Rosario 65.40zł, Trionda Club 70.85zł i wiele innych...",
+   "opis": "65,40zł - adidas Tango Rosario 65,40 z 109 Link Trionda Club 70,85 z 109 Link UEFA Champions League 26/27 Real Madrid Club 69,97 z 74.96 Link Trionda Club #2 76,30 z 109 Link PKO BP Ekstraklasa, piłka treningowa 90,30 z 129 Link Piłka klubo",
+   "url": "https://www.pepper.pl/promocje/okazja-zbiorcza-pilki-marki-adidas-l-tango-rosario-6540zl-trionda-club-7085zl-i-wiele-innych-1401325",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-11-26",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T15:10:49.811669+01:00",
+   "ostatniOdczyt": "2026-11-26T15:17:13.255646+01:00"
+  },
+  {
+   "id": "bde8170c5b98bff3",
+   "tytul": "Black Friday: ¡Increiblee! ✈️ Vuelos a Madrid 🥘a partir de U$D 700 con Carry On desde Aeroparque 🤩",
+   "opis": "Hay muy buenos Vuelos a Madrid desde Aeroparque a partir de U$D 700 finales, ida y vuelta, con Carry On incluido. Fechas en Primavera y verano de allá ✈️ Tarifa […] La entrada Black Friday: ¡Increiblee! ✈️ Vuelos a Madrid 🥘a partir de U$D 7",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-increiblee-vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-26",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-11-26T14:19:43.016510+01:00",
+   "ostatniOdczyt": "2026-11-26T15:17:13.255646+01:00"
+  },
+  {
+   "id": "e6a101573ab5bdca",
+   "tytul": "Black Friday: ¡Para Aprovechar! Vuelos a París 🥐 a partir de U$D 975 🔥 con Carry On 🧳 desde Buenos Aires",
+   "opis": "Encontramos Vuelos a París desde Buenos Aires a partir de U$D 975 con Carry On incluido en el precio final, ida y vuelta. Los viajes son operados por Avianca con […] La entrada Black Friday: ¡Para Aprovechar! Vuelos a París 🥐 a partir de U$",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-vuelos-a-paris-con-carry-on-desde-buenos-aires-avianca-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-26",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-11-26T22:29:06.022588+01:00",
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "786db17835563deb",
+   "tytul": "Plus Ultra habría operado su último vuelo y podría cerrar definitivamente",
+   "opis": "Esta mañana española habría aterrizado el último vuelo de Plus Ultra, proveniente de Caracas, el último destino que había dejado operativo la aerolínea. Si bien se informó que la aerolínea cortaba los vuelos de Lima y Ezeiza, pero que mante",
+   "url": "https://www.sirchandler.com.ar/2026/11/plus-ultra-habria-operado-su-ultimo-vuelo-y-podria-cerrar-definitivamente/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-23",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "8a76a3d660d54c97",
@@ -848,7 +1166,7 @@
    "zrodlo": "Sir Chandler",
    "data": "2026-11-21",
    "kategoria": "Doloty / informacje",
-   "priorytet": 19,
+   "priorytet": 15,
    "dlaczego": [
     "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
    ],
@@ -859,19 +1177,20 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
   },
   {
-   "id": "501e162c293fc305",
-   "tytul": "El limbo de los pasajes de Plus Ultra desde el 15 de diciembre",
-   "opis": "Ayer se conoció oficialmente que Plus Ultra cortaba las operaciones entre Madrid y Ezeiza, además de Lima. Básicamente sólo volarán a Caracas. En el comunicado que pusieron inicialmente, la suspensión era por tiempo indefinido. Pero lectore",
-   "url": "https://www.sirchandler.com.ar/2026/11/el-limbo-de-los-pasajes-de-plus-ultra-desde-el-15-de-diciembre/",
+   "id": "651592428c28ffcc",
+   "tytul": "KLM bajará una frecuencia semanal durante tres meses de 2027",
+   "opis": "KLM dejará el vuelo diario entre Amsterdam y Ezeiza, con la continuación a Santiago de Chile durante poco más de tres meses de 2027. Esto será en la temporada alta del hemisferio norte y sería por limitación de flota. Las fechas informadas",
+   "url": "https://www.sirchandler.com.ar/2026/11/klm-bajara-una-frecuencia-semanal-durante-tres-meses-de-2027/",
    "zrodlo": "Sir Chandler",
-   "data": "2026-11-18",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
+   "data": "2026-11-19",
+   "kategoria": "Inne huby",
+   "priorytet": 13,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
    ],
    "braki": [
     "znaczenie informacji dla planowanego połączenia"
@@ -880,28 +1199,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
-  },
-  {
-   "id": "9813bc91a5ec741e",
-   "tytul": "Área de espera gratis en Ezeiza – EDITADO: volvió a funcionar",
-   "opis": "En Ezeiza hace ya varios años hay un área de espera gratuito DENTRO DEL AEROPUERTO. Esto lo mostré cuando se inauguró, hice el video con la ubicación, tratando de combatir el peligroso espacio que usan muchos autos para esperar que llegue a",
-   "url": "https://www.sirchandler.com.ar/2026/11/area-de-espera-gratis-en-ezeiza-cerrada-temporalmente-por-un-incidente/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-18",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
   },
   {
    "id": "b9ef291833dbfbe2",
@@ -911,7 +1209,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-25",
    "kategoria": "Doloty / informacje",
-   "priorytet": 15,
+   "priorytet": 10,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -923,23 +1221,196 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T11:03:15.709322+01:00"
+   "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "a4d92438631ffbf3",
+   "tytul": "Plus Ultra suspendió sus vuelos entre Madrid y Ezeiza oficialmente",
+   "opis": "Anoche Plus Ultra envió un comunicado informando la suspensión total de los vuelos entre Madrid y Ezeiza desde el 17 de noviembre. Es «Hasta nuevo aviso» y ponen un link para los reclamos de las compras directas, aclarando que si fue por ag",
+   "url": "https://www.sirchandler.com.ar/2026/11/plus-ultra-suspendio-sus-vuelos-entre-madrid-y-ezeiza-oficialmente/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-17",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 3,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o listopadzie"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "501e162c293fc305",
+   "tytul": "El limbo de los pasajes de Plus Ultra desde el 15 de diciembre",
+   "opis": "Ayer se conoció oficialmente que Plus Ultra cortaba las operaciones entre Madrid y Ezeiza, además de Lima. Básicamente sólo volarán a Caracas. En el comunicado que pusieron inicialmente, la suspensión era por tiempo indefinido. Pero lectore",
+   "url": "https://www.sirchandler.com.ar/2026/11/el-limbo-de-los-pasajes-de-plus-ultra-desde-el-15-de-diciembre/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-18",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "9813bc91a5ec741e",
+   "tytul": "Área de espera gratis en Ezeiza – EDITADO: volvió a funcionar",
+   "opis": "En Ezeiza hace ya varios años hay un área de espera gratuito DENTRO DEL AEROPUERTO. Esto lo mostré cuando se inauguró, hice el video con la ubicación, tratando de combatir el peligroso espacio que usan muchos autos para esperar que llegue a",
+   "url": "https://www.sirchandler.com.ar/2026/11/area-de-espera-gratis-en-ezeiza-cerrada-temporalmente-por-un-incidente/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-18",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
   }
  ],
  "wyceny": [],
- "zapytania": {},
+ "zapytania": {
+  "calosc-2027-11-05": {
+   "status": "sprawdzanie ręczne",
+   "opis": "Limit API przeznaczony tylko na bilet Warszawa-Buenos-Warszawa."
+  },
+  "openjaw-2027-11-05": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "eze-2027-11-05": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "mdz-bue": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "calosc-2027-11-04": {
+   "status": "sprawdzanie ręczne",
+   "opis": "Limit API przeznaczony tylko na bilet Warszawa-Buenos-Warszawa."
+  },
+  "openjaw-2027-11-04": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "eze-2027-11-04": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "krajowe": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "mad-stopover": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "mad-doloty": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "mad-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "vie-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "ber-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "fco-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "cdg-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "ams-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "fra-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "zrh-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "ist-eze": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "scl-openjaw": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "gru-openjaw": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "calosc-osobne-2027-11-05": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "calosc-osobne-2027-11-04": {
+   "status": "oczekuje na kalendarz",
+   "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
+  },
+  "buenos-2027-11-05": {
+   "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
+   "status": "luka",
+   "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit"
+  },
+  "buenos-2027-11-04": {
+   "status": "sprawdzanie ręczne",
+   "opis": "Wyszukaj całą trasę w bezpłatnym formularzu linii lub porównywarki."
+  }
+ },
  "limity": {
-  "miesiac": "2026-11",
-  "dzien": "2026-11-26",
-  "miesiacZapytania": 0,
-  "dzienZapytania": 0
+  "miesiac": "2026-12",
+  "dzien": "2026-12-04",
+  "miesiacZapytania": 1,
+  "dzienZapytania": 1
  },
  "konfiguracjaLimitow": {
-  "limitDzien": 7,
-  "limitMiesiac": 210,
-  "limitPrzebieg": 4,
+  "kalendarzPotwierdzonyDo": "2027-10-21",
+  "kalendarzSprawdzono": "2026-11-26",
+  "limitDzien": 3,
+  "limitMiesiac": 60,
+  "limitPrzebieg": 3,
   "waznoscGodziny": 24,
-  "minPrzerwaMinuty": 60
+  "minPrzerwaMinuty": 1440,
+  "enabled": true,
+  "tryb": "buenos-oszczedny",
+  "progRozwinieciaPara": 6600,
+  "sondaPozaKalendarzem": true,
+  "ponowienieBleduDni": 7
  },
  "zrodlaReczne": [
   {
@@ -968,14 +1439,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-11-26T11:03:15+01:00",
+  "sprawdzono": "2026-12-04T14:56:29+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -983,7 +1454,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -991,7 +1462,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -999,7 +1470,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1007,7 +1478,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1015,15 +1486,16 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
-    "wpisy": 9,
-    "ok": true
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "The read operation timed out"
    },
    {
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1031,7 +1503,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1040,23 +1512,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
-    "wpisy": 32,
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
+    "wpisy": 31,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
-    "wpisy": 67,
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
+    "wpisy": 45,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1064,7 +1536,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1072,7 +1544,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1080,7 +1552,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1088,15 +1560,30 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-11-26T11:03:15+01:00",
+    "sprawdzono": "2026-12-04T14:56:29+01:00",
     "wpisy": 20,
     "ok": true
    }
   ]
  },
  "ceny": {
-  "status": "wymaga podłączenia",
-  "opis": "Automatyczne ceny czekają na konto SerpApi i klucz zapisany jako sekret repozytorium. Tropy RSS działają bez konta."
+  "status": "błąd źródła",
+  "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit",
+  "ostatniaProba": "2026-12-04T14:56:29.802638+01:00",
+  "ponowPo": "2026-12-11T14:56:29.802638+01:00",
+  "zapytaniaOstatniejProby": 1
+ },
+ "sondy": {
+  "buenos-2027-11-05": {
+   "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
+   "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
+   "dorosli": 2,
+   "waluta": "PLN",
+   "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "status": "luka",
+   "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit",
+   "zapytania": 1
+  }
  },
  "uwaga": "Tropy i ceny porównywarki wymagają weryfikacji. Gotowe do zakupu oferty pokazuje osobny panel z pełnymi warunkami."
 }
