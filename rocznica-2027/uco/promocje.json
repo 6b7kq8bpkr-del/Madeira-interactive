@@ -1,7 +1,7 @@
 {
  "zaktualizowano": "2026-12-04",
  "nastepny": "2026-12-05",
- "status": "4.12 09:13: radar odczytał 11 z 15 kanałów (3 tropy), żaden nie jest promocją obejmującą listopad 2027 z Warszawy. Nowa informacja to tylko zwiększenie lotów Aerolíneas do Madrytu i Rzymu latem 2027. Komentarze, forum i część kanałów pozostają lukami.",
+ "status": "4.12 11:59: radar 13/15 kanałów oraz bezpośredni odczyt forum Turkish i UA/LH, Pepper, Secret Flying i kampanii linii. Nie znaleziono potwierdzonej promocji WAW-Buenos na 5-13.11.2027 do 6000 zł za parę. Travel-Dealz i część komentarzy pozostają lukami; szczegóły pokrycia w dashboardzie.",
  "zrodla": [
   "fly4free.pl (tag argentyna, Ameryka Południowa)",
   "forum fly4free.pl",
@@ -16,7 +16,7 @@
  ],
  "wpisy": [
   {
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "zrodlo": "Turkish Airlines",
    "tytul": "Eastern Europe - kampania do 4 grudnia",
    "url": "https://www.turkishairlines.com/en/flight-deals-discover-the-world-from-eastern-europe",
@@ -25,7 +25,7 @@
    "terminy": "zakup 24.11-4.12.2026; podróże zależnie od miasta do 30.04 lub 31.05.2027",
    "bagaz": "do potwierdzenia w taryfie",
    "pasuje": "nie",
-   "ocena": "Sprawdzono oficjalne warunki 3.12 wieczorem. Kampania nie obejmuje listopada 2027. Nie jest ofertą do Buenos dla dwóch osób i nie uzasadnia ponawiania odrzuconego rozkładu."
+   "ocena": "Ponownie odczytano oficjalne warunki 4.12. Podróże zależnie od miasta do kwietnia lub maja 2027, bez Warszawy w tabeli. Listopad 2027 poza kampanią; brak oferty na nasze daty."
   },
   {
    "data": "2026-12-03",
