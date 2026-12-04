@@ -1,5 +1,9 @@
 # Monitoring lotów: pełna podróż i Buenos Aires
 
+## Tryb mieszany od 4.12.2026
+
+Nowa zgoda użytkownika zastępuje wcześniejszy zakaz API. Warszawa-Buenos-Warszawa: jedna sonda dziennie, naprzemiennie oba dopuszczalne wyloty, maks. 3 zapytania dziennie i 60 miesięcznie. Tylko wynik do 6600 zł za parę rozwijamy o powrót i wspólną ofertę linii; cel nadal 6000 zł. Po błędzie pierwszej sondy 7 dni przerwy API. Formularze linii, fora i promocje pozostają w rytmie czterech kontroli dziennie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
+
 ## Priorytet od 3.12.2026: Buenos najpierw
 
 Główny cel użytkownika: **WAW-BUE-WAW do 6000 zł za parę**, 2 dorosłych, jeden chroniony bilet główny i kabinowy na wszystkich odcinkach. Mendoza może być kupiona później na osobnych biletach. Nie zmieniaj dat: WAW 5.11.2027 lub 4.11 po 20:00; Buenos rano 6.11 (przed 12:00), MDZ 6.11, MDZ-BUE 12.11 do 15:59, BUE 13.11 od 18:00, WAW najpóźniej 14.11. Stopover co najmniej 24 h. Standard: do 2 przesiadek, 30 h/kierunek i przesiadki 2-8 h, bez zmiany lotniska wewnątrz biletu głównego.
@@ -14,7 +18,7 @@ Nadal porównuj pełny chroniony WAW-MDZ / MDZ-BUE / BUE-WAW oraz rozbicia open-
 
 Jeden istniejący monitoring, cztery kontrole codziennie: **9:00, 13:00, 18:00 i 21:00 Europe/Warsaw**. Rano pełny przegląd formularzy KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas, dla obu dopuszczalnych wylotów. Pozostałe kontrole: odświeżenie najlepszej zgodnej oferty, nowych tropów oraz luk. Nie powtarzaj niezgodnego rozkładu ani blokady w kółko bez przesłanki zmiany.
 
-Każdy przebieg sprawdza nowe promocje linii oraz publiczne wpisy i komentarze opisanych niżej portali i forów od ostatniego odczytu. Rano pełne pokrycie, później nowe treści; po przerwie uzupełnij pominięty okres. Sprawdź okres podróży i sprzedaży, dostępność kodu rabatowego dla użytkownika, bagaż i dwa miejsca. Ceny potwierdzaj bezpośrednio u linii, bez API cen. Porównywarki tylko pomocniczo dla konkretnego tropu, bez obowiązku dwóch rodzin. Partnerzy sprzedający te same rejsy nie są niezależnymi potwierdzeniami.
+Każdy przebieg sprawdza nowe promocje linii oraz publiczne wpisy i komentarze opisanych niżej portali i forów od ostatniego odczytu. Rano pełne pokrycie, później nowe treści; po przerwie uzupełnij pominięty okres. Sprawdź okres podróży i sprzedaży, dostępność kodu rabatowego dla użytkownika, bagaż i dwa miejsca. Ceny z API traktuj jako tropy; potwierdzaj je bezpośrednio u linii. Porównywarki tylko pomocniczo dla konkretnego tropu, bez obowiązku dwóch rodzin. Partnerzy sprzedający te same rejsy nie są niezależnymi potwierdzeniami.
 
 Po każdym rzeczywistym przebiegu aktualizuj i publikuj dashboard zgodnie z RAPORT.md, zachowując historię i czasy nieodświeżonych źródeł. Przed zapisem porównaj aktualny main; nie nadpisuj nowszych wyników innych zadań. Nie twórz drugiego harmonogramu. Publiczny skaner RSS nadal działa osobno co 6 h. Ustawienie harmonogramu nie jest odczytem cen ani dowodem działania przeglądarki. CAPTCHA, błąd lub brak dostępu to luka; nie obchodź blokad. Zapisuj dokładnie sprawdzone daty, kombinacje i brakujące źródła. Nie odnawiaj ceny ani daty starego raportu dla samego zaliczenia testu.
 
@@ -39,7 +43,7 @@ Dopuszczalne granice w `reguly.superOkazje`: przesiadka od 1 h 45 min, w BUE od 
 
 Zapisz kandydata w `loty.json.oferty`. `UcoFlights.rank` wyznacza `compromise` oraz konkretne `deviations`; nie wpisuj tych etykiet ręcznie i nie ustawiaj `ready`. Pokazuj cenę pary, każde odstępstwo i - tylko gdy istnieje porównywalna bieżąca pełna wycena - oszczędność. Wygodniejsza oferta w tej samej lub niższej cenie wyklucza kategorię super okazji z kompromisem. Przy braku ceny porównawczej nazwij tę lukę. Nie porównuj szacunków ani historycznych testów z aktualną ceną. Oferta z kompromisem jest do rozważenia; nie trafia do `raport.calosc` ani do automatycznego werdyktu „kupować”.
 
-**Zakaz API cen od 26.11.2026:** nie wywołuj SerpApi, nie uruchamiaj rzeczywistych testów, nie podnoś limitów i nie włączaj `serpapi.enabled`. Zakaz dotyczy wszystkich dat i nie wygasa po otwarciu listopada. Dozwolone: bezpłatne formularze, portale, RSS i fora. Testy kodu wyłącznie offline z atrapami dostawców.
+**API od 4.12.2026:** wyłącznie oszczędny skan Buenos zgodnie z WYSZUKIWARKA.md. Nie używaj limitu na Mendozę, inne daty lub testy historyczne. Regresje kodu wyłącznie offline.
 
 Porównywarki są pomocnicze; Kayak/Momondo liczą się jako jedna rodzina. Obiecujące wyniki potwierdzaj bezpośrednio u linii. Brak dostępu lub wyceny zapisuj jako lukę. Na wcześniejsze daty można sprawdzać działanie formularza, lecz nie traktować ceny jako oferty na rocznicę.
 
@@ -98,7 +102,7 @@ Pierwszy panel w Lotach pokazuje Buenos z `loty.json.buenos`. Niżej panel pełn
 
 Wyniki ręcznych testów u linii zapisujemy także w `data/badania-lotow.json`, z datą badania, terminem podróży, pełną ceną dla pary (lub null), wynikiem, brakami i następnym krokiem. Po zmianie uruchamiamy `build.py`. Dane techniczne pozostają w `diagnostics/`; publiczny rejestr nie zawiera identyfikatorów sesji, danych pasażerów ani sekretów. Testy są historyczne i nie są automatycznie odświeżanymi ofertami.
 
-Priorytet badań: KLM/Air France przez GRU/SCL, Iberia przez MAD, próba pełnej wyceny WAW w Aerolíneas. Każdorazowo cała trasa i 2 dorosłych, oba dopuszczalne wyloty; dokładne godziny, ochrona wszystkich partnerów i podręczny. Nie powtarzać odrzuconej kombinacji bez zmiany daty/rejsu albo nowej przesłanki. Próbę zablokowanego formularza zapisywać jako lukę, nie brak lotów. Nowe źródło nie jest niezależnym potwierdzeniem, jeśli pokazuje tę samą taryfę partnerów. Nie włączać API.
+Priorytet badań: KLM/Air France przez GRU/SCL, Iberia przez MAD, próba pełnej wyceny WAW w Aerolíneas. Każdorazowo cała trasa i 2 dorosłych, oba dopuszczalne wyloty; dokładne godziny, ochrona wszystkich partnerów i podręczny. Nie powtarzać odrzuconej kombinacji bez zmiany daty/rejsu albo nowej przesłanki. Próbę zablokowanego formularza zapisywać jako lukę, nie brak lotów. Nowe źródło nie jest niezależnym potwierdzeniem, jeśli pokazuje tę samą taryfę partnerów. API tylko w opisanym wyżej oszczędnym skanie Buenos.
 
 ### Pulpit i historia pełnych cen
 

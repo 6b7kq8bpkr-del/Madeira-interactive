@@ -13,7 +13,7 @@ finder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(finder)
 PRODUCTION_CONFIG = finder.read(SRC / 'data/wyszukiwarka.json')
 CONFIG = copy.deepcopy(PRODUCTION_CONFIG)
-CONFIG['serpapi']['enabled'] = True  # exclusively for fake providers below
+CONFIG['serpapi'].update(enabled=True, tryb='legacy-test', limitDzien=7, limitMiesiac=210, limitPrzebieg=4, minPrzerwaMinuty=60)  # fake providers only
 PROGRAM = finder.read(SRC / 'data/program.json')
 NOW = dt.datetime(2026, 11, 26, 10, tzinfo=finder.WARSAW)
 RSS = {'sprawdzono': NOW.isoformat(), 'stan': 'czesciowy', 'kanaly': [{'zrodlo':'Test', 'ok':False}], 'trafienia':[]}
@@ -44,7 +44,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(plan), 4)
         buenos = [q for q in plan if q['scenariusz'] == 'buenos']
         self.assertEqual(len(buenos), 2)
-        self.assertTrue(all(q['manualOnly'] and len(q['odcinki']) == 2 and q['odcinki'][-1]['data'] == '2027-11-13' for q in buenos))
+        self.assertTrue(all(not q.get('manualOnly') and len(q['odcinki']) == 2 and q['odcinki'][-1]['data'] == '2027-11-13' for q in buenos))
         self.assertTrue(all(q['wspolnaOferta'] and q['odcinki'][0]['z']=='WAW' and q['odcinki'][-1]['do']=='WAW' for q in plan))
 
     def test_earlier_departure_and_return_times_are_sent(self):
@@ -370,7 +370,7 @@ class Tests(unittest.TestCase):
 
     def test_disabled_api_blocks_normal_and_manual_even_with_key_and_open_calendar(self):
         config=copy.deepcopy(PRODUCTION_CONFIG)
-        self.assertIs(config['serpapi']['enabled'],False)
+        config['serpapi']['enabled'] = False
         config['serpapi']['kalendarzPotwierdzonyDo']='2027-12-31'
         old={'limity':dict(finder.Quota({},CONFIG['serpapi'],NOW).state,dzienZapytania=15,miesiacZapytania=15)}
         def forbidden(*args): self.fail('Provider must not even be constructed')
@@ -401,6 +401,85 @@ class Tests(unittest.TestCase):
             with patch.object(finder.rss,'scan',side_effect=AssertionError('no request')):
                 s=finder.collect(Path(d)/'out.json',CONFIG,PROGRAM,now=NOW.replace(year=2027,month=9,day=1))
             self.assertEqual(s['ceny']['status'],'zakończony')
+
+    def mixed_run(self, replies, previous=None, now=NOW):
+        calls=[]
+        class Fake:
+            def __init__(self,key,quota,checkpoint): self.quota,self.checkpoint=quota,checkpoint
+            def search(self,params):
+                self.quota.charge(); self.checkpoint(); calls.append(dict(params))
+                reply=replies.pop(0)
+                if isinstance(reply,Exception): raise reply
+                return reply
+        with tempfile.TemporaryDirectory() as d:
+            state=finder.collect(Path(d)/'out.json',copy.deepcopy(PRODUCTION_CONFIG),PROGRAM,
+                                 copy.deepcopy(previous or {}),RSS,'FAKE',now,Path(d)/'quota.json',Fake)
+        return state,calls
+
+    def mixed_outbound(self, price=11000, day='2027-11-05'):
+        reply=response('WAW','EZE',day,price,'outbound')
+        reply['best_flights'][0]['flights'][0]['arrival_airport']['time']='2027-11-06 09:00'
+        return reply
+
+    def test_mixed_expensive_probe_uses_one_request_and_no_offer(self):
+        state,calls=self.mixed_run([self.mixed_outbound()])
+        self.assertEqual(len(calls),1)
+        p=calls[0]
+        self.assertEqual((p['type'],p['adults'],p['bags']),(1,2,2))
+        self.assertEqual((p['outbound_date'],p['return_date']),('2027-11-05','2027-11-13'))
+        self.assertEqual(p['return_times'],'18,23')
+        self.assertEqual(state['wyceny'],[])
+        self.assertEqual(state['limity']['dzienZapytania'],1)
+        self.assertEqual(state['sondy']['buenos-2027-11-05']['cenaWstepnaPara'],11000)
+        repeated,newcalls=self.mixed_run([],state,NOW+dt.timedelta(hours=6))
+        self.assertEqual(newcalls,[])
+        self.assertEqual(repeated['sondy'],state['sondy'])
+        rotated,newcalls=self.mixed_run([self.mixed_outbound(day='2027-11-04')],state,NOW+dt.timedelta(days=1))
+        self.assertEqual(newcalls[0]['outbound_date'],'2027-11-04')
+        self.assertEqual(newcalls[0]['outbound_times'],'20,23,0,11')
+
+    def test_mixed_cheap_probe_reuses_first_response_and_gets_booking(self):
+        out=self.mixed_outbound(5800)
+        back=response('EZE','WAW','2027-11-13',5900)
+        back['best_flights'][0]['booking_token']='private-booking'
+        booking={'search_parameters':{'adults':2,'currency':'PLN'},
+                 'selected_flights':[out['best_flights'][0],back['best_flights'][0]],
+                 'booking_options':[{'together':{'airline':True,'book_with':'TEST','price':5950}}]}
+        state,calls=self.mixed_run([out,back,booking])
+        self.assertEqual(len(calls),3)
+        self.assertEqual(state['limity']['dzienZapytania'],3)
+        self.assertEqual(state['wyceny'][0]['cenaWyniku'],5950)
+        self.assertFalse(state['wyceny'][0]['potwierdzonaULinii'])
+        self.assertNotIn('private-booking',json.dumps(state))
+
+    def test_mixed_late_arrival_and_return_are_not_accepted(self):
+        late=self.mixed_outbound(5000)
+        late['best_flights'][0]['flights'][0]['arrival_airport']['time']='2027-11-06 12:00'
+        state,calls=self.mixed_run([late])
+        self.assertEqual(state['sondy']['buenos-2027-11-05']['zgodneWyloty'],0)
+        back=response('EZE','WAW','2027-11-13',5500)
+        back['best_flights'][0]['flights'][0]['departure_airport']['time']='2027-11-13 17:45'
+        state,calls=self.mixed_run([self.mixed_outbound(5000),back])
+        self.assertEqual(len(calls),2)
+        self.assertEqual(state['wyceny'],[])
+
+    def test_mixed_monthly_cap_and_error_backoff(self):
+        old={'limity':dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,miesiacZapytania=59)}
+        state,calls=self.mixed_run([self.mixed_outbound(5000)],old)
+        self.assertEqual(len(calls),1)
+        self.assertEqual(state['limity']['miesiacZapytania'],60)
+        state,calls=self.mixed_run([],state,NOW+dt.timedelta(days=1))
+        self.assertEqual(calls,[])
+        failed,calls=self.mixed_run([finder.ProviderError('źródło zwróciło HTTP 400')])
+        resumed,calls=self.mixed_run([],failed,NOW+dt.timedelta(days=1))
+        self.assertEqual(calls,[])
+        self.assertEqual(resumed['sondy'],failed['sondy'])
+        self.assertEqual(finder.stamp(failed['ceny']['ponowPo']),NOW+dt.timedelta(days=7))
+
+    def test_mixed_crash_checkpoint_prevents_same_day_retry(self):
+        old={'limity':dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,dzienZapytania=1,miesiacZapytania=1)}
+        state,calls=self.mixed_run([],old)
+        self.assertEqual(calls,[])
 
 
 if __name__=='__main__': unittest.main()

@@ -22,7 +22,8 @@ def zl(v): return f"{int(v):,}".replace(",", " ")
 # Opisy korzystają z tych samych reguł co ocena ofert.
 R = P['loty']['monitoring']['reguly']
 P['badaniaLotow'] = json.load(open('data/badania-lotow.json', encoding='utf-8'))
-P['apiCenWlaczone'] = json.load(open('data/wyszukiwarka.json'))['serpapi'].get('enabled') is True
+P['apiCenLimity'] = json.load(open('data/wyszukiwarka.json'))['serpapi']
+P['apiCenWlaczone'] = P['apiCenLimity'].get('enabled') is True
 P['zasady_podrozy']['przesiadki'] = f"Dla pełnej trasy na jednym bilecie: najwyżej {R['max_przesiadki']} przesiadki w stronę, do {R['max_podroz_h']} h podróży. Przesiadki {R['przesiadkaH']}-{R['max_przesiadka_h']} h, w Buenos Aires minimum {R['buePrzesiadkaH']} h. Zmiana AEP/EZE wyłącznie podczas stopoveru, nigdy przy krótkiej przesiadce. To nasze bufory komfortu; warunki ochrony potwierdza linia."
 P['zasady_podrozy']['bagaz'] = 'Wystarczy bagaż podręczny dla każdej osoby na każdym odcinku; potwierdzić w cenie limit, wymiary i masę. Rejestrowany jest opcjonalny, z osobną wyceną dopłaty.'
 P['zasady_podrozy']['profil'] = f"Wariant porównawczy pełnej podróży: WAW-MDZ / MDZ-BUE / BUE-WAW, 2 osoby dorosłe, klasa ekonomiczna, jeden chroniony bilet. Wylot {R['wylot']} lub {R['wylotAlternatywny']} po 20:00; przylot MDZ {R['mendoza']}. Stopover BUE {R['buenosOd']} do {R['buenosDo']}, minimum {R['stop_min_h']} h, przylot do {R['buenosPrzylotMax']}:59, wylot od {R['buenosWylotMin']}:00. Powrót WAW najpóźniej {R['powrot']}."

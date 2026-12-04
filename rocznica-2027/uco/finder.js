@@ -116,6 +116,17 @@
       const stats=el('dl',null,'finder-stats');
       [['Najlepszy zgodny bilet dla pary',b?(b.waluta==='PLN'?'':'około ')+money(b.cenaPara)+' zł':'Brak aktualnej wyceny',b?b.nazwa:'Brak wyceny nie oznacza braku lotów'],['Cel: sam bilet główny',money(data.target)+' zł','2 dorosłych · podręczny'],['Do celu',data.gap===null?'Brak porównania':money(data.gap)+' zł',data.goalReached?'Cel osiągnięty':'Potrzebny spadek ceny'],['Zmiana tej samej oferty',data.change===null?'Za mało danych':(data.change>0?'+':'')+money(data.change)+' zł',data.previous?'Wobec odczytu '+date(data.previous.sprawdzono):'Nie mieszamy dat, taryf i tras']].forEach(([title,value,note])=>{const group=el('div');group.append(el('dt',title),el('dd',value),el('span',note,'finder-note'));stats.append(group);});
       box.append(stats);
+      if(program.apiCenWlaczone) {
+        const api=el('section',null,'finder-buenos-next'), limits=program.apiCenLimity || {}, usage=state?.limity, prices=state?.ceny;
+        api.append(el('h4','API: oszczędny radar cen'),el('p','Jedna sonda dziennie, naprzemiennie 5 lub 4.11. Dalsza kontrola tylko do '+money(limits.progRozwinieciaPara)+' zł za parę. Cel zakupu pozostaje '+money(r.celPara)+' zł.'));
+        api.append(el('p','Limity: '+limits.limitDzien+' zapytania dziennie / '+limits.limitMiesiac+' miesięcznie. '+(usage?'Zapisane zużycie: '+usage.dzienZapytania+' ('+usage.dzien+'), '+usage.miesiacZapytania+' w miesiącu '+usage.miesiac+'.':'Odczyt licznika jeszcze niedostępny.'),'finder-note'));
+        if(prices) api.append(el('p',prices.opis || 'Brak wyniku API.', 'finder-note'));
+        if(prices?.ponowPo) api.append(el('p','Następna próba API najwcześniej: '+date(prices.ponowPo)+'. Kontrole u linii trwają.','finder-note'));
+        Object.values(state?.sondy || {}).sort((a,b)=>String(b.sprawdzono).localeCompare(String(a.sprawdzono))).forEach(q=>{
+          const row=el('p');row.append(el('strong',q.trasa),el('span',' · '+date(q.sprawdzono)+' · '+q.zapytania+' zapyt. '+(Number.isFinite(q.cenaWstepnaPara)?'Wstępne wskazanie: '+money(q.cenaWstepnaPara)+' zł dla pary. ':'')+q.opis));api.append(row);
+        });
+        api.append(el('p','Wyniki API nie zasilają najlepszej ceny ani trendu, dopóki linia nie potwierdzi obu kierunków, podręcznego i ochrony. Odświeżanie tej strony nie zużywa API.','finder-note'));box.append(api);
+      }
       if(b) {
         const offer=el('section',null,'buenos-ticket');
         offer.append(el('h5',b.nazwa),el('p','Jeden chroniony bilet · 2 dorosłych · podręczny','finder-note'));
@@ -400,7 +411,7 @@
         row.append(link(s.nazwa + ' ↗', 'https://www.google.com/search?' + new URLSearchParams({q:'site:' + s.domena + ' (Mendoza OR "Buenos Aires" OR Argentyna OR Argentina) 2027', tbs:'qdr:m'})), el('span', ' · ' + s.opis)); box.append(row);
       });
       const limits = state.konfiguracjaLimitow || {};
-      if (program.apiCenWlaczone) box.append(el('p', 'Tryb startowy API: do ' + limits.limitDzien + ' zapytań dziennie i ' + limits.limitMiesiac + ' miesięcznie. Jedna wycena złożonej trasy zużywa kilka zapytań, dlatego warianty są sprawdzane rotacyjnie. Odczyt API nie zastępuje weryfikacji u przewoźnika.', 'finder-note'));
+      if (program.apiCenWlaczone) box.append(el('p', 'Tryb mieszany API: do ' + program.apiCenLimity.limitDzien + ' zapytań dziennie i ' + program.apiCenLimity.limitMiesiac + ' miesięcznie. Jedna sonda dziennie; dalsze zapytania tylko dla obiecującej ceny. Odczyt API nie zastępuje weryfikacji u przewoźnika.', 'finder-note'));
     }
 
     async function refresh() {
@@ -437,6 +448,7 @@
         const channels = (state.rss || {}).kanaly || [];
         $('health').replaceChildren(el('p', 'Odczytano ' + channels.filter(c => c.ok).length + ' z ' + channels.length + ' kanałów RSS. API cen: ' + (program.apiCenWlaczone ? 'włączone' : 'wyłączone') + '.', 'finder-health-line'));
         leads(); sources();
+        buenosPanel();
       } else {
         $('status').textContent = 'Nie udało się pobrać skanu publikacji. ' + (state ? 'Pozostają wcześniej odczytane tropy z ich datami.' : 'Otwórz formularze linii lub spróbuj ponownie.');
         $('health').replaceChildren();

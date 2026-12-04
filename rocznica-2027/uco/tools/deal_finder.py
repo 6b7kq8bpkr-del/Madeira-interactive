@@ -136,7 +136,7 @@ def build_plan(program, legacy=False):
             add('buenos-' + day, 'Priorytet: Warszawa-Buenos-Warszawa', 'buenos',
                 [('WAW', 'EZE', day), ('EZE', 'WAW', r['buenosDo'])],
                 ['cel 6000 zł za parę z podręcznym', 'jeden chroniony bilet główny', 'Mendoza osobno: cena, dostępność i bufor'], 0)
-            plan[-1].update(wspolnaOferta=True, manualOnly=True)
+            plan[-1].update(wspolnaOferta=True)
     return plan
 
 
@@ -286,6 +286,12 @@ def parameters(query, rules):
            'travel_class': 1, 'stops': 3, 'bags': 2, 'deep_search': 'true', 'show_hidden': 'true', 'sort_by': 2}
     if query.get('linie'):
         out['include_airlines'] = query['linie']
+    if query.get('scenariusz') == 'buenos':
+        out.update(type=1, departure_id='WAW', arrival_id='EZE',
+                   outbound_date=legs[0]['data'], return_date=legs[1]['data'],
+                   outbound_times=('20,23,0,11' if legs[0]['data'] == rules['wylotAlternatywny'] else '0,23,0,11'),
+                   return_times='18,23', layover_duration='120,480', max_duration=1800)
+        return out
     slices = []
     for leg in legs:
         # API dokumentuje konkretne lotniska lub kgmid, nie miejskie kody IATA.
@@ -340,6 +346,9 @@ def usable(choice, expected, rules):
             return False
         if expected['do'] == 'MDZ' and end.date().isoformat() != rules['mendoza']:
             return False
+        if expected['z'] == 'WAW' and expected['do'] in ('EZE', 'AEP', 'BUE'):
+            if end.date().isoformat() != rules.get('przylot', rules['mendoza']) or end.hour >= 12:
+                return False
         if expected['z'] == 'MDZ' and (end.date().isoformat() != rules['buenosOd'] or end.hour > rules['buenosPrzylotMax']):
             return False
         if expected['z'] in ('BUE','EZE','AEP') and expected['data'] == rules['buenosDo'] and begin.hour < rules['buenosWylotMin']:
@@ -406,7 +415,7 @@ def joint_booking(response, selected):
     return {'sprzedawca': text(best['book_with'], 80), 'cena': best['price'],
             'bagazZrodla': [text(item, 180) for item in baggage if isinstance(item, str)],
             'wspolnaOfertaLinii': True,
-            'uwaga': 'Cała trasa w jednej ofercie linii w Google Flights, bez oznaczenia osobnych biletów. Wystawienie jednego biletu, bagaż 23 kg i ochronę potwierdź przed płatnością.'}
+            'uwaga': 'Cała trasa w jednej ofercie linii w Google Flights, bez oznaczenia osobnych biletów. Wystawienie jednego biletu, bagaż podręczny i ochronę potwierdź przed płatnością.'}
 
 
 def quote(query, rules, client, now):
@@ -449,6 +458,8 @@ def quote(query, rules, client, now):
         if not available:
             raise ProviderError(f'część {index + 1}/{len(query["odcinki"])}: {len(choices(response))} wyników źródła, żaden nie spełnia reguł lub pozostałe ścieżki już odrzucono; nie oznacza to wyprzedania', path_id=path_id(selected) if shared else None)
         last = available[0]
+        if query.get('maxCenaRozwiniecia') and last['price'] > query['maxCenaRozwiniecia']:
+            raise ProviderError('Wybrany powrót przekracza próg dalszej kontroli API; oszczędzono zapytanie o sprzedawcę.')
         selected.append(route_from(last))
         prices.append(last['price'])
         urls.append(url)
@@ -515,6 +526,11 @@ def test_prices(output, config, program, previous, key, now, state_path, client_
                   'limity': previous.get('limity', {}), 'sprawdzono': now.isoformat()}
         atomic(output, result)
         return result
+    if config['serpapi'].get('tryb') == 'buenos-oszczedny':
+        result = {'test': True, 'status': 'wyłączone', 'opis': 'Tryb mieszany dopuszcza tylko daty listopadowe w zwykłym skanie Buenos; historyczne testy wyłączone.',
+                  'zapytaniaTestu': 0, 'limity': previous.get('limity', {}), 'sprawdzono': now.isoformat()}
+        atomic(output, result)
+        return result
     shifted = copy.deepcopy(program)
     rules = shifted['loty']['monitoring']['reguly']
     departure = dt.date(2027, 5, 7) if route == 'single-mad' else dt.date(2027, 3, 5)
@@ -569,6 +585,91 @@ def test_prices(output, config, program, previous, key, now, state_path, client_
     return result
 
 
+def collect_mixed(state, config, program, quota, key, now, output, state_path, client_factory):
+    """Jedna sonda dziennie; najwyżej dwa dalsze wywołania dla taniej ścieżki.
+    Sonda nigdy nie trafia do listy kompletnych wycen ani potwierdzonych ofert.
+    """
+    limits = config['serpapi']
+    rules = dict(program['loty']['monitoring']['reguly'], **program['loty']['monitoring']['buenos'])
+    state.setdefault('sondy', {})
+    plan = [q for q in state['plan'] if q['scenariusz'] == 'buenos']
+    for q in state['plan']:
+        if q not in plan:
+            q['manualOnly'] = True
+            state['zapytania'][q['id']] = {'status': 'sprawdzanie ręczne', 'opis': 'Limit API przeznaczony tylko na bilet Warszawa-Buenos-Warszawa.'}
+    last = stamp(state['ceny'].get('ostatniaProba'))
+    resume = stamp(state['ceny'].get('ponowPo'))
+    if not key:
+        state['ceny'].update(status='wymaga podłączenia', opis='Brak klucza SerpApi w środowisku skanera; bez zapytań.')
+    elif resume and now < resume:
+        state['ceny']['opis'] = 'Przerwa po błędzie dostawcy do ' + resume.isoformat() + '. Formularze linii i RSS działają niezależnie.'
+    elif quota.state['dzienZapytania'] > 0 or (last and (now-last).total_seconds() < limits['minPrzerwaMinuty']*60):
+        state['ceny']['opis'] = 'Zachowano wynik ostatniej próby. Maksymalnie jeden skan API dziennie; bez ponownego zużycia.'
+    elif not quota.available():
+        state['ceny'].update(status='limit', opis='Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.')
+    else:
+        query = min(plan, key=lambda q: state['zapytania'].get(q['id'], {}).get('sprawdzono', ''))
+        if not calendar_allows(query, config) and limits.get('sondaPozaKalendarzem') is not True:
+            state['ceny'].update(status='oczekuje na kalendarz', opis='Brak potwierdzenia kalendarza; bez zapytań API.')
+            atomic(output, state)
+            return state
+        state['ceny'].update(status='aktywny', opis='Oszczędny skan Buenos; wynik wymaga potwierdzenia u linii.', ostatniaProba=now.isoformat())
+        state['ceny'].pop('ponowPo', None)
+
+        def checkpoint():
+            # Publiczny wynik i prywatny licznik zapisane przed HTTP.
+            atomic(output, state)
+            if state_path:
+                atomic(state_path, {'sprawdzono': now.isoformat(), 'limity': quota.state})
+
+        client = client_factory(key, quota, checkpoint)
+        probe = {'sprawdzono': now.isoformat(), 'trasa': query['trasa'], 'dorosli': 2,
+                 'waluta': 'PLN', 'url': query['google'], 'status': 'luka',
+                 'opis': 'Brak wyniku. Nie oznacza braku lotów.'}
+        try:
+            response = client.search(parameters(query, rules))
+            echoed = response.get('search_parameters', {})
+            if str(echoed.get('adults')) != '2' or echoed.get('currency') != 'PLN':
+                raise ProviderError('źródło nie potwierdziło dwóch dorosłych i waluty PLN')
+            probe['url'] = public_url(response.get('search_metadata', {}).get('google_flights_url')) or query['google']
+            available = [row for row in choices(response) if not separate_ticket(row) and usable(row, query['odcinki'][0], rules)]
+            probe.update(wyniki=len(choices(response)), zgodneWyloty=len(available), status='sonda',
+                         opis='Odczyt listy wylotów. Powrót, finalna cena i bagaż wymagają potwierdzenia; to nie oferta do zakupu.')
+            if available:
+                best = available[0]
+                probe.update(cenaWstepnaPara=best['price'], wylot=route_from(best))
+                remaining = min(limits['limitPrzebieg']-quota.run, limits['limitDzien']-quota.state['dzienZapytania'], limits['limitMiesiac']-quota.state['miesiacZapytania'])
+                if best['price'] <= limits['progRozwinieciaPara'] and remaining >= 2:
+                    # quote odczytuje pierwszą odpowiedź z pamięci, bez nowego HTTP.
+                    class ReuseFirst:
+                        first = True
+                        def search(self, params):
+                            if self.first:
+                                self.first = False
+                                return response
+                            return client.search(params)
+                    candidate = quote(dict(query, maxCenaRozwiniecia=limits['progRozwinieciaPara']), rules, ReuseFirst(), now)
+                    state['wyceny'] = [x for x in state['wyceny'] if x.get('zapytanie') != query['id']] + [candidate]
+                    probe.update(status='wynik do weryfikacji', opis='Pobrano oba kierunki i wspólną ofertę linii przez API. Potwierdź cenę, podręczny i ochronę bezpośrednio u linii.')
+                else:
+                    probe['opis'] += ' Oszczędzono dalsze zapytania: cena powyżej progu rozwinięcia lub niewystarczający pozostały limit.'
+            else:
+                probe['opis'] = 'Brak zgodnego wylotu w otrzymanych wynikach. Nie oznacza braku lotów na rynku; dalsze kontrole u linii.'
+            state['ceny']['ostatniSukces'] = now.isoformat()
+        except ProviderError as error:
+            probe['opis'] = str(error)
+            if quota.run == 1 and (error.empty_results or 'HTTP' in str(error) or 'odczytać źródła' in str(error)):
+                state['ceny'].update(status='błąd źródła', ponowPo=(now+dt.timedelta(days=limits['ponowienieBleduDni'])).isoformat())
+        probe['zapytania'] = quota.run
+        state['sondy'][query['id']] = probe
+        state['zapytania'][query['id']] = {'sprawdzono': now.isoformat(), 'status': probe['status'], 'opis': probe['opis']}
+        state['ceny']['opis'] = probe['opis']
+        state['ceny']['zapytaniaOstatniejProby'] = quota.run
+        state['wyceny'] = [q for q in state['wyceny'] if stamp(q.get('sprawdzono')) and (now-stamp(q['sprawdzono'])).days <= 30]
+    atomic(output, state)
+    return state
+
+
 def collect(output, config, program, previous=None, rss_result=None, key=None, now=None, state_path=None, client_factory=SerpApi):
     now = now or dt.datetime.now(WARSAW)
     previous = previous or {}
@@ -580,6 +681,7 @@ def collect(output, config, program, previous=None, rss_result=None, key=None, n
              'zapytania': previous.get('zapytania', {}), 'limity': quota.state,
              'konfiguracjaLimitow': config['serpapi'], 'zrodlaReczne': config['zrodlaReczne'],
              'rss': previous.get('rss', {}), 'ceny': previous.get('ceny', {}),
+             'sondy': previous.get('sondy', {}),
              'uwaga': 'Tropy i ceny porównywarki wymagają weryfikacji. Gotowe do zakupu oferty pokazuje osobny panel z pełnymi warunkami.'}
     ended = now.date().isoformat() > config['koniec']
     if ended:
@@ -589,6 +691,8 @@ def collect(output, config, program, previous=None, rss_result=None, key=None, n
     result = rss_result if rss_result is not None else rss.scan(config['rssDni'])
     state['rss'] = {k: result[k] for k in ('sprawdzono', 'stan', 'kanaly')}
     state['tropy'] = merge_leads(state['tropy'], result['trafienia'], now, config)
+    if config['serpapi'].get('enabled') is True and config['serpapi'].get('tryb') == 'buenos-oszczedny':
+        return collect_mixed(state, config, program, quota, key, now, output, state_path, client_factory)
     eligible = [q for q in plan if not q.get('manualOnly') and calendar_allows(q, config)]
     boundary = config['serpapi'].get('kalendarzPotwierdzonyDo', 'brak potwierdzenia')
     waiting = ('Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do ' + boundary + '). '

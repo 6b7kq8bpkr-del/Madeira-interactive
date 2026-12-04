@@ -255,8 +255,8 @@
   },
   {
    "when": "od otwarcia sprzedaży (XI–XII 2026) do 31.08.2027",
-   "what": "{regula:profil} {regula:przesiadki} {regula:bagaz} Wycenę wszystkich części potwierdzić u linii przed zakupem, najpóźniej do 31.08.2027; powyżej progu 4800 zł/os. potrzebna decyzja budżetowa. Monitoring i testy bez API cen.",
-   "krotko": "Loty: monitoring Buenos o 9:00 i 18:00, bez API cen. Cel 6000 zł za parę za WAW-Buenos-WAW na jednym chronionym bilecie z podręcznym. Mendoza osobno, po sprawdzeniu dostępności, kosztu i buforów. Pełny bilet z Mendozą pozostaje porównaniem: cel 9000 zł za parę.",
+   "what": "{regula:profil} {regula:przesiadki} {regula:bagaz} Wycenę wszystkich części potwierdzić u linii przed zakupem, najpóźniej do 31.08.2027; powyżej progu 4800 zł/os. potrzebna decyzja budżetowa. Monitoring mieszany: oszczędne API Buenos i potwierdzanie cen u linii.",
+   "krotko": "Loty: monitoring Buenos o 9:00, 13:00, 18:00 i 21:00; oszczędne API raz dziennie. Cel 6000 zł za parę za WAW-Buenos-WAW na jednym chronionym bilecie z podręcznym. Mendoza osobno, po sprawdzeniu dostępności, kosztu i buforów. Pełny bilet z Mendozą pozostaje porównaniem: cel 9000 zł za parę.",
    "od": "2026-11-11",
    "do": "2027-08-31",
    "k": "Loty - monitoring i zakup"
@@ -1013,7 +1013,7 @@
   "kiedy": [
    [
     "połowa listopada 2026",
-    "Obserwujemy bezpłatne formularze linii i promocje. Otwarcie daty w kalendarzu, dostępność połączenia i finalna cena są osobnymi ustaleniami. Brak wyniku nie dowodzi zamkniętej sprzedaży. API cen pozostaje wyłączone."
+    "Obserwujemy bezpłatne formularze linii i promocje. Otwarcie daty w kalendarzu, dostępność połączenia i finalna cena są osobnymi ustaleniami. Brak wyniku nie dowodzi zamkniętej sprzedaży. Oszczędny skan API Buenos uzupełnia formularze linii."
    ],
    [
     "styczeń–maj 2027",
@@ -1176,7 +1176,7 @@
   },
   "kalendarz": {
    "tytul": "Kalendarz kupowania",
-   "intro": "Kalendarz jest planem obserwacji, a horyzonty sprzedaży wymagają sprawdzenia w formularzach linii. W każdej fazie obowiązuje ten sam profil: {regula:profil} {regula:bagaz} Przed zakupem potwierdzamy całą trasę, taryfę i dostępność. Cel 4500 zł/os., próg 4800 zł/os.; wyższa cena wymaga decyzji budżetowej. Agent sprawdza dostępne źródła o 9:00 i 18:00, bez API cen. Czekanie nie gwarantuje spadku ceny.",
+   "intro": "Kalendarz jest planem obserwacji, a horyzonty sprzedaży wymagają sprawdzenia w formularzach linii. W każdej fazie obowiązuje ten sam profil: {regula:profil} {regula:bagaz} Przed zakupem potwierdzamy całą trasę, taryfę i dostępność. Cel 4500 zł/os., próg 4800 zł/os.; wyższa cena wymaga decyzji budżetowej. Agent sprawdza źródła o 9:00, 13:00, 18:00 i 21:00; API Buenos najwyżej raz dziennie. Czekanie nie gwarantuje spadku ceny.",
    "fazy": [
     {
      "od": "2026-11-10",
@@ -1204,7 +1204,7 @@
      "od": "2026-12-01",
      "do": "2027-01-04",
      "faza": "Buenos najpierw: cel 6000 zł za parę",
-     "co": "Najpierw WAW-BUE-WAW, jeden chroniony bilet główny z podręcznym, do 6000 zł za parę. Mendoza osobno na 6 i 12.11; przed zakupem głównego sprawdzić dostępność, koszt i bufor krajowych. Równolegle porównywać całą trasę. Bez API.",
+     "co": "Najpierw WAW-BUE-WAW, jeden chroniony bilet główny z podręcznym, do 6000 zł za parę. Mendoza osobno na 6 i 12.11; przed zakupem głównego sprawdzić dostępność, koszt i bufor krajowych. Równolegle porównywać całą trasę. Tryb mieszany: API Buenos i formularze linii.",
      "automat": "Codzienny raport lotów",
      "decyzja": "4.12: brak okazji do 6000 zł za parę. Najlepszy zgodny bilet WAW-Buenos-WAW 5–13.11.2027: KLM/AF 12 040,76 zł (3.12: 11 951,10). Mendoza osobno: krajowe około 4868 zł (odczyt 3.12) plus dodatki. Polujemy na tańszy główny bilet; daty i stopover bez zmian.",
      "ton": "sprawdz",
@@ -1561,7 +1561,7 @@
      "n": "Linie i reguły taryf",
      "typ": "Potwierdzenie",
      "url": "https://www.klm.pl/search/advanced",
-     "jak": "Wyceny obu kierunków dla 2 dorosłych bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Bez API cen."
+     "jak": "Wyceny obu kierunków dla 2 dorosłych bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Potwierdzenie obiecujących wyników API i promocji."
     },
     {
      "id": "fly4free",
@@ -1614,7 +1614,7 @@
     }
    ],
    "frazy": "Mendoza / MDZ, Buenos Aires / BUE / EZE / AEP, Argentina / Argentyna, Santiago / SCL, São Paulo / GRU; listopad / November / noviembre 2027; multidestino, stopover, open-jaw, error fare. Sprawdzać datę wpisu, kierunek podróży i okres obowiązywania.",
-   "rytm": "Monitoring zaplanowany codziennie o 9:00, 13:00, 18:00 i 21:00 czasu Europe/Warsaw. Rano pełny przegląd linii, później najlepsze oferty, nowe promocje i luki. Publiczny skaner RSS działa osobno co 6 godzin, bez API cen. Harmonogram nie potwierdza wykonania: daty przy cenach i źródłach pokazują rzeczywiste odczyty.",
+   "rytm": "Monitoring mieszany: kontrole u linii, promocji i forów codziennie o 9:00, 13:00, 18:00 i 21:00 (Europe/Warsaw). API: jeden skan dziennie, naprzemiennie wylot 5 lub 4.11; do 3 zapytań dziennie i 60 miesięcznie. Dodatkowe zapytania tylko dla wstępnej ceny do 6600 zł za parę; cel zakupu nadal 6000 zł. RSS co 6 h. Po błędzie API przerwa 7 dni; kontrole u linii trwają. Daty przy wynikach pokazują rzeczywiste odczyty.",
    "buenos": {
     "wylot": "2027-11-05",
     "wylotAlternatywny": "2027-11-04",
@@ -1631,8 +1631,8 @@
     "przylot": "2027-11-06"
    },
    "harmonogram": {
-    "tytul": "Monitoring zaplanowany - 4 razy dziennie",
-    "ustawiono": "3.12.2026",
+    "tytul": "Monitoring mieszany - linie, API i promocje",
+    "ustawiono": "4.12.2026",
     "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
     "sygnaly": "Sygnały do decyzji: zgodna oferta do 6000 zł za parę, spadek ceny tego samego biletu o co najmniej 600 zł lub istotna zmiana dostępności. Cena musi obejmować obie strony i podręczny dla dwóch osób.",
     "ograniczenia": "Odczyt formularzy zależy od dostępności przeglądarki i stron linii. CAPTCHA lub brak dostępu oznacza lukę, nie brak lotów. Ustawienie harmonogramu nie odświeża cen."
@@ -1643,8 +1643,8 @@
     "id": "monitor",
     "n": "Monitoring Buenos i porównanie całej trasy",
     "status": "Harmonogram aktywny",
-    "data": "2026-12-03",
-    "opis": "Kontrola publicznych źródeł o 9:00 i 18:00. Dwie osoby, priorytet WAW-BUE-WAW do 6000 zł za parę. Mendoza osobno, stopover 12-13.11 bez zmian. Wynik ostatniej kontroli pokazuje raport; harmonogram nie gwarantuje uzyskania ceny.",
+    "data": "2026-12-04",
+    "opis": "Kontrola publicznych źródeł o 9:00, 13:00, 18:00 i 21:00. Oszczędny skan API Buenos najwyżej raz dziennie. Dwie osoby, priorytet WAW-BUE-WAW do 6000 zł za parę. Mendoza osobno, stopover 12-13.11 bez zmian. Wynik ostatniej kontroli pokazuje raport; harmonogram nie gwarantuje uzyskania ceny.",
     "url": "#wyszukiwarka"
    },
    {

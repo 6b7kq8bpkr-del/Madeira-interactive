@@ -38,8 +38,10 @@ jobs:
           path: .uco-private/quota.json
           key: uco-quota-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: uco-quota-
-      - name: Publiczne promocje bez API cen
-        run: python3 -I -B rocznica-2027/uco/tools/deal_finder.py --state .uco-private/quota.json --no-prices
+      - name: Promocje i oszczędny skan Buenos
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: python3 -I -B rocznica-2027/uco/tools/deal_finder.py --state .uco-private/quota.json
       - name: Zachowanie zużycia także po przerwaniu
         if: always()
         uses: actions/cache/save@v4

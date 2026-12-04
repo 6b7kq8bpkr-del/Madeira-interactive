@@ -1,43 +1,38 @@
-## Aktualny priorytet - 3.12.2026
+# Wyszukiwarka okazji - tryb mieszany od 4.12.2026
 
-Najpierw WAW-BUE-WAW do 6000 zł za parę, z podręcznym; Mendoza później. Plan zawiera dwa ręczne wyszukiwania Buenos (4.11 po 20:00 i 5.11, powrót 13.11) oraz dwa porównania pełnej trasy. API cen pozostaje wyłączone. Zasady dat, ceny i zapisu: [MONITORING.md](MONITORING.md). Ranking pełnej trasy nie przyjmuje ceny samego Buenos.
+Użytkownik ponownie zezwolił na API, z oszczędzaniem limitu. Zastępuje to zakaz z 26.11. Priorytet: **WAW-EZE-WAW do 6000 zł za parę**, 2 dorosłych, podręczny, jeden chroniony bilet. Daty i bufory bez zmian według [MONITORING.md](MONITORING.md). Pełna podróż z Mendozą pozostaje porównaniem sprawdzanym u linii, bez API.
 
-# Wyszukiwarka okazji - tryb bez API
+## Mały budżet API
 
-Od 3.12.2026 pierwszeństwo ma bilet WAW-BUE-WAW do 6000 zł za parę; pełna trasa z Mendozą i rozbicia pozostają porównaniem. Podręczny wystarczy. Daty, bufory i pozostałe warunki: [MONITORING.md](MONITORING.md) oraz `data/program.json` -> `loty.monitoring.reguly`.
+`data/wyszukiwarka.json`: `enabled: true`, tryb `buenos-oszczedny`, maksymalnie **3 zapytania dziennie, 3 na przebieg, 60 miesięcznie**. Jeden skan w ciągu doby, naprzemiennie 5.11 i 4.11 po 20:00; powrót 13.11 od 18:00. Nie zwiększaj limitów, nie zeruj licznika i nie uruchamiaj testów na wcześniejsze daty.
 
-Przy pełnej cenie do 8000 zł za parę uwzględniaj również „super okazje z kompromisem” zgodnie z [MONITORING.md](MONITORING.md): do dwóch niewielkich odstępstw w czasie przesiadek lub długości podróży. Warszawa, jeden chroniony bilet, podręczny, daty i pobyt w Buenos pozostają wymagane. Plan kopiowany ze strony zawiera obie warstwy kryteriów. Przed odrzuceniem taniej trasy za sam czas sprawdź reguły wyjątków; nie obchodź zakazu API.
+Pierwsze zapytanie Google Flights typu „tam i z powrotem” pobiera listę wylotów, dla 2 dorosłych z 2 podręcznymi. Skaner filtruje przylot do Buenos 6.11 przed 12:00, do 2 przesiadek, 2-8 h na przesiadkę i 30 h/kierunek. Wstępna cena nie jest pełną potwierdzoną ofertą. Tylko przy wskazaniu do **6600 zł za parę** i zapasie dwóch zapytań wybiera powrót oraz wspólną ofertę bezpośredniej linii. 6600 zł to próg sprawdzania, a nie zmiana celu 6000 zł. Pierwszą odpowiedź wykorzystuje ponownie z pamięci. Droższy wynik kończy skan po jednym zapytaniu.
 
-## Ochrona limitu
+Dopuszczona jest pojedyncza sonda listopada mimo historycznej granicy kalendarza; nie zmieniaj tej granicy bez dowodu. Po błędzie HTTP, błędzie połączenia lub pustej odpowiedzi pierwszego zapytania następuje **7 dni przerwy API**, bez automatycznych ponowień w tym samym dniu. Nie oznacza to braku lotów ani potwierdzenia zamkniętego kalendarza. Formularze linii i fora pozostają aktywne. Przy błędzie wymagającym naprawy konta zgłoś lukę.
 
-`data/wyszukiwarka.json` zawiera `serpapi.enabled: false`. Brak tego pola także blokuje dostawcę. Blokada obejmuje zwykłe skany i ręczne testy, nawet gdy klucz istnieje i kalendarz jest dostępny. Workflow nie przekazuje klucza, uruchamia `--no-prices` i nie udostępnia testu cen. Nie zmieniaj tych ustawień bez nowej decyzji użytkownika. Otwarcie listopadowych dat nie znosi zakazu.
+Własny licznik zachowawczo liczy każdą próbę HTTP, także błędy i odpowiedzi z pamięci dostawcy. Nie jest rachunkiem konta SerpApi. Licznik jest rezerwowany przed połączeniem, przechowywany w cache GitHub i publicznym skanie; wznowienie nie cofa zużycia. Workflow jest serializowany, zawsze zachowuje prywatny licznik. Nie wywołuj dostawcy poza tym mechanizmem. Klucz tylko w sekrecie `SERPAPI_API_KEY`, bez publikacji surowych odpowiedzi, tokenów i prywatnych linków. Pamięć dostawcy pozostaje włączona.
 
-Wszystkie regresje adaptera używają sztucznych odpowiedzi. Sieć w zestawie Python jest zablokowana. Nie wykonuj testu integracyjnego z rzeczywistym kluczem. Dotychczasowych liczników ani dat odczytu nie zerujemy.
+## Harmonogram i publikacja
 
-## Działające wyszukiwanie
+Istniejący workflow `uco-search.yml` budzi się co 6 h dla RSS; API ogranicza własny licznik i minimum 24 h przerwy. Wypchnięcie zmian skanera lub ręczne uruchomienie tego samego workflow służy też do testu - nie uruchamiaj osobnego płatnego testu i nie powielaj wywołania. Stan publiczny w gałęzi `uco-monitor-data/okazje.json`: `sondy` (wstępne wyniki), `wyceny` (obie strony + oferta linii przez API, nadal do potwierdzenia), `ceny` (stan, przerwa, ostatnia próba), `limity`. Po teście sprawdź terminalny status workflow i rzeczywisty wynik; odśwież kopię `uco/okazje.json` przy publikacji strony.
 
-Dwa plany: WAW-MDZ 5.11 lub 4.11 po 20:00 / MDZ-BUE 12.11 / BUE-WAW 13.11. KAYAK otwiera trzy części dla dwóch dorosłych. W Google wybierz Wiele miast i wpisz odcinki; tekstowy parametr zapytania nie gwarantuje ich ustawienia. Skopiowany plan zawiera aktualne wymagania z programu. Multi-city może zwrócić osobne bilety - taki wynik odrzucamy.
+Jeden istniejący heartbeat: 9:00, 13:00, 18:00, 21:00 Europe/Warsaw. Czyta skan, kontroluje linie, promocje, fora i luki; nie uruchamia dodatkowych API w każdym przebiegu. Skan porównywarki nie potwierdza chronionego biletu, bagażu ani dostępności obu miejsc u linii. Nie przenoś sondy do `loty.json.buenos.oferty`, trendu lub `raport.calosc`. Obiecujące wyniki potwierdź w końcowym podsumowaniu przewoźnika, a krajowe i stopover oceń przed rekomendacją zakupu.
 
-Publiczne kanały RSS są skanowane co 6 godzin. Agent o 09:00 i 18:00 uzupełnia dostępne fora, komentarze i oficjalne formularze linii. Brak kanału, CAPTCHA albo awaria nie oznacza braku promocji; pokazujemy datę i luki. Kilka kanałów jednego portalu nie jest niezależnym potwierdzeniem. Newslettery wymagają wcześniej autoryzowanego odczytu skrzynki; prywatne wiadomości nie trafiają do publicznego pliku.
+Odświeżenie strony pobiera zapisany skan, nie wywołuje API. Dashboard oddziela aktualną konfigurację, licznik i czas sondy od czasu potwierdzonej oferty. Przy awarii pokazuje oznaczoną kopię z wdrożenia. Źródła i komentarze nadal wymagają osobnego odczytu. Nie odnawiaj dat starych cen.
 
-Kod jest na `main`, publiczny skan w gałęzi `uco-monitor-data`. Strona odczytuje zapisany skan; przy awarii pokazuje oznaczoną kopię z ostatniego wdrożenia. Przycisk odświeżania nie wywołuje dostawcy cen. Plan ręcznych wyszukiwań powstaje z aktualnych reguł podróży i działa także bez skanu. Informacja o wyłączeniu API pochodzi z aktualnej konfiguracji strony. Panel oddziela potwierdzone oferty listopada, wcześniejsze testy z `data/badania-lotow.json`, tropy publikacji oraz archiwum wycen.
-
-Tropy nie są ofertami. Historyczne wyceny zachowują daty i zakres; nie zmieniaj ich na zgodne z nowym profilem. Pełny rekord `loty.json.oferty` jest oceniany przez `flight-rules.js`. Wymagane są finalna cena za dwie osoby, podręczny, wszystkie godziny ze strefami, jeden bilet, ochrona i stopover. Brak czasów przesiadek lub czasu całej części odrzuca wynik parsera. Wynik API z archiwum nie potwierdza biletu ani bagażu.
-
-## Kontrola bez API
+## Testy offline
 
 ```
-python3 -I -B ../uco/tools/deal_finder.py --no-prices
 python3 -I -B tests/test_deal_finder.py
 python3 -I -B tests/test_promo_rss.py
 node tests/flight-rules.test.cjs
 node tests/finder.test.cjs
-node tests/ankieta.test.cjs
-python3 -I build.py
 python3 -I build.py --check
 ```
 
-Pierwsza komenda pobiera tylko publiczne RSS. Testy używają atrap i nie mają dostępu do kont. Kalendarz sprzedaży, dostępność lotu i cena są odrębnymi obserwacjami; brak wyniku nie upoważnia do przesuwania horyzontu sprzedaży.
+Regresje używają atrap, sieć jest zablokowana. Sprawdzają rotację dat, zużycie 1/3 zapytań, ponowne użycie odpowiedzi, limit miesięczny, brak powtórki w tej samej dobie, przerwę po błędzie, godziny i rozdzielenie wyników od potwierdzonych cen.
+
+Dokumentacja dostawcy: https://serpapi.com/google-flights-api oraz https://serpapi.com/google-flights-booking-options (odczyt 4.12.2026).
 
 ## Ręczne porównanie linii 26.11.2026 - bez API
 

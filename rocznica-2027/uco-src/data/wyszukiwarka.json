@@ -7,12 +7,16 @@
  "serpapi": {
   "kalendarzPotwierdzonyDo": "2027-10-21",
   "kalendarzSprawdzono": "2026-11-26",
-  "limitDzien": 7,
-  "limitMiesiac": 210,
-  "limitPrzebieg": 4,
+  "limitDzien": 3,
+  "limitMiesiac": 60,
+  "limitPrzebieg": 3,
   "waznoscGodziny": 24,
-  "minPrzerwaMinuty": 60,
-  "enabled": false
+  "minPrzerwaMinuty": 1440,
+  "enabled": true,
+  "tryb": "buenos-oszczedny",
+  "progRozwinieciaPara": 6600,
+  "sondaPozaKalendarzem": true,
+  "ponowienieBleduDni": 7
  },
  "zrodlaReczne": [
   {
