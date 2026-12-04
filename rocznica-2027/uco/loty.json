@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-04",
- "status": "4.12 13:14: KLM/AF ponownie wycenione o 13:10 na 12 040,76 zł za parę, bez zmiany od 11:48. Jedna świeża pełna wycena głównego biletu; do celu brakuje spadku o 6040,76 zł. Radar 13/15 kanałów i nowe odczyty forum, Travel-Dealz, Pepper, Secret Flying oraz kampanii bez pasującej okazji. Pozostałe linie zachowują wcześniejsze czasy, krajowe pozostają z 3.12. Pełnej chronionej trasy z Mendozą w tym przebiegu nie wyceniano; bez API cen.",
+ "status": "4.12 15:20: Air France potwierdził 12 040,76 zł za parę na 5-13.11.2027 z podręcznym, tyle samo co KLM o 13:10. Brak nowej zgodnej oferty do 6000 zł. Iberia: ustalono 9 h 19 min przesiadki w Madrycie, ponad limit; LOT bez dopasowania celu, TAP z blokadą odczytu. Pozostałe linie, promocje i krajowe zachowują wcześniejsze czasy. W tym przebiegu 0 zapytań API; API nadal czeka na listopad w kalendarzu Google.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1318,38 +1318,38 @@
  },
  "raport": {
   "data": "2026-12-04",
-  "sprawdzono": "2026-12-04T13:14:43+01:00",
+  "sprawdzono": "2026-12-04T15:20:48+01:00",
   "profil": "waw-jeden-podreczny-v1",
   "werdykt": "⚪ Jeszcze nie kupujemy - najlepszy potwierdzony bilet do Buenos nadal znacznie przekracza cel",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "4.12: KLM/AF Warszawa-Buenos-Warszawa 5-13.11.2027 kosztuje 12 040,76 zł za parę z podręcznym, o 6040,76 zł ponad cel. Ponowna wycena o 13:10 bez zmiany od 11:48 i rana. Pełnego chronionego biletu z Mendozą nadal nie potwierdzono; odczyt krajowych pochodzi z 3.12.",
+  "stan": "4.12 o 15:20 Air France wycenił Warszawa-Buenos-Warszawa 5-13.11.2027 na 12 040,76 zł za parę z podręcznym, o 6040,76 zł ponad cel. Cena i rejsy identyczne z KLM o 13:10. Iberia odpada przez 9 h 19 min w Madrycie; pełnego chronionego biletu z Mendozą nadal nie potwierdzono, krajowe pozostają z 3.12.",
   "punkty": [
    [
-    "Od wczoraj:",
-    "KLM/AF za te same loty i Light: 12 040,76 zł za parę, +89,66 zł wobec 3.12. Ponowne podsumowanie o 13:10 potwierdza cenę z 11:48 i rana. Do celu potrzeba spadku o 6040,76 zł (50,2%); to różnica arytmetyczna, nie prognoza prawdopodobieństwa."
+    "Cena i zmiana:",
+    "Air France: 12 040,76 zł za parę z podręcznym o 15:20, bez zmiany wobec KLM o 13:10; te same rejsy i grupa linii. +89,66 zł wobec 3.12. Do celu 6000 zł potrzeba spadku o 6040,76 zł (50,2%). To różnica arytmetyczna, nie prognoza szans."
    ],
    [
-    "Ceny i zgodność:",
-    "Iberia: 4083,34 EUR za parę po wyborze obu kierunków, ale długości przesiadek i bagaż partnera niepotwierdzone. KLM/AF: AMS 2 h 50 min, CDG 4 h 10 min, przylot do Buenos 6.11 07:45, wylot 13.11 22:40, WAW 14.11 22:05. Kabinowy i torba razem 12 kg/os. Mendoza osobno, bez wspólnej ochrony."
+    "Nowe ustalenia:",
+    "Iberia: WAW 5.11 10:45 → MAD 14:40; dalej MAD 23:59 → EZE 6.11 08:40. Przesiadka 9 h 19 min przekracza limit 8 h. Na 4.11 jedyny wylot 10:45, za wcześnie. Pełna cena 4083,34 EUR pozostaje z 11:59; teraz potwierdzono rozkład, nie ponawiano obu kierunków."
    ],
    [
-    "Pozostałe linie:",
-    "Air Europa: 5.11 podróż 54 h 45 min, przylot 7.11; na 4.11 wszystkie wyloty 06:05. ITA: osiem powrotów o 14:40 lub 17:45, za wcześnie. Aerolíneas: 4/5-13.11 dla dwóch osób bez dostępnych lotów w formularzu. KLM i Iberia 4.11 bez wylotu po 20:00. Nie dodano tych wyników do rankingu."
+    "Zgodny bilet główny:",
+    "Air France/KLM: AMS 2 h 50 min, CDG 4 h 10 min; Buenos 6.11 07:45, wylot 13.11 22:40, WAW 14.11 22:05. Light: kabinowy i torba razem 12 kg/os. Niższe kwoty na etapie wylotu nie były ceną obu kierunków i dotyczyły niezgodnych godzin. Mendoza osobno, bez wspólnej ochrony."
    ],
    [
-    "Luki i starsze odczyty:",
-    "LATAM: kalendarz do 30.10.2027. Ethiopian: do 9.11, powrót 13.11 wyłączony. Turkish: CAPTCHA, bez nowej ceny. BA, TAP i bezpośrednia sprzedaż SWISS/Lufthansy bez ponowienia od 3.12. Krajowe JetSMART też z 3.12: około 4868 zł za parę według ówczesnego kursu; dziś ich nie wyceniano."
+    "Luki i zakres:",
+    "LOT: formularz nie dopasował Buenos ani EZE; nie wysłano wyszukiwania cen. TAP: dostęp do wyników zablokowany, brak nowej wyceny. Pozostałych linii, pełnej trasy z Mendozą i krajowych w tym przebiegu nie ponawiano. Krajowe JetSMART z 3.12: około 4868 zł za parę przed dodatkami, nie dzisiejsza oferta."
    ],
    [
-    "Fora i promocje:",
-    "Radar 13:11: 13/15 kanałów, bez nowych pasujących tropów. Forum UA/LH nadal kończy się wpisem #900. Travel-Dealz dostępny w przeglądarce: stara oferta United ma status expired, ostatnie komentarze z października. Pepper: 0 okazji i dyskusji „Buenos Aires”. Lista Secret Flying i odczytane kampanie bez nowej okazji."
+    "Promocje i API:",
+    "Promocje i fora pozostają z kontroli około 13:11-13:12: radar 13/15 kanałów, bez pasującej okazji. Teraz sprawdzano wyłącznie formularze linii. Zużycie API w tym przebiegu: 0. Wcześniejszy test 4.12: 1 zapytanie bez ceny; kalendarz Google do 29.10.2027, API czeka na potwierdzone otwarcie listopada."
    ],
    [
-    "Tryb mieszany:",
-    "4.12: włączono oszczędne API Buenos. Test zużył 1 zapytanie, bez wyników. Bezpłatny kalendarz Google kończy się 29.10.2027; kolejne API czekają na dostępność 13.11. Cel 6000 zł za parę, daty i podręczny bez zmian. Limit 3/dzień i 60/miesiąc. Kontrole u linii trwają; ceny nie odświeżono tym testem."
+    "Poprawione na stronie:",
+    "Dodano pełną wycenę Air France i nowe kontrole Iberii, LOT oraz TAP. Zachowano wcześniejszą ofertę KLM w historii z jej rzeczywistą datą. Ta sama taryfa nie udaje nowej niezależnej okazji; częściowe ceny i błędy formularzy pozostają poza rankingiem."
    ]
   ],
   "teraz": [
@@ -1361,6 +1361,18 @@
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
    {
+    "label": "Air France - pełna cena 4.12 15:20",
+    "url": "https://wwws.airfrance.pl/search/advanced"
+   },
+   {
+    "label": "LOT - próba formularza 4.12",
+    "url": "https://www.lot.com/pl/en/"
+   },
+   {
+    "label": "TAP - blokada odczytu 4.12",
+    "url": "https://www.flytap.com/en-pl"
+   },
+   {
     "label": "KLM / Air France - kontrola 4.12",
     "url": "https://www.klm.pl/search/advanced"
    },
@@ -1369,44 +1381,8 @@
     "url": "https://www.iberia.com/es/"
    },
    {
-    "label": "Air Europa - kontrola 4.12",
-    "url": "https://www.aireuropa.com/ot/en/home"
-   },
-   {
-    "label": "ITA / SWISS / Lufthansa - kontrola 4.12",
-    "url": "https://www.ita-airways.com/it/en/homepage"
-   },
-   {
-    "label": "LATAM - kontrola 4.12",
-    "url": "https://www.latamairlines.com/es/en"
-   },
-   {
-    "label": "Ethiopian Airlines - kontrola 4.12",
-    "url": "https://www.ethiopianairlines.com/pl/book/booking/flight"
-   },
-   {
-    "label": "Aerolíneas Argentinas - kontrola 4.12",
-    "url": "https://www.aerolineas.com.ar/en-us"
-   },
-   {
-    "label": "Turkish Airlines - dzisiejsza próba - kontrola 4.12",
-    "url": "https://www.turkishairlines.com/en-int/"
-   },
-   {
-    "label": "Forum Turkish - #91",
-    "url": "https://forum.fly4free.pl/viewtopic.php?f=232&p=1845897"
-   },
-   {
     "label": "Forum UA/LH - nowy wpis #900 z 4.12",
     "url": "https://forum.fly4free.pl/pl-am-sr-pld-eu-2100-zl-via-usa,232,182790&start=880"
-   },
-   {
-    "label": "Turkish - warunki kampanii Eastern Europe",
-    "url": "https://www.turkishairlines.com/en/flight-deals-discover-the-world-from-eastern-europe"
-   },
-   {
-    "label": "Air Europa - kampania świąteczna",
-    "url": "https://www.aireuropa.com/ot/en/aea/offers/cheap-christmas-flights.html"
    },
    {
     "label": "Secret Flying - aktualna lista europejska",
@@ -1419,10 +1395,6 @@
    {
     "label": "JetSMART - krajowe, odczyt 3.12",
     "url": "https://booking.jetsmart.com/V2/Flight"
-   },
-   {
-    "label": "Travel-Dealz - wygasła oferta United i komentarze",
-    "url": "https://travel-dealz.com/deal/united-multicity-latin-america/"
    },
    {
     "label": "Test oszczędnego API 4.12 - 1 zapytanie",
@@ -1655,15 +1627,15 @@
   "nastepny": "Priorytet od 3.12: WAW-BUE-WAW do 6000 zł za parę z podręcznym, Mendoza później. Cel dotyczy tylko głównego biletu. Przed zakupem sprawdzić krajowe 6 i 12.11, dodatkowe transfery, bufor i ryzyko zmiany rozkładu. Dziś brak super okazji."
  },
  "buenos": {
-  "sprawdzono": "2026-12-04T13:10:00+01:00",
+  "sprawdzono": "2026-12-04T15:20:48+01:00",
   "oferty": [
    {
-    "id": "bue-klm-20261204-1310",
+    "id": "bue-af-20261204-1520",
     "profil": "waw-bue-return-podreczny-v1",
-    "nazwa": "KLM / Air France · Light",
+    "nazwa": "Air France / KLM · Light",
     "dorosli": 2,
-    "sprawdzono": "2026-12-04T13:10:00+01:00",
-    "url": "https://www.klm.pl/search/advanced",
+    "sprawdzono": "2026-12-04T15:20:48+01:00",
+    "url": "https://wwws.airfrance.pl/search/advanced",
     "potwierdzonaULinii": true,
     "cenaPara": 12040.76,
     "waluta": "PLN",
@@ -1673,7 +1645,7 @@
     "kabinowy": true,
     "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
     "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
-    "opis": "WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min (KL1316/KL0701). Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min (AF0411/AF1246). Podsumowanie linii 4.12 o 13:10: 12 040,76 PLN za 2 dorosłych, w tym 1191,94 PLN podatków. Light w obu kierunkach, kabinowy i torba razem 12 kg/os. Cena bez zmiany wobec 11:48 i 9:20. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani blokowania taryfy.",
+    "opis": "Podsumowanie Air France 4.12 o 15:20: 12 040,76 PLN za 2 dorosłych, w tym 1191,94 PLN podatków. WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min (KL1316/KL0701). Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min (AF0411/AF1246). Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Cena identyczna z KLM o 13:10; te same rejsy i grupa linii, nie niezależne potwierdzenie rynku. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnego blokowania taryfy.",
     "kierunki": [
      {
       "z": "WAW",
@@ -1934,10 +1906,84 @@
       "zmianaLotniska": false
      }
     ]
+   },
+   {
+    "id": "bue-klm-20261204-1310",
+    "profil": "waw-bue-return-podreczny-v1",
+    "nazwa": "KLM / Air France · Light",
+    "dorosli": 2,
+    "sprawdzono": "2026-12-04T13:10:00+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "potwierdzonaULinii": true,
+    "cenaPara": 12040.76,
+    "waluta": "PLN",
+    "pelnaCenaBiletu": true,
+    "jedenBilet": true,
+    "ochronaPotwierdzona": true,
+    "kabinowy": true,
+    "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
+    "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
+    "opis": "WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min (KL1316/KL0701). Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min (AF0411/AF1246). Podsumowanie linii 4.12 o 13:10: 12 040,76 PLN za 2 dorosłych, w tym 1191,94 PLN podatków. Light w obu kierunkach, kabinowy i torba razem 12 kg/os. Cena bez zmiany wobec 11:48 i 9:20. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani blokowania taryfy.",
+    "kierunki": [
+     {
+      "z": "WAW",
+      "do": "EZE",
+      "wylot": "2027-11-05T16:55:00+01:00",
+      "przylot": "2027-11-06T07:45:00-03:00",
+      "przesiadki": [
+       {
+        "lotnisko": "AMS",
+        "h": 2.8333333333333335
+       }
+      ],
+      "zmianaLotniska": false
+     },
+     {
+      "z": "EZE",
+      "do": "WAW",
+      "wylot": "2027-11-13T22:40:00-03:00",
+      "przylot": "2027-11-14T22:05:00+01:00",
+      "przesiadki": [
+       {
+        "lotnisko": "CDG",
+        "h": 4.166666666666667
+       }
+      ],
+      "zmianaLotniska": false
+     }
+    ]
    }
   ],
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa wyceny z 3.12. Sam bilet główny za docelowe 6000 zł z krajowymi w cenie z 3.12 dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
+   {
+    "linia": "Air France - sprzedaż bezpośrednia",
+    "sprawdzono": "2026-12-04T15:20:48+01:00",
+    "status": "12 040,76 zł za parę; ta sama cena i rejsy co w KLM",
+    "url": "https://wwws.airfrance.pl/search/advanced",
+    "wynik": "Podsumowanie Air France 4.12 o 15:20: 12 040,76 PLN za 2 dorosłych, w tym 1191,94 PLN podatków. WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min (KL1316/KL0701). Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min (AF0411/AF1246). Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Cena identyczna z KLM o 13:10; te same rejsy i grupa linii, nie niezależne potwierdzenie rynku. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnego blokowania taryfy. Sprawdzono 15 wylotów 5.11 i 15 powrotów 13.11. Niższe kwoty 6807/6830 PLN na etapie wylotu nie są pełną ceną: przylot dopiero 6.11 o 20:20 i długie przesiadki. Najtańszy zgodny wylot 7145,38 PLN plus powrót 4895,38 PLN; pełna suma potwierdzona w podsumowaniu. 4.11 w Air France w tym przebiegu nie ponawiano."
+   },
+   {
+    "linia": "Iberia / LOT - ponowna kontrola rozkładu",
+    "sprawdzono": "2026-12-04T15:20:48+01:00",
+    "status": "Madryt 9 h 19 min - przesiadka przekracza limit",
+    "url": "https://www.iberia.com/es/",
+    "wynik": "Ponowione formularze 4-13 i 5-13.11.2027, 2 dorosłych. Na 4.11 jedyny wylot 10:45, przed wymaganym 20:00. Na 5.11 także jeden: LO433 WAW 10:45 → MAD 14:40 (terminal 2), następnie IB103 MAD 23:59 (terminal 4S) → EZE 6.11 08:40. Ustalona przesiadka 9 h 19 min przekracza standard 8 h; jest też zmiana terminalu. Cena 2307,66 EUR za parę dotyczy tylko etapu wyboru wylotu. Pełnej ceny obu kierunków dziś po południu nie ponawiano; 4083,34 EUR pochodzi z odczytu 11:59. Wynik poza rankingiem, bez API."
+   },
+   {
+    "linia": "LOT - formularz bezpośredni",
+    "sprawdzono": "2026-12-04T15:20:48+01:00",
+    "status": "Brak Buenos w podpowiedziach celu; bez wyceny",
+    "url": "https://www.lot.com/pl/en/",
+    "wynik": "Przy WAW jako miejscu wylotu wpisano Buenos oraz EZE w polu celu. Po zakończeniu wyszukiwania podpowiedzi formularz pokazał „No search results”. Nie udało się wybrać celu, nie ustawiano dat ani 2 pasażerów i nie wysłano wyszukiwania cen. To ograniczenie tej próby formularza, nie dowód braku połączeń LOT z partnerami. Sprzedaż odcinka LOT w Iberii sprawdzona osobno. Bez API."
+   },
+   {
+    "linia": "TAP - ponowna próba",
+    "sprawdzono": "2026-12-04T15:20:48+01:00",
+    "status": "Dostęp do wyników ograniczony; bez nowej ceny",
+    "url": "https://www.flytap.com/en-pl",
+    "wynik": "Ze strony TAP otwarto wyszukiwanie WAW-EZE-WAW 5-13.11.2027 dla 2 dorosłych. Serwis rezerwacji pokazał wygasłą sesję i komunikat „Dostęp jest tymczasowo ograniczony”. Nie uzyskano wyników, ceny ani potwierdzenia przesiadek i bagażu; blokady nie obchodzono. Wynik „No flights available” dla obu wylotów pozostaje wcześniejszą obserwacją z 3.12. Dzisiejszy błąd nie dowodzi braku lotów. Bez API."
+   },
    {
     "linia": "Google Flights / SerpApi - test trybu mieszanego",
     "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
