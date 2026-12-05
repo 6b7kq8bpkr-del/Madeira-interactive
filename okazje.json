@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-05T08:41:29.136575+01:00",
+ "sprawdzono": "2026-12-05T21:27:19.093072+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -136,7 +136,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-27",
    "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 84,
+   "priorytet": 80,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji",
     "Dotyczy Argentyny lub Buenos Aires"
@@ -158,7 +158,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-27",
    "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 84,
+   "priorytet": 80,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji",
     "Dotyczy Argentyny lub Buenos Aires"
@@ -236,28 +236,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
-  },
-  {
-   "id": "e9cf2a93989ec496",
-   "tytul": "Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta 3 cuotas o super recomendados con muy buena ubicación",
-   "opis": "Les dejamos los mejores precios que encontramos de 2 hoteles muy bien ubicados en Roma que se pueden abonar en cuotas. Tienen tarifa con impuestos incluidos, hay otros precios más […] La entrada Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-02",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 60,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "adf9e595c03d06f7",
@@ -280,6 +259,27 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T15:17:13.255646+01:00"
+  },
+  {
+   "id": "e9cf2a93989ec496",
+   "tytul": "Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta 3 cuotas o super recomendados con muy buena ubicación",
+   "opis": "Les dejamos los mejores precios que encontramos de 2 hoteles muy bien ubicados en Roma que se pueden abonar en cuotas. Tienen tarifa con impuestos incluidos, hay otros precios más […] La entrada Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-02",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "f02b896d1f1b3ffb",
@@ -321,7 +321,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -331,7 +331,7 @@
    "zrodlo": "Fly4free.com",
    "data": "2026-11-27",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -352,7 +352,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-27",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -373,7 +373,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-11-27",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -452,6 +452,28 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "154926fc4595622d",
+   "tytul": "China Eastern arranca con el doble de frecuencias y además suma Chile desde mayo",
+   "opis": "En la tarde del sábado 5 de diciembre habrá un acto en el aeropuerto de Ezeiza para festejar el año de operaciones del vuelo de China Eastern entre Shanghai y Buenos Aires. No sólo habrá gente de la aerolínea y de China, también estarán de ",
+   "url": "https://www.sirchandler.com.ar/2026/12/china-eastern-arranca-con-el-doble-de-frecuencias-y-ademas-suma-chile-desde-mayo/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-05",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
+  },
+  {
    "id": "8e977a4fb8078036",
    "tytul": "LATAM Chile NS27 Auckland Service Increases",
    "opis": "Published at 1800PCT 03DEC26 / 0100GMT 04DEC26 LATAM Airlines Chile in Northern summer 2027 season plans to increase service on Santiago de Chile – Auckland route, with the addition of 4th weekly flight from the week of 28MAR27, compared to",
@@ -516,7 +538,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -561,7 +583,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "6c7ff3c4087e1237",
@@ -628,7 +650,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "603bf047d8f87741",
@@ -742,14 +764,14 @@
    "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
   },
   {
-   "id": "5b1ad63b01c316fb",
-   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
-   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
-   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
-   "zrodlo": "Pepper.pl",
-   "data": "2026-11-27",
-   "kategoria": "Inne huby",
-   "priorytet": 29,
+   "id": "b5dbaab3e90823c4",
+   "tytul": "Iberia ya tiene internet de Starlink en 17 aviones, incluso de corto radio",
+   "opis": "Iberia continúa avanzando con la instalación de Starlink, el servicio de Internet satelital de SpaceX, en su flota. La aerolínea acaba de incorporar el primer avión de corto radio con esta tecnología: un Airbus A320neo, identificado con mat",
+   "url": "https://www.infoviajera.com/2026/12/iberia-ya-tiene-internet-de-starlink-en-17-aviones-incluso-de-corto-radio/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-05",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
    "dlaczego": [
     "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
    ],
@@ -759,8 +781,8 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "3ab0724a67f97db7",
@@ -781,15 +803,15 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
-   "id": "14c46c0949ebae8f",
-   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
-   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego ",
-   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-02",
+   "id": "21b2a3535320a418",
+   "tytul": "El grupo Air France-KLM cambiará su nombre a Aravel Group",
+   "opis": "El grupo Air France-KLM anunció la renovación de su identidad corporativa: comenzará a utilizar el nombre Aravel Group, con el objetivo de reforzar su dimensión europea y representar mejor las distintas actividades y marcas que lo integran.",
+   "url": "https://www.infoviajera.com/2026/12/el-grupo-air-france-klm-cambiara-su-nombre-a-aravel-group/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-04",
    "kategoria": "Doloty / informacje",
    "priorytet": 25,
    "dlaczego": [
@@ -801,8 +823,29 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
+  },
+  {
+   "id": "5b1ad63b01c316fb",
+   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
+   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
+   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-11-27",
+   "kategoria": "Inne huby",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
   },
   {
    "id": "7ca0feb84ebe905a",
@@ -871,6 +914,27 @@
    "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
   },
   {
+   "id": "14c46c0949ebae8f",
+   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
+   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego ",
+   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-02",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
+  },
+  {
    "id": "5d37a8a4394fea6d",
    "tytul": "Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg",
    "opis": "69,98zł - Media Expert Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg. Cena z kodem obowiązuje do 20.12.2026 r. do godz. 23:59. DALLMAYR Crema d'Oro S",
@@ -910,7 +974,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "e6fd09f480974ccd",
@@ -931,7 +995,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "46b0d26fd6604834",
@@ -952,7 +1016,30 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
+  },
+  {
+   "id": "7fde858cd4468bb5",
+   "tytul": "¡Europa en Primavera! 🪷 Vuelos a Barcelona a partir de U$D 972 con Carry On desde Buenos Aires ❤️‍🔥❤️‍🔥",
+   "opis": "Hay buenas tarifas de vuelos a Barcelona desde Buenos Aires a partir de U$D 972, ida y vuelta, abonando con Débito y con Carry On para viajar en Primavera de […] La entrada ¡Europa en Primavera! 🪷 Vuelos a Barcelona a partir de U$D 972 con ",
+   "url": "https://promociones-aereas.com.ar/2026/12/europa-en-primavera-vuelos-a-barcelona-con-carry-on-desde-buenos-aires-air-france-klm-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-05",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "f42063797b1da65b",
@@ -975,7 +1062,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
-   "ostatniOdczyt": "2026-12-05T08:41:29.136575+01:00"
+   "ostatniOdczyt": "2026-12-05T21:27:19.093072+01:00"
   },
   {
    "id": "79f971e9dfa31e00",
@@ -1483,14 +1570,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-05T08:41:29+01:00",
+  "sprawdzono": "2026-12-05T21:27:19+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1498,7 +1585,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1506,7 +1593,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1514,7 +1601,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1522,7 +1609,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1530,7 +1617,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1539,7 +1626,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1547,7 +1634,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1556,7 +1643,7 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 28,
     "ok": true
    },
@@ -1564,15 +1651,15 @@
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
-    "wpisy": 58,
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
+    "wpisy": 44,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1580,7 +1667,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1588,7 +1675,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1596,7 +1683,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1604,7 +1691,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-05T08:41:29+01:00",
+    "sprawdzono": "2026-12-05T21:27:19+01:00",
     "wpisy": 20,
     "ok": true
    }
