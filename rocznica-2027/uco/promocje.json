@@ -1,7 +1,7 @@
 {
  "zaktualizowano": "2026-12-04",
  "nastepny": "2026-12-05",
- "status": "4.12 13:14: kontrola po południu nie przyniosła nowej potwierdzonej okazji na listopad 2027. Radar 13/15 kanałów, forum i publiczne listy odczytane; Travel-Dealz działa w przeglądarce mimo błędów RSS, stara oferta United jest wygasła. KLM/AF o 13:10 nadal 12 040,76 zł za parę; zakres i luki w dashboardzie.",
+ "status": "4.12, kontrola wieczorna: brak nowej potwierdzonej okazji na listopad 2027. RSS 18:08 działał w 14/15 kanałów; forum, Travel-Dealz i Pepper bez pasującej nowości. Nowy trop Avianca dotyczy wylotu z Buenos do Madrytu, nie podróży z Warszawy. Nie uzyskano nowej pełnej ceny u linii; ostatnia pozostaje z 15:20.",
  "zrodla": [
   "fly4free.pl (tag argentyna, Ameryka Południowa)",
   "forum fly4free.pl",
@@ -15,6 +15,18 @@
   "hotele: Mr & Mrs Smith (Casa de Uco), Chozos, Lares de Chacras, La Morada, Legado Mítico"
  ],
  "wpisy": [
+  {
+   "data": "2026-12-04",
+   "zrodlo": "Promociones Aéreas",
+   "tytul": "Avianca Buenos Aires-Madryt - przeciwny kierunek podróży",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-buenos-aires-avianca-rt-p.html",
+   "cena": "od 860 USD za 1 osobę; cena z artykułu, niepotwierdzona u linii",
+   "trasa": "Buenos Aires-Bogotá-Madryt i powrót do Buenos Aires",
+   "terminy": "przykład 14.03-6.04.2027; artykuł z 4.12.2026, termin końca sprzedaży niepodany",
+   "bagaz": "według artykułu przedmiot osobisty i kabinowy; limity niezweryfikowane",
+   "pasuje": "nie",
+   "ocena": "Odczytano treść i sekcję komentarzy wieczorem 4.12; brak komentarzy. Cena wymaga płatności debetowej, pokazany przykład dotyczy jednej osoby i startu z Argentyny. To odwrotny kierunek, więc nie weryfikowano koszyka na nasze daty ani nie przeliczano jako okazji dla pary. Nie potwierdzono aktualnej dostępności u linii."
+  },
   {
    "data": "2026-12-04",
    "zrodlo": "Turkish Airlines",
