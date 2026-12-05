@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-05",
- "status": "5.12: brak potwierdzonej okazji do kupienia. Odczyt KLM 10:44: WAW-Buenos-WAW 5-13.11.2027, 13 423,30 zł za parę z podręcznym, o 1382,54 zł więcej niż 4.12 i 7423,30 zł ponad cel. Zachowano tę nowszą cenę i jej historię. Uzupełniająca kontrola do 10:14 obejmowała błędy KLM/AF, kalendarz Google oraz publiczne fora i promocje. Google kończy się 30.10.2027; API nadal czeka, dziś 0 zapytań.",
+ "status": "5.12, kontrola dzienna: KLM 12:02 ponownie potwierdził WAW-Buenos-WAW 5-13.11.2027 za 13 423,30 zł dla pary z podręcznym. Cena bez zmiany wobec 10:44, o 7423,30 zł ponad cel. Air Europa sprawdzona dla 4 i 5.11: wszystkie odczytane wyloty poza limitami godzin lub czasu podróży. Jedna pełna wycena; brak nowej pasującej promocji. RSS 11:57: 13/15 kanałów. Bez zapytań API.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -551,7 +551,7 @@
     "cena": null,
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
-   "uwaga": "KLM samo Buenos 5-13.11.2027: 13 423,30 zł za parę (4.12: 12 040,76). Kayak: komplet z Mendozą tylko osobne bilety poza zasadami (5.11 od 13 674 zł/os., 4.11 od 10 479 zł/os.). Bez punktu w seriach jednego biletu."
+   "uwaga": "KLM samo Buenos 5-13.11.2027: 13 423,30 zł za parę (4.12: 12 040,76). Kayak: komplet z Mendozą tylko osobne bilety poza zasadami (5.11 od 13 674 zł/os., 4.11 od 10 479 zł/os.). Bez punktu w seriach jednego biletu. Kontrola 12:02 ponownie potwierdziła KLM 13 423,30 zł za parę bez zmiany wobec 10:44; Air Europa 4 i 5.11 bez zgodnego wylotu."
   }
  ],
  "sygnaly": [
@@ -1139,14 +1139,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-05T08:43:41+01:00",
+  "sprawdzono": "2026-12-05T11:57:26+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1154,16 +1154,15 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(44704 bytes read)"
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1171,7 +1170,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1179,7 +1178,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1187,7 +1186,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1196,7 +1195,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1204,33 +1203,32 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(339270 bytes read)"
+    "blad": "niepoprawny RSS/Atom"
    },
    {
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
-    "wpisy": 28,
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
+    "wpisy": 30,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(45649 bytes read)"
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
+    "wpisy": 53,
+    "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1238,7 +1236,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1246,79 +1244,130 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
+    "wpisy": 15,
+    "ok": true
    },
    {
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(6312 bytes read)"
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-05T08:43:41+01:00",
+    "sprawdzono": "2026-12-05T11:57:26+01:00",
     "wpisy": 20,
     "ok": true
    }
   ],
-  "trafienia": [],
+  "trafienia": [
+   {
+    "zrodlo": "Promociones Aéreas",
+    "tytul": "Las 5 actividades mas buscadas de Europa tienen Descuento 🤯 Reservá a partir de U$D 20 por persona",
+    "url": "https://promociones-aereas.com.ar/2026/12/actividades-mas-buscadas-de-europa-tienen-descuento-reserva-por-persona-ac-p.html",
+    "data": "2026-12-04",
+    "opis": " En este artículo les dejamos las 5 actividades mas populares en distintos paises de Europa para que las puedan reservar con 5% de Descuento 🎫 MUY IMPORTANTE: el 5% de […] \n La entrada  Las 5 actividades mas buscadas de Europa tienen Descuento 🤯 Reservá a partir de U$D 20 por persona  se publicó primero en  Promociones Aéreas . ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Promociones Aéreas"
+    ]
+   },
+   {
+    "zrodlo": "Promociones Aéreas",
+    "tytul": "¡GENIAL! 💥 Vuelos a MADRID a partir de U$D 860 con Carry On desde Buenos Aires 🔥🔥",
+    "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-buenos-aires-avianca-rt-p.html",
+    "data": "2026-12-04",
+    "opis": " Hay buenas tarifas de vuelos a Madrid desde Buenos Aires a partir de U$D 860 finales, ida y vuelta, con Carry On incluido y abonando con Débito. Estos viajes cuentan […] \n La entrada  ¡GENIAL! 💥 Vuelos a MADRID a partir de U$D 860 con Carry On desde Buenos Aires 🔥🔥  se publicó primero en  Promociones Aéreas . ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Promociones Aéreas"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "American Airlines volvió a los cuatro vuelos diarios a Miami",
+    "url": "https://www.sirchandler.com.ar/2026/12/american-airlines-volvio-a-los-cuatro-vuelos-diarios-a-miami/",
+    "data": "2026-12-03",
+    "opis": " American tiene desde hoy, tal como sucedió el verano pasado, un total de seis vuelos en un mismo día desde Ezeiza hacia los Estados Unidos, de los cuales cuatro son a Miami. Es una operación importante para una sola aerolínea en la Argentina, en el marco del incremento de frecuencias para la temporada alta de... \n La entrada  American Airlines volvió a los cuatro vuelos diarios a Miami  se public",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
+    "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
+    "data": "2026-12-02",
+    "opis": " La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego implementar el ETIAS. Este 1 de diciembre el Consejo de la Unión... \n La entrada  Europa sigue probando que hacer en migraciones y lanzará una aplicación para ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   }
+  ],
   "stan": "czesciowy",
   "uwaga": "RSS to tropy, nie potwierdzone oferty. Fora, komentarze, newslettery i ceny linii wymagają osobnego odczytu. Kanały jednego portalu nie są niezależnymi źródłami."
  },
  "raport": {
   "data": "2026-12-05",
-  "sprawdzono": "2026-12-05T10:50:00+01:00",
+  "sprawdzono": "2026-12-05T12:10:42+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy – bilet do Buenos podrożał i jest ponad dwa razy droższy od celu",
+  "werdykt": "⚪ Jeszcze nie kupujemy - cena KLM bez zmiany, nadal ponad celem",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Odczyt KLM 5.12 o 10:44: Warszawa-Buenos Aires-Warszawa 5-13.11.2027, 13 423,30 zł za parę z podręcznym, o 7423,30 zł ponad cel 6000 zł. Nie potwierdzono pełnej trasy z Mendozą na jednym bilecie; odczytane wyniki Kayaka to osobne taryfy. Dodano wcześniejszą kontrolę kalendarza i publicznych promocji, zachowując nowszą cenę KLM.",
+  "stan": "Kontrola dzienna 5.12: jedna nowa pełna wycena u linii. KLM o 12:02 potwierdził 13 423,30 zł za parę na Warszawa-Buenos Aires-Warszawa 5-13.11.2027 z podręcznym, bez zmiany wobec 10:44 i o 7423,30 zł ponad cel 6000 zł. Air Europa dla obu dopuszczalnych dat nie pokazała zgodnego wylotu. Krajowych i pełnego biletu do Mendozy w tym przebiegu nie odświeżono.",
   "punkty": [
    [
-    "Od wczoraj:",
-    "KLM znów pokazuje taryfy (wieczorem 4.12 nie pokazywał). Te same rejsy 5–13.11.2027 kosztują 13 423,30 zł za parę zamiast 12 040,76 zł z 4.12 – o 1 382,54 zł więcej. Wylot 7 304 zł, powrót 6 120 zł dla dwóch osób. To wzrost u jednej grupy linii, nie dowód trendu całego rynku."
+    "Od poprzedniej kontroli:",
+    "KLM 12:02: 13 423,30 zł za parę, identycznie jak 10:44. O 1382,54 zł więcej niż zweryfikowany odczyt 4.12; porównanie tych samych rejsów, Light i dwóch osób. To wynik jednej grupy linii, nie całego rynku."
    ],
    [
-    "Ceny na nasze daty:",
-    "Bilet główny do Buenos: KLM/Air France 13 423,30 zł za parę, cel 6000 zł. Mendoza osobno: krajowe około 4868 zł za parę (odczyt 3.12). Kayak 5.12, komplet z Mendozą: wylot 5.11.2027 od 13 674 zł/os., 4.11.2027 od 10 479 zł/os. – same osobne taryfy, przesiadki ponad 10 h, poza zasadami."
+    "Ceny i bagaż:",
+    "Pełne podsumowanie KLM: 6711,65 zł/os., 13 423,30 zł za parę, w tym 1195,00 zł podatków i opłat. Kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; krajowe około 4868 zł za parę to wcześniejszy odczyt 3.12, nie dzisiejsza oferta."
    ],
    [
-    "Przesiadki i ochrona:",
-    "KLM: WAW 5.11.2027 16:55 → Amsterdam (2 h 50 min) → Buenos 6.11 07:45; powrót 13.11.2027 22:40 → Paryż (4 h 10 min) → WAW 14.11 22:05. Jeden bilet, Light: kabinowy i mała torba razem 12 kg/os. Kalendarz KLM sięga 20.11.2027. Wylotu 4.11.2027 nie ponawiano – wcześniej ostatni lot 19:40."
+    "Trasa i odrzucone wyniki:",
+    "KLM: WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45; EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05. Jeden bilet, 18 h 50 min / 19 h 25 min. Air Europa: na 5.11 minimum 30 h 45 min i w najtańszym rozkładzie 10 h 45 min w AMS; na 4.11 wszystkie cztery wyloty o 06:05. Poza zasadami, bez pełnej wyceny."
    ],
    [
-    "Promocje i API:",
-    "RSS 6:39: 13/15 kanałów; późniejszy 8:43: 9/15. Travel-Dealz dostępny w przeglądarce, United wygasły, 6 komentarzy bez nowości. Forum UA/LH nadal 900 postów, Turkish 91; Pepper 0 okazji i 0 dyskusji Buenos przy bieżących filtrach. Rio z Fly4free dotyczy grudniowego last minute. Skan 8:41: 0 zapytań API dziś, 1 w grudniu."
+    "Publiczne promocje:",
+    "RSS 11:57: 13/15 kanałów, cztery znane tropy, bez nowej pasującej okazji. Forum UA/LH nadal 900 postów, Turkish 91; Travel-Dealz United nadal sześć komentarzy, ostatni 21.10. Pepper: 0 okazji i 0 dyskusji Buenos przy bieżących filtrach. Nowe wpisy Secret Flying dotyczą Chicago i Nowego Jorku. Promocja Avianca startuje z Buenos, nie z Europy; w odczytanej sekcji brak komentarzy."
    ],
    [
-    "Luki i zakres:",
-    "Google: ostatni aktywny dzień 30.10.2027, listopada brak. Konfiguracja API bez zmian, przerwa do 11.12 14:56. W kontroli do 10:14 KLM miał błąd HTTP/2, a Air France reset po wyborze dat; późniejsza cena KLM 10:44 jest zachowana. Innych formularzy linii, wylotu 4.11, krajowych i open-jaw nie odświeżono. Komentarze portali argentyńskich poza zakresem."
+    "Luki i API:",
+    "Pozostałych formularzy linii, KLM 4.11 po 20:00, krajowych, pełnej trasy i open-jaw w tym dziennym przebiegu nie ponawiano. Kayak zachowuje odczyt 10:20, Google 10:14 z ostatnim aktywnym dniem 30.10.2027. Komentarze Infoviajera i Sir Chandler oraz pełne warunki kampanii linii nieodświeżone. API: 0 zapytań dziś, 1 w grudniu według skanu 8:41; przerwa do 11.12 14:56 i nadal wymagane potwierdzenie kalendarza."
    ],
    [
-    "Uzupełnione na stronie:",
-    "Połączono kontrolę kalendarza, forum, Travel-Dealz, Pepper, Secret Flying i publicznych kampanii z nowszym raportem cenowym. Zachowano odczyt KLM 10:44, wcześniejsze ceny, historię i daty. Dodano ocenę grudniowej oferty Rio oraz kopię istniejącego skanu 8:41. Bez dodatkowych zapytań API i zmian programu."
+    "Zapis na stronie:",
+    "Dodano wycenę KLM 12:02, zachowując dokładny odczyt 10:44 i całą wcześniejszą historię. Nowe niezgodne wyniki Air Europa zapisano w kontrolach. Zaktualizowano tylko rzeczywiście odczytane źródła i RSS; program, terminy podróży oraz konfiguracja API bez zmian."
    ]
   ],
   "teraz": [
    "Dziś: nie kupować. Cel pozostaje 6000 zł za parę za bilet główny Warszawa–Buenos–Warszawa z podręcznym.",
-   "Kolejne kontrole: pozostałe linie i porównanie z ceną KLM z 10:44; uzupełniać nieodczytane formularze i komentarze.",
+   "Kolejne kontrole: nowe tropy i luki pozostałych linii; porównywać z pełną ceną KLM z 12:02.",
    "Przed rekomendacją zakupu sprawdzić krajowe 6 i 12.11.2027, ich bagaż, transfer EZE–AEP i pełny koszt.",
    "10–18.12: ponowić kalendarze LATAM i Ethiopian; to orientacyjne okno, nie gwarancja dostępności."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – wciąż nie ma ani jednej oferty całej trasy na jednym bilecie z postojem w Buenos Aires.\nCeny całej podróży nie da się porównać z poprzednią niedzielą: ani wtedy, ani dziś nie było pełnej oferty zgodnej z naszymi zasadami.\nWyprzedaże Black Friday kończą się 30.11–1.12 i nie obejmują listopada 2027.\nDo 15.01.2027 każda para potwierdza skład, dane z paszportów i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
    {
-    "label": "KLM – pełna cena 5.12 10:44",
+    "label": "KLM - pełna cena 5.12 12:02",
     "url": "https://www.klm.pl/search/advanced"
    },
    {
@@ -1372,6 +1421,10 @@
    {
     "label": "Secret Flying - lista europejska",
     "url": "https://www.secretflying.com/europe-flight-deals/"
+   },
+   {
+    "label": "Air Europa - kontrola obu wylotów 5.12 12:07",
+    "url": "https://www.aireuropa.com/ot/en/home"
    }
   ]
  },
@@ -1386,30 +1439,30 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-12-05T10:14:10+01:00",
+   "sprawdzono": "2026-12-05T11:57:26+01:00",
    "status": "częściowe",
-   "wynik": "Pięć kanałów Fly4free odczytanych w RSS 6:39. Dodatkowo przeczytano wpis z 4.12 o Rio za 1970 zł: grudniowy last minute przez Rainbow, nie listopad 2027. W odczycie sekcji komentarzy widoczny formularz, bez treści komentarzy; nie potwierdzono ich pełnego odczytu. Późniejszy RSS 8:43 przerwał odczyt tagu Argentyna; pozostałe cztery kanały działały.",
+   "wynik": "RSS 11:57 odczytał wszystkie pięć kanałów Fly4free. Brak nowego pasującego tropu. Treść wpisu Rio i ograniczenie odczytu jego komentarzy pozostają z kontroli 10:14: grudniowy last minute, nie listopad 2027; w tym przebiegu strony artykułu nie ponawiano.",
    "url": "https://www.fly4free.pl/sztos-rio-de-janeiro-loty-1970pln/"
   },
   {
    "id": "traveldealz",
-   "sprawdzono": "2026-12-05T10:14:10+01:00",
+   "sprawdzono": "2026-12-05T12:10:42+01:00",
    "status": "częściowe",
-   "wynik": "W przeglądarce odczytano Argentynę: nadal siedem aktywnych wpisów głównie o rejsach, bez nowej pasującej promocji lotniczej. Artykuł United oznaczony expired; przeczytano sześć komentarzy, ostatni z 21.10.2026. RSS Argentyna i ogólny miały błędy również o 8:43; Chile działał. Odczyt w przeglądarce uzupełnił brak RSS.",
+   "wynik": "Ponownie przeczytano sześć komentarzy United, ostatni z 21.10.2026; brak nowych. Reguła taryfy dopuszczająca wrzesień-grudzień 2027 nie potwierdza dostępności naszych dat ani ceny dla pary. Indeks Argentyny pozostaje z odczytu 10:14. RSS 11:57: Argentyna timeout, ogólny niepoprawny XML, Chile odczytany; dostęp do artykułu w przeglądarce działa.",
    "url": "https://travel-dealz.com/deal/united-multicity-latin-america/"
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-12-05T10:14:10+01:00",
+   "sprawdzono": "2026-12-05T12:10:42+01:00",
    "status": "częściowe",
-   "wynik": "W przeglądarce wyszukiwanie Buenos Aires: 0 okazji i 0 dyskusji przy bieżących filtrach. RSS odczytany o 6:39 i 8:43. To nie dowód braku wszystkich promocji; komentarze innych wpisów poza zakresem.",
+   "wynik": "Ponownie odczytano wyniki Buenos Aires: 0 okazji i 0 dyskusji przy bieżących filtrach. RSS 11:57 działał. Nie jest to dowód braku wszystkich promocji; komentarze innych wpisów poza zakresem.",
    "url": "https://www.pepper.pl/search?q=Buenos%20Aires"
   },
   {
    "id": "argentina",
-   "sprawdzono": "2026-12-05T08:43:41+01:00",
+   "sprawdzono": "2026-12-05T12:10:42+01:00",
    "status": "częściowe",
-   "wynik": "Radar 5.12 08:43: Infoviajera i Aeroroutes odczytane; Promociones Aéreas i Sir Chandler przerwane. Wyszukiwarka: kampanie Air Europy i Iberii dotyczą wylotów z Argentyny, nie naszej trasy. Wcześniejszy RSS 6:39 odczytał także Promociones Aéreas i Sir Chandler: brak nowego pasującego tropu; wpis o atrakcjach Europy od 20 USD nie dotyczy lotów. Komentarzy tych portali nie ponawiano.",
+   "wynik": "RSS 11:57 odczytał Infoviajera, Sir Chandler, Promociones Aéreas i Aeroroutes. Publiczne listy pierwszych trzech portali bez nowego pasującego tropu w przeczytanym zakresie. Ponownie odczytana sekcja komentarzy Avianca Buenos-Madryt: brak widocznych komentarzy; artykuł dotyczy odwrotnego kierunku, nie naszej podróży. Komentarze Infoviajera i Sir Chandler nieodczytane; Aeroroutes tylko RSS.",
    "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-buenos-aires-avianca-rt-p.html"
   },
   {
@@ -1428,9 +1481,9 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-05T10:44:00+01:00",
+   "sprawdzono": "2026-12-05T12:07:33+01:00",
    "status": "częściowe",
-   "wynik": "Rano KLM WAW-EZE-WAW 5-13.11.2027 wycenił oba kierunki: 13 423,30 zł za parę w Light, te same rejsy co 4.12. Pozostałe formularze linii w tym przebiegu nieponowione. W odrębnej kontroli zakończonej 10:14 KLM nie otworzył formularza (HTTP/2), a Air France zresetował pola po wyborze dat przed wyszukiwaniem. Publiczne kampanie Turkish i Air Europa bez pasującego tropu w odczytanym zakresie; Iberia Flash Offers zwróciła szablon.",
+   "wynik": "KLM 12:02: pełne podsumowanie 13 423,30 PLN za 2 dorosłych, Light, bez zmiany wobec 10:44. Air Europa 12:07: sprawdzono 4 i 5.11 z powrotem 13.11 dla dwóch osób; brak zgodnego wylotu. Dla 5.11 minimum 30 h 45 min, najtańsza przesiadka AMS 10 h 45 min; 4.11 wszystkie cztery wyloty 06:05. Bez pełnej ceny Air Europa. Pozostałe formularze, KLM 4.11, krajowe i open-jaw nieponowione; ich wcześniejsze czasy zachowano.",
    "url": "https://www.klm.pl/search/advanced"
   },
   {
@@ -1442,16 +1495,16 @@
   },
   {
    "id": "forum",
-   "sprawdzono": "2026-12-05T10:14:10+01:00",
+   "sprawdzono": "2026-12-05T12:10:42+01:00",
    "status": "częściowe",
-   "wynik": "Odczytano indeks linii tradycyjnych: UA/LH nadal 899 odpowiedzi (900 postów), ostatni 4.12 01:07; Turkish 90 odpowiedzi (91 postów), ostatni 2.12 15:13. Brak nowych wpisów w tych wątkach od poprzedniego odczytu. Treści starszych komentarzy nie ponawiano; inne działy poza zakresem.",
+   "wynik": "Świeży indeks linii tradycyjnych: UA/LH 899 odpowiedzi (900 postów), ostatni 4.12 01:07; Turkish 90 odpowiedzi (91 postów), ostatni 2.12 15:13. Bez nowych wpisów w tych wątkach od poprzedniego odczytu. Starszych komentarzy i innych działów nie ponawiano.",
    "url": "https://forum.fly4free.pl/linie-tradycyjne-lot-lufthansa-qatar-emirates-inne,forum,232"
   },
   {
    "id": "secret",
-   "sprawdzono": "2026-12-05T10:14:10+01:00",
+   "sprawdzono": "2026-12-05T12:10:42+01:00",
    "status": "częściowe",
-   "wynik": "Publiczna lista europejska zawiera kolejne wpisy z 4.12: Rzym-Los Angeles, Zurych-Kuala Lumpur, Madryt-Nowy Jork. Brak pasującego nowego WAW-BUE w odczytanym zakresie. Płatnych szczegółów i komentarzy nie czytano.",
+   "wynik": "Publiczna lista europejska zawiera nowe wpisy z 5.12: Bilbao-Chicago i Malaga-Nowy Jork. Brak pasującego WAW-BUE w odczytanym zakresie. Płatnych szczegółów i komentarzy nie czytano.",
    "url": "https://www.secretflying.com/europe-flight-deals/"
   }
  ],
@@ -1600,14 +1653,14 @@
   "nastepny": "Priorytet od 3.12: WAW-BUE-WAW do 6000 zł za parę z podręcznym, Mendoza później. Cel dotyczy tylko głównego biletu. Przed zakupem sprawdzić krajowe 6 i 12.11, dodatkowe transfery, bufor i ryzyko zmiany rozkładu. Dziś brak super okazji."
  },
  "buenos": {
-  "sprawdzono": "2026-12-05T10:44:00+01:00",
+  "sprawdzono": "2026-12-05T12:02:08+01:00",
   "oferty": [
    {
-    "id": "bue-klm-20261205-1044",
+    "id": "bue-klm-20261205-1202",
     "profil": "waw-bue-return-podreczny-v1",
     "nazwa": "KLM / Air France · Light",
     "dorosli": 2,
-    "sprawdzono": "2026-12-05T10:44:00+01:00",
+    "sprawdzono": "2026-12-05T12:02:08+01:00",
     "url": "https://www.klm.pl/search/advanced",
     "potwierdzonaULinii": true,
     "cenaPara": 13423.3,
@@ -1618,7 +1671,7 @@
     "kabinowy": true,
     "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
     "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
-    "opis": "Podsumowanie KLM 5.12 o 10:44: 13 423,30 PLN za 2 dorosłych (wylot 7 304 + powrót 6 120 PLN). WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min. Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min. Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Te same rejsy co 4.12 (Air France 12 040,76 PLN). Ewentualna dopłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnego blokowania taryfy.",
+    "opis": "Podsumowanie KLM 5.12 o 12:02: 13 423,30 PLN za 2 dorosłych, w tym 1195,00 PLN podatków i opłat (loty i dopłaty 12 228,30 PLN). Bez zmiany wobec 10:44. WAW 5.11 16:55 → AMS 19:00, dalej 21:50 → EZE 6.11 07:45; KL1316 (KLM Cityhopper) i KL0701, 18 h 50 min, przesiadka 2 h 50 min. EZE 13.11 22:40 → CDG 14.11 15:35, dalej 19:45 → WAW 22:05; AF0411 i AF1246, 19 h 25 min, przesiadka 4 h 10 min. Light w obu kierunkach, kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Bagaż sprawdzony osobno dla obu pasażerów w podsumowaniu. Kody taryfy HGL0KOLA / QGL0SOLA; zmiana 300 EUR plus różnica, bez zwrotu. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnej blokady taryfy.",
     "kierunki": [
      {
       "z": "WAW",
@@ -1971,10 +2024,70 @@
       "zmianaLotniska": false
      }
     ]
+   },
+   {
+    "id": "bue-klm-20261205-1044",
+    "profil": "waw-bue-return-podreczny-v1",
+    "nazwa": "KLM / Air France · Light",
+    "dorosli": 2,
+    "sprawdzono": "2026-12-05T10:44:00+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "potwierdzonaULinii": true,
+    "cenaPara": 13423.3,
+    "waluta": "PLN",
+    "pelnaCenaBiletu": true,
+    "jedenBilet": true,
+    "ochronaPotwierdzona": true,
+    "kabinowy": true,
+    "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
+    "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
+    "opis": "Podsumowanie KLM 5.12 o 10:44: 13 423,30 PLN za 2 dorosłych (wylot 7 304 + powrót 6 120 PLN). WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45, 18 h 50 min. Powrót EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05, 19 h 25 min. Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Te same rejsy co 4.12 (Air France 12 040,76 PLN). Ewentualna dopłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnego blokowania taryfy.",
+    "kierunki": [
+     {
+      "z": "WAW",
+      "do": "EZE",
+      "wylot": "2027-11-05T16:55:00+01:00",
+      "przylot": "2027-11-06T07:45:00-03:00",
+      "przesiadki": [
+       {
+        "lotnisko": "AMS",
+        "h": 2.8333333333333335
+       }
+      ],
+      "zmianaLotniska": false
+     },
+     {
+      "z": "EZE",
+      "do": "WAW",
+      "wylot": "2027-11-13T22:40:00-03:00",
+      "przylot": "2027-11-14T22:05:00+01:00",
+      "przesiadki": [
+       {
+        "lotnisko": "CDG",
+        "h": 4.166666666666667
+       }
+      ],
+      "zmianaLotniska": false
+     }
+    ]
    }
   ],
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa wyceny z 3.12. Sam bilet główny za docelowe 6000 zł z krajowymi w cenie z 3.12 dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
   "kontrole": [
+   {
+    "linia": "KLM - kontrola dzienna",
+    "sprawdzono": "2026-12-05T12:02:08+01:00",
+    "status": "13 423,30 zł za parę; bez zmiany wobec 10:44",
+    "url": "https://www.klm.pl/search/advanced",
+    "wynik": "Podsumowanie KLM 5.12 o 12:02: 13 423,30 PLN za 2 dorosłych, w tym 1195,00 PLN podatków i opłat (loty i dopłaty 12 228,30 PLN). Bez zmiany wobec 10:44. WAW 5.11 16:55 → AMS 19:00, dalej 21:50 → EZE 6.11 07:45; KL1316 (KLM Cityhopper) i KL0701, 18 h 50 min, przesiadka 2 h 50 min. EZE 13.11 22:40 → CDG 14.11 15:35, dalej 19:45 → WAW 22:05; AF0411 i AF1246, 19 h 25 min, przesiadka 4 h 10 min. Light w obu kierunkach, kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os. Bagaż sprawdzony osobno dla obu pasażerów w podsumowaniu. Kody taryfy HGL0KOLA / QGL0SOLA; zmiana 300 EUR plus różnica, bez zwrotu. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnej blokady taryfy. Wylotu 4.11 po 20:00 nie ponawiano: wcześniejszy odczyt pokazywał ostatni wylot 19:40; nie jest to nowa kontrola 4.11. Jedna nowa pełna wycena w tym przebiegu, zero własnych zapytań API."
+   },
+   {
+    "linia": "Air Europa - oba wyloty",
+    "sprawdzono": "2026-12-05T12:07:33+01:00",
+    "status": "Brak zgodnego wylotu 4 i 5.11; bez pełnej ceny",
+    "url": "https://www.aireuropa.com/ot/en/home",
+    "wynik": "Formularz WAW-EZE-WAW, dokładnie 2 dorosłych, powrót 13.11.2027. Na 5.11 trzy wyloty, wszystkie 06:05: dwa przylatują 6.11 08:50 po 30 h 45 min, trzeci 7.11 po 54 h 45 min. Najtańszy rozkład: UX3749 (KLM) WAW 06:05-AMS 08:15, przesiadka 10 h 45 min; UX1094 AMS 19:00-MAD 21:45, przesiadka 2 h 10 min; UX41 MAD 23:55-EZE 6.11 08:50. Przekroczony limit 30 h podróży i 8 h przesiadki. Na 4.11 cztery wyloty, wszystkie 06:05, przed dozwolonym 20:00; trzy trwają 30 h 45 min, jeden 54 h 45 min. Nie wybierano powrotu i nie potwierdzono sumy obu kierunków ani bagażu; ceny etapu wylotu nie są ofertą całego biletu. Formularz przyjął docelowe daty, ale odczytane rozkłady nie spełniają warunków. Bez API."
+   },
    {
     "linia": "KLM - kontrola poranna",
     "sprawdzono": "2026-12-05T10:44:00+01:00",
