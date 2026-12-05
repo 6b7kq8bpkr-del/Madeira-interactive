@@ -487,7 +487,7 @@ for (const width of [375, 1440]) {
   await pg.setViewportSize({width,height:1000});
   await pg.locator('#finder-buenos h4').first().waitFor();
   const text=(await pg.locator('#finder-buenos').innerText()).replace(/\s+/g,' ');
-  if(!text.includes('11 951 zł') || !/6 ?000 zł/.test(text) || !text.includes('Mendoza później')) fail('Buenos','brak ceny, celu lub rozdzielenia Mendozy');
+  if(!text.includes('11 951 zł') || !/9 ?000 zł/.test(text) || !text.includes('Mendoza - koszt doliczany do celu')) fail('Buenos','brak ceny, celu całej podróży lub krajowych do Mendozy');
   if(await pg.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth)) fail('Buenos','poziome przewijanie '+width);
   if(await pg.locator('#finder-buenos details').first().getAttribute('open') === null) await pg.locator('#finder-buenos details summary').first().click();
   if(!(await pg.locator('#finder-buenos .finder-links').isVisible())) fail('Buenos','formularze linii niedostępne');
