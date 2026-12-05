@@ -135,7 +135,7 @@ def build_plan(program, legacy=False):
         for day in (r['wylot'], r['wylotAlternatywny']):
             add('buenos-' + day, 'Priorytet: Warszawa-Buenos-Warszawa', 'buenos',
                 [('WAW', 'EZE', day), ('EZE', 'WAW', r['buenosDo'])],
-                ['cel 6000 zł za parę z podręcznym', 'jeden chroniony bilet główny', 'Mendoza osobno: cena, dostępność i bufor'], 0)
+                ['cel: cała podróż z krajowymi do 9000 zł za parę', 'jeden chroniony bilet główny', 'Mendoza osobno: cena, dostępność i bufor'], 0)
             plan[-1].update(wspolnaOferta=True)
     return plan
 

@@ -159,7 +159,7 @@
       reduction: comparison ? gap/comparison.price*100 : null,
       goalReached: !!best && best.cena*2 <= target};
   }
-  // Osobny produkt: bilet główny WAW-BUE-WAW. Nie zasila rankingu pełnej trasy.
+  // Bilet główny WAW-BUE-WAW: składnik całej podróży, liczony razem z krajowymi. Nie zasila rankingu pełnej trasy.
   function assessBuenos(o, rules, now = Date.now()) {
     const reasons = [], directions = o?.kierunki;
     const age = (now - stamp(o?.sprawdzono)) / 36e5;
@@ -191,7 +191,10 @@
     const history=[...(Array.isArray(source?.historia)?source.historia:[]),...offers].filter(o=>stamp(o?.sprawdzono)<=now && now-stamp(o.sprawdzono)<=30*864e5 && assessBuenos(o,rules,stamp(o.sprawdzono)).ready);
     const same=best && best.porownanieId ? history.filter(o=>o.porownanieId===best.porownanieId).sort((a,b)=>stamp(a.sprawdzono)-stamp(b.sprawdzono)):[];
     const previous=same.filter(o=>stamp(o.sprawdzono)<stamp(best.sprawdzono)).at(-1);
-    return {available:Array.isArray(source?.oferty),best,ranked,target:rules.celPara,gap:best?Math.max(0,best.cenaPara-rules.celPara):null,change:previous?Math.round((best.cenaPara-previous.cenaPara)*100)/100:null,previous,goalReached:!!best && best.cenaPara<=rules.celPara};
+    // Cel dotyczy całej podróży: do biletu głównego doliczamy krajowe do Mendozy; bez ich ceny nie ma porównania.
+    const domestic=finite(source?.krajowePara) && source.krajowePara>0 ? source.krajowePara : null;
+    const total=best && domestic!==null ? Math.round((best.cenaPara+domestic)*100)/100 : null;
+    return {available:Array.isArray(source?.oferty),best,ranked,target:rules.celPara,domestic,total,gap:total!==null?Math.max(0,Math.round((total-rules.celPara)*100)/100):null,change:previous?Math.round((best.cenaPara-previous.cenaPara)*100)/100:null,previous,goalReached:total!==null && total<=rules.celPara};
   }
   const api = {assess, rank, reportState, dashboardData, assessBuenos, buenosDashboard};
   if (typeof module !== 'undefined' && module.exports) module.exports=api;

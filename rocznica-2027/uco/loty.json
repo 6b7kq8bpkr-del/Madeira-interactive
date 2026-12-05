@@ -1520,7 +1520,7 @@
   "buenosDo": "2027-11-13",
   "zakres": "3.12: pełne 3 odcinki Iberii i Lufthansy z wylotem 5.11; otwarty powrót Iberii i KLM 4 i 5.11; same Buenos KLM/AF i Lufthansa 5-13.11; osobne krajowe Aerolíneas i JetSMART 6 i 12.11. Po 2 dorosłych. LATAM: tylko kalendarz. Pozostałe pełne próby mają zachowane starsze daty.",
   "wynik": "Iberia i Lufthansa: pełny bilet 5/12/13.11 nadal bez dostępności. KLM/AF i Lufthansa wyceniają samo Buenos. JetSMART ma już oba odcinki krajowe na nasze daty, ale drogo. LATAM kończy kalendarz na 29.10.2027. Brak ceny u jednej linii nie dowodzi braku lotów u innych.",
-  "nastepny": "Buenos najpierw ma sens przy wyjątkowo tanim bilecie głównym i świadomie przyjętym ryzyku ceny krajowych. Robocze 6000 zł za parę + 2000 zł rezerwy to cel do polowania, nie obecna wycena: dziś same krajowe to około 4868 zł. Obecnych cen nie rekomendujemy do zakupu. Utrzymać porównanie jednego biletu i rozbić.",
+  "nastepny": "Cel to cała podróż do 9000 zł za parę (4500 zł/os.). Bilet do Buenos ma sens tylko wtedy, gdy razem z krajowymi (dziś około 4868 zł) mieści się w celu. Obecnych cen nie rekomendujemy do zakupu. Utrzymać porównanie jednego biletu i rozbić.",
   "linie": [
    {
     "linia": "KLM",
@@ -1650,7 +1650,7 @@
    }
   ],
   "krajowe": "3.12: JetSMART rzeczywiście wycenia listopad: AEP-MDZ 6.11 15:45-17:40 i MDZ-AEP 12.11 09:00-10:41. Każdy odcinek: 813 284 ARS taryfa Light dla pary + 150 971,12 ARS podatki = 964 255,12 ARS (około 2433,78 zł według NBP 2.12), w tym 2 podręczne i 2 małe torby. Aerolíneas: osobne próby EZE-MDZ 6.11 oraz MDZ-BUE 12.11 po 2 dorosłych zwróciły brak dostępności. LATAM: ostatnia wybieralna data 29.10.2027, listopada nie wysłano. Flybondi nie ponawiano - ostatni błąd DNS z 2.12.",
-  "nastepny": "Priorytet od 3.12: WAW-BUE-WAW do 6000 zł za parę z podręcznym, Mendoza później. Cel dotyczy tylko głównego biletu. Przed zakupem sprawdzić krajowe 6 i 12.11, dodatkowe transfery, bufor i ryzyko zmiany rozkładu. Dziś brak super okazji."
+  "nastepny": "Cel od 5.12: cała podróż z Mendozą do 9000 zł za parę (4500 zł/os.), z podręcznym. Bilet do Buenos liczymy razem z krajowymi 6 i 12.11, transferami i buforem. Dziś brak oferty w celu."
  },
  "buenos": {
   "sprawdzono": "2026-12-05T12:02:08+01:00",
@@ -2072,7 +2072,7 @@
     ]
    }
   ],
-  "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Robocze 2000 zł rezerwy nie pokrywa wyceny z 3.12. Sam bilet główny za docelowe 6000 zł z krajowymi w cenie z 3.12 dałby około 10 868 zł za loty, przed dodatkami. To scenariusz, nie dostępna oferta.",
+  "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Kwotę doliczamy do biletu do Buenos przy porównaniu z celem 9000 zł za parę.",
   "kontrole": [
    {
     "linia": "KLM - kontrola dzienna",
@@ -2278,6 +2278,8 @@
    "kalendarzDo": "2027-10-29",
    "status": "oczekuje na kalendarz",
    "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/47348686447"
-  }
+  },
+  "krajowePara": 4867.56,
+  "krajoweSprawdzono": "2026-12-03"
  }
 }

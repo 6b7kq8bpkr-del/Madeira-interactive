@@ -256,7 +256,7 @@
   {
    "when": "od otwarcia sprzedaży (XI–XII 2026) do 31.08.2027",
    "what": "{regula:profil} {regula:przesiadki} {regula:bagaz} Wycenę wszystkich części potwierdzić u linii przed zakupem, najpóźniej do 31.08.2027; powyżej progu 4800 zł/os. potrzebna decyzja budżetowa. Monitoring mieszany: oszczędne API Buenos i potwierdzanie cen u linii.",
-   "krotko": "Loty: monitoring Buenos o 9:00, 13:00, 18:00 i 21:00; oszczędne API raz dziennie. Cel 6000 zł za parę za WAW-Buenos-WAW na jednym chronionym bilecie z podręcznym. Mendoza osobno, po sprawdzeniu dostępności, kosztu i buforów. Pełny bilet z Mendozą pozostaje porównaniem: cel 9000 zł za parę.",
+   "krotko": "Loty: kontrole o 9:00, 13:00, 18:00 i 21:00; oszczędne API raz dziennie po otwarciu listopadowych dat w Google. Cel: cała podróż Warszawa–Mendoza–Buenos–Warszawa do 4500 zł/os. (9000 zł za parę), z podręcznym. Bilet WAW-Buenos-WAW sprawdzamy jako składnik i liczymy razem z krajowymi do Mendozy.",
    "od": "2026-11-11",
    "do": "2027-08-31",
    "k": "Loty - monitoring i zakup"
@@ -1005,7 +1005,7 @@
     "linie": "Sprawdzamy faktycznie oferowany zestaw przewoźników, bilety i warunki taryfy. Nazwa linii ani sojuszu nie potwierdza ochrony.",
     "czas": "do 30 h w stronę, bez pobytu BUE",
     "cena": "cel 4 500 zł/os., próg 4 800 zł/os.",
-    "plus": "Wariant porównawczy: cała trasa z Mendozą na jednym bilecie. Priorytetem jest teraz WAW-BUE-WAW do 6000 zł za parę, z osobno kupowanymi krajowymi. Daty bez zmian.",
+    "plus": "Cała trasa z Mendozą na jednym chronionym bilecie. Cel 4500 zł/os. (9000 zł za parę) dotyczy całej podróży – tak samo dla jednego biletu, jak dla biletu do Buenos z osobnymi krajowymi. Daty bez zmian.",
     "minus": "Cena i dostępność dla dwóch osób, podręczny, ochrona oraz stopover wymagają potwierdzenia u sprzedającej linii.",
     "rek": true
    }
@@ -1092,7 +1092,7 @@
     {
      "n": "1. Jeden bilet z nocą w Buenos Aires",
      "trasa": "WAW-MDZ 5.11 / MDZ-AEP lub EZE 12.11 / EZE-WAW 13.11",
-     "jak": "Wariant porównawczy: cała trasa z Mendozą na jednym bilecie. Priorytetem jest teraz WAW-BUE-WAW do 6000 zł za parę, z osobno kupowanymi krajowymi. Daty bez zmian.",
+     "jak": "Cała trasa z Mendozą na jednym chronionym bilecie. Cel 4500 zł/os. (9000 zł za parę) dotyczy całej podróży – tak samo dla jednego biletu, jak dla biletu do Buenos z osobnymi krajowymi. Daty bez zmian.",
      "wygrywa": "Po sprawdzeniu całej podróży dla 2 osób, z nocą 12-13.11 w Buenos Aires.",
      "ryzyko": "Multi-city u pośrednika może oznaczać osobne bilety; taki wynik odrzucamy.",
      "rek": true
@@ -1118,7 +1118,7 @@
     },
     {
      "t": "Przed zapłatą decyzja i ostatnia kontrola.",
-     "opis": "Cel 4500 zł/os.; próg 4800 zł zgodnie ze skalą. Progi tej skali dotyczą całej podróży; osobny cel biletu WAW-BUE-WAW to 6000 zł za parę. Sprawdzić hotel, transfery i pozostałe pary; zakup po decyzji użytkownika."
+     "opis": "Cel 4500 zł/os. (9000 zł za parę) za całą podróż z Mendozą; próg 4800 zł zgodnie ze skalą. Bilet WAW-BUE-WAW liczymy zawsze razem z krajowymi. Sprawdzić hotel, transfery i pozostałe pary; zakup po decyzji użytkownika."
     }
    ],
    "narzedzia": [
@@ -1203,10 +1203,10 @@
     {
      "od": "2026-12-01",
      "do": "2027-01-04",
-     "faza": "Buenos najpierw: cel 6000 zł za parę",
-     "co": "Najpierw WAW-BUE-WAW, jeden chroniony bilet główny z podręcznym, do 6000 zł za parę. Mendoza osobno na 6 i 12.11; przed zakupem głównego sprawdzić dostępność, koszt i bufor krajowych. Równolegle porównywać całą trasę. Tryb mieszany: API Buenos i formularze linii.",
+     "faza": "Cała podróż: cel 4500 zł/os.",
+     "co": "Cel: cała podróż Warszawa–Mendoza–Buenos–Warszawa do 4500 zł/os. (9000 zł za parę), z podręcznym. Porównujemy jeden bilet na całą trasę oraz bilet WAW-BUE-WAW z osobnymi krajowymi 6 i 12.11 – zawsze pełną kwotę z krajowymi. Tryb mieszany: API Buenos i formularze linii.",
      "automat": "Codzienny raport lotów",
-     "decyzja": "5.12: brak okazji do 6000 zł za parę. Najlepszy zgodny bilet WAW-Buenos-WAW 5–13.11.2027: KLM/AF 13 423,30 zł (4.12: 12 040,76). Mendoza osobno: krajowe około 4868 zł (odczyt 3.12) plus dodatki. Polujemy na tańszy główny bilet; daty i stopover bez zmian.",
+     "decyzja": "5.12: brak oferty w celu 9000 zł za parę za całą podróż. Najlepszy zgodny bilet WAW-Buenos-WAW 5–13.11.2027: KLM/AF 13 423,30 zł; z krajowymi do Mendozy (około 4868 zł, odczyt 3.12) razem około 18 291 zł, czyli 9291 zł ponad cel. Daty i stopover bez zmian.",
      "ton": "sprawdz",
      "szansa": 1.5,
      "kr": "Buenos"
@@ -1237,7 +1237,7 @@
      "od": "2027-05-21",
      "do": "2027-07-02",
      "faza": "Okno statystyczne",
-     "co": "18-24 tygodnie przed wylotem to robocze okno obserwacji, bez gwarancji najniższej ceny. Najpierw polujemy na WAW-BUE-WAW do 6000 zł za parę, równolegle porównując pełny bilet z Mendozą i rozbicia. Promocje z innych lotnisk są tropami rynkowymi; ich ceny nie zastępują kosztu naszej trasy.",
+     "co": "18-24 tygodnie przed wylotem to robocze okno obserwacji, bez gwarancji najniższej ceny. Polujemy na całą podróż do 9000 zł za parę: pełny bilet z Mendozą albo bilet do Buenos z krajowymi. Promocje z innych lotnisk są tropami rynkowymi; ich ceny nie zastępują kosztu naszej trasy.",
      "automat": "Codzienny raport lotów",
      "decyzja": "Potwierdzoną ofertę do celu rozpatrzyć szybko. Każda cena ponad 4800 zł/os. wymaga decyzji o budżecie i ponownego przeliczenia całej podróży.",
      "ton": "szczyt",
@@ -1508,7 +1508,7 @@
      "maxOdstepstwa": 2
     }
    },
-   "intro": "Priorytet: Warszawa-Buenos-Warszawa do 6000 zł za parę, jeden chroniony bilet z podręcznym. Mendoza osobno, w drugim kroku. Porównujemy także kompletny bilet z Mendozą i inne rozbicia. Daty i stopover pozostają bez zmian. Cena biletu głównego nie jest ceną całej podróży.",
+   "intro": "Cel: cała podróż Warszawa–Mendoza–Buenos–Warszawa do 4500 zł/os. (9000 zł za parę), z podręcznym. Porównujemy jeden chroniony bilet na całą trasę oraz bilet WAW-BUE-WAW z osobnymi krajowymi – zawsze w pełnej kwocie. Daty i stopover pozostają bez zmian.",
    "kryteria": [
     "Najpierw WAW-BUE-WAW: 5.11 (albo 4.11 po 20:00), przylot Buenos rano 6.11, wylot 13.11 od 18:00, WAW do 14.11.2027. Mendoza 6-12.11, Buenos 12-13.11.",
     "{regula:przesiadki}",
@@ -1521,16 +1521,16 @@
    "scenariusze": [
     {
      "id": "buenos",
-     "n": "1. Buenos najpierw, Mendoza później",
+     "n": "1. Bilet do Buenos + krajowe do Mendozy",
      "trasa": "WAW-EZE 5.11 / EZE-WAW 13.11.2027; alternatywa wylotu 4.11 po 20:00",
-     "co": "Cel 6000 zł za parę z podręcznym. Krajowe BUE-MDZ 6.11 i MDZ-BUE 12.11 kupowane osobno, z zapasem. Przed zakupem głównego sprawdź ich realną dostępność i koszt.",
+     "co": "Bilet główny WAW-BUE-WAW z podręcznym plus osobne krajowe BUE-MDZ 6.11 i MDZ-BUE 12.11, z zapasem. Razem muszą zmieścić się w 9000 zł za parę; krajowe nie mają wspólnej ochrony z biletem głównym.",
      "url": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/2027-11-13/2adults?sort=price_a"
     },
     {
      "id": "stopover",
      "n": "2. Porównanie: jeden bilet z Mendozą",
      "trasa": "WAW-MDZ 5.11 / MDZ-AEP lub EZE 12.11 / EZE-WAW 13.11",
-     "co": "Wariant porównawczy: cała trasa z Mendozą na jednym bilecie. Priorytetem jest teraz WAW-BUE-WAW do 6000 zł za parę, z osobno kupowanymi krajowymi. Daty bez zmian.",
+     "co": "Cała trasa z Mendozą na jednym chronionym bilecie. Cel 4500 zł/os. (9000 zł za parę) dotyczy całej podróży – tak samo dla jednego biletu, jak dla biletu do Buenos z osobnymi krajowymi. Daty bez zmian.",
      "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
     }
    ],
@@ -1614,7 +1614,7 @@
     }
    ],
    "frazy": "Mendoza / MDZ, Buenos Aires / BUE / EZE / AEP, Argentina / Argentyna, Santiago / SCL, São Paulo / GRU; listopad / November / noviembre 2027; multidestino, stopover, open-jaw, error fare. Sprawdzać datę wpisu, kierunek podróży i okres obowiązywania.",
-   "rytm": "Monitoring mieszany: kontrole u linii, promocji i forów codziennie o 9:00, 13:00, 18:00 i 21:00 (Europe/Warsaw). API po otwarciu dat w Google: jeden skan dziennie, naprzemiennie wylot 5 lub 4.11; do 3 zapytań dziennie i 60 miesięcznie. Dodatkowe zapytania tylko dla wstępnej ceny do 6600 zł za parę; cel zakupu nadal 6000 zł. RSS co 6 h. Po błędzie API przerwa 7 dni; kontrole u linii trwają. Daty przy wynikach pokazują rzeczywiste odczyty.",
+   "rytm": "Monitoring mieszany: kontrole u linii, promocji i forów codziennie o 9:00, 13:00, 18:00 i 21:00 (Europe/Warsaw). API po otwarciu dat w Google: jeden skan dziennie, naprzemiennie wylot 5 lub 4.11; do 3 zapytań dziennie i 60 miesięcznie. Dodatkowe zapytania tylko dla wstępnej ceny do 6600 zł za parę; cel: cała podróż z krajowymi do 9000 zł za parę. RSS co 6 h. Po błędzie API przerwa 7 dni; kontrole u linii trwają. Daty przy wynikach pokazują rzeczywiste odczyty.",
    "buenos": {
     "wylot": "2027-11-05",
     "wylotAlternatywny": "2027-11-04",
@@ -1627,14 +1627,14 @@
     "przesiadkaH": 2,
     "max_przesiadka_h": 8,
     "profil": "waw-bue-return-podreczny-v1",
-    "celPara": 6000,
+    "celPara": 9000,
     "przylot": "2027-11-06"
    },
    "harmonogram": {
     "tytul": "Monitoring mieszany - linie, API i promocje",
     "ustawiono": "4.12.2026",
     "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
-    "sygnaly": "Sygnały do decyzji: zgodna oferta do 6000 zł za parę, spadek ceny tego samego biletu o co najmniej 600 zł lub istotna zmiana dostępności. Cena musi obejmować obie strony i podręczny dla dwóch osób.",
+    "sygnaly": "Sygnały do decyzji: cała podróż do 9000 zł za parę (jeden bilet z Mendozą albo bilet do Buenos z krajowymi), spadek ceny tego samego biletu o co najmniej 600 zł lub istotna zmiana dostępności. Cena musi obejmować obie strony i podręczny dla dwóch osób.",
     "ograniczenia": "Test API 4.12: 1 zapytanie, brak wyników. Kalendarz Google kończy się 29.10.2027, więc dalsze API czekają na potwierdzone otwarcie listopada. Kontrole u linii trwają. CAPTCHA lub brak dostępu to luka, nie brak lotów. Harmonogram nie odświeża starych cen."
    }
   },
@@ -1644,7 +1644,7 @@
     "n": "Monitoring Buenos i porównanie całej trasy",
     "status": "Harmonogram aktywny",
     "data": "2026-12-04",
-    "opis": "Kontrola publicznych źródeł o 9:00, 13:00, 18:00 i 21:00. Oszczędny skan API Buenos najwyżej raz dziennie. Dwie osoby, priorytet WAW-BUE-WAW do 6000 zł za parę. Mendoza osobno, stopover 12-13.11 bez zmian. Wynik ostatniej kontroli pokazuje raport; harmonogram nie gwarantuje uzyskania ceny.",
+    "opis": "Kontrola publicznych źródeł o 9:00, 13:00, 18:00 i 21:00. Oszczędny skan API Buenos najwyżej raz dziennie. Dwie osoby, cel: cała podróż z Mendozą do 9000 zł za parę, bilet do Buenos liczony z krajowymi, stopover 12-13.11 bez zmian. Wynik ostatniej kontroli pokazuje raport; harmonogram nie gwarantuje uzyskania ceny.",
     "url": "#wyszukiwarka"
    },
    {
@@ -2683,13 +2683,13 @@
    "kto": "my i agent",
    "opcje": [
     [
-     "Buenos do 6000 zł za parę",
-     "Priorytet: WAW-Buenos-WAW z podręcznym, na jednym chronionym bilecie. Mendoza osobno.",
+     "Cała podróż do 4500 zł/os.",
+     "Cel 9000 zł za parę za wszystkie loty z Mendozą, z podręcznym. Próg 9600 zł za parę.",
      true
     ],
     [
-     "Cała trasa z Mendozą: cel 9000 zł za parę",
-     "Porównanie jednego biletu: próg 9600 zł za parę. Nie porównuj tej kwoty z samym Buenos.",
+     "Bilet do Buenos + krajowe",
+     "Bilet WAW-Buenos-WAW na jednym chronionym bilecie i osobne krajowe do Mendozy – razem w tym samym celu 9000 zł za parę.",
      false
     ],
     [
@@ -2698,8 +2698,8 @@
      false
     ]
    ],
-   "rek": "Najpierw szukamy super okazji do Buenos. Daty, Warszawa i stopover 12-13.11 pozostają bez zmian. Zakup krajowych można odłożyć, ale przed zakupem głównego biletu trzeba sprawdzić ich dostępność i przyjąć ryzyko zmiany ceny.",
-   "wplyw": "6000 zł to cel za parę tylko za bilet główny. Mendoza i dodatkowe transfery są osobnym kosztem.",
+   "rek": "Szukamy całej podróży do 4500 zł/os. Daty, Warszawa i stopover 12-13.11 pozostają bez zmian. Bilet do Buenos kupujemy tylko wtedy, gdy razem z krajowymi mieści się w celu.",
+   "wplyw": "9000 zł za parę obejmuje wszystkie loty z Mendozą. Hotel i transfery w Buenos są w budżecie pobytu.",
    "sekcja": "#finder-buenos",
    "wybor": false
   },
@@ -2729,7 +2729,7 @@
      "tniemy"
     ]
    ],
-   "rek": "Czekanie na promocje może podnieść cenę lub ograniczyć dostępność. Priorytetem jest Buenos do 6000 zł za parę, z osobną wyceną Mendozy. Powyższe warianty budżetu dotyczą całej trasy. Zmiana progu lub hoteli wymaga decyzji grupy; daty i stopover zostają.",
+   "rek": "Czekanie na promocje może podnieść cenę lub ograniczyć dostępność. Cel to cała podróż do 4500 zł/os. (9000 zł za parę), łącznie z Mendozą. Powyższe warianty budżetu dotyczą całej trasy. Zmiana progu lub hoteli wymaga decyzji grupy; daty i stopover zostają.",
    "wplyw": "Wyższa cena jednego biletu wymaga podniesienia budżetu albo oszczędności w noclegach i dodatkach.",
    "sekcja": "#loty"
   },

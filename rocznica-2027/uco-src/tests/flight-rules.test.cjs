@@ -97,18 +97,23 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   for(const mutate of [o=>o.kierunki[1].wylot='2027-11-13T17:45:00-03:00',o=>o.kierunki[0].wylot='2027-11-04T19:59:00+01:00',o=>o.kierunki[0].przylot='2027-11-06T12:00:00-03:00',o=>o.kierunki[0].przesiadki[0].h=1.5,o=>o.kierunki[0].zmianaLotniska=true]) {
     const bad=structuredClone(offer);mutate(bad);assert.equal(assessBuenos(bad,cfg,now).ready,false);
   }
+  assert.equal(buenosDashboard(source,cfg,now).gap,null); // bez ceny krajowych brak porównania z celem
+  assert.equal(buenosDashboard(source,cfg,now).goalReached,false);
+  source.buenos.krajowePara=4867.56;
   const board=buenosDashboard(source,cfg,now);
-  assert.equal(board.target,6000);assert(Math.abs(board.gap-5951.1)<.001);assert.equal(board.change,-312.2);assert.equal(board.goalReached,false);
+  assert.equal(board.target,9000);assert(Math.abs(board.total-16818.66)<.001);assert(Math.abs(board.gap-7818.66)<.001);assert.equal(board.change,-312.2);assert.equal(board.goalReached,false);
   const foreign={...offer,waluta:'EUR',kwotaPara:1300,kurs:4.4,kursData:'2026-12-03',kursZrodlo:'https://nbp.pl/',cenaPara:5720};
   assert.equal(assessBuenos(foreign,cfg,now).ready,true);
   assert.equal(assessBuenos({...foreign,cenaPara:5000},cfg,now).ready,false);
   assert.equal(assessBuenos({...foreign,kursData:'2026-11-01'},cfg,now).ready,false);
   const cheap={...offer,cenaPara:6000};
-  assert.equal(buenosDashboard({buenos:{oferty:[cheap]}},cfg,now).goalReached,true);
-  assert.equal(buenosDashboard({buenos:{oferty:[cheap]}},cfg,now).change,null);
+  assert.equal(buenosDashboard({buenos:{oferty:[cheap],krajowePara:3000}},cfg,now).goalReached,true);
+  assert.equal(buenosDashboard({buenos:{oferty:[cheap],krajowePara:3001}},cfg,now).goalReached,false);
+  assert.equal(buenosDashboard({buenos:{oferty:[cheap]}},cfg,now).goalReached,false);
+  assert.equal(buenosDashboard({buenos:{oferty:[cheap],krajowePara:3000}},cfg,now).change,null);
   assert.equal(buenosDashboard(null,cfg,now).available,false);
   assert.equal(buenosDashboard(source,cfg,now+25*36e5).best,null);
   const unrelated=structuredClone(source);unrelated.buenos.historia[0].porownanieId='different-flight';
   assert.equal(buenosDashboard(unrelated,cfg,now).change,null);
-  console.log('Buenos: osobny próg, bagaż, godziny, ochrona, wygasanie i porównywalny trend - OK');
+  console.log('Buenos: cel całej podróży z krajowymi, bagaż, godziny, ochrona, wygasanie i porównywalny trend - OK');
 }
