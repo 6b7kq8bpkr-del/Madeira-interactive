@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-05",
- "status": "Stan na 05.12.2026: brak oferty do kupienia. KLM rano wycenił bilet Warszawa–Buenos–Warszawa na 5–13.11.2027 na 13 423,30 zł za parę z podręcznym, o 1 382,54 zł drożej niż 4.12 i o 7 423,30 zł ponad cel 6000 zł. Pełnej trasy z Mendozą na jednym bilecie nikt nie wycenia; Kayak pokazuje tylko osobne bilety. Radar promocji działał w 9/15 kanałów, bez pasującej okazji. API czeka na kalendarz, dziś 0 zapytań.",
+ "status": "5.12: brak potwierdzonej okazji do kupienia. Odczyt KLM 10:44: WAW-Buenos-WAW 5-13.11.2027, 13 423,30 zł za parę z podręcznym, o 1382,54 zł więcej niż 4.12 i 7423,30 zł ponad cel. Zachowano tę nowszą cenę i jej historię. Uzupełniająca kontrola do 10:14 obejmowała błędy KLM/AF, kalendarz Google oraz publiczne fora i promocje. Google kończy się 30.10.2027; API nadal czeka, dziś 0 zapytań.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -1282,7 +1282,7 @@
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Rano 5.12 KLM wycenił bilet Warszawa–Buenos Aires–Warszawa na 5–13.11.2027: 13 423,30 zł za parę z podręcznym, o 7 423,30 zł ponad cel 6000 zł. Pełnej trasy z Mendozą na jednym bilecie nadal nikt nie wycenia; Kayak pokazuje tylko osobne bilety kilku linii.",
+  "stan": "Odczyt KLM 5.12 o 10:44: Warszawa-Buenos Aires-Warszawa 5-13.11.2027, 13 423,30 zł za parę z podręcznym, o 7423,30 zł ponad cel 6000 zł. Nie potwierdzono pełnej trasy z Mendozą na jednym bilecie; odczytane wyniki Kayaka to osobne taryfy. Dodano wcześniejszą kontrolę kalendarza i publicznych promocji, zachowując nowszą cenę KLM.",
   "punkty": [
    [
     "Od wczoraj:",
@@ -1298,20 +1298,20 @@
    ],
    [
     "Promocje i API:",
-    "Radar 08:43: 9/15 kanałów (przerwane m.in. Travel-Dealz, Promociones Aéreas), brak pasującego tropu. Kampanie Air Europy i Iberii w Argentynie dotyczą wylotów z Buenos. Skaner 08:41: 0 zapytań API dziś, 1 w grudniu; blokada kalendarza do 29.10.2027 i przerwa do 11.12. Ankieta par: 0 odpowiedzi."
+    "RSS 6:39: 13/15 kanałów; późniejszy 8:43: 9/15. Travel-Dealz dostępny w przeglądarce, United wygasły, 6 komentarzy bez nowości. Forum UA/LH nadal 900 postów, Turkish 91; Pepper 0 okazji i 0 dyskusji Buenos przy bieżących filtrach. Rio z Fly4free dotyczy grudniowego last minute. Skan 8:41: 0 zapytań API dziś, 1 w grudniu."
    ],
    [
     "Luki i zakres:",
-    "Dziś sprawdzono tylko KLM i Kayaka. Air France, Iberia, Lufthansa, LATAM, Aerolíneas, forum Fly4free, Secret Flying i komentarze Pepper nie były czytane – zachowują wcześniejsze odczyty. Skyscanner i Google Flights bez nowej próby."
+    "Google: ostatni aktywny dzień 30.10.2027, listopada brak. Konfiguracja API bez zmian, przerwa do 11.12 14:56. W kontroli do 10:14 KLM miał błąd HTTP/2, a Air France reset po wyborze dat; późniejsza cena KLM 10:44 jest zachowana. Innych formularzy linii, wylotu 4.11, krajowych i open-jaw nie odświeżono. Komentarze portali argentyńskich poza zakresem."
    ],
    [
-    "Poprawione na stronie:",
-    "Nowa cena KLM w panelu Buenos (stara cena Air France przeniesiona do historii), wpis w kontrolach, świeży radar promocji, pokrycie Kayaka i portali, sygnał o wzroście ceny, decyzja bieżącej fazy i status promocji."
+    "Uzupełnione na stronie:",
+    "Połączono kontrolę kalendarza, forum, Travel-Dealz, Pepper, Secret Flying i publicznych kampanii z nowszym raportem cenowym. Zachowano odczyt KLM 10:44, wcześniejsze ceny, historię i daty. Dodano ocenę grudniowej oferty Rio oraz kopię istniejącego skanu 8:41. Bez dodatkowych zapytań API i zmian programu."
    ]
   ],
   "teraz": [
    "Dziś: nie kupować. Cel pozostaje 6000 zł za parę za bilet główny Warszawa–Buenos–Warszawa z podręcznym.",
-   "Kolejne kontrole: Air France, Iberia, Lufthansa i porównanie z dzisiejszą ceną KLM; uzupełnić forum i komentarze.",
+   "Kolejne kontrole: pozostałe linie i porównanie z ceną KLM z 10:44; uzupełniać nieodczytane formularze i komentarze.",
    "Przed rekomendacją zakupu sprawdzić krajowe 6 i 12.11.2027, ich bagaż, transfer EZE–AEP i pełny koszt.",
    "10–18.12: ponowić kalendarze LATAM i Ethiopian; to orientacyjne okno, nie gwarancja dostępności."
   ],
@@ -1344,6 +1344,34 @@
    {
     "label": "Iberia – kampanie z Buenos (mercado.com.ar)",
     "url": "https://mercado.com.ar/marketing/iberia-ofrece-tarifas-promocionales-por-black-friday-para-vuelos-desde-buenos-aires-a-europa"
+   },
+   {
+    "label": "Google Flights - kalendarz 5.12",
+    "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+   },
+   {
+    "label": "Forum Fly4free - indeks linii tradycyjnych",
+    "url": "https://forum.fly4free.pl/linie-tradycyjne-lot-lufthansa-qatar-emirates-inne,forum,232"
+   },
+   {
+    "label": "Travel-Dealz - United i komentarze",
+    "url": "https://travel-dealz.com/deal/united-multicity-latin-america/"
+   },
+   {
+    "label": "Pepper - wyniki Buenos Aires",
+    "url": "https://www.pepper.pl/search?q=Buenos%20Aires"
+   },
+   {
+    "label": "Fly4free - Rio, grudniowy last minute",
+    "url": "https://www.fly4free.pl/sztos-rio-de-janeiro-loty-1970pln/"
+   },
+   {
+    "label": "Turkish - publiczne kampanie",
+    "url": "https://www.turkishairlines.com/en-int/campaigns/"
+   },
+   {
+    "label": "Secret Flying - lista europejska",
+    "url": "https://www.secretflying.com/europe-flight-deals/"
    }
   ]
  },
@@ -1358,30 +1386,30 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-12-05T08:43:41+01:00",
+   "sprawdzono": "2026-12-05T10:14:10+01:00",
    "status": "częściowe",
-   "wynik": "Radar 5.12 08:43: główne kanały Fly4free.pl, Buenos Aires, Ameryka Płd. i Fly4free.com odczytane; tag Argentyna przerwany. Brak pasującego tropu. Forum i komentarze nie były dziś czytane.",
-   "url": "https://www.fly4free.pl/tag/argentyna/"
+   "wynik": "Pięć kanałów Fly4free odczytanych w RSS 6:39. Dodatkowo przeczytano wpis z 4.12 o Rio za 1970 zł: grudniowy last minute przez Rainbow, nie listopad 2027. W odczycie sekcji komentarzy widoczny formularz, bez treści komentarzy; nie potwierdzono ich pełnego odczytu. Późniejszy RSS 8:43 przerwał odczyt tagu Argentyna; pozostałe cztery kanały działały.",
+   "url": "https://www.fly4free.pl/sztos-rio-de-janeiro-loty-1970pln/"
   },
   {
    "id": "traveldealz",
-   "sprawdzono": "2026-12-05T08:43:41+01:00",
-   "status": "błąd",
-   "wynik": "Radar 5.12 08:43: kanały Travel-Dealz i Argentyna przerwane (przekroczony czas / niepełna odpowiedź); działał tylko kanał Chile, bez pasującego tropu.",
+   "sprawdzono": "2026-12-05T10:14:10+01:00",
+   "status": "częściowe",
+   "wynik": "W przeglądarce odczytano Argentynę: nadal siedem aktywnych wpisów głównie o rejsach, bez nowej pasującej promocji lotniczej. Artykuł United oznaczony expired; przeczytano sześć komentarzy, ostatni z 21.10.2026. RSS Argentyna i ogólny miały błędy również o 8:43; Chile działał. Odczyt w przeglądarce uzupełnił brak RSS.",
    "url": "https://travel-dealz.com/deal/united-multicity-latin-america/"
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-12-05T08:43:41+01:00",
+   "sprawdzono": "2026-12-05T10:14:10+01:00",
    "status": "częściowe",
-   "wynik": "Radar 5.12 08:43: RSS Pepper odczytany, brak pasującego tropu. Komentarzy i wyszukiwania nie przeglądano.",
+   "wynik": "W przeglądarce wyszukiwanie Buenos Aires: 0 okazji i 0 dyskusji przy bieżących filtrach. RSS odczytany o 6:39 i 8:43. To nie dowód braku wszystkich promocji; komentarze innych wpisów poza zakresem.",
    "url": "https://www.pepper.pl/search?q=Buenos%20Aires"
   },
   {
    "id": "argentina",
    "sprawdzono": "2026-12-05T08:43:41+01:00",
    "status": "częściowe",
-   "wynik": "Radar 5.12 08:43: Infoviajera i Aeroroutes odczytane; Promociones Aéreas i Sir Chandler przerwane. Wyszukiwarka: kampanie Air Europy i Iberii dotyczą wylotów z Argentyny, nie naszej trasy.",
+   "wynik": "Radar 5.12 08:43: Infoviajera i Aeroroutes odczytane; Promociones Aéreas i Sir Chandler przerwane. Wyszukiwarka: kampanie Air Europy i Iberii dotyczą wylotów z Argentyny, nie naszej trasy. Wcześniejszy RSS 6:39 odczytał także Promociones Aéreas i Sir Chandler: brak nowego pasującego tropu; wpis o atrakcjach Europy od 20 USD nie dotyczy lotów. Komentarzy tych portali nie ponawiano.",
    "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-buenos-aires-avianca-rt-p.html"
   },
   {
@@ -1402,28 +1430,28 @@
    "id": "linie",
    "sprawdzono": "2026-12-05T10:44:00+01:00",
    "status": "częściowe",
-   "wynik": "Rano KLM WAW-EZE-WAW 5-13.11.2027 wycenił oba kierunki: 13 423,30 zł za parę w Light, te same rejsy co 4.12. Pozostałe formularze linii w tym przebiegu nieponowione.",
+   "wynik": "Rano KLM WAW-EZE-WAW 5-13.11.2027 wycenił oba kierunki: 13 423,30 zł za parę w Light, te same rejsy co 4.12. Pozostałe formularze linii w tym przebiegu nieponowione. W odrębnej kontroli zakończonej 10:14 KLM nie otworzył formularza (HTTP/2), a Air France zresetował pola po wyborze dat przed wyszukiwaniem. Publiczne kampanie Turkish i Air Europa bez pasującego tropu w odczytanym zakresie; Iberia Flash Offers zwróciła szablon.",
    "url": "https://www.klm.pl/search/advanced"
   },
   {
    "id": "google",
-   "sprawdzono": "2026-12-03T09:00:00+01:00",
+   "sprawdzono": "2026-12-05T10:14:10+01:00",
    "status": "poza kalendarzem",
-   "wynik": "Zapytanie Warszawa–Mendoza 5.11.2027: „Wybrana data lotu przypada w zbyt odległej przyszłości”. Brak wyceny.",
-   "url": "https://www.google.com/travel/flights"
+   "wynik": "Bezpłatny formularz Google Flights: przycisk 30.10.2027 aktywny; 31.10 bez przycisku, brak listopadowych dni. Kontrola samego kalendarza przed ustawieniem trasy i pasażerów, bez wyszukiwania ceny. Nie zmieniono konfiguracji skanera ani nie uruchomiono API; wymagane daty nadal poza zakresem.",
+   "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
   },
   {
    "id": "forum",
-   "sprawdzono": "2026-12-04T23:45:06+01:00",
+   "sprawdzono": "2026-12-05T10:14:10+01:00",
    "status": "częściowe",
-   "wynik": "Przegląd wieczorny: indeks linii tradycyjnych oraz końcowa strona UA/LH. Nadal 900 postów, ostatni #900 z 4.12 01:07 opisuje zmianę istniejącej rezerwacji i niewystawione e-bilety. Turkish w indeksie nadal ostatni wpis 2.12 15:13. Bez nowej pasującej promocji w odczytanym zakresie; inne działy nieodczytane.",
-   "url": "https://forum.fly4free.pl/pl-am-sr-pld-eu-2100-zl-via-usa,232,182790&start=880"
+   "wynik": "Odczytano indeks linii tradycyjnych: UA/LH nadal 899 odpowiedzi (900 postów), ostatni 4.12 01:07; Turkish 90 odpowiedzi (91 postów), ostatni 2.12 15:13. Brak nowych wpisów w tych wątkach od poprzedniego odczytu. Treści starszych komentarzy nie ponawiano; inne działy poza zakresem.",
+   "url": "https://forum.fly4free.pl/linie-tradycyjne-lot-lufthansa-qatar-emirates-inne,forum,232"
   },
   {
    "id": "secret",
-   "sprawdzono": "2026-12-04T23:45:06+01:00",
+   "sprawdzono": "2026-12-05T10:14:10+01:00",
    "status": "częściowe",
-   "wynik": "Wieczorny odczyt publicznej listy europejskiej: nowe Helsinki-Hongkong i Kopenhaga-Orlando z 4.12. Brak pasującego wpisu WAW-BUE w odczytanej liście. Płatnych szczegółów i komentarzy nie odczytywano.",
+   "wynik": "Publiczna lista europejska zawiera kolejne wpisy z 4.12: Rzym-Los Angeles, Zurych-Kuala Lumpur, Madryt-Nowy Jork. Brak pasującego nowego WAW-BUE w odczytanym zakresie. Płatnych szczegółów i komentarzy nie czytano.",
    "url": "https://www.secretflying.com/europe-flight-deals/"
   }
  ],
@@ -1953,6 +1981,20 @@
     "status": "13 423,30 zł za parę; te same rejsy, drożej o 1 382,54 zł niż 4.12",
     "url": "https://www.klm.pl/search/advanced",
     "wynik": "Formularz WAW-EZE-WAW 5-13.11.2027, 2 dorosłych, Economy: 15 wylotów i 15 powrotów, tym razem z taryfami (wieczorem 4.12 brak taryf). Wylot 16:55 przez AMS, Light 7 304 PLN; powrót 22:40 przez CDG, Light 6 120 PLN; podsumowanie 13 423,30 PLN. Kalendarz KLM nadal kończy się 20.11.2027. Wylotu 4.11 nie ponawiano (wcześniej ostatni 19:40). Air France, Iberia, Lufthansa i pozostali przewoźnicy w tym przebiegu nieponowieni. Bez zakupu, bez blokady taryfy za 170 zł, zero własnych zapytań API."
+   },
+   {
+    "linia": "Google Flights - bezpłatny kalendarz 5.12",
+    "sprawdzono": "2026-12-05T10:14:10+01:00",
+    "status": "Listopad nadal poza kalendarzem; bez API",
+    "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+    "wynik": "Ostatnia wybieralna data w ogólnym formularzu: 30.10.2027, przycisk aktywny. 31.10 ma wyłącznie numer dnia, bez przycisku; listopada brak. To kontrola granicy kalendarza, przed ustawieniem trasy i dwóch pasażerów, bez wyszukiwania ceny. Nie potwierdzono wszystkich dat podróży, więc konfiguracja API pozostała bez zmian. Odczyt istniejącego skanu 5.12 8:41: 0 zapytań dziś, 1 w grudniu, ponowienie najwcześniej 11.12 14:56 po spełnieniu warunku kalendarza. Zero własnych wywołań API."
+   },
+   {
+    "linia": "KLM / Air France - częściowa kontrola 5.12",
+    "sprawdzono": "2026-12-05T10:14:10+01:00",
+    "status": "Zero nowych pełnych wycen; stare ceny zachowane",
+    "url": "https://wwws.airfrance.pl/search/advanced",
+    "wynik": "KLM: otwarcie formularza zakończyło się błędem protokołu HTTP/2, bez ustawienia trasy i wysłania zapytania. Air France: po otwarciu formularza wybrano WAW i EZE, dodano drugiego dorosłego, wybrano 5 i 13.11.2027. Po Confirm serwis wrócił do pustego formularza z domyślną jedną osobą, zanim wysłano wyszukiwanie. Brak ceny, nie dowód wyprzedania. Wariant 4.11, pozostałe linie, krajowe, pełna trasa z Mendozą i open-jaw w tym częściowym przebiegu nieodświeżone. Zachowano wszystkie wcześniejsze czasy i cenę Air France 4.12 15:20: 12 040,76 PLN za parę."
    },
    {
     "linia": "KLM / Air France - kontrola wieczorna",
