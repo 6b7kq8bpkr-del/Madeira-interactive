@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-06T08:27:49.527301+01:00",
+ "sprawdzono": "2026-12-06T21:28:35.489234+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -236,7 +236,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "adf9e595c03d06f7",
@@ -310,7 +310,7 @@
    "zrodlo": "Fly4free.pl · Ameryka Płd.",
    "data": "2026-11-28",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -321,7 +321,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -471,7 +471,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -538,7 +538,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -583,7 +583,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "6c7ff3c4087e1237",
@@ -742,28 +742,6 @@
    "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
   },
   {
-   "id": "d31ab7de7d020dc6",
-   "tytul": "Ezeiza inauguró una nueva terminal para envíos por courier",
-   "opis": "Aeropuertos Argentina Cargas inauguró en Ezeiza una nueva terminal destinada a las operaciones de courier de importación, con una inversión de 21 millones de dólares esta semana Cuando comprás un producto en una tienda de Estados Unidos o C",
-   "url": "https://www.sirchandler.com.ar/2026/11/ezeiza-inauguro-una-nueva-terminal-para-envios-por-courier/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-21",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
-  },
-  {
    "id": "b5dbaab3e90823c4",
    "tytul": "Iberia ya tiene internet de Starlink en 17 aviones, incluso de corto radio",
    "opis": "Iberia continúa avanzando con la instalación de Starlink, el servicio de Internet satelital de SpaceX, en su flota. La aerolínea acaba de incorporar el primer avión de corto radio con esta tecnología: un Airbus A320neo, identificado con mat",
@@ -782,7 +760,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "3ab0724a67f97db7",
@@ -803,7 +781,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "21b2a3535320a418",
@@ -824,7 +802,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "5b1ad63b01c316fb",
@@ -846,6 +824,28 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
    "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "d31ab7de7d020dc6",
+   "tytul": "Ezeiza inauguró una nueva terminal para envíos por courier",
+   "opis": "Aeropuertos Argentina Cargas inauguró en Ezeiza una nueva terminal destinada a las operaciones de courier de importación, con una inversión de 21 millones de dólares esta semana Cuando comprás un producto en una tienda de Estados Unidos o C",
+   "url": "https://www.sirchandler.com.ar/2026/11/ezeiza-inauguro-una-nueva-terminal-para-envios-por-courier/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-21",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
   },
   {
    "id": "7ca0feb84ebe905a",
@@ -932,7 +932,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "5d37a8a4394fea6d",
@@ -974,7 +974,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "e6fd09f480974ccd",
@@ -995,28 +995,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
-  },
-  {
-   "id": "46b0d26fd6604834",
-   "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
-   "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
-   "url": "https://www.sirchandler.com.ar/2026/11/vuelo-desde-rio-de-janeiro-a-amsterdam-en-la-premium-economy-de-klm/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-28",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "7fde858cd4468bb5",
@@ -1039,7 +1018,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "f42063797b1da65b",
@@ -1109,6 +1088,27 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
    "ostatniOdczyt": "2026-12-02T03:20:20.558129+01:00"
+  },
+  {
+   "id": "46b0d26fd6604834",
+   "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
+   "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
+   "url": "https://www.sirchandler.com.ar/2026/11/vuelo-desde-rio-de-janeiro-a-amsterdam-en-la-premium-economy-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-28",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
+   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
   },
   {
    "id": "dc3494e32c02b420",
@@ -1290,27 +1290,6 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
-   "id": "8a76a3d660d54c97",
-   "tytul": "Air Europa protesta por seguir en la terminal fea del aeropuerto de Madrid",
-   "opis": "Air Europa llevó a la Justicia española su pelea con el administrador de los aeropuertos españoles, Aena, por el reparto de las inversiones previstas en el aeropuerto de Madrid-Barajas. La aerolínea considera que Iberia está siendo benefici",
-   "url": "https://www.sirchandler.com.ar/2026/11/air-europa-protesta-por-seguir-en-la-terminal-fea-del-aeropuerto-de-madrid/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-21",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
-  },
-  {
    "id": "651592428c28ffcc",
    "tytul": "KLM bajará una frecuencia semanal durante tres meses de 2027",
    "opis": "KLM dejará el vuelo diario entre Amsterdam y Ezeiza, con la continuación a Santiago de Chile durante poco más de tres meses de 2027. Esto será en la temporada alta del hemisferio norte y sería por limitación de flota. Las fechas informadas",
@@ -1375,6 +1354,27 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "8a76a3d660d54c97",
+   "tytul": "Air Europa protesta por seguir en la terminal fea del aeropuerto de Madrid",
+   "opis": "Air Europa llevó a la Justicia española su pelea con el administrador de los aeropuertos españoles, Aena, por el reparto de las inversiones previstas en el aeropuerto de Madrid-Barajas. La aerolínea considera que Iberia está siendo benefici",
+   "url": "https://www.sirchandler.com.ar/2026/11/air-europa-protesta-por-seguir-en-la-terminal-fea-del-aeropuerto-de-madrid/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-21",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
   },
   {
    "id": "501e162c293fc305",
@@ -1570,14 +1570,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-06T08:27:49+01:00",
+  "sprawdzono": "2026-12-06T21:28:35+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1585,7 +1585,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1593,7 +1593,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1601,7 +1601,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1609,7 +1609,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1617,7 +1617,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1626,7 +1626,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1634,7 +1634,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1643,23 +1643,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
-    "wpisy": 27,
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "wpisy": 26,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
-    "wpisy": 38,
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "wpisy": 0,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1667,7 +1667,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1675,7 +1675,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1683,7 +1683,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1691,7 +1691,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-06T08:27:49+01:00",
+    "sprawdzono": "2026-12-06T21:28:35+01:00",
     "wpisy": 20,
     "ok": true
    }
