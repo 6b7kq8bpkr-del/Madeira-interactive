@@ -1206,7 +1206,7 @@
      "faza": "Cała podróż: cel 4500 zł/os.",
      "co": "Cel: cała podróż Warszawa–Mendoza–Buenos–Warszawa do 4500 zł/os. (9000 zł za parę), z podręcznym. Porównujemy jeden bilet na całą trasę oraz bilet WAW-BUE-WAW z osobnymi krajowymi 6 i 12.11 – zawsze pełną kwotę z krajowymi. Tryb mieszany: API Buenos i formularze linii.",
      "automat": "Codzienny raport lotów",
-     "decyzja": "6.12: nie kupować. Cel: cała podróż do 4 500 zł/os. Dziś bilet do Buenos 13 423 zł za parę + krajowe około 4 868 zł = około 18 291 zł, czyli około 9 291 zł ponad cel 9 000 zł. API ruszy po otwarciu listopadowych dat w Google (około 11–19.12).",
+     "decyzja": "7.12: nie kupować. Cel: cała podróż do 4 500 zł/os. Bilet do Buenos 13 423 zł (odczyt 6.12) za parę + krajowe około 4 868 zł = około 18 291 zł, czyli około 9 291 zł ponad cel 9 000 zł. API ruszy po otwarciu listopadowych dat w Google (około 11–19.12).",
      "ton": "sprawdz",
      "szansa": 1.5,
      "kr": "Buenos"
@@ -2599,10 +2599,10 @@
   "min_oszczednosc": 800,
   "_opis": "sufit na parę; cel 4500 zł/os. (kupujemy od razu; od 26.11.2026, wcześniej 4000); progi kompletnej podróży zł/os. (okazja = cel ≤ 4500, próg ≤ 4800, blisko ≤ 5000, powyżej ≤ 5500, potem drogo; bardzo_dobry = cel, pole zostaje dla zgodności); wyłącznie jeden bilet z Warszawy, podręczny wystarczy.",
   "kursy": {
-   "EUR": 4.47,
-   "USD": 4.1,
-   "data": "2026-11-30",
-   "zrodlo": "NBP, tabela 232/A/NBP/2026",
+   "EUR": 4.45,
+   "USD": 4.12,
+   "data": "2026-12-04",
+   "zrodlo": "NBP, tabela 236/A/NBP/2026",
    "baza_kosztow": 3.7,
    "_opis": "USD to jedyne źródło kursu dla budżetu: noclegi i bus (ceny w USD) oraz koszty na miejscu. Kwoty zł w days[].cost, hotels[].budget.jedzenie/wycieczki_bilety i upgrade.opcje[].zl są zapisane po kursie baza_kosztow – build.py przelicza je na USD przy budowaniu; kwoty w opisach to znaczniki w nawiasach klamrowych (lista w build.py)."
   },
