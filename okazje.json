@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-06T21:28:35.489234+01:00",
+ "sprawdzono": "2026-12-07T09:03:50.299441+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -236,7 +236,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "adf9e595c03d06f7",
@@ -321,7 +321,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -452,6 +452,28 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "038d9eae83d043d0",
+   "tytul": "Yerba Mate Amanda Klasyczna herbata 1kg",
+   "opis": "20,99zł - Allegro Amanda Klasyczna Skład: 100% yerba mate. Masa netto: 1kg.Wyprodukowano i zapakowano w Argentynie. Producent: La Cachuera S.A. Tradycyjna yerba mate con palo ze zmielonymi listkami i gałązkami i średnią zawartością pyłu. Kl",
+   "url": "https://www.pepper.pl/promocje/yerba-mate-amanda-klasyczna-1kg-1410204",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-07",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-07T09:03:50.299441+01:00",
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
+  },
+  {
    "id": "154926fc4595622d",
    "tytul": "China Eastern arranca con el doble de frecuencias y además suma Chile desde mayo",
    "opis": "En la tarde del sábado 5 de diciembre habrá un acto en el aeropuerto de Ezeiza para festejar el año de operaciones del vuelo de China Eastern entre Shanghai y Buenos Aires. No sólo habrá gente de la aerolínea y de China, también estarán de ",
@@ -471,7 +493,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -538,7 +560,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -583,7 +605,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "6c7ff3c4087e1237",
@@ -760,7 +782,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "3ab0724a67f97db7",
@@ -781,7 +803,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "21b2a3535320a418",
@@ -802,7 +824,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "5b1ad63b01c316fb",
@@ -932,7 +954,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "5d37a8a4394fea6d",
@@ -974,7 +996,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "e6fd09f480974ccd",
@@ -995,7 +1017,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "7fde858cd4468bb5",
@@ -1018,7 +1040,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "f42063797b1da65b",
@@ -1108,7 +1130,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-06T21:28:35.489234+01:00"
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "dc3494e32c02b420",
@@ -1525,7 +1547,7 @@
  },
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-06",
+  "dzien": "2026-12-07",
   "miesiacZapytania": 1,
   "dzienZapytania": 0
  },
@@ -1570,14 +1592,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-06T21:28:35+01:00",
+  "sprawdzono": "2026-12-07T09:03:50+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1585,7 +1607,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1593,7 +1615,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1601,7 +1623,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1609,7 +1631,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1617,7 +1639,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1626,7 +1648,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1634,7 +1656,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1643,15 +1665,15 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
-    "wpisy": 26,
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
+    "wpisy": 27,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 0,
     "ok": true
    },
@@ -1659,7 +1681,7 @@
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1667,7 +1689,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1675,7 +1697,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1683,7 +1705,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1691,7 +1713,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-06T21:28:35+01:00",
+    "sprawdzono": "2026-12-07T09:03:50+01:00",
     "wpisy": 20,
     "ok": true
    }
