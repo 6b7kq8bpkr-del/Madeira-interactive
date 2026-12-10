@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-10T03:58:41.123411+01:00",
+ "sprawdzono": "2026-12-10T23:36:36.437708+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -236,7 +236,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "2f9d4f78101e7ec7",
@@ -258,7 +258,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "26a27d64840aad14",
@@ -268,7 +268,7 @@
    "zrodlo": "Travel-dealz",
    "data": "2026-12-07",
    "kategoria": "Inne huby",
-   "priorytet": 70,
+   "priorytet": 64,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -301,7 +301,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -323,7 +323,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -333,7 +333,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-12-02",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -386,7 +386,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -584,28 +584,6 @@
    "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
-   "id": "7ea13db7e2c93bd9",
-   "tytul": "Air France cambiaría sus horarios entre París y Ezeiza en 2027",
-   "opis": "Air France estaría cambiando los horarios de sus vuelos en 2027 entre París y Ezeiza. Tengo una reserva hecha para junio próximo y me llegó aviso de cambio de número de vuelo. Al revisar veo que el número no cambió pero si el horario y que ",
-   "url": "https://www.sirchandler.com.ar/2026/12/air-france-cambiaria-sus-horarios-entre-paris-y-ezeiza-en-2027/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-07",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Wzmianka o 2027 - zakres dat nadal do kontroli"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
    "id": "154926fc4595622d",
    "tytul": "China Eastern arranca con el doble de frecuencias y además suma Chile desde mayo",
    "opis": "En la tarde del sábado 5 de diciembre habrá un acto en el aeropuerto de Ezeiza para festejar el año de operaciones del vuelo de China Eastern entre Shanghai y Buenos Aires. No sólo habrá gente de la aerolínea y de China, también estarán de ",
@@ -625,7 +603,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -692,7 +670,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -829,28 +807,6 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
-   "id": "922bab8b0596eca7",
-   "tytul": "Black Millas del banco BBVA: vuelos a Madrid, Miami y Río de Janeiro con buenos descuentos",
-   "opis": "El programa de millas del banco BBVA está ofreciendo un 30 % de descuento en vuelos a Madrid, Miami y Río de Janeiro para una amplia variedad de fechas. De acuerdo con las condiciones, podemos optar por un 30 % de descuento en la cantidad d",
-   "url": "https://www.infoviajera.com/2026/11/black-millas-del-banco-bbva-vuelos-a-madrid-miami-y-rio-de-janeiro-con-buenos-descuentos/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-11-25",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
-  },
-  {
    "id": "9413d7833d478fdc",
    "tytul": "Exotic combination of flights 😎 🌴 Cape Verde + Recife, Brazil in one tropical trip from Amsterdam for €526",
    "opis": "Why settle for one tropical destination when you can explore two? This exotic flight combination from Amsterdam lets you discover the beautiful beaches and volcanic landscapes of Cape Verde before heading to Recife, Brazil, for a taste of S",
@@ -873,6 +829,28 @@
    "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
   },
   {
+   "id": "7ea13db7e2c93bd9",
+   "tytul": "Air France cambiaría sus horarios entre París y Ezeiza en 2027",
+   "opis": "Air France estaría cambiando los horarios de sus vuelos en 2027 entre París y Ezeiza. Tengo una reserva hecha para junio próximo y me llegó aviso de cambio de número de vuelo. Al revisar veo que el número no cambió pero si el horario y que ",
+   "url": "https://www.sirchandler.com.ar/2026/12/air-france-cambiaria-sus-horarios-entre-paris-y-ezeiza-en-2027/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-07",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 27,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
+  },
+  {
    "id": "2529eb9fd49a0d9b",
    "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
    "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
@@ -891,49 +869,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
-   "id": "6f1f4c2369ce6226",
-   "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
-   "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no ",
-   "url": "https://www.infoviajera.com/2026/12/iberia-club-ahora-es-mas-facil-pedir-online-los-avios-no-anotados-de-vueling/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-07",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 25,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
-   "id": "d0691c093ca16a4d",
-   "tytul": "Habilitaron más máquinas express de migraciones en Ezeiza",
-   "opis": "Seguramente lleva algunas semanas, pero es algo que lo habrán visto sólo los que pasaron en estos días por Ezeiza, tanto de entrada como de salida. Pero para todos los que estén por viajar o sepan de personas que lo hagan les será útil la d",
-   "url": "https://www.sirchandler.com.ar/2026/12/habilitaron-mas-maquinas-express-de-migraciones-en-ezeiza/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-07",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 25,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "5b1ad63b01c316fb",
@@ -955,6 +891,28 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
    "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "922bab8b0596eca7",
+   "tytul": "Black Millas del banco BBVA: vuelos a Madrid, Miami y Río de Janeiro con buenos descuentos",
+   "opis": "El programa de millas del banco BBVA está ofreciendo un 30 % de descuento en vuelos a Madrid, Miami y Río de Janeiro para una amplia variedad de fechas. De acuerdo con las condiciones, podemos optar por un 30 % de descuento en la cantidad d",
+   "url": "https://www.infoviajera.com/2026/11/black-millas-del-banco-bbva-vuelos-a-madrid-miami-y-rio-de-janeiro-con-buenos-descuentos/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-25",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
    "id": "2be40396b1d1beb7",
@@ -1045,6 +1003,48 @@
    "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
   },
   {
+   "id": "6f1f4c2369ce6226",
+   "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
+   "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no ",
+   "url": "https://www.infoviajera.com/2026/12/iberia-club-ahora-es-mas-facil-pedir-online-los-avios-no-anotados-de-vueling/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-07",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
+  },
+  {
+   "id": "d0691c093ca16a4d",
+   "tytul": "Habilitaron más máquinas express de migraciones en Ezeiza",
+   "opis": "Seguramente lleva algunas semanas, pero es algo que lo habrán visto sólo los que pasaron en estos días por Ezeiza, tanto de entrada como de salida. Pero para todos los que estén por viajar o sepan de personas que lo hagan les será útil la d",
+   "url": "https://www.sirchandler.com.ar/2026/12/habilitaron-mas-maquinas-express-de-migraciones-en-ezeiza/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-07",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
+  },
+  {
    "id": "b5dbaab3e90823c4",
    "tytul": "Iberia ya tiene internet de Starlink en 17 aviones, incluso de corto radio",
    "opis": "Iberia continúa avanzando con la instalación de Starlink, el servicio de Internet satelital de SpaceX, en su flota. La aerolínea acaba de incorporar el primer avión de corto radio con esta tecnología: un Airbus A320neo, identificado con mat",
@@ -1063,7 +1063,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "3ab0724a67f97db7",
@@ -1105,28 +1105,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
-   "id": "14c46c0949ebae8f",
-   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
-   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego ",
-   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-02",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "efa467e4bfed6c96",
@@ -1285,6 +1264,27 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
    "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+  },
+  {
+   "id": "14c46c0949ebae8f",
+   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
+   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego ",
+   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-02",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "79f971e9dfa31e00",
@@ -1620,28 +1620,6 @@
    "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
   },
   {
-   "id": "b9ef291833dbfbe2",
-   "tytul": "Black Friday: ¡Hermoso! ✈️ Vuelos a Madrid desde Córdoba a partir de U$D 920 con Carry On 🥘 y financiamiento en Cuotas",
-   "opis": "Hay Vuelos a Madrid desde Córdoba a partir de U$D 920 finales, ida y vuelta, con Carry On incluido, ó a partir de U$D 1.043 con equipaje en Bodega de […] La entrada Black Friday: ¡Hermoso! ✈️ Vuelos a Madrid desde Córdoba a partir de U$D 92",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hermoso-vuelos-a-madrid-desde-cordoba-con-carry-on-cuotas-latam-rt-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-25",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 10,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": true,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
-  },
-  {
    "id": "8e8d0812a9a230a7",
    "tytul": "Finalmente, Plus Ultra anuncia la suspensión total de sus operaciones aéreas",
    "opis": "La aerolínea Plus Ultra finalmente anunció la suspensión total de sus operaciones aéreas a partir de hoy, 23 de noviembre de 2026. Los puntos salientes de su comunicado son los siguientes: Plus Ultra Líneas Aéreas suspende sus operaciones a",
@@ -1682,6 +1660,29 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "b9ef291833dbfbe2",
+   "tytul": "Black Friday: ¡Hermoso! ✈️ Vuelos a Madrid desde Córdoba a partir de U$D 920 con Carry On 🥘 y financiamiento en Cuotas",
+   "opis": "Hay Vuelos a Madrid desde Córdoba a partir de U$D 920 finales, ida y vuelta, con Carry On incluido, ó a partir de U$D 1.043 con equipaje en Bodega de […] La entrada Black Friday: ¡Hermoso! ✈️ Vuelos a Madrid desde Córdoba a partir de U$D 92",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hermoso-vuelos-a-madrid-desde-cordoba-con-carry-on-cuotas-latam-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-25",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
   },
@@ -1921,14 +1922,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-10T03:58:41+01:00",
+  "sprawdzono": "2026-12-10T23:36:36+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1936,7 +1937,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1944,7 +1945,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1952,7 +1953,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1960,7 +1961,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1968,7 +1969,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1977,7 +1978,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1985,7 +1986,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1993,23 +1994,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
-    "wpisy": 28,
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
+    "wpisy": 29,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
-    "wpisy": 62,
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
+    "wpisy": 64,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2017,7 +2018,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2025,7 +2026,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2033,7 +2034,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2041,7 +2042,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "sprawdzono": "2026-12-10T23:36:36+01:00",
     "wpisy": 20,
     "ok": true
    }
