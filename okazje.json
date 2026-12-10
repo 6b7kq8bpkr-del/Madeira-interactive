@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-09T12:16:09.474013+01:00",
+ "sprawdzono": "2026-12-10T03:58:41.123411+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -217,6 +217,28 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "0fe77ad40067100c",
+   "tytul": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
+   "opis": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly ba",
+   "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 70,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Wzmianka o postoju lub trasie złożonej"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+  },
+  {
    "id": "2f9d4f78101e7ec7",
    "tytul": "🌎 South America from only €438! Open-jaw Lufthansa / United flights from Poland",
    "opis": "This is a very interesting fare if you’re flexible with your departure and return cities. Flights start in Wrocław, Kraków, Poznań or Warsaw, but instead of returning to Poland, you fly back to Berlin, Vienna, Frankfurt or Munich. It’s stil",
@@ -236,7 +258,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "26a27d64840aad14",
@@ -279,7 +301,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -301,7 +323,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -332,7 +354,7 @@
    "zrodlo": "Travel-dealz",
    "data": "2026-12-01",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -364,7 +386,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -581,7 +603,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "154926fc4595622d",
@@ -603,7 +625,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -670,7 +692,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -851,6 +873,27 @@
    "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
   },
   {
+   "id": "2529eb9fd49a0d9b",
+   "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
+   "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
+   "url": "https://www.sirchandler.com.ar/2026/12/plus-ultra-como-avanzan-los-reintegros-de-los-pasajes/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+  },
+  {
    "id": "6f1f4c2369ce6226",
    "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
    "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no ",
@@ -869,7 +912,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "d0691c093ca16a4d",
@@ -890,7 +933,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "5b1ad63b01c316fb",
@@ -1002,28 +1045,6 @@
    "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
   },
   {
-   "id": "8e8d0812a9a230a7",
-   "tytul": "Finalmente, Plus Ultra anuncia la suspensión total de sus operaciones aéreas",
-   "opis": "La aerolínea Plus Ultra finalmente anunció la suspensión total de sus operaciones aéreas a partir de hoy, 23 de noviembre de 2026. Los puntos salientes de su comunicado son los siguientes: Plus Ultra Líneas Aéreas suspende sus operaciones a",
-   "url": "https://www.infoviajera.com/2026/11/finamente-plus-ultra-anuncia-la-suspension-total-de-sus-operaciones-aereas/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-11-24",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 23,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Wzmianka o listopadzie"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
-   "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
-  },
-  {
    "id": "b5dbaab3e90823c4",
    "tytul": "Iberia ya tiene internet de Starlink en 17 aviones, incluso de corto radio",
    "opis": "Iberia continúa avanzando con la instalación de Starlink, el servicio de Internet satelital de SpaceX, en su flota. La aerolínea acaba de incorporar el primer avión de corto radio con esta tecnología: un Airbus A320neo, identificado con mat",
@@ -1042,7 +1063,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "3ab0724a67f97db7",
@@ -1084,7 +1105,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "14c46c0949ebae8f",
@@ -1105,49 +1126,51 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
-   "id": "5d37a8a4394fea6d",
-   "tytul": "Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg",
-   "opis": "69,98zł - Media Expert Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg. Cena z kodem obowiązuje do 20.12.2026 r. do godz. 23:59. DALLMAYR Crema d'Oro S",
-   "url": "https://www.pepper.pl/promocje/kawa-ziarnista-dallmayr-crema-doro-1-kg-darmowa-dostawa-inpost-paczkomat-opis-doro-selektion-sudamerika-1-kg-prodomo-crema-1-kg-1405932",
-   "zrodlo": "Pepper.pl",
-   "data": "2026-12-01",
+   "id": "efa467e4bfed6c96",
+   "tytul": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
+   "opis": "Bajó Madrid: Hay Vuelos a partir de U$D 843 desde Aeroparque, operados por Avianca, con Conexión y Carry On. La entrada Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque se publicó primero en Promociones Aéreas .",
+   "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-09",
    "kategoria": "Doloty / informacje",
-   "priorytet": 19,
+   "priorytet": 15,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wpis zawiera cenę lub zapowiedź promocji"
    ],
    "braki": [
-    "znaczenie informacji dla planowanego połączenia"
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
    ],
    "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
-   "id": "d447926fc2702b75",
-   "tytul": "Tienda León metió Starlink en su servicio a Mar del Plata ¿Ya es un básico de los micros?",
-   "opis": "Ayer en Ezeiza me crucé con un micro de Tienda León que llegaba de Mar del Plata. Para mi sorpresa, porque no lo sabía aun, tenía el logo de Starlink como ya habían puesto muchas otras empresas. No se si lo pusieron también en el servicio d",
-   "url": "https://www.sirchandler.com.ar/2026/12/tienda-leon-metio-starlink-en-su-servicio-a-mar-del-plata-ya-es-un-basico-de-los-micros/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-01",
+   "id": "56d6f5857aae82d6",
+   "tytul": "Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque",
+   "opis": "Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 860 finales, ida y vuelta. Tramos con Conexión y Carry On incluido. Lindas fechas 😎 Aerolínea: […] La entrada Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-09",
    "kategoria": "Doloty / informacje",
-   "priorytet": 19,
+   "priorytet": 15,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wpis zawiera cenę lub zapowiedź promocji"
    ],
    "braki": [
-    "znaczenie informacji dla planowanego połączenia"
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
    ],
    "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "f12d7b3c261dd84a",
@@ -1285,6 +1308,48 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
    "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
+  },
+  {
+   "id": "5d37a8a4394fea6d",
+   "tytul": "Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg",
+   "opis": "69,98zł - Media Expert Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg. Cena z kodem obowiązuje do 20.12.2026 r. do godz. 23:59. DALLMAYR Crema d'Oro S",
+   "url": "https://www.pepper.pl/promocje/kawa-ziarnista-dallmayr-crema-doro-1-kg-darmowa-dostawa-inpost-paczkomat-opis-doro-selektion-sudamerika-1-kg-prodomo-crema-1-kg-1405932",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-01",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
+  },
+  {
+   "id": "d447926fc2702b75",
+   "tytul": "Tienda León metió Starlink en su servicio a Mar del Plata ¿Ya es un básico de los micros?",
+   "opis": "Ayer en Ezeiza me crucé con un micro de Tienda León que llegaba de Mar del Plata. Para mi sorpresa, porque no lo sabía aun, tenía el logo de Starlink como ya habían puesto muchas otras empresas. No se si lo pusieron también en el servicio d",
+   "url": "https://www.sirchandler.com.ar/2026/12/tienda-leon-metio-starlink-en-su-servicio-a-mar-del-plata-ya-es-un-basico-de-los-micros/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-01",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
+   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
   },
   {
    "id": "8de2018865acd841",
@@ -1577,6 +1642,28 @@
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
   },
   {
+   "id": "8e8d0812a9a230a7",
+   "tytul": "Finalmente, Plus Ultra anuncia la suspensión total de sus operaciones aéreas",
+   "opis": "La aerolínea Plus Ultra finalmente anunció la suspensión total de sus operaciones aéreas a partir de hoy, 23 de noviembre de 2026. Los puntos salientes de su comunicado son los siguientes: Plus Ultra Líneas Aéreas suspende sus operaciones a",
+   "url": "https://www.infoviajera.com/2026/11/finamente-plus-ultra-anuncia-la-suspension-total-de-sus-operaciones-aereas/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-11-24",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 3,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o listopadzie"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
+   "ostatniOdczyt": "2026-11-29T08:23:07.016813+01:00"
+  },
+  {
    "id": "a4d92438631ffbf3",
    "tytul": "Plus Ultra suspendió sus vuelos entre Madrid y Ezeiza oficialmente",
    "opis": "Anoche Plus Ultra envió un comunicado informando la suspensión total de los vuelos entre Madrid y Ezeiza desde el 17 de noviembre. Es «Hasta nuevo aviso» y ponen un link para los reclamos de las compras directas, aclarando que si fue por ag",
@@ -1789,7 +1876,7 @@
  },
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-09",
+  "dzien": "2026-12-10",
   "miesiacZapytania": 1,
   "dzienZapytania": 0
  },
@@ -1834,14 +1921,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-09T12:16:09+01:00",
+  "sprawdzono": "2026-12-10T03:58:41+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1849,7 +1936,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1857,7 +1944,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1865,7 +1952,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1873,7 +1960,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1881,7 +1968,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1890,7 +1977,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -1898,7 +1985,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1906,23 +1993,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
-    "wpisy": 30,
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "wpisy": 28,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
-    "wpisy": 60,
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
+    "wpisy": 62,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1930,7 +2017,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1938,7 +2025,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1946,7 +2033,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1954,7 +2041,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-09T12:16:09+01:00",
+    "sprawdzono": "2026-12-10T03:58:41+01:00",
     "wpisy": 20,
     "ok": true
    }
