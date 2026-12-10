@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-09",
- "status": "Stan na 9.12.2026: nie kupujemy. KLM potwierdził bilet Warszawa–Buenos–Warszawa 5–13.11.2027 za 11 993,96 zł za parę (6.12: 13 423,30 zł). Z krajowymi około 4 868 zł razem około 16 862 zł wobec celu 9 000 zł. Kayak: cała trasa z Mendozą od 8 422 zł/os., poza zasadami (56 h, długie przesiadki). Google Flights kończy kalendarz na 3.11.2027, API czeka. Radar promocji 6/15 kanałów, nic na listopad 2027.",
+ "zaktualizowano": "2026-12-10",
+ "status": "Stan na 10.12.2026: nie kupujemy. KLM potwierdził bilet Warszawa–Buenos–Warszawa 5–13.11.2027 za 12 207,16 zł za parę (9.12: 11 993,96 zł). Z krajowymi około 4 868 zł razem około 17 075 zł wobec celu 9 000 zł. Kayak: cała trasa z Mendozą od 7 881 zł/os. (wylot 4.11.2027 o 14:40) i 11 090 zł/os. (5.11.2027), poza zasadami. Google Flights kończy kalendarz na 4.11.2027, API czeka. Radar promocji 10/15 kanałów, nic na listopad 2027.",
  "nastepny": "2026-12-01",
  "prog": 4800,
  "cel": 4500,
@@ -596,9 +596,28 @@
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
    "uwaga": "KLM potwierdził bilet samego Buenos 5–13.11.2027 za 11 993,96 zł za parę (6.12: 13 423,30 zł); z krajowymi około 16 862 zł. Kayak: komplet z Mendozą od 8 422 zł/os., poza zasadami. Bez punktu w seriach jednego biletu."
+  },
+  {
+   "data": "2026-12-10",
+   "zrodlo": "raport dzienny",
+   "faza": "Cała podróż: cel 4500 zł/os.",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak pełnego jednego biletu zgodnego z profilem"
+   },
+   "uwaga": "KLM: bilet samego Buenos 5–13.11.2027 za 12 207,16 zł za parę (9.12: 11 993,96 zł); z krajowymi około 17 075 zł. Kayak: komplet z Mendozą od 11 090 zł/os. (5.11) i 7 881 zł/os. (4.11, wylot 14:40), poza zasadami. Bez punktu w seriach jednego biletu."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-10",
+   "typ": "Taryfa",
+   "kierunek": "wzrost",
+   "waga": 1,
+   "opis": "KLM 10.12 o 9:39, 2 dorosłych, Light: Warszawa–Buenos–Warszawa 5–13.11.2027, te same rejsy co 9.12 (wylot 16:55, przylot 6.11 07:45; powrót 13.11 22:40) – 12 207,16 zł za parę (9.12: 11 993,96 zł, wzrost o 213,20 zł). Kayak 10.12 pokazuje te rejsy za 12 050 zł za parę. Z krajowymi do Mendozy (około 4 868 zł, JetSMART 3.12) cała podróż około 17 075 zł za parę wobec celu 9 000 zł. Kayak, krajowe bez przesiadki 6 i 12.11.2027: 2 832 zł/os. w obie strony.",
+   "url": "https://www.klm.pl/search/advanced"
+  },
   {
    "data": "2026-12-09",
    "typ": "Taryfa",
@@ -1214,40 +1233,40 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-09T09:03:44+01:00",
+  "sprawdzono": "2026-12-10T09:25:47+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(36608 bytes read)"
    },
    {
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
     "wpisy": 0,
     "ok": false,
-    "blad": "IncompleteRead(44704 bytes read)"
+    "blad": "IncompleteRead(36512 bytes read)"
    },
    {
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 50,
+    "ok": true
    },
    {
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1255,15 +1274,16 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "IncompleteRead(0 bytes read)"
    },
    {
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1272,42 +1292,39 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(63697 bytes read)"
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 4,
+    "ok": true
    },
    {
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(339737 bytes read)"
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 31,
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 25,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(46129 bytes read)"
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 62,
+    "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1315,16 +1332,15 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(0 bytes read)"
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 10,
+    "ok": true
    },
    {
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1332,16 +1348,15 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "IncompleteRead(15986 bytes read)"
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-09T09:03:44+01:00",
+    "sprawdzono": "2026-12-10T09:25:47+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1349,25 +1364,50 @@
   ],
   "trafienia": [
    {
-    "zrodlo": "Fly4free.pl",
-    "tytul": "🚨 UWAGA TANIO 🚨 Ameryka Południowa i Karaiby od 2005 PLN 🔥🌴 Mnóstwo kombinacji lotów ✈️🌍",
-    "url": "https://www.fly4free.pl/uwaga-tanio-ameryka-poludniowa-karaiby-od-2005-pln/",
-    "data": "2026-12-08",
-    "opis": "Świetna okazja, by w przyszłym roku zaplanować wymarzoną daleką wyprawę 😍 Skorzystaj z dużej dostępności atrakcyjnych taryf w United Airlines ✈️ i wybierz się do Ameryki Południowej lub na Karaiby w cenie, której próżno aktualnie szukać u innych przewoźników 🔥",
+    "zrodlo": "Sir Chandler",
+    "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
+    "url": "https://www.sirchandler.com.ar/2026/12/plus-ultra-como-avanzan-los-reintegros-de-los-pasajes/",
+    "data": "2026-12-09",
+    "opis": " En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agencias nacionales online, me reportaron que aun no han recibido el pago, pero si que están... \n La entrada  Plus Ultra: ¿cómo avanzan los reintegros de los pasaj",
+    "sila": "silne",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   },
+   {
+    "zrodlo": "Infoviajera",
+    "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
+    "url": "https://www.infoviajera.com/2026/12/iberia-club-ahora-es-mas-facil-pedir-online-los-avios-no-anotados-de-vueling/",
+    "data": "2026-12-07",
+    "opis": " El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no servía para solicitar Avios de vuelos con Vueling. Gracias a un correo electrónico reciente, vimos que el formulario ahora permite indicar código de reserva, n",
+    "sila": "silne",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Infoviajera"
+    ]
+   },
+   {
+    "zrodlo": "Fly4free.com",
+    "tytul": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
+    "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+    "data": "2026-12-09",
+    "opis": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly back from your arrival airport. With fares this good, it's the perfect opportunity to plan an unforgettable multi-destination adventure; it’s still booked as one ",
     "sila": "slabe",
     "tryb": "eu",
     "status": "trop",
     "kanaly": [
-     "Fly4free.pl",
-     "Fly4free.pl · Ameryka Płd."
+     "Fly4free.com"
     ]
    },
    {
     "zrodlo": "Promociones Aéreas",
-    "tytul": "Madrid a partir de U$D 843 desde Aeroparque",
-    "url": "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p.html",
-    "data": "2026-12-08",
-    "opis": " Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 843 finales. Vuelos con Conexión y Carry On. \n La entrada  Madrid a partir de U$D 843 desde Aeroparque  se publicó primero en  Promociones Aéreas . ",
+    "tytul": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
+    "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
+    "data": "2026-12-09",
+    "opis": " Bajó Madrid: Hay Vuelos a partir de U$D 843 desde Aeroparque, operados por Avianca, con Conexión y Carry On. \n La entrada  Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque  se publicó primero en  Promociones Aéreas . ",
     "sila": "slabe",
     "tryb": "ar",
     "status": "trop",
@@ -1377,10 +1417,10 @@
    },
    {
     "zrodlo": "Promociones Aéreas",
-    "tytul": "Madrid a partir de U$D 880 desde Bs. As. con Carry On",
-    "url": "https://promociones-aereas.com.ar/2026/12/madrid-desde-bs-as-con-carry-on-latam.html",
-    "data": "2026-12-08",
-    "opis": " Hay buenas tarifas de vuelos a Madrid desde Buenos Aires a partir de U$D 880 finales, ida y vuelta, con Carry On incluido. Importante: La compra en U$D se realiza […] \n La entrada  Madrid a partir de U$D 880 desde Bs. As. con Carry On  se publicó primero en  Promociones Aéreas . ",
+    "tytul": "Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque",
+    "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
+    "data": "2026-12-09",
+    "opis": " Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 860 finales, ida y vuelta. Tramos con Conexión y Carry On incluido. Lindas fechas 😎 Aerolínea: […] \n La entrada  Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque  se publicó primero en  Promociones Aéreas . ",
     "sila": "slabe",
     "tryb": "ar",
     "status": "trop",
@@ -1389,16 +1429,42 @@
     ]
    },
    {
-    "zrodlo": "Promociones Aéreas",
-    "tytul": "¡Planazo! 💥 MADRID a partir de U$D 880 con Carry On desde Buenos Aires 🔥🔥",
-    "url": "https://promociones-aereas.com.ar/2026/12/planazo-madrid-con-carry-on-desde-buenos-aires-latam-rt-p.html",
+    "zrodlo": "Fly4free.com",
+    "tytul": "🌎 South America from only €438! Open-jaw Lufthansa / United flights from Poland",
+    "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/",
+    "data": "2026-12-08",
+    "opis": "This is a very interesting fare if you’re flexible with your departure and return cities. Flights start in Wrocław, Kraków, Poznań or Warsaw, but instead of returning to Poland, you fly back to Berlin, Vienna, Frankfurt or Munich. It’s still booked as one ticket, just with different cities at each end.",
+    "sila": "slabe",
+    "tryb": "eu",
+    "status": "trop",
+    "kanaly": [
+     "Fly4free.com"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Air France cambiaría sus horarios entre París y Ezeiza en 2027",
+    "url": "https://www.sirchandler.com.ar/2026/12/air-france-cambiaria-sus-horarios-entre-paris-y-ezeiza-en-2027/",
     "data": "2026-12-07",
-    "opis": " Hay buenas tarifas de vuelos a Madrid desde Buenos Aires a partir de U$D 880 finales, ida y vuelta, con Carry On incluido. Importante: La compra en U$D se realiza […] \n La entrada  ¡Planazo! 💥 MADRID a partir de U$D 880 con Carry On desde Buenos Aires 🔥🔥  se publicó primero en  Promociones Aéreas . ",
+    "opis": " Air France estaría cambiando los horarios de sus vuelos en 2027 entre París y Ezeiza. Tengo una reserva hecha para junio próximo y me llegó aviso de cambio de número de vuelo. Al revisar veo que el número no cambió pero si el horario y que aun se mantiene el Airbus 350, lo cual es... \n La entrada  Air France cambiaría sus horarios entre París y Ezeiza en 2027  se publicó primero en  Sir Chandler ",
     "sila": "slabe",
     "tryb": "ar",
     "status": "trop",
     "kanaly": [
-     "Promociones Aéreas"
+     "Sir Chandler"
+    ]
+   },
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Habilitaron más máquinas express de migraciones en Ezeiza",
+    "url": "https://www.sirchandler.com.ar/2026/12/habilitaron-mas-maquinas-express-de-migraciones-en-ezeiza/",
+    "data": "2026-12-07",
+    "opis": " Seguramente lleva algunas semanas, pero es algo que lo habrán visto sólo los que pasaron en estos días por Ezeiza, tanto de entrada como de salida. Pero para todos los que estén por viajar o sepan de personas que lo hagan les será útil la data. Me reportaron que ahora que son más las máquinas... \n La entrada  Habilitaron más máquinas express de migraciones en Ezeiza  se publicó primero en  Sir Ch",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
     ]
    }
   ],
@@ -1406,51 +1472,51 @@
   "uwaga": "RSS to tropy, nie potwierdzone oferty. Fora, komentarze, newslettery i ceny linii wymagają osobnego odczytu. Kanały jednego portalu nie są niezależnymi źródłami."
  },
  "raport": {
-  "data": "2026-12-09",
-  "sprawdzono": "2026-12-09T09:07:00+01:00",
+  "data": "2026-12-10",
+  "sprawdzono": "2026-12-10T09:39:00+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy – bilet do Buenos potaniał, ale cała podróż nadal kosztuje prawie dwa razy więcej niż cel 4 500 zł za osobę",
+  "werdykt": "⚪ Jeszcze nie kupujemy – bilet do Buenos lekko podrożał, a cała podróż kosztuje prawie dwa razy więcej niż cel 4 500 zł za osobę",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "9.12.2026: KLM potwierdza bilet Warszawa–Buenos–Warszawa 5–13.11.2027 za 11 993,96 zł za parę (6.12: 13 423,30 zł). Z krajowymi do Mendozy (około 4 868 zł, odczyt 3.12) wychodzi około 16 862 zł za parę, czyli 8 430 zł za osobę wobec celu 9 000 zł za parę. Jednego biletu na całą trasę zgodnego z zasadami nadal brak.",
+  "stan": "10.12.2026: KLM potwierdza bilet Warszawa–Buenos–Warszawa 5–13.11.2027 za 12 207,16 zł za parę (9.12: 11 993,96 zł). Z krajowymi do Mendozy (około 4 868 zł, odczyt 3.12) wychodzi około 17 075 zł za parę, czyli 8 540 zł za osobę wobec celu 4 500 zł. Jednego biletu na całą trasę zgodnego z zasadami nadal brak.",
   "punkty": [
    [
     "Od wczoraj:",
-    "Formularz KLM znów działa i potwierdził trop z Kayaka: te same rejsy do Buenos 5–13.11.2027 kosztują 11 993,96 zł za parę, o 1 429 zł mniej niż 6.12. Kayak pokazuje te rejsy za 11 994 zł. Ocena się nie zmienia – do celu nadal brakuje około 7 860 zł za parę. Ankieta par: brak odpowiedzi."
+    "Bilet do Buenos u KLM podrożał o 213 zł: te same rejsy 5–13.11.2027 kosztują 12 207,16 zł za parę (9.12: 11 993,96 zł). Kayak pokazuje je za 12 050 zł. Ocena bez zmian – do celu brakuje około 8 075 zł za parę. Google Flights przesunął kalendarz o dzień, do 4.11.2027. Ankieta par: brak odpowiedzi."
    ],
    [
     "Ceny na nasze daty:",
-    "Bilet do Buenos (KLM/Air France Light, z podręcznym): 11 993,96 zł za parę. Z krajowymi do Mendozy (około 4 868 zł, JetSMART 3.12) razem około 16 862 zł za parę, czyli 7 862 zł ponad cel 9 000 zł. Kayak wycenia dziś krajowe bez przesiadki drożej: 2 824 zł/os. w obie strony. Wylot w czwartek 4.11.2027 nie jest tańszy (w KLM lot tam 7 045 zł za parę wobec 6 732 zł najtańszego 5.11)."
+    "Bilet do Buenos (KLM/Air France Light, z podręcznym): 12 207,16 zł za parę. Z krajowymi do Mendozy (około 4 868 zł, JetSMART 3.12) razem około 17 075 zł za parę, czyli 8 075 zł ponad cel 9 000 zł. Kayak wycenia dziś krajowe bez przesiadki drożej: 2 832 zł/os. w obie strony. Wylotu w czwartek 4.11.2027 u KLM dziś nie sprawdzano."
    ],
    [
     "Cała trasa z Mendozą:",
-    "Kayak, 2 dorosłych: wylot 5.11.2027 – 380 wyników od 8 422 zł/os. (składanka kilku linii, 56 h do Mendozy, przesiadki 13 i 23 h); wylot 4.11.2027 – ta sama najtańsza składanka, start 19:40, czyli przed 20:00. Oba poza zasadami. Pełnych tras u Air France, Iberii, Lufthansy i Aerolíneas dziś nie ponawiano."
+    "Kayak, 2 dorosłych: wylot 5.11.2027 – 618 wyników od 11 090 zł/os. (składanka kilku linii, powrót 60 h z 3 przesiadkami); wylot 4.11.2027 – 845 wyników od 7 881 zł/os., ale start o 14:40, czyli przed 20:00, i powrót 41 h z 3 przesiadkami. Oba poza zasadami. Pełnych tras u Air France, Iberii, Lufthansy, LATAM i Aerolíneas dziś nie ponawiano."
    ],
    [
     "API cen:",
-    "Bezpłatny kalendarz Google Flights kończy się dziś na 3.11.2027 (wczoraj 2.11.2027); 4, 5 i 13.11.2027 są jeszcze niewybieralne, więc API nadal czeka. W grudniu zużyto 1 z 60 zapytań, dziś 0. Przy przesuwaniu o dzień na dobę wylot 5.11.2027 stanie się wybieralny około 11.12, a powrót 13.11.2027 około 19.12 – to prognoza, nie potwierdzenie."
+    "Bezpłatny kalendarz Google Flights kończy się dziś na 4.11.2027 (wczoraj 3.11.2027); 5 i 13.11.2027 są jeszcze niewybieralne, więc API nadal czeka. W grudniu zużyto 1 z 60 zapytań, dziś 0. Przy przesuwaniu o dzień na dobę wylot 5.11.2027 stanie się wybieralny około 11.12, a powrót 13.11.2027 około 19.12 – to prognoza, nie potwierdzenie."
    ],
    [
     "Kampanie i promocje:",
-    "Radar 9.12 o 9:03: 6 z 15 kanałów, 4 tropy – żaden nie dotyczy listopada 2027 z Warszawy. Wpis Fly4free z 8.12 „Ameryka Południowa od 2005 zł” to United z powrotem do Berlina lub Wiednia na luty–maj, bez Buenos Aires. Taryfy z Buenos do Madrytu to odwrotny kierunek. Forów i komentarzy dziś nie czytano. Kursy NBP z 8.12: dolar 4,09 zł, euro 4,44 zł – budżet bez przeliczania."
+    "Radar 10.12 o 9:25: 10 z 15 kanałów, 8 tropów – żaden nie dotyczy listopada 2027 z Warszawy. Wpis Fly4free.com z 8.12 „Ameryka Południowa od 438 euro” to Lufthansa/United z powrotem do Berlina, Wiednia, Frankfurtu lub Monachium na luty–maj 2027, bez Buenos Aires. Taryfy z Buenos do Madrytu to odwrotny kierunek. Forów i komentarzy dziś nie czytano. Kursy NBP z 9.12: dolar 4,10 zł, euro 4,45 zł – budżet bez przeliczania."
    ],
    [
     "Poprawione na stronie:",
-    "Bilet do Buenos w pierwszym panelu Lotów: nowa cena KLM 11 993,96 zł za parę (poprzednia zachowana w historii). Blok „Teraz” z datą 9.12. Nie udało się dziś odczytać: Skyscannera, forów ani krajowych bezpośrednio u JetSMART (cena z 3.12)."
+    "Bilet do Buenos w pierwszym panelu Lotów: nowa cena KLM 12 207,16 zł za parę (poprzednia zachowana w historii). Blok „Teraz” z datą 10.12. Nie udało się dziś odczytać: Skyscannera, forów ani krajowych bezpośrednio u JetSMART (cena z 3.12)."
    ]
   ],
   "teraz": [
-   "Dziś: nie kupować. Cała podróż (bilet do Buenos 11 994 zł + krajowe około 4 868 zł) to około 16 862 zł za parę wobec celu 9 000 zł.",
-   "10–18.12: nasze daty wchodzą do kalendarzy LATAM i Aerolíneas – próba pełnej trasy z Mendozą także u nich.",
-   "Około 11–19.12: Google Flights powinien udostępnić wylot i powrót w listopadzie 2027 – wtedy rusza oszczędne API, raz dziennie.",
+   "Dziś: nie kupować. Cała podróż (bilet do Buenos 12 207 zł + krajowe około 4 868 zł) to około 17 075 zł za parę wobec celu 9 000 zł.",
+   "11–18.12: nasze daty wchodzą do kalendarzy LATAM i Aerolíneas – próba pełnej trasy z Mendozą także u nich.",
+   "Około 11–19.12: Google Flights powinien udostępnić wylot 5.11.2027 i powrót 13.11.2027 – wtedy rusza oszczędne API, raz dziennie.",
    "Do 15.01.2027: pary potwierdzają skład i wariant hoteli; w ankiecie nadal brak odpowiedzi."
   ],
   "tydzien": "⚪ Jeszcze nie kupujemy biletów – cała podróż kosztuje dziś około dwa razy więcej niż nasz cel.\nOd 5.12 cel to 4 500 zł za osobę za całą podróż z Mendozą. Dziś najtańszy zgodny układ (bilet do Buenos i osobne loty krajowe) to około 9 150 zł za osobę.\nZ poprzednią niedzielą nie da się tego porównać: wtedy nie było żadnej pełnej wyceny.\nDo 15.01.2027 każda para potwierdza skład i wariant hoteli – w ankiecie nie ma jeszcze żadnej odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
   "zrodla": [
    {
-    "label": "KLM – bilet do Buenos 9.12",
+    "label": "KLM – bilet do Buenos 10.12",
     "url": "https://www.klm.pl/search/advanced"
    },
    {
@@ -1474,15 +1540,15 @@
     "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
    },
    {
-    "label": "Fly4free – Ameryka Południowa od 2005 zł",
-    "url": "https://www.fly4free.pl/uwaga-tanio-ameryka-poludniowa-karaiby-od-2005-pln/"
+    "label": "Fly4free.com – Ameryka Południowa od 438 euro",
+    "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/"
    },
    {
-    "label": "NBP – tabela A z 8.12",
+    "label": "NBP – tabela A z 9.12",
     "url": "https://api.nbp.pl/api/exchangerates/tables/A/?format=json"
    },
    {
-    "label": "Skan okazji 8.12",
+    "label": "Skan okazji 10.12",
     "url": "https://raw.githubusercontent.com/6b7kq8bpkr-del/Madeira-interactive/uco-monitor-data/okazje.json"
    }
   ]
@@ -1498,10 +1564,10 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-12-09T09:07:00+01:00",
+   "sprawdzono": "2026-12-10T09:39:00+01:00",
    "status": "częściowe",
-   "wynik": "RSS 9.12 9:03: kanał główny Fly4free.pl działał, tag Argentyna i Fly4free.com niedostępne. Przeczytano wpis z 8.12 „Ameryka Południowa i Karaiby od 2005 PLN”: United open-jaw z powrotem do Berlina lub Wiednia, podróże luty–maj – nie listopad 2027, bez Buenos Aires. Komentarzy i forum nie czytano.",
-   "url": "https://www.fly4free.pl/uwaga-tanio-ameryka-poludniowa-karaiby-od-2005-pln/"
+   "wynik": "RSS 10.12 9:25: Fly4free.com i tag Buenos Aires działały; kanał główny Fly4free.pl, tag Argentyna i tag Ameryka Płd. zwróciły błąd odczytu. Przeczytano wpis Fly4free.com z 8.12 „South America from only €438”: Lufthansa/United z Wrocławia, Krakowa, Poznania lub Warszawy z powrotem do Berlina, Wiednia, Frankfurtu lub Monachium, podróże luty–maj 2027, bez Buenos Aires – nie listopad 2027. Wpisu z 9.12 (od 440 EUR z wielu miast Europy) nie otwierano. Komentarzy i forum nie czytano.",
+   "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/"
   },
   {
    "id": "traveldealz",
@@ -1526,9 +1592,9 @@
   },
   {
    "id": "kayak",
-   "sprawdzono": "2026-12-09T09:07:00+01:00",
+   "sprawdzono": "2026-12-10T09:39:00+01:00",
    "status": "częściowe",
-   "wynik": "9.12, 2 dorosłych. Samo Buenos 5–13.11.2027: 869 wyników (wyszukiwanie zakończone) od 4 545 zł/os. (Air Canada, 3 przesiadki, 33 h 15 min / 41 h 10 min), 5 646 zł/os. SWISS/Lufthansa (powrót 17:45, przed 18:00), 5 840 zł/os. Air France (przesiadka 12 h 40 min); zgodny układ KLM/Air France 16:55 → 07:45 i powrót 22:40 – 5 997 zł/os., 11 994 zł za parę. Komplet z Mendozą (odczyt przy 50%): na 5.11 – 380 wyników od 8 422 zł/os. (kilka linii, 56 h do Mendozy, przesiadki 13–23 h); na 4.11 – 322 wyniki, ta sama najtańsza składanka z wylotem 19:40, czyli przed 20:00. Krajowe Buenos–Mendoza 6 i 12.11: 46 wyników, JetSMART bez przesiadki 2 824 zł/os. w obie strony. Tropy, nie potwierdzenia.",
+   "wynik": "10.12, 2 dorosłych, wyszukiwania zakończone. Samo Buenos 5–13.11.2027: 1104 wyniki od 4 546 zł/os. (Air Canada, 3 przesiadki, 33 h 15 min / 41 h 10 min), 5 649 zł/os. SWISS/Lufthansa (powrót 17:45, przed 18:00), 5 841 zł/os. Air France (przesiadka 12 h 40 min); zgodny układ KLM/Air France 16:55 → 07:45 i powrót 22:40 – 6 025 zł/os., 12 050 zł za parę. Komplet z Mendozą: na 5.11 – 618 wyników od 11 090 zł/os. (kilka linii, 31 h 50 min do Mendozy, powrót 60 h 20 min z 3 przesiadkami); na 4.11 – 845 wyników od 7 881 zł/os., wylot 14:40, czyli przed 20:00, powrót 41 h z 3 przesiadkami. Krajowe Buenos–Mendoza 6 i 12.11: 51 wyników, JetSMART bez przesiadki 2 832 zł/os. w obie strony. Tropy, nie potwierdzenia.",
    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-05/2027-11-13/2adults?sort=price_a"
   },
   {
@@ -1540,16 +1606,16 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-09T09:07:00+01:00",
+   "sprawdzono": "2026-12-10T09:39:00+01:00",
    "status": "częściowe",
-   "wynik": "9.12: KLM (Warszawa–Buenos, 5–13.11.2027, 2 dorosłych, Light) – formularz znów działa, podsumowanie 11 993,96 PLN za parę (6.12: 13 423,30 PLN). Air France, Iberia, Lufthansa, Aerolíneas, LATAM, krajowe JetSMART i pełne trasy z Mendozą u linii nieponowione; ich wcześniejsze czasy zachowano.",
+   "wynik": "10.12: KLM (Warszawa–Buenos, 5–13.11.2027, 2 dorosłych, Light) – podsumowanie 12 207,16 PLN za parę (9.12: 11 993,96 PLN). Air France, Iberia, Lufthansa, Aerolíneas, LATAM, krajowe JetSMART i pełne trasy z Mendozą u linii nieponowione; ich wcześniejsze czasy zachowano.",
    "url": "https://www.klm.pl/search/advanced"
   },
   {
    "id": "google",
-   "sprawdzono": "2026-12-09T09:07:00+01:00",
+   "sprawdzono": "2026-12-10T09:39:00+01:00",
    "status": "poza kalendarzem",
-   "wynik": "Bezpłatny formularz Google Flights 9.12: ostatni wybieralny dzień wylotu to 3.11.2027 (8.12: 2.11.2027); 4–30.11.2027 nieaktywne, a wyszukiwanie 5–13.11.2027 zwraca „Wybrana data lotu przypada w zbyt odległej przyszłości”. Konfiguracji skanera nie zmieniono, API nie uruchomiono.",
+   "wynik": "Bezpłatny formularz Google Flights 10.12: ostatni wybieralny dzień to 4.11.2027 (9.12: 3.11.2027); 5–30.11.2027 nieaktywne, więc wylotu 5.11 i powrotu 13.11.2027 nie da się jeszcze wybrać. Konfiguracji skanera nie zmieniono, API nie uruchomiono.",
    "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
   },
   {
@@ -1712,17 +1778,17 @@
   "nastepny": "Cel od 5.12: cała podróż z Mendozą do 9000 zł za parę (4500 zł/os.), z podręcznym. Bilet do Buenos liczymy razem z krajowymi 6 i 12.11, transferami i buforem. Dziś brak oferty w celu."
  },
  "buenos": {
-  "sprawdzono": "2026-12-09T09:07:00+01:00",
+  "sprawdzono": "2026-12-10T09:39:00+01:00",
   "oferty": [
    {
-    "id": "bue-klm-20261209-0907",
+    "id": "bue-klm-20261210-0939",
     "profil": "waw-bue-return-podreczny-v1",
     "nazwa": "KLM / Air France · Light",
     "dorosli": 2,
-    "sprawdzono": "2026-12-09T09:07:00+01:00",
+    "sprawdzono": "2026-12-10T09:39:00+01:00",
     "url": "https://www.klm.pl/search/advanced",
     "potwierdzonaULinii": true,
-    "cenaPara": 11993.96,
+    "cenaPara": 12207.16,
     "waluta": "PLN",
     "pelnaCenaBiletu": true,
     "jedenBilet": true,
@@ -1730,7 +1796,7 @@
     "kabinowy": true,
     "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
     "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
-    "opis": "Podsumowanie KLM 9.12 o 9:07: 11 993,96 PLN za 2 dorosłych (wylot 7 096 + powrót 4 898 PLN, kwoty zaokrąglone przez formularz). Spadek o 1 429,34 PLN wobec 6.12 (13 423,30 PLN). WAW 5.11 16:55 → EZE 6.11 07:45, 1 przesiadka, 18 h 50 min. EZE 13.11 22:40 → WAW 14.11 22:05, 1 przesiadka, 19 h 25 min. Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os.; zmiana 300 EUR plus różnica, bez zwrotu. Lotniska przesiadek i numery rejsów z odczytu 5.12 (te same godziny), dziś nierozwijane. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnej blokady taryfy (170 zł).",
+    "opis": "Podsumowanie KLM 10.12 o 9:39: 12 207,16 PLN za 2 dorosłych (wylot 7 302 + powrót 4 906 PLN, kwoty zaokrąglone przez formularz). Wzrost o 213,20 PLN wobec 9.12 (11 993,96 PLN). WAW 5.11 16:55 → EZE 6.11 07:45, 1 przesiadka, 18 h 50 min. EZE 13.11 22:40 → WAW 14.11 22:05, 1 przesiadka, 19 h 25 min. Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os.; zmiana 300 EUR plus różnica, bez zwrotu. Lotniska przesiadek z odczytu 5.12 i dzisiejszego Kayaka (te same godziny), w formularzu dziś nierozwijane. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnej blokady taryfy (170 zł).",
     "kierunki": [
      {
       "z": "WAW",
@@ -2221,10 +2287,63 @@
       "zmianaLotniska": false
      }
     ]
+   },
+   {
+    "id": "bue-klm-20261209-0907",
+    "profil": "waw-bue-return-podreczny-v1",
+    "nazwa": "KLM / Air France · Light",
+    "dorosli": 2,
+    "sprawdzono": "2026-12-09T09:07:00+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "potwierdzonaULinii": true,
+    "cenaPara": 11993.96,
+    "waluta": "PLN",
+    "pelnaCenaBiletu": true,
+    "jedenBilet": true,
+    "ochronaPotwierdzona": true,
+    "kabinowy": true,
+    "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
+    "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
+    "opis": "Podsumowanie KLM 9.12 o 9:07: 11 993,96 PLN za 2 dorosłych (wylot 7 096 + powrót 4 898 PLN, kwoty zaokrąglone przez formularz). Spadek o 1 429,34 PLN wobec 6.12 (13 423,30 PLN). WAW 5.11 16:55 → EZE 6.11 07:45, 1 przesiadka, 18 h 50 min. EZE 13.11 22:40 → WAW 14.11 22:05, 1 przesiadka, 19 h 25 min. Light w obu kierunkach: kabinowy 55×35×25 cm i torba 40×30×15 cm, razem 12 kg/os.; zmiana 300 EUR plus różnica, bez zwrotu. Lotniska przesiadek i numery rejsów z odczytu 5.12 (te same godziny), dziś nierozwijane. Ewentualna opłata za metodę płatności niezweryfikowana. Mendoza osobno; bez zakupu ani płatnej blokady taryfy (170 zł).",
+    "kierunki": [
+     {
+      "z": "WAW",
+      "do": "EZE",
+      "wylot": "2027-11-05T16:55:00+01:00",
+      "przylot": "2027-11-06T07:45:00-03:00",
+      "przesiadki": [
+       {
+        "lotnisko": "AMS",
+        "h": 2.8333333333333335
+       }
+      ],
+      "zmianaLotniska": false
+     },
+     {
+      "z": "EZE",
+      "do": "WAW",
+      "wylot": "2027-11-13T22:40:00-03:00",
+      "przylot": "2027-11-14T22:05:00+01:00",
+      "przesiadki": [
+       {
+        "lotnisko": "CDG",
+        "h": 4.166666666666667
+       }
+      ],
+      "zmianaLotniska": false
+     }
+    ]
    }
   ],
   "mendoza": "Odczyt 3.12: dwa osobne JetSMART Light dla pary kosztują łącznie 1 928 510,24 ARS, około 4867,56 zł po kursie NBP 2.12. To przeliczenie, bez dodatkowego EZE-AEP 6.11 i ewentualnych opłat płatniczych. Kwotę doliczamy do biletu do Buenos przy porównaniu z celem 9000 zł za parę.",
   "kontrole": [
+   {
+    "linia": "KLM - kontrola dzienna",
+    "sprawdzono": "2026-12-10T09:39:00+01:00",
+    "status": "12 207,16 zł za parę; wzrost o 213,20 zł wobec 9.12",
+    "url": "https://www.klm.pl/search/advanced",
+    "wynik": "Formularz KLM 10.12: Warszawa–Buenos Aires (EZE), w obie strony, 5–13.11.2027, 2 dorosłych, Economy Light. Te same rejsy co 5–9.12: wylot 16:55 → 07:45 (7 302 PLN za parę), powrót 22:40 → 22:05 (4 906 PLN za parę), podsumowanie 12 207,16 PLN. Kayak pokazał 10.12 te same rejsy za 12 050 zł za parę. Najtańszy lot tam w formularzu (19:00, 29 h 20 min, przylot 20:20) kosztuje 6 779 PLN, ale ląduje po 12:00. Wylotu 4.11 dziś nie sprawdzano. Zero zapytań API."
+   },
    {
     "linia": "KLM - kontrola dzienna",
     "sprawdzono": "2026-12-09T09:07:00+01:00",
