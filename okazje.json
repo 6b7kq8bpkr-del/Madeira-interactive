@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-11T16:00:13.399793+01:00",
+ "sprawdzono": "2026-12-12T10:31:12.497819+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -192,7 +192,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "2f9d4f78101e7ec7",
@@ -239,6 +239,27 @@
    "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
   },
   {
+   "id": "8a543837cd656511",
+   "tytul": "¡Gana con la ubicación! Hoteles en Madrid 🛎️ super recomendados desde U$D 88 con opciones en cuotas 💃",
+   "opis": "Tanto para quienes pudieron aprovechar las excelentes tarifas a Madrid, como para aquellos que estén próximos a viajar, les dejamos muy buenas tarifas para éstos excelentes hoteles en la Capital […] La entrada ¡Gana con la ubicación! Hotele",
+   "url": "https://promociones-aereas.com.ar/2026/12/gana-con-la-ubicacion-hoteles-en-madrid-con-opciones-en-cuotas-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-11",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 60,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-12T10:31:12.497819+01:00",
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+  },
+  {
    "id": "cfabcd42300d1baa",
    "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
    "opis": "Nie tak łatwo dostępna i nietania (zazwyczaj) Brazylia teraz dostępna jest w świetnej cenie 🔥 Zainspiruj się poniższą wskazówką, by do Ameryki Południowej wybrać się bez konieczności rozbijania skarbonki 🤑 i na własną rękę odkrywać atrakcje",
@@ -258,7 +279,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "da294839ed879eff",
@@ -325,7 +346,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -388,7 +409,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "fc08e1b018814568",
@@ -584,7 +605,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -651,7 +672,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -829,7 +850,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "5081fcd48ae9d1f0",
@@ -850,7 +871,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "9edaa52b85bc9141",
@@ -871,7 +892,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "2529eb9fd49a0d9b",
@@ -892,7 +913,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "5b1ad63b01c316fb",
@@ -1066,7 +1087,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "d0691c093ca16a4d",
@@ -1087,7 +1108,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "b5dbaab3e90823c4",
@@ -1947,7 +1968,7 @@
  },
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-11",
+  "dzien": "2026-12-12",
   "miesiacZapytania": 1,
   "dzienZapytania": 0
  },
@@ -1992,14 +2013,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-11T16:00:13+01:00",
+  "sprawdzono": "2026-12-12T10:31:12+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2007,7 +2028,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2015,7 +2036,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2023,7 +2044,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2031,7 +2052,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2039,7 +2060,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2048,7 +2069,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -2056,7 +2077,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2064,23 +2085,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
-    "wpisy": 32,
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "wpisy": 31,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
-    "wpisy": 72,
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "wpisy": 66,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2088,7 +2109,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2096,7 +2117,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2104,7 +2125,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2112,7 +2133,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-11T16:00:13+01:00",
+    "sprawdzono": "2026-12-12T10:31:12+01:00",
     "wpisy": 20,
     "ok": true
    }
