@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-13T05:22:57.651435+01:00",
+ "sprawdzono": "2026-12-13T22:29:12.117765+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -213,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-12T10:31:12.497819+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -235,7 +235,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "db49c41472767aee",
@@ -348,7 +348,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -391,27 +391,6 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
    "ostatniOdczyt": "2026-12-02T03:20:20.558129+01:00"
-  },
-  {
-   "id": "dbb170fe90377212",
-   "tytul": "❗Mega❗ Ameryka Południowa w supercenie 2310 PLN😮🔥 Loty do Boliwii + zwiedzanie Madrytu 🦙🏔️",
-   "opis": "Świetna okazja na podróż do odległej i zazwyczaj trudno dostępnej Boliwii (a przynajmniej w niskich cenach) ✈️🔥 Zainspiruj się poniższą propozycją, by wyruszyć w podróż poza utartym szlakiem, do Santa Cruz de la Sierra - bramy do pobliskich",
-   "url": "https://www.fly4free.pl/mega-ameryka-poludniowa-w-supercenie-boliwia-2310pln/",
-   "zrodlo": "Fly4free.pl · Ameryka Płd.",
-   "data": "2026-11-28",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 50,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "adf9e595c03d06f7",
@@ -478,7 +457,28 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
+  },
+  {
+   "id": "6ed5b332f4b0ee26",
+   "tytul": "Relato del vuelo de LATAM: New York (JFK) a Santiago de Chile (SCL) en Boeing 787-900",
+   "opis": "Nos fuimos a Boston (Estados Unidos) en un vuelo directo de la aerolínea LATAM desde San Pablo. Para la vuelta, hicimos una pequeña parada en New York y volamos desde el aeropuerto John F. Kennedy (JFK) hacia Santiago de Chile (SCL), desde ",
+   "url": "https://www.infoviajera.com/2026/12/relato-del-vuelo-de-latam-new-york-jfk-a-santiago-de-chile-scl-en-boeing-787-900/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-12",
+   "kategoria": "Inne huby",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -544,7 +544,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -704,6 +704,28 @@
    "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
   },
   {
+   "id": "dbb170fe90377212",
+   "tytul": "❗Mega❗ Ameryka Południowa w supercenie 2310 PLN😮🔥 Loty do Boliwii + zwiedzanie Madrytu 🦙🏔️",
+   "opis": "Świetna okazja na podróż do odległej i zazwyczaj trudno dostępnej Boliwii (a przynajmniej w niskich cenach) ✈️🔥 Zainspiruj się poniższą propozycją, by wyruszyć w podróż poza utartym szlakiem, do Santa Cruz de la Sierra - bramy do pobliskich",
+   "url": "https://www.fly4free.pl/mega-ameryka-poludniowa-w-supercenie-boliwia-2310pln/",
+   "zrodlo": "Fly4free.pl · Ameryka Płd.",
+   "data": "2026-11-28",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+  },
+  {
    "id": "fc08e1b018814568",
    "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
    "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient",
@@ -854,7 +876,28 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
+  },
+  {
+   "id": "3967c5b772c41a0e",
+   "tytul": "Volando con KLM de Roma a Ámsterdam: un gran aeropuerto y una llegada entre la niebla",
+   "opis": "Estuve casi dos noches en Roma luego de hacer todo el tour por los Balcanes. Y en una madrugada, a las 6am de Roma tenía que tomar el vuelo a Amsterdam para combinar con el siguiente y volver a casa. Por eso como a las 2am y monedas me pasó",
+   "url": "https://www.sirchandler.com.ar/2026/12/volando-con-klm-de-roma-a-amsterdam-un-gran-aeropuerto-y-una-llegada-entre-la-niebla/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-13",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "5081fcd48ae9d1f0",
@@ -875,28 +918,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
-  },
-  {
-   "id": "9edaa52b85bc9141",
-   "tytul": "Arajet y Air Europa firman una alianza para conectar Europa y América a través de República Dominicana",
-   "opis": "Las aerolíneas Arajet y Air Europa anunciaron un acuerdo interlínea que permitirá ampliar las opciones de viaje entre Europa, el Caribe y América. La alianza utilizará a República Dominicana como punto de conexión y permitirá combinar vuelo",
-   "url": "https://www.infoviajera.com/2026/12/arajet-y-air-europa-firman-una-alianza-para-conectar-europa-y-america-a-traves-de-republica-dominicana/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-10",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 25,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "48c535e59f6e246c",
@@ -1053,6 +1075,27 @@
    "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
   },
   {
+   "id": "9edaa52b85bc9141",
+   "tytul": "Arajet y Air Europa firman una alianza para conectar Europa y América a través de República Dominicana",
+   "opis": "Las aerolíneas Arajet y Air Europa anunciaron un acuerdo interlínea que permitirá ampliar las opciones de viaje entre Europa, el Caribe y América. La alianza utilizará a República Dominicana como punto de conexión y permitirá combinar vuelo",
+   "url": "https://www.infoviajera.com/2026/12/arajet-y-air-europa-firman-una-alianza-para-conectar-europa-y-america-a-traves-de-republica-dominicana/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-10",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
+  },
+  {
    "id": "2529eb9fd49a0d9b",
    "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
    "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
@@ -1071,12 +1114,12 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "6f1f4c2369ce6226",
    "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
-   "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no ",
+   "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no",
    "url": "https://www.infoviajera.com/2026/12/iberia-club-ahora-es-mas-facil-pedir-online-los-avios-no-anotados-de-vueling/",
    "zrodlo": "Infoviajera",
    "data": "2026-12-07",
@@ -1113,28 +1156,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
-  },
-  {
-   "id": "b5dbaab3e90823c4",
-   "tytul": "Iberia ya tiene internet de Starlink en 17 aviones, incluso de corto radio",
-   "opis": "Iberia continúa avanzando con la instalación de Starlink, el servicio de Internet satelital de SpaceX, en su flota. La aerolínea acaba de incorporar el primer avión de corto radio con esta tecnología: un Airbus A320neo, identificado con mat",
-   "url": "https://www.infoviajera.com/2026/12/iberia-ya-tiene-internet-de-starlink-en-17-aviones-incluso-de-corto-radio/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-05",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "286b2cd9f5a25a38",
@@ -1156,7 +1178,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+   "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
   },
   {
    "id": "35d34639b3c3a642",
@@ -1226,6 +1248,27 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
    "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+  },
+  {
+   "id": "b5dbaab3e90823c4",
+   "tytul": "Iberia ya tiene internet de Starlink en 17 aviones, incluso de corto radio",
+   "opis": "Iberia continúa avanzando con la instalación de Starlink, el servicio de Internet satelital de SpaceX, en su flota. La aerolínea acaba de incorporar el primer avión de corto radio con esta tecnología: un Airbus A320neo, identificado con mat",
+   "url": "https://www.infoviajera.com/2026/12/iberia-ya-tiene-internet-de-starlink-en-17-aviones-incluso-de-corto-radio/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-05",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "7fde858cd4468bb5",
@@ -1446,27 +1489,6 @@
    "ostatniOdczyt": "2026-12-08T02:57:23.816235+01:00"
   },
   {
-   "id": "46b0d26fd6604834",
-   "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
-   "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
-   "url": "https://www.sirchandler.com.ar/2026/11/vuelo-desde-rio-de-janeiro-a-amsterdam-en-la-premium-economy-de-klm/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-28",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
-   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
-  },
-  {
    "id": "dc3494e32c02b420",
    "tytul": "Black Friday: Vuelos Directos a Roma con Equipaje despachado 🧳 a partir de U$D 1.280 desde Buenos Aires 🍝",
    "opis": "Hay disponibles vuelos Directos a Roma con Equipaje despachado 🧳 desde Buenos Aires a partir de U$D 1.280 finales, ida y vuelta, abonando con Débito. Les dejamos opciones para que […] La entrada Black Friday: Vuelos Directos a Roma con Equi",
@@ -1481,7 +1503,8 @@
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem",
+    "wpis starszy niż 14 dni"
    ],
    "status": "trop",
    "rodzaj": "oferta",
@@ -1504,7 +1527,8 @@
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem",
+    "wpis starszy niż 14 dni"
    ],
    "status": "trop",
    "rodzaj": "oferta",
@@ -1760,6 +1784,27 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "46b0d26fd6604834",
+   "tytul": "Vuelo de Río a Ámsterdam en Premium Economy de KLM",
+   "opis": "A fines de octubre volé a Zagreb con KLM, pero como la pista de Ezeiza estaba corta y no podían operar sus vuelos normales tuve que ir hasta Río de Janeiro con GOL en un pasaje que estaba dentro de la misma reserva general, emitida por KLM.",
+   "url": "https://www.sirchandler.com.ar/2026/11/vuelo-desde-rio-de-janeiro-a-amsterdam-en-la-premium-economy-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-28",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-28T20:58:56.984783+01:00",
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
   },
   {
    "id": "635958536e40eddc",
@@ -2062,14 +2107,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-13T05:22:57+01:00",
+  "sprawdzono": "2026-12-13T22:29:12+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2077,7 +2122,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2085,7 +2130,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2093,7 +2138,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2101,7 +2146,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2109,7 +2154,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2118,7 +2163,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -2126,7 +2171,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2134,23 +2179,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
-    "wpisy": 30,
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
+    "wpisy": 19,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
-    "wpisy": 32,
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
+    "wpisy": 0,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2158,7 +2203,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2166,7 +2211,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2174,7 +2219,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2182,7 +2227,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "sprawdzono": "2026-12-13T22:29:12+01:00",
     "wpisy": 20,
     "ok": true
    }
