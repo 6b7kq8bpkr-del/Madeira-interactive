@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-12T10:31:12.497819+01:00",
+ "sprawdzono": "2026-12-13T05:22:57.651435+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -129,50 +129,6 @@
  ],
  "tropy": [
   {
-   "id": "db49c41472767aee",
-   "tytul": "Black Friday: 📢 Vuelos a Lisboa a partir de U$D 889 con Carry On incluido 🔥🔥en Primavera de Europa desde Aeroparque",
-   "opis": "Hay disponibles Lindos vuelos a Lisboa desde Buenos Aires a partir de U$D 889 finales, ida y vuelta, con Carry On y operados por Gol con conexión en Río de […] La entrada Black Friday: 📢 Vuelos a Lisboa a partir de U$D 889 con Carry On incl",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-vuelos-a-lisboa-con-carry-on-incluido-en-primavera-desde-buenos-aires-gol-rt-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-27",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 80,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
-  },
-  {
-   "id": "c8aa623d1db683d4",
-   "tytul": "Black Friday: Hoteles RIU en Europa, Estados Unidos o Caribe con Hasta 15 % de descuento 🏨",
-   "opis": "Hay hasta 15% de descuento en Hoteles de la cadena Riu en Ciudades de Estados Unidos, Europa o Caribe. El descuento puede ser pagando en dólares o pesos argentinos, aplicando […] La entrada Black Friday: Hoteles RIU en Europa, Estados Unido",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-riu-en-europa-estados-unidos-o-caribe-con-descuento-ho-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-27",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 80,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
-  },
-  {
    "id": "0fe77ad40067100c",
    "tytul": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
    "opis": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly ba",
@@ -180,7 +136,7 @@
    "zrodlo": "Fly4free.com",
    "data": "2026-12-09",
    "kategoria": "Doloty / informacje",
-   "priorytet": 70,
+   "priorytet": 64,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji",
     "Wzmianka o postoju lub trasie złożonej"
@@ -257,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-12T10:31:12.497819+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -279,7 +235,53 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+  },
+  {
+   "id": "db49c41472767aee",
+   "tytul": "Black Friday: 📢 Vuelos a Lisboa a partir de U$D 889 con Carry On incluido 🔥🔥en Primavera de Europa desde Aeroparque",
+   "opis": "Hay disponibles Lindos vuelos a Lisboa desde Buenos Aires a partir de U$D 889 finales, ida y vuelta, con Carry On y operados por Gol con conexión en Río de […] La entrada Black Friday: 📢 Vuelos a Lisboa a partir de U$D 889 con Carry On incl",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-vuelos-a-lisboa-con-carry-on-incluido-en-primavera-desde-buenos-aires-gol-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 60,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
+  },
+  {
+   "id": "c8aa623d1db683d4",
+   "tytul": "Black Friday: Hoteles RIU en Europa, Estados Unidos o Caribe con Hasta 15 % de descuento 🏨",
+   "opis": "Hay hasta 15% de descuento en Hoteles de la cadena Riu en Ciudades de Estados Unidos, Europa o Caribe. El descuento puede ser pagando en dólares o pesos argentinos, aplicando […] La entrada Black Friday: Hoteles RIU en Europa, Estados Unido",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-riu-en-europa-estados-unidos-o-caribe-con-descuento-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 60,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
   },
   {
    "id": "da294839ed879eff",
@@ -346,7 +348,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -412,69 +414,6 @@
    "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
-   "id": "fc08e1b018814568",
-   "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
-   "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient",
-   "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
-   "zrodlo": "Fly4free.com",
-   "data": "2026-11-27",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 50,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
-  },
-  {
-   "id": "22d61386b5f0efa9",
-   "tytul": "Black Friday: ¿Te vas a Europa? 🌍 Esta es la Asistencia al Viajero que necesitas y con hasta 70 % OFF 🚑",
-   "opis": "Si aprovechaste este Black Friday para comprar tu próximo vuelo a Europa, te recomendamos que sumes esta Asistencia Al Viajero que tiene ¡TRIPLE descuento! 🚑 Mirá todos los detalles acá […] La entrada Black Friday: ¿Te vas a Europa? 🌍 Esta",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-te-vas-a-europa-esta-es-la-asistencia-al-viajero-que-necesitas-av-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-27",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 50,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
-  },
-  {
-   "id": "757bb530095ac1e2",
-   "tytul": "Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando el cupón BFHOTELESMAD26 🏟",
-   "opis": "Hay un cupón de descuento para aplicar en el proceso de compra de Hoteles en Madrid, qué también tiene descuento de hasta 15% abonando con Astro Pay y se pueden […] La entrada Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando e",
-   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-en-madrid-con-off-y-aplicando-el-cupon-ho-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-11-27",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 50,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
-  },
-  {
    "id": "adf9e595c03d06f7",
    "tytul": "BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Madrid to Sao Paulo for €587",
    "opis": "Experience comfort, reliability, and direct service to one of Brazil’s most exciting destinations! LATAM is offering discounted flights to Sao Paulo starting at only €587 for a round trip.",
@@ -521,12 +460,12 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
-   "id": "63c8822989abdda2",
-   "tytul": "Wakacje Egipt All Hotel MG Alexander The Great",
-   "opis": "1 099zł - Itaka • Hotel 4-gwiazdkowy • Położony tuż przy prywatnej plaży Wylot KTW Najlepsza cena w tym wariancie: 12 gru - 19 gru 2026 (8 dni, 7 noclegów)",
-   "url": "https://www.pepper.pl/promocje/wakacje-egipt-all-hotel-mg-alexander-the-great-1411862",
-   "zrodlo": "Pepper.pl",
-   "data": "2026-12-09",
+   "id": "3f837f1ea6664a40",
+   "tytul": "Los franceses llevaron Alerta aeropuerto a otro nivel: los tripulantes tuvieron que anotar quienes no quisieron cenar",
+   "opis": "Hace una semana los tripulantes de un vuelo de Air France entre Sao Paulo y París recibieron instrucciones de la policía francesa: anotar quien no aceptó la cena del vuelo. Esto reportaron los medios brasileños con el AF459. Al bajar en el ",
+   "url": "https://www.sirchandler.com.ar/2026/12/los-franceses-llevaron-alerta-aeropuerto-a-otro-nivel-los-tripulantes-tuvieron-que-anotar-quienes-no-quisieron-cenar/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-12",
    "kategoria": "Inne huby",
    "priorytet": 30,
    "dlaczego": [
@@ -538,8 +477,8 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-09T12:16:09.474013+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -605,7 +544,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "8e977a4fb8078036",
@@ -765,26 +704,70 @@
    "ostatniOdczyt": "2026-12-03T08:12:23.410531+01:00"
   },
   {
-   "id": "48c535e59f6e246c",
-   "tytul": "Copa Airlines: casi 100 vuelos semanales a la Argentina",
-   "opis": "Copa Airlines se acerca a los 100 vuelos semanales a la Argentina distribuidos entre seis aeropuertos del país. Actualmente tiene 41 frecuencias semanales en Ezeiza, al borde de los seis vuelos diarios. Antes no podían llegar a eso porque s",
-   "url": "https://www.sirchandler.com.ar/2026/11/copa-airlines-casi-100-vuelos-semanales-a-la-argentina/",
-   "zrodlo": "Sir Chandler",
+   "id": "fc08e1b018814568",
+   "tytul": "🇵🇪 Peru adventure starts here! KLM flights from Madrid to Lima from €579",
+   "opis": "If you’re looking for a long-haul trip that feels genuinely different, Peru is one of the most rewarding options in South America. KLM is offering return flights from Madrid to Lima from €579, opening the door to a trip filled with ancient",
+   "url": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-madrid-to-lima/",
+   "zrodlo": "Fly4free.com",
    "data": "2026-11-27",
-   "kategoria": "Buenos Aires / Argentyna",
+   "kategoria": "Doloty / informacje",
    "priorytet": 30,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Dotyczy Argentyny lub Buenos Aires"
+    "Wpis zawiera cenę lub zapowiedź promocji"
    ],
    "braki": [
-    "znaczenie informacji dla planowanego połączenia"
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
    ],
    "status": "trop",
-   "rodzaj": "informacja",
+   "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
+   "ostatniOdczyt": "2026-11-30T09:15:13.206224+01:00"
+  },
+  {
+   "id": "22d61386b5f0efa9",
+   "tytul": "Black Friday: ¿Te vas a Europa? 🌍 Esta es la Asistencia al Viajero que necesitas y con hasta 70 % OFF 🚑",
+   "opis": "Si aprovechaste este Black Friday para comprar tu próximo vuelo a Europa, te recomendamos que sumes esta Asistencia Al Viajero que tiene ¡TRIPLE descuento! 🚑 Mirá todos los detalles acá […] La entrada Black Friday: ¿Te vas a Europa? 🌍 Esta",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-te-vas-a-europa-esta-es-la-asistencia-al-viajero-que-necesitas-av-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+  },
+  {
+   "id": "757bb530095ac1e2",
+   "tytul": "Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando el cupón BFHOTELESMAD26 🏟",
+   "opis": "Hay un cupón de descuento para aplicar en el proceso de compra de Hoteles en Madrid, qué también tiene descuento de hasta 15% abonando con Astro Pay y se pueden […] La entrada Black Friday 🔥 Hoteles en Madrid con hasta 25% OFF y aplicando e",
+   "url": "https://promociones-aereas.com.ar/2026/11/black-friday-hoteles-en-madrid-con-off-y-aplicando-el-cupon-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-11-27",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
   },
   {
    "id": "3779f31fb999c115",
@@ -831,6 +814,27 @@
    "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
   },
   {
+   "id": "63c8822989abdda2",
+   "tytul": "Wakacje Egipt All Hotel MG Alexander The Great",
+   "opis": "1 099zł - Itaka • Hotel 4-gwiazdkowy • Położony tuż przy prywatnej plaży Wylot KTW Najlepsza cena w tym wariancie: 12 gru - 19 gru 2026 (8 dni, 7 noclegów)",
+   "url": "https://www.pepper.pl/promocje/wakacje-egipt-all-hotel-mg-alexander-the-great-1411862",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-09",
+   "kategoria": "Inne huby",
+   "priorytet": 29,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-09T12:16:09.474013+01:00",
+   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+  },
+  {
    "id": "7ea13db7e2c93bd9",
    "tytul": "Air France cambiaría sus horarios entre París y Ezeiza en 2027",
    "opis": "Air France estaría cambiando los horarios de sus vuelos en 2027 entre París y Ezeiza. Tengo una reserva hecha para junio próximo y me llegó aviso de cambio de número de vuelo. Al revisar veo que el número no cambió pero si el horario y que ",
@@ -850,7 +854,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "5081fcd48ae9d1f0",
@@ -871,7 +875,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "9edaa52b85bc9141",
@@ -892,40 +896,20 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
-   "id": "2529eb9fd49a0d9b",
-   "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
-   "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
-   "url": "https://www.sirchandler.com.ar/2026/12/plus-ultra-como-avanzan-los-reintegros-de-los-pasajes/",
+   "id": "48c535e59f6e246c",
+   "tytul": "Copa Airlines: casi 100 vuelos semanales a la Argentina",
+   "opis": "Copa Airlines se acerca a los 100 vuelos semanales a la Argentina distribuidos entre seis aeropuertos del país. Actualmente tiene 41 frecuencias semanales en Ezeiza, al borde de los seis vuelos diarios. Antes no podían llegar a eso porque s",
+   "url": "https://www.sirchandler.com.ar/2026/11/copa-airlines-casi-100-vuelos-semanales-a-la-argentina/",
    "zrodlo": "Sir Chandler",
-   "data": "2026-12-09",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 25,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
-  },
-  {
-   "id": "5b1ad63b01c316fb",
-   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
-   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
-   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
-   "zrodlo": "Pepper.pl",
    "data": "2026-11-27",
-   "kategoria": "Inne huby",
+   "kategoria": "Buenos Aires / Argentyna",
    "priorytet": 25,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
    ],
    "braki": [
     "znaczenie informacji dla planowanego połączenia"
@@ -934,7 +918,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
-   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
+   "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
   },
   {
    "id": "603bf047d8f87741",
@@ -1069,6 +1053,27 @@
    "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
   },
   {
+   "id": "2529eb9fd49a0d9b",
+   "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
+   "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
+   "url": "https://www.sirchandler.com.ar/2026/12/plus-ultra-como-avanzan-los-reintegros-de-los-pasajes/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+  },
+  {
    "id": "6f1f4c2369ce6226",
    "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
    "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no ",
@@ -1087,7 +1092,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "d0691c093ca16a4d",
@@ -1108,7 +1113,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "b5dbaab3e90823c4",
@@ -1132,46 +1137,26 @@
    "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
-   "id": "3ab0724a67f97db7",
-   "tytul": "Las 5 actividades mas buscadas de Europa tienen Descuento 🤯 Reservá a partir de U$D 20 por persona",
-   "opis": "En este artículo les dejamos las 5 actividades mas populares en distintos paises de Europa para que las puedan reservar con 5% de Descuento 🎫 MUY IMPORTANTE: el 5% de […] La entrada Las 5 actividades mas buscadas de Europa tienen Descuento",
-   "url": "https://promociones-aereas.com.ar/2026/12/actividades-mas-buscadas-de-europa-tienen-descuento-reserva-por-persona-ac-p.html",
+   "id": "286b2cd9f5a25a38",
+   "tytul": "¡Espectacular! 🤯 Vuelos a MADRID a partir de U$D 907 con Carry On desde Córdoba",
+   "opis": "Se consiguen lindos vuelos a Madrid desde Córdoba a partir de U$D 907 finales, ida y vuelta, con Carry On incluido y abonando con débito. Fechas en Primavera de allá. […] La entrada ¡Espectacular! 🤯 Vuelos a MADRID a partir de U$D 907 con C",
+   "url": "https://promociones-aereas.com.ar/2026/12/espectacular-vuelos-a-madrid-con-carry-on-desde-cordoba-avianca-rt-p.html",
    "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-04",
+   "data": "2026-12-12",
    "kategoria": "Doloty / informacje",
-   "priorytet": 19,
+   "priorytet": 15,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wpis zawiera cenę lub zapowiedź promocji"
    ],
    "braki": [
-    "znaczenie informacji dla planowanego połączenia"
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
    ],
    "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
-   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
-  },
-  {
-   "id": "21b2a3535320a418",
-   "tytul": "El grupo Air France-KLM cambiará su nombre a Aravel Group",
-   "opis": "El grupo Air France-KLM anunció la renovación de su identidad corporativa: comenzará a utilizar el nombre Aravel Group, con el objetivo de reforzar su dimensión europea y representar mejor las distintas actividades y marcas que lo integran.",
-   "url": "https://www.infoviajera.com/2026/12/el-grupo-air-france-klm-cambiara-su-nombre-a-aravel-group/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-04",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
   },
   {
    "id": "35d34639b3c3a642",
@@ -1195,50 +1180,6 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
    "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
-  },
-  {
-   "id": "efa467e4bfed6c96",
-   "tytul": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
-   "opis": "Bajó Madrid: Hay Vuelos a partir de U$D 843 desde Aeroparque, operados por Avianca, con Conexión y Carry On. La entrada Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque se publicó primero en Promociones Aéreas .",
-   "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-09",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": true,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
-   "id": "56d6f5857aae82d6",
-   "tytul": "Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque",
-   "opis": "Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 860 finales, ida y vuelta. Tramos con Conexión y Carry On incluido. Lindas fechas 😎 Aerolínea: […] La entrada Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-09",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": true,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "f12d7b3c261dd84a",
@@ -1308,6 +1249,48 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
    "ostatniOdczyt": "2026-12-08T02:57:23.816235+01:00"
+  },
+  {
+   "id": "3ab0724a67f97db7",
+   "tytul": "Las 5 actividades mas buscadas de Europa tienen Descuento 🤯 Reservá a partir de U$D 20 por persona",
+   "opis": "En este artículo les dejamos las 5 actividades mas populares en distintos paises de Europa para que las puedan reservar con 5% de Descuento 🎫 MUY IMPORTANTE: el 5% de […] La entrada Las 5 actividades mas buscadas de Europa tienen Descuento",
+   "url": "https://promociones-aereas.com.ar/2026/12/actividades-mas-buscadas-de-europa-tienen-descuento-reserva-por-persona-ac-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-04",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
+  },
+  {
+   "id": "21b2a3535320a418",
+   "tytul": "El grupo Air France-KLM cambiará su nombre a Aravel Group",
+   "opis": "El grupo Air France-KLM anunció la renovación de su identidad corporativa: comenzará a utilizar el nombre Aravel Group, con el objetivo de reforzar su dimensión europea y representar mejor las distintas actividades y marcas que lo integran.",
+   "url": "https://www.infoviajera.com/2026/12/el-grupo-air-france-klm-cambiara-su-nombre-a-aravel-group/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-04",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "f42063797b1da65b",
@@ -1545,7 +1528,8 @@
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem",
+    "wpis starszy niż 14 dni"
    ],
    "status": "trop",
    "rodzaj": "oferta",
@@ -1600,6 +1584,50 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-11-26T22:29:06.022588+01:00",
    "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "efa467e4bfed6c96",
+   "tytul": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
+   "opis": "Bajó Madrid: Hay Vuelos a partir de U$D 843 desde Aeroparque, operados por Avianca, con Conexión y Carry On. La entrada Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque se publicó primero en Promociones Aéreas .",
+   "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 14,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+  },
+  {
+   "id": "56d6f5857aae82d6",
+   "tytul": "Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque",
+   "opis": "Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 860 finales, ida y vuelta. Tramos con Conexión y Carry On incluido. Lindas fechas 😎 Aerolínea: […] La entrada Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 14,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "ce7365b922cbb1b2",
@@ -1667,6 +1695,27 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "5b1ad63b01c316fb",
+   "tytul": "MADERA - loty czarterowe z Poznania za 599 zł, bagaż rejestrowany 20 kg w cenie, 5 - 12 gru",
+   "opis": "599zł - Rainbow Dobra okazja na loty na przepiękną Maderę. Bagaż podręczny i rejestrowany w cenie. Z Poznania za 599 zł:",
+   "url": "https://www.pepper.pl/promocje/madera-loty-czarterowe-z-poznania-za-599-zl-bagaz-rejestrowany-20-kg-w-cenie-5-12-gru-1403474",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-11-27",
+   "kategoria": "Inne huby",
+   "priorytet": 5,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-11-27T22:15:23.274741+01:00",
+   "ostatniOdczyt": "2026-11-27T22:15:23.274741+01:00"
   },
   {
    "id": "8e8d0812a9a230a7",
@@ -1968,7 +2017,7 @@
  },
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-12",
+  "dzien": "2026-12-13",
   "miesiacZapytania": 1,
   "dzienZapytania": 0
  },
@@ -2013,14 +2062,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-12T10:31:12+01:00",
+  "sprawdzono": "2026-12-13T05:22:57+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2028,7 +2077,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2036,7 +2085,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2044,7 +2093,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2052,7 +2101,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2060,7 +2109,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2069,7 +2118,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 4,
     "ok": true
    },
@@ -2077,7 +2126,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2085,23 +2134,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
-    "wpisy": 31,
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "wpisy": 30,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
-    "wpisy": 66,
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
+    "wpisy": 32,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2109,7 +2158,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2117,7 +2166,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2125,7 +2174,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2133,7 +2182,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-12T10:31:12+01:00",
+    "sprawdzono": "2026-12-13T05:22:57+01:00",
     "wpisy": 20,
     "ok": true
    }
