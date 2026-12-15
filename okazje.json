@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-14T14:59:13.723723+01:00",
+ "sprawdzono": "2026-12-15T14:54:28.897627+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -129,6 +129,50 @@
  ],
  "tropy": [
   {
+   "id": "a122eebc482dbd72",
+   "tytul": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
+   "opis": "Discover the vibrant culture and stunning landscapes of Brazil! Book discounted flights to Sao Paulo with Iberia or Latam (available only from Madrid) starting at only €565 for a round trip.",
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-12-14",
+   "kategoria": "Inne huby",
+   "priorytet": 70,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "potrzebny dalszy lot do Mendozy"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
+   "id": "0619a158486fb33f",
+   "tytul": "Excelente Multidestino: Roma + Bangkok con equipaje en bodega a partir de U$D 1.839 🚀 desde Bs. As.",
+   "opis": "Hay Excelentes Vuelos a Roma + Bangkok con equipaje en bodega a partir de U$D 1.839 🚀 desde Bs. As. Vuelos operados por ITA con conexión solo al regreso desde […] La entrada Excelente Multidestino: Roma + Bangkok con equipaje en bodega a pa",
+   "url": "https://promociones-aereas.com.ar/2026/12/excelente-multidestino-roma-bangkok-con-equipaje-en-bodega-desde-bs-as-ita-md-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-14",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 70,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Wzmianka o postoju lub trasie złożonej"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
    "id": "0fe77ad40067100c",
    "tytul": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
    "opis": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly ba",
@@ -173,34 +217,33 @@
    "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
   },
   {
+   "id": "77e6cb2cee3b35d3",
+   "tytul": "Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde Bs. As.",
+   "opis": "Hay Muy Buenas Tarifas de Vuelos a Bangkok, con Equipaje en Bodega 🛄, a partir de U$D 1.588 desde Bs. As. Vuelos operados por ITA con conexión en ROMA. IMPORTANTE: […] La entrada Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde ",
+   "url": "https://promociones-aereas.com.ar/2026/12/bangkok-con-equipaje-en-bodega-desde-bs-as-ita-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-14",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 60,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
    "id": "26a27d64840aad14",
    "tytul": "Flying Blue: Business Class São Paulo → Europe for 63,750 Miles + €28 One-Way",
    "opis": "With its monthly Promo Rewards, Flying Blue offers 25% (sometimes 50%) off selected award flights. At first glance, December’s selection sounds great, with several US destinations for 45,000 miles in business class. However, we couldn’t fin",
    "url": "https://travel-dealz.com/ticker/130881/",
    "zrodlo": "Travel-dealz",
    "data": "2026-12-07",
-   "kategoria": "Inne huby",
-   "priorytet": 64,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "potrzebny dalszy lot do Mendozy"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
-  },
-  {
-   "id": "cfabcd42300d1baa",
-   "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
-   "opis": "Nie tak łatwo dostępna i nietania (zazwyczaj) Brazylia teraz dostępna jest w świetnej cenie 🔥 Zainspiruj się poniższą wskazówką, by do Ameryki Południowej wybrać się bez konieczności rozbijania skarbonki 🤑 i na własną rękę odkrywać atrakcje",
-   "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/",
-   "zrodlo": "Fly4free.pl · Ameryka Płd.",
-   "data": "2026-11-30",
    "kategoria": "Inne huby",
    "priorytet": 60,
    "dlaczego": [
@@ -213,8 +256,8 @@
    "status": "trop",
    "rodzaj": "oferta",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
   },
   {
    "id": "db49c41472767aee",
@@ -348,7 +391,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -391,6 +434,29 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-02T03:20:20.558129+01:00",
    "ostatniOdczyt": "2026-12-02T03:20:20.558129+01:00"
+  },
+  {
+   "id": "cfabcd42300d1baa",
+   "tytul": "Ameryka Południowa za 2290 PLN❗🔥 Rio de Janeiro i Sao Paulo w jednej podróży 🌴🇧🇷",
+   "opis": "Nie tak łatwo dostępna i nietania (zazwyczaj) Brazylia teraz dostępna jest w świetnej cenie 🔥 Zainspiruj się poniższą wskazówką, by do Ameryki Południowej wybrać się bez konieczności rozbijania skarbonki 🤑 i na własną rękę odkrywać atrakcje",
+   "url": "https://www.fly4free.pl/ameryka-poludniowa-brazylia-tanio-2290pln/",
+   "zrodlo": "Fly4free.pl · Ameryka Płd.",
+   "data": "2026-11-30",
+   "kategoria": "Inne huby",
+   "priorytet": 40,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "potrzebny dalszy lot do Mendozy",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
    "id": "adf9e595c03d06f7",
@@ -439,6 +505,29 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "72c392470ef2f7a4",
+   "tytul": "ITA vuelve a poner un avión más chico en algunos meses de 2027",
+   "opis": "ITA volverá a tener el Airbus 330 neo en varios vuelos entre Roma y Buenos Aires. Esto saltó por los avisos de cambio de al menos de dos lectores que lo reportaron en estos días. El Airbus 330 neo tiene menos asientos que el Airbus 350-900 ",
+   "url": "https://www.sirchandler.com.ar/2026/12/ita-vuelve-a-poner-un-avion-mas-chico-en-algunos-meses-de-2027/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-15",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
    "id": "cf15f9862801b0bc",
    "tytul": "LAST MINUTE - Egipt, Marsa Alam, All Inclusive (15 gru - 18 gru 2026)",
    "opis": "899zł - Itaka Idealne miejsce na beztroski i komfortowy wypoczynek. Położony w spokojnej okolicy, tuż przy pięknej i rozległej piaszczystej plaży, oferuje znakomitą jakość usług i doskonały serwis. Na miejscu są 3 baseny i 4 brodziki dla dz",
@@ -457,48 +546,6 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-14T14:59:13.723723+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
-  },
-  {
-   "id": "3f837f1ea6664a40",
-   "tytul": "Los franceses llevaron Alerta aeropuerto a otro nivel: los tripulantes tuvieron que anotar quienes no quisieron cenar",
-   "opis": "Hace una semana los tripulantes de un vuelo de Air France entre Sao Paulo y París recibieron instrucciones de la policía francesa: anotar quien no aceptó la cena del vuelo. Esto reportaron los medios brasileños con el AF459. Al bajar en el ",
-   "url": "https://www.sirchandler.com.ar/2026/12/los-franceses-llevaron-alerta-aeropuerto-a-otro-nivel-los-tripulantes-tuvieron-que-anotar-quienes-no-quisieron-cenar/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-12",
-   "kategoria": "Inne huby",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
-  },
-  {
-   "id": "6ed5b332f4b0ee26",
-   "tytul": "Relato del vuelo de LATAM: New York (JFK) a Santiago de Chile (SCL) en Boeing 787-900",
-   "opis": "Nos fuimos a Boston (Estados Unidos) en un vuelo directo de la aerolínea LATAM desde San Pablo. Para la vuelta, hicimos una pequeña parada en New York y volamos desde el aeropuerto John F. Kennedy (JFK) hacia Santiago de Chile (SCL), desde ",
-   "url": "https://www.infoviajera.com/2026/12/relato-del-vuelo-de-latam-new-york-jfk-a-santiago-de-chile-scl-en-boeing-787-900/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-12",
-   "kategoria": "Inne huby",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
    "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
@@ -835,6 +882,48 @@
    "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
   },
   {
+   "id": "3f837f1ea6664a40",
+   "tytul": "Los franceses llevaron Alerta aeropuerto a otro nivel: los tripulantes tuvieron que anotar quienes no quisieron cenar",
+   "opis": "Hace una semana los tripulantes de un vuelo de Air France entre Sao Paulo y París recibieron instrucciones de la policía francesa: anotar quien no aceptó la cena del vuelo. Esto reportaron los medios brasileños con el AF459. Al bajar en el ",
+   "url": "https://www.sirchandler.com.ar/2026/12/los-franceses-llevaron-alerta-aeropuerto-a-otro-nivel-los-tripulantes-tuvieron-que-anotar-quienes-no-quisieron-cenar/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-12",
+   "kategoria": "Inne huby",
+   "priorytet": 29,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
+   "id": "6ed5b332f4b0ee26",
+   "tytul": "Relato del vuelo de LATAM: New York (JFK) a Santiago de Chile (SCL) en Boeing 787-900",
+   "opis": "Nos fuimos a Boston (Estados Unidos) en un vuelo directo de la aerolínea LATAM desde San Pablo. Para la vuelta, hicimos una pequeña parada en New York y volamos desde el aeropuerto John F. Kennedy (JFK) hacia Santiago de Chile (SCL), desde ",
+   "url": "https://www.infoviajera.com/2026/12/relato-del-vuelo-de-latam-new-york-jfk-a-santiago-de-chile-scl-en-boeing-787-900/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-12",
+   "kategoria": "Inne huby",
+   "priorytet": 29,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
    "id": "63c8822989abdda2",
    "tytul": "Wakacje Egipt All Hotel MG Alexander The Great",
    "opis": "1 099zł - Itaka • Hotel 4-gwiazdkowy • Położony tuż przy prywatnej plaży Wylot KTW Najlepsza cena w tym wariancie: 12 gru - 19 gru 2026 (8 dni, 7 noclegów)",
@@ -856,17 +945,16 @@
    "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
   },
   {
-   "id": "7ea13db7e2c93bd9",
-   "tytul": "Air France cambiaría sus horarios entre París y Ezeiza en 2027",
-   "opis": "Air France estaría cambiando los horarios de sus vuelos en 2027 entre París y Ezeiza. Tengo una reserva hecha para junio próximo y me llegó aviso de cambio de número de vuelo. Al revisar veo que el número no cambió pero si el horario y que ",
-   "url": "https://www.sirchandler.com.ar/2026/12/air-france-cambiaria-sus-horarios-entre-paris-y-ezeiza-en-2027/",
+   "id": "744d55ebb2d332bf",
+   "tytul": "Madrid se acomoda en el tercer lugar entre los aeropuertos europeos",
+   "opis": "El aeropuerto de Madrid-Barajas cerrará 2026 como el tercero más importante de Europa en cuanto a oferta de asientos, solo por detrás de Londres Heathrow y Estambul según lo que publicó Preferente. De esta manera, supera a París Charles de ",
+   "url": "https://www.sirchandler.com.ar/2026/12/madrid-se-acomoda-en-el-tercer-lugar-entre-los-aeropuertos-europeos/",
    "zrodlo": "Sir Chandler",
-   "data": "2026-12-07",
+   "data": "2026-12-15",
    "kategoria": "Doloty / informacje",
-   "priorytet": 27,
+   "priorytet": 25,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
    ],
    "braki": [
     "znaczenie informacji dla planowanego połączenia"
@@ -874,8 +962,8 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "3967c5b772c41a0e",
@@ -896,7 +984,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "63b94a96840b08c2",
@@ -1075,6 +1163,28 @@
    "ostatniOdczyt": "2026-11-28T08:44:21.676404+01:00"
   },
   {
+   "id": "7ea13db7e2c93bd9",
+   "tytul": "Air France cambiaría sus horarios entre París y Ezeiza en 2027",
+   "opis": "Air France estaría cambiando los horarios de sus vuelos en 2027 entre París y Ezeiza. Tengo una reserva hecha para junio próximo y me llegó aviso de cambio de número de vuelo. Al revisar veo que el número no cambió pero si el horario y que ",
+   "url": "https://www.sirchandler.com.ar/2026/12/air-france-cambiaria-sus-horarios-entre-paris-y-ezeiza-en-2027/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-07",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 23,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
    "id": "5081fcd48ae9d1f0",
    "tytul": "Mi vuelo más Ryanair de todos los que tomé en Ryanair: de Sofía a Roma Ciampino",
    "opis": "Cuando terminé el tour por los Balcanes me quedé tres noches en Sofía. Desde ahí me fui a Roma por dos noches. Ese viaje lo compré con Ryanair que era mucho más económico que las otras opciones de aerolíneas, aunque obviamente no había tant",
@@ -1093,7 +1203,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "9edaa52b85bc9141",
@@ -1114,7 +1224,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "2529eb9fd49a0d9b",
@@ -1135,54 +1245,36 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
-   "id": "6f1f4c2369ce6226",
-   "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
-   "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no",
-   "url": "https://www.infoviajera.com/2026/12/iberia-club-ahora-es-mas-facil-pedir-online-los-avios-no-anotados-de-vueling/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-07",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
+   "id": "83b4fff6e77b2325",
+   "tytul": "¡Hermoso Multidestino! 🌎 Lisboa + Madrid a partir de U$D 1.108 desde Buenos Aires con Carry On incluido",
+   "opis": "Hay muy buenas tarifas de vuelos desde Buenos Aires a Lisboa, Lisboa a Madrid y Madrid a Buenos Aires a partir de U$D 1.108, ida y vuelta. MUY IMPORTANTE: cuando […] La entrada ¡Hermoso Multidestino! 🌎 Lisboa + Madrid a partir de U$D 1.108 ",
+   "url": "https://promociones-aereas.com.ar/2026/12/hermoso-multidestino-lisboa-madrid-desde-buenos-aires-con-carry-on-incluido-latam-air-europa-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-15",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 15,
    "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o postoju lub trasie złożonej"
    ],
    "braki": [
-    "znaczenie informacji dla planowanego połączenia"
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
    ],
    "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
-  },
-  {
-   "id": "d0691c093ca16a4d",
-   "tytul": "Habilitaron más máquinas express de migraciones en Ezeiza",
-   "opis": "Seguramente lleva algunas semanas, pero es algo que lo habrán visto sólo los que pasaron en estos días por Ezeiza, tanto de entrada como de salida. Pero para todos los que estén por viajar o sepan de personas que lo hagan les será útil la d",
-   "url": "https://www.sirchandler.com.ar/2026/12/habilitaron-mas-maquinas-express-de-migraciones-en-ezeiza/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-07",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "d3df7183e991c68e",
    "tytul": "¡Para Emitir Hoy! 🚨 Vuelos a Madrid a partir de U$D 858 desde Buenos Aires 💃",
-   "opis": "Hay buenas tarifas de vuelos a Madrid desde Buenos Aires a partir de U$D 858, ida y vuelta abonando con Débito. Incluyen Carry On La entrada ¡Para Emitir Hoy! 🚨 Vuelos a Madrid a partir de U$D 858 desde Buenos Aires 💃 se publicó primero en ",
+   "opis": "Hay buenas tarifas de vuelos a Madrid desde Buenos Aires a partir de U$D 858, ida y vuelta abonando con Débito. Incluyen Carry On La entrada ¡Para Emitir Hoy! 🚨 Vuelos a Madrid a partir de U$D 858 desde Buenos Aires 💃 se publicó primero en",
    "url": "https://promociones-aereas.com.ar/2026/12/para-emitir-hoy-vuelos-a-madrid-desde-buenos-aires-avianca-rt-p.html",
    "zrodlo": "Promociones Aéreas",
    "data": "2026-12-14",
@@ -1203,16 +1295,17 @@
    "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
-   "id": "286b2cd9f5a25a38",
-   "tytul": "¡Espectacular! 🤯 Vuelos a MADRID a partir de U$D 907 con Carry On desde Córdoba",
-   "opis": "Se consiguen lindos vuelos a Madrid desde Córdoba a partir de U$D 907 finales, ida y vuelta, con Carry On incluido y abonando con débito. Fechas en Primavera de allá. […] La entrada ¡Espectacular! 🤯 Vuelos a MADRID a partir de U$D 907 con C",
-   "url": "https://promociones-aereas.com.ar/2026/12/espectacular-vuelos-a-madrid-con-carry-on-desde-cordoba-avianca-rt-p.html",
+   "id": "eccc64ed995d10b3",
+   "tytul": "Roma DIRECTO a partir de U$D 1.116 desde Buenos Aires 🍕 con Carry on incluido",
+   "opis": "Hay disponibles vuelos Directos a Roma desde Buenos Aires a partir de U$D 1.116 finales, ida y vuelta con carry on incluido y abonando con Debito. Cuando vayan a la […] La entrada Roma DIRECTO a partir de U$D 1.116 desde Buenos Aires 🍕 con ",
+   "url": "https://promociones-aereas.com.ar/2026/12/roma-directo-desde-buenos-aires-con-carry-on-incluido-aerolineas-argentinas-rt-p.html",
    "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-12",
-   "kategoria": "Doloty / informacje",
+   "data": "2026-12-14",
+   "kategoria": "Buenos Aires / Argentyna",
    "priorytet": 15,
    "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Dotyczy Argentyny lub Buenos Aires"
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
@@ -1221,8 +1314,8 @@
    "status": "trop",
    "rodzaj": "oferta",
    "odwrotny": true,
-   "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "35d34639b3c3a642",
@@ -1269,6 +1362,48 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
    "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+  },
+  {
+   "id": "6f1f4c2369ce6226",
+   "tytul": "Iberia Club: ahora es más fácil pedir online los Avios no anotados de Vueling",
+   "opis": "El programa de pasajero frecuente de Iberia, Iberia Club, tiene un formulario muy sencillo para pedir los Avios no anotados por vuelos realizados con la aerolínea. Originalmente, sólo permitía cargar vuelos con el código IB, de modo que no",
+   "url": "https://www.infoviajera.com/2026/12/iberia-club-ahora-es-mas-facil-pedir-online-los-avios-no-anotados-de-vueling/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-07",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-13T05:22:57.651435+01:00"
+  },
+  {
+   "id": "d0691c093ca16a4d",
+   "tytul": "Habilitaron más máquinas express de migraciones en Ezeiza",
+   "opis": "Seguramente lleva algunas semanas, pero es algo que lo habrán visto sólo los que pasaron en estos días por Ezeiza, tanto de entrada como de salida. Pero para todos los que estén por viajar o sepan de personas que lo hagan les será útil la d",
+   "url": "https://www.sirchandler.com.ar/2026/12/habilitaron-mas-maquinas-express-de-migraciones-en-ezeiza/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-07",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-08T02:57:23.816235+01:00",
+   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
    "id": "77d680ea5073d456",
@@ -1512,27 +1647,6 @@
    "ostatniOdczyt": "2026-12-02T03:20:20.558129+01:00"
   },
   {
-   "id": "e6fd09f480974ccd",
-   "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
-   "opis": "Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui",
-   "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-11-30",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
-   "ostatniOdczyt": "2026-12-08T02:57:23.816235+01:00"
-  },
-  {
    "id": "dc3494e32c02b420",
    "tytul": "Black Friday: Vuelos Directos a Roma con Equipaje despachado 🧳 a partir de U$D 1.280 desde Buenos Aires 🍝",
    "opis": "Hay disponibles vuelos Directos a Roma con Equipaje despachado 🧳 desde Buenos Aires a partir de U$D 1.280 finales, ida y vuelta, abonando con Débito. Les dejamos opciones para que […] La entrada Black Friday: Vuelos Directos a Roma con Equi",
@@ -1652,6 +1766,28 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-11-26T22:29:06.022588+01:00",
    "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "286b2cd9f5a25a38",
+   "tytul": "¡Espectacular! 🤯 Vuelos a MADRID a partir de U$D 907 con Carry On desde Córdoba",
+   "opis": "Se consiguen lindos vuelos a Madrid desde Córdoba a partir de U$D 907 finales, ida y vuelta, con Carry On incluido y abonando con débito. Fechas en Primavera de allá. […] La entrada ¡Espectacular! 🤯 Vuelos a MADRID a partir de U$D 907 con C",
+   "url": "https://promociones-aereas.com.ar/2026/12/espectacular-vuelos-a-madrid-con-carry-on-desde-cordoba-avianca-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-12",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 14,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
+   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
    "id": "efa467e4bfed6c96",
@@ -1828,6 +1964,27 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "e6fd09f480974ccd",
+   "tytul": "Volando a Zagreb en el Embraer 195 E2 de KLM",
+   "opis": "Con este vuelo llegué a Zagreb desde Amsterdam. Mostré la ciudad en esta otra nota y el vuelo que tuve que tomar en Río de Janeiro por la pista corta de Ezeiza de KLM acá. No me sobraba el tiempo pero tampoco estaba justo. Algo bien… Me fui",
+   "url": "https://www.sirchandler.com.ar/2026/11/volando-a-zagreb-en-un-embraer-195-e2-de-klm/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-11-30",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-01T02:58:34.547115+01:00",
+   "ostatniOdczyt": "2026-12-08T02:57:23.816235+01:00"
   },
   {
    "id": "46b0d26fd6604834",
@@ -2106,7 +2263,7 @@
  },
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-14",
+  "dzien": "2026-12-15",
   "miesiacZapytania": 1,
   "dzienZapytania": 0
  },
@@ -2151,14 +2308,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-14T14:59:13+01:00",
+  "sprawdzono": "2026-12-15T14:54:28+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2166,7 +2323,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2174,7 +2331,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2182,7 +2339,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2190,7 +2347,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2198,7 +2355,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2207,7 +2364,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2215,7 +2372,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2223,23 +2380,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
-    "wpisy": 26,
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
+    "wpisy": 35,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
-    "wpisy": 13,
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
+    "wpisy": 38,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2247,7 +2404,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2255,7 +2412,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2263,7 +2420,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2271,7 +2428,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-14T14:59:13+01:00",
+    "sprawdzono": "2026-12-15T14:54:28+01:00",
     "wpisy": 20,
     "ok": true
    }
