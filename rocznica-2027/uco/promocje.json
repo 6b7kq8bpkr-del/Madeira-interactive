@@ -1,7 +1,7 @@
 {
  "zaktualizowano": "2026-12-17",
  "nastepny": "2026-12-18",
- "status": "17.12.2026: żadna trwająca promocja nie obejmuje listopada 2027 z Warszawy. Radar odczytał lokalnie 4 z 15 kanałów, skan na GitHubie 13 z 15 – same oferty z Argentyny do Europy albo na wcześniejsze terminy. Bilet do Buenos u KLM: 12 022,10 zł za parę; z krajowymi Aerolíneas (około 1 391 zł) około 13 410 zł wobec celu 9 000 zł.",
+ "status": "17.12.2026 po południu. RSS odczytał 13 z 15 kanałów, bez dopasowanej promocji. Program świadczeń dla stopoveru obejmuje podróże do 30.04.2027. Google Flights kończy się na 11.11.2027, więc próba obyła się bez SerpApi. Osobne skany oficjalnych kampanii i forów nie zwróciły wyników przed zapisem raportu.",
  "zrodla": [
   "fly4free.pl (tag argentyna, Ameryka Południowa)",
   "forum fly4free.pl",
