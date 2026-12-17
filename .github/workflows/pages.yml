@@ -24,6 +24,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Dane monitora lotów to poprawny JSON
         run: python3 -c "import json,sys; [json.load(open(f, encoding='utf-8')) for f in sys.argv[1:]]" rocznica-2027/uco/loty.json rocznica-2027/uco/promocje.json
+      - name: Oznacz wersję przesyłaną na Pages
+        run: |
+          printf '{"sha":"%s","przygotowano":"%s"}\n' "$GITHUB_SHA" "$(date -u +%FT%TZ)" > rocznica-2027/uco/wersja.json
       - uses: actions/configure-pages@v5
         with:
           enablement: true

@@ -198,3 +198,24 @@
 .finder .finder-comparison { padding:16px 20px; margin:24px 0; border:1px solid var(--line); background:var(--paper); }
 .finder-comparison > summary { font-size:1.05rem; min-height:44px; }
 .finder-comparison-head { margin-top:12px; border-top:0; padding-top:0; }
+
+.finder-buenos > .finder-stats { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0; }
+.finder-buenos > .finder-stats > div { min-width:0;padding:0; }
+.finder-buenos > .finder-stats dd, .finder-buenos > .finder-stats > div:first-child dd { font-size:clamp(1.18rem,2vw,1.65rem);line-height:1.25;font-variant-numeric:tabular-nums; }
+.finder-buenos .fare-actions { display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-bottom:12px; }
+.finder-buenos .fare-trend { border-block:1px solid var(--line);padding:12px 0;font-weight:600; }
+@media(max-width:900px) { .finder-buenos > .finder-stats {grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:600px) {
+  .finder-buenos > .finder-stats { gap:14px 10px; }
+  .finder-buenos > .finder-stats dd, .finder-buenos > .finder-stats > div:first-child dd {font-size:clamp(1rem,4.6vw,1.25rem);}
+  .finder-buenos .fare-actions {font-size:.87rem;gap:6px 12px;}
+  .finder-buenos .fare-actions a {min-height:44px;display:inline-flex;align-items:center;}
+}
+@media(max-width:480px) {
+  #wyszukiwarka.finder {padding-inline:0}
+  .finder-buenos {padding:14px}
+  .finder-buenos .finder-status-badge {letter-spacing:.04em}
+  .finder-buenos > .finder-stats {margin:14px 0;padding:14px 0}
+  .finder-buenos .finder-stats dt {line-height:1.35}
+  .finder-buenos > .finder-stats dd {margin-top:5px}
+}

@@ -1,8 +1,8 @@
 {
  "zaktualizowano": "2026-12-17",
  "status": "17.12 po 14:48 KLM potwierdził 12 022,10 zł za parę z podręcznym, bez zmiany od poprzedniego odczytu. Z poranną ceną Aerolíneas to 13 413,25 zł za loty przed transferem AEP–EZE. W skanie brak zgodnego pełnego biletu i potwierdzonego rabatu na listopad 2027.",
- "nastepny": "2026-12-01",
- "prog": 4800,
+ "nastepny": "2026-12-18",
+ "prog": 4500,
  "cel": 4500,
  "serie": [
   {
@@ -1610,7 +1610,7 @@
    "Szukaj chronionego WAW–EZE–WAW do 6 000 zł za parę.",
    "Przy niższej cenie do Buenos sprawdź krajowe z kabinowym i koszt AEP–EZE. Na bilet główny przy celu 9 000 zł pozostaje 7 608,85 zł przed transferem."
   ],
-  "tydzien": "⚪ Jeszcze nie kupujemy biletów – cała podróż kosztuje dziś prawie dwa razy więcej niż nasz cel.\nCel: 4 500 zł za osobę za całą podróż z Mendozą. Dziś najtańszy zgodny układ (bilet do Buenos i osobne loty krajowe) to około 8 415 zł za osobę.\nOd poprzedniej niedzieli taniej o około 730 zł za osobę (6.12: około 9 145 zł) – potaniał bilet do Buenos.\nDo 15.01.2027 każda para potwierdza skład i wariant hoteli – w ankiecie nie ma jeszcze odpowiedzi.\nSkrót: https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html",
+  "tydzien": null,
   "zrodla": [
    {
     "label": "KLM - formularz",
@@ -1684,7 +1684,8 @@
     "label": "NBP - ARS z 16.12",
     "url": "https://api.nbp.pl/api/exchangerates/rates/B/ARS/2026-12-16/?format=json"
    }
-  ]
+  ],
+  "googleDo": "2027-11-11"
  },
  "oferty": [],
  "pokrycie": [
@@ -3240,6 +3241,21 @@
    "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/47348686447"
   },
   "krajowePara": 1391.15,
-  "krajoweSprawdzono": "2026-12-17"
+  "krajoweSprawdzono": "2026-12-17T09:10:00+01:00",
+  "krajowe": {
+   "dorosli": 2,
+   "kabinowy": true,
+   "potwierdzone": true,
+   "url": "https://www.aerolineas.com.ar/",
+   "z": "EZE",
+   "do": "AEP",
+   "wylot": "2027-11-06T14:15:00-03:00",
+   "mendoza": "2027-11-06T16:15:00-03:00",
+   "powrot": "2027-11-12T13:00:00-03:00",
+   "przylot": "2027-11-12T14:40:00-03:00",
+   "dodatkiPara": null,
+   "awaryjny": false,
+   "planBUE": false
+  }
  }
 }

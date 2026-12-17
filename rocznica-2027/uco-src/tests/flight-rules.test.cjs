@@ -27,7 +27,7 @@ let rs=rank([fixture(4600),split],R,B);assert.equal(rs[0].id,'fixture');assert.e
 rs=rank([split],R,B);assert.equal(rs[0].ready,false);assert.match(rs[0].reasons.join(),/jednym chronionym bilecie/);count++;
 const now=Date.parse('2026-11-26T12:00:00Z');
 for (const raport of [{data:'2026-11-20',profil:R.profil},{data:'2026-11-26'},{data:'2026-11-30',profil:R.profil}]) {const s=reportState({raport,oferty:[]},R,B,now);assert.equal(s.current,false);assert.match(s.headline,/nieaktualny/);count++;}
-assert.equal(reportState({raport:{data:'2026-11-26',profil:R.profil},oferty:[]},R,B,now).current,true);
+assert.equal(reportState({raport:{data:'2026-11-26',sprawdzono:'2026-11-26T08:01:00Z',profil:R.profil},oferty:[]},R,B,now).current,true);
 assert.deepEqual(rank([],R,B),[]);count++;
 console.log('OK:',count,'kontroli ofert, dat, ochrony, bagażu i stopoveru');
 
@@ -99,7 +99,11 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   }
   assert.equal(buenosDashboard(source,cfg,now).gap,null); // bez ceny krajowych brak porównania z celem
   assert.equal(buenosDashboard(source,cfg,now).goalReached,false);
-  source.buenos.krajowePara=4867.56;
+  const local={dorosli:2,potwierdzone:true,kabinowy:true,url:'https://example.org/',z:'EZE',do:'AEP',
+    wylot:'2027-11-06T14:15:00-03:00',mendoza:'2027-11-06T16:15:00-03:00',
+    powrot:'2027-11-12T13:00:00-03:00',przylot:'2027-11-12T14:40:00-03:00',
+    dodatkiPara:0,awaryjny:true,planBUE:true};
+  Object.assign(source.buenos,{krajowePara:4867.56,krajoweSprawdzono:offer.sprawdzono,krajowe:local});
   const board=buenosDashboard(source,cfg,now);
   assert.equal(board.target,9000);assert(Math.abs(board.total-16818.66)<.001);assert(Math.abs(board.gap-7818.66)<.001);assert.equal(board.change,-312.2);assert.equal(board.goalReached,false);
   const foreign={...offer,waluta:'EUR',kwotaPara:1300,kurs:4.4,kursData:'2026-12-03',kursZrodlo:'https://nbp.pl/',cenaPara:5720};
@@ -107,7 +111,24 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   assert.equal(assessBuenos({...foreign,cenaPara:5000},cfg,now).ready,false);
   assert.equal(assessBuenos({...foreign,kursData:'2026-11-01'},cfg,now).ready,false);
   const cheap={...offer,cenaPara:6000};
-  assert.equal(buenosDashboard({buenos:{oferty:[cheap],krajowePara:3000}},cfg,now).goalReached,true);
+  const combo=(changes={},details={})=>buenosDashboard({buenos:{oferty:[cheap],krajowePara:3000,
+    krajoweSprawdzono:offer.sprawdzono,krajowe:{...local,...details},...changes}},cfg,now);
+  assert.equal(combo().goalReached,true);
+  assert.equal(combo().stop,32);assert.equal(combo().buffer,6.5);
+  for (const krajoweSprawdzono of [undefined,'2026-12-03','bad',new Date(now-24*36e5).toISOString(), new Date(now+1000).toISOString()]) {
+    assert.equal(combo({krajoweSprawdzono}).total,null);
+    assert.equal(combo({krajoweSprawdzono}).goalReached,false);
+  }
+  assert.equal(combo({krajoweSprawdzono:new Date(now-24*36e5+1).toISOString()}).goalReached,true);
+  for (const bad of [{kabinowy:false},{z:'AEP'},{wylot:'2027-11-06T13:44:00-03:00'},{przylot:'2027-11-12T16:00:00-03:00'},{powrot:'2027-11-11T13:00:00-03:00'}]) assert.equal(combo({},bad).total,null);
+  for (const bad of [{dodatkiPara:null},{dodatkiPara:0.01},{awaryjny:false},{planBUE:false}]) assert.equal(combo({},bad).goalReached,false);
+  assert.equal(combo({krajowePara:3000.01}).goalReached,false);
+  const api=require('../../uco/flight-rules.js');
+  const stale={data:'2026-12-02',sprawdzono:new Date(now-24*36e5).toISOString(),profil:R.profil};
+  assert.equal(api.reportState({raport:stale},R,B,now).current,false);
+  assert.equal(api.weekly({...stale,tydzien:'stara cena'}),'');
+  assert.match(api.weekly({...stale,tydzien:{do:'2026-11-29',tekst:'test'}}),/2026-11-29/);
+  assert.equal(api.weekly({...stale,tydzien:{do:'2026-11-22',tekst:'test'}}),'');
   assert.equal(buenosDashboard({buenos:{oferty:[cheap],krajowePara:3001}},cfg,now).goalReached,false);
   assert.equal(buenosDashboard({buenos:{oferty:[cheap]}},cfg,now).goalReached,false);
   assert.equal(buenosDashboard({buenos:{oferty:[cheap],krajowePara:3000}},cfg,now).change,null);
@@ -116,4 +137,16 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   const unrelated=structuredClone(source);unrelated.buenos.historia[0].porownanieId='different-flight';
   assert.equal(buenosDashboard(unrelated,cfg,now).change,null);
   console.log('Buenos: cel całej podróży z krajowymi, bagaż, godziny, ochrona, wygasanie i porównywalny trend - OK');
+}
+
+{
+  const P=require('../data/program.json'), {projection}=require('../../uco/flight-rules.js');
+  const o=fixture(4500);o.odcinki[3].bilet='B';o.awaryjny=true;
+  const cost={...o.koszty[0],sprawdzono:o.sprawdzono};
+  o.koszty=[{...cost,plnPara:8000},{...cost,plnPara:1000}];
+  const view=()=>projection({oferty:[],openJaw:[o]},P.loty.monitoring,P.budzet);
+  assert.equal(view().current.price,9000);assert.equal(view().report.best,undefined);
+  o.koszty[1].plnPara+=0.01;assert.match(view().headline,/Ponad limit/);
+  o.odcinki[1].bilet='B';assert.equal(view().current,undefined);
+  o.odcinki[1].bilet='A';o.koszty[1].sprawdzono='2020-01-01T10:00Z';assert.equal(view().current,undefined);
 }

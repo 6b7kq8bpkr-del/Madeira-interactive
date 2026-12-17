@@ -39,8 +39,8 @@ a { color: var(--acc); } #ok { margin-left: 10px; }
 <section id="wyn" hidden><h2>Kto co wybrał</h2><div id="wynt"></div></section>
 <p><a class="btn" href="./">Pełny plan: trasa, hotele, budżet, loty →</a></p>
 </main>
-<script src="data.js?v=20261126-super-okazje"></script>
-<script src="flight-rules.js?v=20261126-super-okazje"></script>
+<script src="data.js?v=43936f5c7b1c"></script>
+<script src="flight-rules.js?v=939876c42073"></script>
 <script>
 (function () {
   var U = window.UCO || {}, P = U.prog || {}, B = P.budzet || {}, $ = function (i) { return document.getElementById(i); };
@@ -50,11 +50,12 @@ a { color: var(--acc); } #ok { margin-left: 10px; }
   function koszt(R) {
     $('koszt').textContent = 'ok. ' + nf(Math.round(razem / 100) * 100) + ' zł na parę';
     var t = 'Trzy pary, hotele z planu, bilety po ' + nf(B.prog) + ' zł za osobę. Sufit, który przyjęliśmy: ' + nf(B.sufit) + ' zł.';
-    var c = R && +(R.calosc || R.szacunek); if (c > 0 && 2 * c > loty) { var m = Math.round((razem - loty + 2 * c) / 100) * 100; t += ' Przy ostatniej wycenie lub szacunku lotów (ok. ' + nf(c) + ' zł za osobę) wychodzi ok. ' + nf(m) + ' zł na parę' + (m > B.sufit ? ', czyli ' + nf(m - B.sufit) + ' zł ponad sufit.' : '.'); }
+    t += ' Maksymalnie '+nf(2*B.okazja)+' zł za wszystkie loty. Bez okazji do 31.08.2027 rezygnujemy.';
+    if (R) t += ' Przy wycenie z ostatnich 24 h ('+R.name+') szacunek wyjazdu to '+(R.minimum?'od ':'')+nf(Math.round(razem-loty+R.price))+' zł za parę. Dopłaty wymagają potwierdzenia.';
     $('kosztn').textContent = t;
   }
   koszt(null);
-  var D = (P.decyzje || []).filter(function (d) { return d.stan === 'otwarta' && d.opcje && d.opcje.length; }).sort(function (a, b) { return a.do < b.do ? -1 : 1; }).slice(0, 5);
+  var D = (P.decyzje || []).filter(function (d) { return d.stan === 'otwarta' && d.wybor !== false && d.opcje && d.opcje.length; }).sort(function (a, b) { return a.do < b.do ? -1 : 1; }).slice(0, 5);
   $('dec').innerHTML = D.map(function (d) {
     return '<fieldset><legend>' + esc(d.t) + ' <small class="' + (d.do < td ? 'late' : '') + '">' + (d.do < td ? 'po terminie ' : 'do ') + pl(d.do) + '</small></legend>' +
       d.opcje.map(function (o, i) { return '<label><input type="radio" name="' + esc(d.id) + '" value="' + i + '"><span>' + esc(o[0]) + (o[2] ? ' <small style="display:inline">· polecane</small>' : '') + '<small>' + esc(o[1]) + '</small></span></label>'; }).join('') + '</fieldset>';
@@ -89,9 +90,12 @@ a { color: var(--acc); } #ok { margin-left: 10px; }
   var monitor = null;
   function report() {
     if (!monitor || !window.UcoFlights || !P.loty) { $('werdykt').textContent = 'Brak danych do oceny ofert. Otwórz pełny plan.'; return; }
-    var result = window.UcoFlights.reportState(monitor, P.loty.monitoring.reguly, B), R = monitor.raport || {};
-    $('werdykt').textContent = result.headline; $('stan').textContent = result.detail; koszt(result.current ? R : null);
-    $('tyd').hidden = !result.current || !R.tydzien; if (!$('tyd').hidden) $('tydt').textContent = R.tydzien;
+    var view = window.UcoFlights.projection(monitor, P.loty.monitoring, B), R = monitor.raport || {};
+    $('werdykt').textContent = !view.report.current && !view.current && !view.split.best ? view.report.headline : view.headline;
+    $('stan').textContent = view.report.detail;
+    koszt(view.current);
+    $('tydt').textContent = window.UcoFlights.weekly(R);
+    $('tyd').hidden = !view.report.current || !$('tydt').textContent;
   }
   setInterval(report, 60000);
   $('tydc').onclick = function () { var t = $('tydt').textContent; if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { $('tydok').textContent = ' Skopiowane.'; }); };

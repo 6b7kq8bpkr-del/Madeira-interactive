@@ -235,7 +235,7 @@ for (const h of ['decyzje', 'plan', 'd10-11', 'budzet', 'upgrade', 'hotele', 'lo
   const expected = base.razem - base.nocleg - base.auto_transfery + 9000 + 2500 + 1200.5;
   let got = await pg.evaluate(() => window.__bud().b.razem);
   if (got !== expected) fail('własne koszty', `${got} zamiast ${expected}`);
-  await pg.fill('#k-cena', '4800');
+  await pg.fill('#k-cena', '4500');
   if (!(await pg.locator('#k-out').innerText()).replace(/\s/g, '').includes(Math.round(expected).toLocaleString('pl-PL').replace(/\s/g, ''))) fail('własne koszty', 'kalkulator nie uwzględnia wyceny');
   await pg.reload();
   if (await pg.evaluate(() => window.__bud().b.razem) !== expected) fail('własne koszty', 'brak zapisu po przeładowaniu');
@@ -250,12 +250,14 @@ for (const h of ['decyzje', 'plan', 'd10-11', 'budzet', 'upgrade', 'hotele', 'lo
   await pg.fill('#own-wlasne', '');
   await pg.fill('#k-cena', '3350'); await pg.check('#k-kr');
   await pg.evaluate(() => { window.__bestSingle = null; window.__kalkUpd(); });
-  if (!(await pg.locator('#k-out').innerText()).includes('Poza wymaganiami podróży')) fail('osobne bilety', 'brak blokady bez ceny porównawczej');
+  if (!(await pg.locator('#k-out').innerText()).includes('Osobne bilety do sprawdzenia')) fail('osobne bilety', 'brak ostrzeżenia o ochronie');
   await pg.fill('#k-single', '4500');
-  if (!(await pg.locator('#k-out').innerText()).includes('Poza wymaganiami podróży')) fail('osobne bilety', 'ręczne porównanie nie blokuje zbyt małej oszczędności');
+  if (!(await pg.locator('#k-out').innerText()).includes('Osobne bilety do sprawdzenia')) fail('osobne bilety', 'brak ostrzeżenia przy porównaniu ceny');
   await pg.fill('#k-single', '5000');
-  if (!(await pg.locator('#k-out').innerText()).includes('Poza wymaganiami podróży')) fail('osobne bilety', 'błędna odmowa przy oszczędności 1000 zł');
-  await pg.fill('#k-cena', '4800'); await pg.uncheck('#k-kr');
+  if (!(await pg.locator('#k-out').innerText()).includes('Osobne bilety do sprawdzenia')) fail('osobne bilety', 'brak ostrzeżenia przy droższym bilecie chronionym');
+  await pg.fill('#k-cena', '4500,01'); await pg.uncheck('#k-kr');
+  if (!(await pg.locator('#k-out').innerText()).includes('Ponad limit')) fail('limit lotów','4500,01 zł przechodzi limit');
+  await pg.fill('#k-cena', '4800');
   await pg.evaluate(() => window.__setNp(2));
   if (/940/.test(await pg.locator('#k-out .kver').innerText())) fail('werdykt', 'pozostał bazowy zapas 940 zł');
   const photo = pg.locator('.gal img').first(); await photo.focus(); await photo.press('Enter');
@@ -302,9 +304,9 @@ async function withLoty(mutate, hash, fn) {
     await pg.fill('#k-cena', '3850'); await pg.check('#k-kr'); await pg.fill('#k-krc', '650');
     t = await out();
     if (!/4\s?500\s?zł/.test(t)) fail('kalkulator', `3 850 + krajowy 650 nie dało 4 500 zł: ${t.slice(0, 80)}`);
-    if (!/Poza wymaganiami podróży/.test(t) || /Bardzo dobry/.test(t)) fail('kalkulator', 'osobne bilety bez 800 zł oszczędności dostają werdykt „kupować”');
+    if (!/Osobne bilety do sprawdzenia/.test(t) || /Bardzo dobry/.test(t)) fail('kalkulator', 'osobne bilety bez 800 zł oszczędności dostają werdykt „kupować”');
     await pg.fill('#k-cena', '3000'); t = await out();
-    if (!/Poza wymaganiami podróży/.test(t)) fail('kalkulator', 'osobne bilety z oszczędnością ≥ 800 zł dostają werdykt „nie opłaca się”');
+    if (!/Osobne bilety do sprawdzenia/.test(t)) fail('kalkulator', 'osobne bilety z oszczędnością ≥ 800 zł dostają werdykt „nie opłaca się”');
   });
   if (errs.length) fail('kalkulator', 'błędy JS: ' + errs[0]);
   await pg.close();
@@ -333,7 +335,7 @@ async function withLoty(mutate, hash, fn) {
   // kwoty z danych: wariant polecany przy trzech parach i lotach w progu (hotels[0].b.razem liczy build.py po aktualnym kursie)
   const R0 = await pg.evaluate(() => ({ razem: window.UCO.hotels[0].b.razem, d: 2 * (window.UCO.prog.budzet.prog - window.UCO.prog.budzet.cel), pi: window.UCO.prog.upgrade.opcje.find(x => x.id === 'pi').zl }));
   const h100 = v => String(Math.round(v / 100) * 100).replace(/(\d)(?=(\d{3})+$)/g, '$1\\s');
-  if (!new RegExp('Koszt: ok\\. ' + h100(R0.razem) + ' zł na parę przy 3 parach').test(t) || !new RegExp('celujemy w 4\\s500 – wtedy ok\\. ' + h100(R0.razem - R0.d) + ' zł').test(t) || !new RegExp('Piedra Infinita \\+' + R0.pi + ' zł').test(t) || !pairTaskList.test(t) || !/github\.io/.test(t) || t.split('\n').some(l => l.length > 400)) fail('podsumowanie', 'brak kosztu, celu, listy dla par albo linku: ' + t.slice(0, 160));
+  if (!new RegExp('Koszt: ok\\. ' + h100(R0.razem) + ' zł na parę przy 3 parach').test(t) || !/Limit lotów 9\s000 zł za parę/.test(t) || !new RegExp('Piedra Infinita \\+' + R0.pi + ' zł').test(t) || !pairTaskList.test(t) || !/github\.io/.test(t) || t.split('\n').some(l => l.length > 400)) fail('podsumowanie', 'brak kosztu, celu, listy dla par albo linku: ' + t.slice(0, 160));
   // trwająca faza zostaje widoczna na osi w domyślnym zakresie (zegar w środku fazy grudniowej)
   await pg.close();
   const p2 = await newLocalPage({ viewport: { width: 390, height: 800 } }); const e2 = []; p2.on('pageerror', e => e2.push(e.message));
@@ -360,10 +362,10 @@ async function withLoty(mutate, hash, fn) {
   if (fx.build !== fx.calc || !fx.nocleg || !fx.note || !fx.dni || !fx.kursn.includes(fx.kurs) || !/10\sgr na dolarze/.test(fx.kursn) || fx.braces) fail('budżet – kurs dolara', JSON.stringify(fx));
   await p4.click('input[data-dsel="pary"][value="2"]'); await p4.waitForTimeout(150);
   const q1 = await p4.evaluate(() => ({ np: document.querySelector('#grp [aria-pressed="true"]')?.dataset.np, dsf: document.querySelector('[data-dsf="pary"]').textContent, koszt: document.querySelector('[data-dyn="koszt"]').textContent, sel: document.querySelector('#mx td.sel button')?.dataset.mx, done: document.querySelector('[data-dec-card="pary"]').classList.contains('done') }));
-  if (q1.np !== '2' || !/Wybrano: 2\spary/.test(q1.dsf) || q1.sel !== '2|p48' || !q1.done) fail('decyzje – wybór par', JSON.stringify(q1));
+  if (q1.np !== '2' || !/Wybrano: 2\spary/.test(q1.dsf) || q1.sel !== '2|p45' || !q1.done) fail('decyzje – wybór par', JSON.stringify(q1));
   await p4.click('#grp [data-np="4"]'); await p4.waitForTimeout(150);
   const q2 = await p4.evaluate(() => ({ checked: document.querySelector('input[data-dsel="pary"][value="4"]').checked, dsf: document.querySelector('[data-dsf="pary"]').textContent, sel: document.querySelector('#mx td.sel button')?.dataset.mx }));
-  if (!q2.checked || !/Wybrano: 4\spary/.test(q2.dsf) || q2.sel !== '4|p48') fail('decyzje – budżet → karta', JSON.stringify(q2));
+  if (!q2.checked || !/Wybrano: 4\spary/.test(q2.dsf) || q2.sel !== '4|p45') fail('decyzje – budżet → karta', JSON.stringify(q2));
   await p4.click('#mx button[data-mx="3|p45"]'); await p4.waitForTimeout(150);
   const q3 = await p4.evaluate(() => ({ np: document.querySelector('#grp [aria-pressed="true"]')?.dataset.np, ls: document.querySelector('#lsc [aria-pressed="true"]')?.dataset.ls, sel: document.querySelector('#mx td.sel button')?.textContent.replace(/\D/g, ''), sum: document.querySelector('#payl li.sum b').textContent.replace(/\D/g, ''), txt: (document.getElementById('dcopy').click(), document.getElementById('dtxt').value) }));
   if (q3.np !== '3' || q3.ls !== 'p45' || q3.sel !== String(R0.razem - R0.d) || q3.sum !== String(R0.razem - R0.d) || !/Ustalone: Ile par jedzie → 3\spary/.test(q3.txt)) fail('decyzje – macierz', JSON.stringify(q3));
@@ -386,11 +388,11 @@ async function withLoty(mutate, hash, fn) {
   const r = await pg.evaluate(() => {
     const B = window.UCO.prog.budzet, W = window.UCO.prog.loty.wyzwalacze.wiersze, num = s => +s.replace(/[^0-9]/g, '');
     const rows = [...document.querySelectorAll('#wyzwalacze .wyl li')].map(li => ({ c: li.querySelector('.wc').textContent, p: li.querySelector('.wp').textContent }));
-    const exp = W.map(x => { const sum = (x.dodatki || []).reduce((a, d) => a + d[1], 0), k = x.wal === 'EUR' ? B.kursy.EUR : 1; return [Math.floor((B.cel - sum) / k / 10) * 10, Math.floor((B.prog - sum) / k / 10) * 10]; });
+    const exp = W.map(x => { const sum = (x.dodatki || []).reduce((a, d) => a + d[1], 0), k = x.wal === 'EUR' ? B.kursy.EUR : 1; return [Math.floor((B.super_okazja - sum) / k / 10) * 10, Math.floor((B.prog - sum) / k / 10) * 10]; });
     const O = window.UCO.prog.loty.okna, okt = [...document.querySelectorAll('#okna .okt tbody tr')].map(tr => [tr.cells[0].querySelector('b').textContent, tr.cells[1].textContent, tr.cells[2].textContent]);
     return { n: rows.length, ok: rows.every((x, i) => num(x.c) === exp[i][0] && num(x.p) === exp[i][1]), first: rows[0], eur: rows.filter(x => /EUR/.test(x.c)).length, kurs: document.querySelector('#wyzwalacze .eyebrow').textContent, okt, okm: document.querySelectorAll('#okna .okm li').length, lines: O.linie.length, eurs: String(B.kursy.EUR.toFixed(2)).replace('.', ','), eurv: B.kursy.EUR };
   });
-  if (r.n !== 1 || !r.ok || !/4\s500\szł/.test(r.first.c) || !/4\s800\szł/.test(r.first.p) || !r.kurs.includes(r.eurs)) fail('ceny-wyzwalacze', JSON.stringify({ n: r.n, ok: r.ok, first: r.first, eur: r.eur, kurs: r.kurs }));
+  if (r.n !== 1 || !r.ok || !/4\s000\szł/.test(r.first.c) || !/4\s500\szł/.test(r.first.p) || !r.kurs.includes(r.eurs)) fail('ceny-wyzwalacze', JSON.stringify({ n: r.n, ok: r.ok, first: r.first, eur: r.eur, kurs: r.kurs }));
   const ib = r.okt.find(x => x[0] === 'Iberia'), ar = r.okt.find(x => /Aerolíneas/.test(x[0]));
   if (r.okt.length !== r.lines || r.okm !== 2 || !ib || ib[1] !== '10.11' || ib[2] !== '18.11' || !ar || ar[1] !== '10.12' || ar[2] !== '18.12') fail('okna sprzedaży', JSON.stringify({ rows: r.okt.length, okm: r.okm, ib, ar }));
   // kalkulator liczy EUR po kursie z danych, także gdy w pamięci został stary zapis waluty
@@ -487,7 +489,7 @@ for (const width of [375, 1440]) {
   await pg.setViewportSize({width,height:1000});
   await pg.locator('#finder-buenos h4').first().waitFor();
   const text=(await pg.locator('#finder-buenos').innerText()).replace(/\s+/g,' ');
-  if(!text.includes('11 951 zł') || !/9 ?000 zł/.test(text) || !text.includes('Mendoza - koszt doliczany do celu')) fail('Buenos','brak ceny, celu całej podróży lub krajowych do Mendozy');
+  if(!text.includes('11 951,10 zł') || !/9 ?000 zł/.test(text) || !text.includes('Mendoza - koszt doliczany do celu')) fail('Buenos','brak ceny, celu całej podróży lub krajowych do Mendozy');
   if(await pg.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth)) fail('Buenos','poziome przewijanie '+width);
   if(await pg.locator('#finder-buenos details').first().getAttribute('open') === null) await pg.locator('#finder-buenos details summary').first().click();
   if(!(await pg.locator('#finder-buenos .finder-links').isVisible())) fail('Buenos','formularze linii niedostępne');

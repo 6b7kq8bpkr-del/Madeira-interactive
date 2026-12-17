@@ -13,7 +13,7 @@
     o = o && typeof o === 'object' ? o : {};
     const reasons = [], warn = [], legs = Array.isArray(o.odcinki) ? o.odcinki : [];
     const age = (now - stamp(o.sprawdzono)) / 36e5;
-    if (!(age >= 0 && age <= rules.waznosc_h)) reasons.push('Cena wymaga ponownego sprawdzenia (ważność 24 h).');
+    if (!(age >= 0 && age < rules.waznosc_h)) reasons.push('Cena wymaga ponownego sprawdzenia (ważność 24 h).');
     if (o.dorosli !== 2 || o.potwierdzonaULinii !== true || !safeURL(o.url)) reasons.push('Brak potwierdzonej wyceny u linii dla 2 dorosłych.');
     const costs = Array.isArray(o.koszty) ? o.koszty : [];
     if (o.kosztyKompletne !== true || !costs.length || costs.some(c => !c || !finite(c.plnPara) || c.plnPara < 0 || c.status !== 'potwierdzone' || !safeURL(c.url))) reasons.push('Koszty niepełne lub szacowane: potrzebne bilety, bagaż i wszystkie dodatki.');
@@ -123,13 +123,13 @@
     return results.sort((a,b) => priority(b)-priority(a) || (a.cena??Infinity)-(b.cena??Infinity));
   }
   function reportState(monitor, rules, budget, now=Date.now()) {
-    const report = monitor.raport || {}, today = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Warsaw', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date(now));
-    const age = /^\d{4}-\d{2}-\d{2}$/.test(report.data || '') ? (Date.parse(today) - Date.parse(report.data)) / 864e5 : NaN;
-    const compatible = report.profil === rules.profil;
-    const current = compatible && Number.isFinite(age) && age >= 0 && age <= 1;
+    const report = monitor.raport || {}, compatible = report.profil === rules.profil;
+    const age = (now - stamp(report.sprawdzono)) / 36e5;
+    const current = compatible && age >= 0 && age < rules.waznosc_h &&
+      date(report.sprawdzono, 'Europe/Warsaw') === report.data;
     const ranked = rank(monitor.oferty, rules, budget, now);
     const best = ranked.find(x => x.ready), compromise = ranked.find(x => x.compromise);
-    return {current, best, compromise, headline: best ? (best.cena <= budget.prog ? 'Jest aktualna kompletna oferta w progu. Sprawdź cenę przed zakupem.' : 'Aktualna kompletna oferta jest powyżej progu zakupu.') : compromise ? 'Jest super okazja z kompromisem. Sprawdź odstępstwa w pełnym planie.' : current ? 'Brak aktualnej, kompletnej oferty spełniającej wymagania.' : 'Raport nieaktualny. Sprawdź aktualne oferty przed decyzją.',
+    return {current, best, compromise, headline: best ? (best.cena <= budget.prog ? 'Jest aktualna kompletna oferta w progu. Sprawdź cenę przed zakupem.' : 'Nie kupujemy. Pełny bilet przekracza limit lotów.') : compromise ? 'Jest super okazja z kompromisem. Sprawdź odstępstwa w pełnym planie.' : current ? 'Brak potwierdzonego biletu na całą trasę.' : 'Raport nieaktualny. Sprawdź aktualne oferty przed decyzją.',
       detail: (report.data ? 'Raport z ' + report.data + '. ' : 'Brak daty raportu. ') + (!compatible ? 'Raport dotyczy wcześniejszych wymagań podróży. ' : current ? '' : 'Dane historyczne - wymagają odświeżenia. ') + (report.stan || '') + (compromise ? ' Super okazja: ' + (compromise.cena * 2).toLocaleString('pl-PL') + ' zł za parę. ' + compromise.deviations.join(' ') : '')};
   }
   // Dashboard uses the same eligibility checks as purchase decisions. Historical
@@ -163,7 +163,7 @@
   function assessBuenos(o, rules, now = Date.now()) {
     const reasons = [], directions = o?.kierunki;
     const age = (now - stamp(o?.sprawdzono)) / 36e5;
-    if (!(age >= 0 && age <= rules.waznosc_h)) reasons.push('Cena wymaga ponownego sprawdzenia.');
+    if (!(age >= 0 && age < rules.waznosc_h)) reasons.push('Cena wymaga ponownego sprawdzenia.');
     if (o?.profil !== rules.profil || o.dorosli !== 2 || o.potwierdzonaULinii !== true || !safeURL(o.url)) reasons.push('Brak potwierdzonej oferty dla pary.');
     const fxAge=(stamp(o?.sprawdzono)-Date.parse(o?.kursData+'T00:00:00Z'))/864e5;
     const currency=o?.waluta==='PLN' || /^[A-Z]{3}$/.test(o?.waluta || '') && finite(o?.kwotaPara) && o.kwotaPara>0 && finite(o?.kurs) && o.kurs>0 && fxAge>=0 && fxAge<=8 && safeURL(o?.kursZrodlo) && Math.abs(o.cenaPara-o.kwotaPara*o.kurs)<0.02;
@@ -189,14 +189,76 @@
     const ranked=offers.map(o=>assessBuenos(o,rules,now)).filter(x=>x.ready).sort((a,b)=>a.offer.cenaPara-b.offer.cenaPara);
     const best=ranked[0]?.offer || null;
     const history=[...(Array.isArray(source?.historia)?source.historia:[]),...offers].filter(o=>stamp(o?.sprawdzono)<=now && now-stamp(o.sprawdzono)<=30*864e5 && assessBuenos(o,rules,stamp(o.sprawdzono)).ready);
-    const same=best && best.porownanieId ? history.filter(o=>o.porownanieId===best.porownanieId).sort((a,b)=>stamp(a.sprawdzono)-stamp(b.sprawdzono)):[];
+    const same=best && best.porownanieId ? history.filter(o=>o.porownanieId===best.porownanieId &&
+      o.nazwa===best.nazwa && o.bagaz===best.bagaz && o.waluta===best.waluta &&
+      o.kierunki.every((k,i)=>['z','do','wylot','przylot'].every(key=>k[key]===best.kierunki[i][key]) &&
+        k.przesiadki.map(p=>p.lotnisko).join()===best.kierunki[i].przesiadki.map(p=>p.lotnisko).join()))
+      .sort((a,b)=>stamp(a.sprawdzono)-stamp(b.sprawdzono)):[];
     const previous=same.filter(o=>stamp(o.sprawdzono)<stamp(best.sprawdzono)).at(-1);
-    // Cel dotyczy całej podróży: do biletu głównego doliczamy krajowe do Mendozy; bez ich ceny nie ma porównania.
-    const domestic=finite(source?.krajowePara) && source.krajowePara>0 ? source.krajowePara : null;
-    const total=best && domestic!==null ? Math.round((best.cenaPara+domestic)*100)/100 : null;
-    return {available:Array.isArray(source?.oferty),best,ranked,target:rules.celPara,domestic,total,gap:total!==null?Math.max(0,Math.round((total-rules.celPara)*100)/100):null,change:previous?Math.round((best.cenaPara-previous.cenaPara)*100)/100:null,previous,goalReached:total!==null && total<=rules.celPara};
+    const day=o=>date(o.sprawdzono,'Europe/Warsaw');
+    const yesterday=same.filter(o=>Date.parse(day(best))-Date.parse(day(o))===864e5).at(-1);
+    const delta=o=>o ? cents(best.cenaPara-o.cenaPara) : null;
+    const minimum=same.length ? Math.min(...same.map(o=>o.cenaPara)) : null;
+    const k=source?.krajowe, age=(now-stamp(source?.krajoweSprawdzono))/36e5;
+    const zone='America/Argentina/Buenos_Aires';
+    const priced=finite(source?.krajowePara) && source.krajowePara>0;
+    const fresh=priced && age>=0 && age<rules.waznosc_h;
+    const valid=fresh && k?.dorosli===2 && k.kabinowy===true && k.potwierdzone===true && safeURL(k.url) &&
+      BUE(k.z) && BUE(k.do) && hours(k.wylot,k.mendoza)>0 && hours(k.powrot,k.przylot)>0 &&
+      date(k.wylot,zone)===rules.przylot && date(k.mendoza,zone)===rules.przylot &&
+      date(k.powrot,zone)===rules.buenosOd && date(k.przylot,zone)===rules.buenosOd &&
+      hour(k.przylot,zone)<=rules.buenosPrzylotMax;
+    const domestic=valid ? source.krajowePara : null;
+    // Najtańszy główny bilet może nie pasować do krajowych. Sprawdzamy każdy.
+    const fits=({offer:{kierunki:[out,back]}})=>out.do===k.z &&
+      hours(out.przylot,k.wylot)>=rules.buforH && hours(out.przylot,k.wylot)<=rules.max_przesiadka_h &&
+      hours(out.wylot,k.mendoza)<=rules.max_podroz_h && out.przesiadki.length+1<=rules.max_przesiadki &&
+      hours(k.przylot,back.wylot)>=rules.stop_min_h;
+    const match=valid ? ranked.find(fits)?.offer : null;
+    const extra=valid && finite(k.dodatkiPara) && k.dodatkiPara>=0 ? k.dodatkiPara : null;
+    const total=match ? cents(match.cenaPara+domestic+(extra??0)) : null;
+    const goalReached=total!==null && total<=rules.celPara && extra!==null && k.awaryjny===true && k.planBUE===true;
+    return {available:Array.isArray(source?.oferty),best,ranked,target:rules.celPara,domestic,total,extra,match,
+      signal:!!best && best.cenaPara<=rules.sygnalPara,
+      buffer:match?hours(match.kierunki[0].przylot,k.wylot):null,stop:match?hours(k.przylot,match.kierunki[1].wylot):null,
+      historical:priced && !fresh ? source.krajowePara : null,
+      gap:total!==null?Math.max(0,cents(total-rules.celPara)):null,change:delta(previous),
+      yesterday:delta(yesterday),minimum,days:new Set(same.map(day)).size,previous,goalReached};
   }
-  const api = {assess, rank, reportState, dashboardData, assessBuenos, buenosDashboard};
+  const cents=n=>Math.round(n*100)/100;
+  function projection(monitor, settings, budget, now=Date.now()) {
+    const report=reportState(monitor||{},settings.reguly,budget,now);
+    const split=buenosDashboard(monitor,settings.buenos,now);
+    const options=[];
+    if (report.best) options.push({name:'Jeden bilet',price:cents(report.best.cena*2),verified:true});
+    if (report.compromise) options.push({name:'Bilet z kompromisem',price:cents(report.compromise.cena*2),verified:false});
+    if (split.total!==null) options.push({name:'Buenos + krajowe',price:split.total,verified:split.goalReached,minimum:split.extra===null});
+    const openJaw=Array.isArray(monitor?.openJaw)?monitor.openJaw:[];
+    for (const o of openJaw) {
+      // Oddzielny bilet tylko na MDZ-BUE. Nie trafia do rankingu chronionych ofert.
+      if (o?.awaryjny!==true || !Array.isArray(o.koszty) || o.koszty.length<2 ||
+          !o.koszty.every(c=>c && now>=stamp(c.sprawdzono) && now-stamp(c.sprawdzono)<settings.reguly.waznosc_h*36e5)) continue;
+      const result=assess(o,{...settings.reguly,jedenBilet:false},now);
+      if (!result.ready || !result.separate) continue;
+      const ticket=o.odcinki[0].bilet;
+      if (!o.odcinki.every(l=>l.z==='MDZ' && BUE(l.do) ? l.bilet!==ticket : l.bilet===ticket)) continue;
+      options.push({name:'Osobno Mendoza - Buenos',price:cents(result.cena*2),verified:true,offer:o});
+    }
+    const limit=budget.okazja*2;
+    const current=options.sort((a,b)=>Number(b.verified && b.price<=limit)-Number(a.verified && a.price<=limit)||a.price-b.price)[0];
+    const headline=current ? current.price>limit ? 'Ponad limit. Nie kupujemy.' :
+      current.verified ? 'W limicie. Potwierdź dostępność przed decyzją.' : 'Cena w limicie. Sprawdź warunki i dopłaty.' :
+      split.best?.cenaPara>limit ? 'Już samo Buenos przekracza limit.' :
+      split.signal ? 'Tanie Buenos. Sprawdź krajowe i dopłaty.' : 'Brak aktualnej wyceny kompletu.';
+    return {current,headline,limit,split,report,options};
+  }
+  function weekly(report) {
+    const week=report?.tydzien;
+    if (!week || typeof week.tekst!=='string' || !week.tekst.trim() || !/^\d{4}-\d{2}-\d{2}$/.test(week.do)) return '';
+    const age=(Date.parse(report.data)-Date.parse(week.do))/864e5;
+    return age>=0 && age<7 ? 'Tydzień zakończony '+week.do+' (archiwum)\n'+week.tekst : '';
+  }
+  const api = {assess, rank, reportState, dashboardData, assessBuenos, buenosDashboard, projection, weekly};
   if (typeof module !== 'undefined' && module.exports) module.exports=api;
   else root.UcoFlights=api;
 })(typeof window !== 'undefined' ? window : globalThis);

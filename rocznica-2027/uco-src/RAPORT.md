@@ -4,7 +4,7 @@
 
 Raport to blok „Raport lotów” na wierzchu sekcji [Loty](https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/#loty).
 Odpowiada na jedno pytanie: **czy dziś kupujemy bilety, a jeśli nie – co się zmieniło od wczoraj i co dalej.**
-**Od 5.12.2026 cel: cała podróż do 4500 zł/os. (9000 zł za parę), łącznie z Mendozą (decyzja użytkownika; cel 6000 zł za sam bilet do Buenos nie obowiązuje). Bilet WAW-BUE-WAW aktualizuj w `loty.json.buenos` według MONITORING.md i zawsze podawaj go razem z krajowymi (`krajowePara`). Nie wpisuj samej ceny biletu do Buenos do `raport.calosc`.**
+Limit wszystkich lotów to 9 000 zł za parę z podręcznym, podatkami i obowiązkowymi dodatkami. Buenos do 6 000 zł to sygnał do natychmiastowej weryfikacji krajowych. Bez zgodnej oferty do 31.08.2027 rezygnujemy z wyjazdu. Nie podnosimy limitu i nie kupujemy automatycznie.
 
 **Dla porównania pełnej podróży obowiązuje profil `waw-jeden-podreczny-v1`: cała trasa z Warszawy na jednym bilecie, podręczny dopuszczony; API tylko dla biletu Buenos zgodnie z WYSZUKIWARKA.md. Starych raportów nie przepisywać na nowy profil bez nowego odczytu.**
 
@@ -15,7 +15,7 @@ Czyta go osoba, która nie śledzi rynku: ma zrozumieć werdykt po pierwszym zda
 W „Co dalej” nie odtwarzaj usuniętych zadań zapisów, kont i abonamentów. Stan wykonanych działań jest w `program.json -> loty.uslugi`; newslettery KLM i Air Europa zostały aktywowane 26.11.2026. Google Flights czeka na dostępność dat. Nie przedstawiaj samych linków jako aktywnych alertów ani obietnicy automatycznego odczytu poczty.
 
 Podróż: Warszawa → Mendoza → Buenos Aires → Warszawa, wylot 4.11 po 20:00 albo 5.11.2027, powrót z Buenos Aires 13.11.2027, 2–4 pary.
-Cel 4 500 zł (od 26.11.2026; wcześniej 4 000 zł), próg 4 800 zł na osobę za kompletną podróż z podręcznym i wszystkimi odcinkami na jednym bilecie (reguły decyzji: `loty.skala` w `data/program.json`).
+Porównuj trzy warianty z MONITORING.md. Do rankingu pełnych chronionych ofert wchodzą tylko bilety obejmujące całość.
 
 ## Codzienny skan od 17.12.2026
 
@@ -40,7 +40,7 @@ W `../uco/promocje.json`: `zaktualizowano` (dziś), `nastepny` (jutro), `status`
 
 W `data/program.json` – tylko te pola i tylko wtedy, gdy dzisiejsze fakty im przeczą:
 
-- `loty.kalendarz.fazy[]` bieżącej fazy: `decyzja` (pokazuje się na górze strony jako „Teraz” – ma mówić, co robić dziś; najwyżej 330 znaków, bo trafia też do podsumowania dla par), `co`, `automat`;
+- Fazy to plan pracy. Bieżące wyniki zostają wyłącznie w raporcie dnia.
 - `loty.zadania[]`: `od`, `do`, `opis` – gdy zadania nie da się wykonać w terminie z przyczyn zewnętrznych albo zmienił się sposób. Terminu, który po prostu minął, nie przesuwasz: zadanie ma zostać widoczne jako zaległe;
 - `decyzje[].ankieta` – wynik ankiety par dla otwartych decyzji (sekcja „Ankieta par”); innych pól decyzji nie zmieniasz;
 - `loty.okna.linie[].dni` i `loty.okna.zrodlo` - tylko na podstawie jawnej najpóźniejszej wybieralnej daty w formularzu linii. Brak ceny nie jest dowodem horyzontu. Wyjątek: Iberia i Aerolíneas Argentinas są przypięte w testach – różnicę tylko zgłoś;
@@ -48,7 +48,7 @@ W `data/program.json` – tylko te pola i tylko wtedy, gdy dzisiejsze fakty im p
 
 Po każdej zmianie w `data/` uruchom `python3 -I build.py` – przelicza `../uco/data.js` i `../uco/index.html`; te pliki commitujesz razem ze źródłem. Każdą zmianę na stronie wymień w raporcie w punkcie „Poprawione na stronie:”.
 
-Nie ruszasz: `nastepny`, `skrzynka`, `template.html`, `skrot.html`, testów, workflow ani reszty `data/` (hotele, dni, kwoty budżetu, reguły skali cen, treść decyzji poza polem `ankieta`). Usterki w tych miejscach opisz w raporcie w punkcie „Do poprawienia na stronie:”.
+Ustaw `nastepny` na kolejny planowany dzień lub null po zakończeniu. Nie ruszasz: `skrzynka`, `template.html`, `skrot.html`, testów, workflow ani reszty `data/` (hotele, dni, kwoty budżetu, reguły skali cen, treść decyzji poza polem `ankieta`). Usterki w tych miejscach opisz w raporcie w punkcie „Do poprawienia na stronie:”.
 
 ## Kolejność
 
@@ -94,7 +94,7 @@ Pary odpowiadają na otwarte decyzje na stronie `skrot.html`; odpowiedzi leżą 
 
 Powiadomienia wyłącznie zgodnie z autoryzacją i instrukcją uruchamiającego zadania; sama procedura nie upoważnia do wysyłki. Nigdy nie wysyłaj „KUPOWAĆ” dla szacunku. Gdy `calosc` jest null, podaj „brak potwierdzonej oferty”, ewentualnie jawny szacunek; nie licz spadku null do zera. Nie porównuj szacunku z ceną potwierdzoną jako nowego minimum. W zwykły dzień to jedna linia, najwyżej 120 znaków: „Loty DD.MM: X zł/os. (−Y zł od wczoraj | +Y zł | bez zmian), werdykt w dwóch–trzech słowach” – X to `raport.calosc`, zmiana liczona do `calosc` z poprzedniego raportu. Gdy zachodzi któryś przypadek z listy, zamiast zwykłej linii wysyłasz jego treść (kilka przypadków łączysz w jedną wiadomość):
 
-- werdykt 🎯 albo 🟢 – „KUPOWAĆ: linia, cena za osobę, trasa”;
+- oferta w limicie - podaj linię, cenę za parę, trasę i zakres potwierdzenia;
 - nowe minimum: porównuj wyłącznie potwierdzone pełne oferty z tym samym `profil` i zakresem bagażu. Starsze serie, pojedyncze odcinki i szacunki nie są porównywalną bazą. Bez takiej bazy nie ogłaszaj rekordu;
 - spadek `raport.calosc` o 300 zł lub więcej od wczoraj, jeśli nie jest to już zgłoszone jako nowe minimum;
 - werdykt 🔴 – jedno zdanie, co się stało;
@@ -111,8 +111,8 @@ Powiadomienia wyłącznie zgodnie z autoryzacją i instrukcją uruchamiającego 
 
 | Ikona | Kiedy |
 |---|---|
-| 🎯 Kupować dziś | kompletna podróż z bagażem ≤ 4 500 zł/os. na nasze daty, potwierdzona u linii |
-| 🟢 Kupować, jeśli… | 4 500–4 800 zł/os. i spełniony warunek ze skali (tania klasa się kończy albo jest po 21.05.2027) |
+| 🎯 Do decyzji | kompletna podróż z bagażem ≤ 4 500 zł/os. na nasze daty, potwierdzona u linii |
+| Ponad limit | powyżej 4 500 zł/os. nie kupujemy, niezależnie od terminu |
 | 🟡 Obserwować | cena do 5 000 zł/os. albo promocja, która może objąć nasze daty |
 | ⚪ Jeszcze nie kupujemy | brak cen na nasze daty albo ceny powyżej 5 000 zł/os. |
 | 🔴 Uwaga | zdarzenie, które wymaga decyzji grupy: upadłość linii, zamknięcie lotniska, odwołana trasa, zbliżający się twardy termin 31.08.2027 |
@@ -121,7 +121,7 @@ Powiadomienia wyłącznie zgodnie z autoryzacją i instrukcją uruchamiającego 
 
 **`stan`** – 2–3 zdania o tym, czy i za ile da się dziś wycenić nasze daty; strona pokazuje je przy skali cen i w tabeli cen, dopóki monitor nie zapisze kompletnej podróży.
 
-**`tydzien`** – tylko w niedzielę (w pozostałe dni przepisz wartość z poprzedniego raportu bez zmian): podsumowanie tygodnia dla pozostałych par, do wklejenia w grupie. Zwykły tekst, 4–6 krótkich linii, najwyżej 600 znaków: werdykt, jak zmieniła się cena całej podróży od poprzedniej niedzieli (z serii cen), co grupa ma ustalić i do kiedy, adres skrótu https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/uco/skrot.html. Bez żargonu i bez nazw taryf. Pokazuje się na stronie `skrot.html` z przyciskiem kopiowania; nikomu go nie wysyłasz.
+`tydzien` to null albo {"do":"RRRR-MM-DD","tekst":"..."} z datą końca tygodnia i datowanymi obserwacjami. W niedzielę podsumuj porównywalne rejsy. Przy braku cen pozostaw null. Nie przenoś niedatowanego tekstu. Zapisuj raport.sprawdzono z godziną i strefą, raport.googleDo i raport.googleSprawdzono tylko według obserwacji. Nie odświeżaj daty przy nieudanej próbie. Strażnik sprawdza o 9:20 Europe/Warsaw wersję Pages i zgodność obu JSON z main.
 
 **`punkty`** – 4–6 punktów, każdy najwyżej 450 znaków. Strona pokazuje dwa pierwsze, resztę zwija pod „Szczegóły raportu” – dlatego dwa pierwsze muszą wystarczyć komuś, kto nie rozwinie reszty. Kolejność (pomijasz punkty, w których nie ma nic nowego; szczegóły i pełne listy cen idą do `sygnaly`, nie do raportu):
 

@@ -34,7 +34,7 @@ def hm(h):
 P['zasady_podrozy']['super_okazje'] = (f"Super okazje do {zl(2 * P['budzet']['super_okazja'])} zł za parę: najwyżej {FLEX['maxOdstepstwa']} niewielkie odstępstwa łącznie. Przesiadki od {hm(FLEX['przesiadkaH'])} (w Buenos od {hm(FLEX['buePrzesiadkaH'])}) do {hm(FLEX['max_przesiadka_h'])}; podróż do {hm(FLEX['max_podroz_h'])} w stronę. Warszawa, jeden chroniony bilet, daty, podręczny i minimum {R['stop_min_h']} h w Buenos pozostają wymagane. Każdy kompromis pokazujemy osobno, do rozważenia przed zakupem." if FLEX.get('enabled') else 'Niewielkie odstępstwa od kryteriów nie są obecnie włączone.')
 for option in P['grupa']['loty_scen']['opcje']:
     price = option[2] / 2
-    option[1] = zl(price) + '/os.' + (' · cel' if price == P['budzet']['cel'] else ' · próg' if price == P['budzet']['prog'] else '')
+    option[1] = zl(price) + '/os.' + (' · limit' if price == P['budzet']['okazja'] else ' · za drogo' if price > P['budzet']['okazja'] else '')
 _koszty0 = sum(d["cost"] for d in P["days"])
 for d in P["days"]: d["cost"] = r10(d["cost"] * FX)
 KOSZTY = sum(d["cost"] for d in P["days"])
@@ -76,7 +76,7 @@ ZN = {"regula": lambda key: P["zasady_podrozy"][key],"kurs": lambda: f"{USD:.2f}
       "razem": lambda i, lot=None: zl(razem(i, lot)),
       "suma": lambda i, lot=None: zl(r10(razem(i, lot))),
       "zapas": zapas, "bilans": bilans, "poup": poup,
-      "maxlot": lambda i, dusd=0: zl(math.floor((SUFIT - razem(i, None, 3, int(dusd)) + 2 * PROG) / 2 / 10) * 10),   # najwyższa cena lotu na osobę, przy której wariant mieści się w suficie
+      "maxlot": lambda i, dusd=0: zl(min(PROG, math.floor((SUFIT - razem(i, None, 3, int(dusd)) + 2 * PROG) / 2 / 10) * 10)),   # najwyższa cena lotu na osobę, przy której wariant mieści się w suficie
       "diff": lambda i, j: zl(r10(abs(razem(i) - razem(j)))),
       "bus": lambda n: zl(bus(int(n))),
       "busdiff": lambda a, b: zl(abs(bus(int(a)) - bus(int(b)))),
@@ -255,6 +255,12 @@ for asset in ('flight-rules.js', 'finder.js', 'finder.css'):
     with open(f'{OUT}/{asset}', 'rb') as source:
         digest = hashlib.sha256(source.read()).hexdigest()[:12]
     files['index.html'] = files['index.html'].replace(f'"{asset}"', f'"{asset}?v={digest}"')
+# Wspólne wersje skryptów w skrócie i pełnym planie.
+with open(f"{OUT}/skrot.html", encoding="utf-8") as short:
+    files["skrot.html"] = short.read()
+for asset in ("data.js", "flight-rules.js"):
+    current = re.search(r'src="' + re.escape(asset) + r'\?v=[^"]+"', files["index.html"])[0]
+    files["skrot.html"] = re.sub(r'src="' + re.escape(asset) + r'(?:\?v=[^"]+)?"', current, files["skrot.html"])
 bad = []
 for name, txt in files.items():
     path = f"{OUT}/{name}"
