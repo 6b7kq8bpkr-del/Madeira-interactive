@@ -616,6 +616,7 @@ footer a { color: var(--ink-2); }
  .nav .ico{flex-shrink:0}
 }
 </style>
+<link rel="stylesheet" href="desktop.css">
 </head>
 <body>
 <a class="skip" href="#app">Przejdź do treści</a>
@@ -642,6 +643,7 @@ footer a { color: var(--ink-2); }
 <script src="flight-rules.js"></script>
 <script src="finder.js"></script>
 <script src="data.js"></script>
+<script src="desktop.js"></script>
 <script>
 (function () {
   'use strict';
@@ -713,6 +715,7 @@ footer a { color: var(--ink-2); }
     '</div>' + (D.hero ? '<span class="cred">' + esc(D.hero.cap) + (D.hero.au ? ' · <a href="' + esc(D.hero.page) + '" target="_blank" rel="noopener">fot. ' + esc(D.hero.au) + (D.hero.lic ? ', ' + esc(D.hero.lic) : '') + '</a>' : ' · <a href="' + esc(D.hero.page) + '" target="_blank" rel="noopener">Wikimedia Commons</a>') + '</span>' : '') + '</header>';
   // oś czasu planowania: jedna lista terminów z faz zakupu biletów, kamieni milowych, rezerwacji, zadań i otwartych decyzji
   var TD = (function () { var t = new Date(); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0'); })();
+  var desktop, decisionDone;
   var DEC = P.decyzje || [], RZL = P.rezerwacje || [], LK = (P.loty || {}).kalendarz || {}, ZDL = (P.loty || {}).zadania || [];
   function dpl2(x) { var q = String(x).split('-'); return q.length === 3 ? +q[2] + '.' + q[1] + '.' + q[0] : String(x); }
   function dsh(x) { var q = String(x).split('-'); return q.length === 3 ? +q[2] + '.' + q[1] : String(x); }
@@ -1161,6 +1164,9 @@ footer a { color: var(--ink-2); }
     });
     L.polyline(ptsIn.filter(function (p) { return !/opcja/.test(p.d); }).map(function (p) { return [p.lat, p.lon]; }), { color: '#6b1d3a', weight: 3, dashArray: '7 6' }).addTo(m);
     m.fitBounds(bounds, { padding: [24, 24] });
+    window.addEventListener('uco-map-visible', function () {
+      if (ok && box.offsetWidth) { m.invalidateSize(); m.fitBounds(bounds, {padding:[24,24]}); }
+    });
   })();
 
   // wybór hotelu → budżet
@@ -1211,6 +1217,7 @@ footer a { color: var(--ink-2); }
     var hset = o.hotele || []; document.querySelectorAll('.hk[data-hn]').forEach(function (el) { el.classList.toggle('main', hset.indexOf(el.dataset.hn) >= 0); el.classList.toggle('dim', hset.length > 0 && hset.indexOf(el.dataset.hn) < 0); });
     document.querySelectorAll('.hc').forEach(function (el) { el.setAttribute('aria-pressed', +el.dataset.h === cur ? 'true' : 'false'); });
     if (window.__decSync) window.__decSync();
+    if (desktop) desktop.update();
     document.getElementById('bud').innerHTML = (cur ? '<p class="note gwarn">Oglądacie inny wariant niż plan bazowy. <button type="button" class="lnk" data-hbase>Wróć do planu bazowego</button></p>' : '') + '<div class="total"><div><p class="eyebrow">Budżet ' + SK[sk][1] + ' · ' + esc(o.n.replace(/^Trasa: /, '')) + '</p><b>' + nf(t * SK[sk][0]) + '\u00a0zł</b></div><div><span class="limit' + (t <= CFG.sufit ? '' : ' over') + '">' + (t <= CFG.sufit ? 'zapas ' + nf((CFG.sufit - t) * SK[sk][0]) + '\u00a0zł do sufitu ' + nf(CFG.sufit * SK[sk][0]) + '\u00a0zł' : 'ponad sufit ' + nf(CFG.sufit * SK[sk][0]) + '\u00a0zł o ' + nf((t - CFG.sufit) * SK[sk][0]) + '\u00a0zł') + '</span><div class="seg" role="group" aria-label="Skala">' + SK.map(function (s, i) { return '<button type="button" data-sk="' + i + '" aria-pressed="' + (i === sk ? 'true' : 'false') + '">' + s[2] + '</button>'; }).join('') + '</div></div></div>' +
       '<div class="bar" role="img" aria-label="Podział budżetu">' + BL.map(function (r) { return b[r[0]] ? '<i class="' + r[2] + '" style="width:' + (b[r[0]] / t * 100).toFixed(2) + '%" title="' + r[1] + '"></i>' : ''; }).join('') + '</div>' +
       '<ul class="leg">' + BL.map(function (r) { return b[r[0]] != null ? '<li><s class="' + r[2] + '"></s>' + r[1] + '<b>' + nf(b[r[0]] * SK[sk][0]) + '\u00a0zł</b></li>' : ''; }).join('') + '</ul>' +
@@ -1251,7 +1258,7 @@ footer a { color: var(--ink-2); }
     function fromHash(first) { var id = (location.hash || '').slice(1); if (!id) return false; var el = document.getElementById(id); if (!el) return false; for (var dd = el.closest('details'); dd; dd = dd.parentElement && dd.parentElement.closest('details')) dd.open = true; var p = el.closest('.lpane'); if (p) show(p.dataset.pane, false);
       if (first) { // przy wejściu z linku zdjęcia i dane doładowują się i przesuwają układ – dociągamy kilka razy, dopóki użytkownik sam nie przewinie
         var stop = false, quit = function () { stop = true; }; ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, quit, { once: true, passive: true }); });
-        var go = function () { if (!stop) el.scrollIntoView({ block: 'start', behavior: 'instant' }); }; [60, 400, 1200, 2500].forEach(function (t) { setTimeout(go, t); });
+        var go = function () { if (!stop && location.hash === '#' + id) el.scrollIntoView({ block: 'start', behavior: 'instant' }); }; [60, 400, 1200, 2500].forEach(function (t) { setTimeout(go, t); });
       } else el.scrollIntoView({ block: 'start' });
       return !!p || id === 'loty'; }
     if (!fromHash(true)) show(load('lt', 'decyzja'), false);
@@ -1314,6 +1321,7 @@ footer a { color: var(--ink-2); }
     var dec = load('dec', {}), dsel = load('dsel', {}), range = load('os', '90');
     function optName(id, v) { var x = DEC.filter(function (y) { return y.id === id; })[0], o = x && (x.opcje || []).filter(function (o) { return String(o[3]) === String(v); })[0]; return o ? o[0] : ''; }
     function hasSel(x) { return x.stan !== 'zamknieta' && x.wybor !== false; }
+    decisionDone = isDone;
     function isDone(id) { var x = DEC.filter(function (y) { return y.id === id; })[0]; if (!x) return false; return hasSel(x) ? !!optName(id, dsel[id]) : !!dec[id]; }
     // porządek po starszych wersjach strony: karty z wyborem nie używają już znacznika „ustalone”, nieznane wartości wyboru odpadają
     DEC.forEach(function (x) { if (hasSel(x) && dec[x.id]) delete dec[x.id]; }); save('dec', dec);
@@ -1467,6 +1475,10 @@ footer a { color: var(--ink-2); }
   navMore.closest('.nav').addEventListener('click',function(e){if(e.target.closest('a'))toggleNav(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape' && navMore.getAttribute('aria-expanded')==='true'){ toggleNav(false);navMore.focus(); }});
   addEventListener('scroll', function () { var y = scrollY + 120, on = null; links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s && s.offsetTop <= y && (!on || s.offsetTop > document.querySelector(on.hash).offsetTop)) on = a; }); links.forEach(function (a) { a.classList.toggle('on', a === on); }); if (on && on !== window.__navOn) { window.__navOn = on; var ul = on.closest('ul'); if (ul && ul.scrollWidth > ul.clientWidth) { var r = on.getBoundingClientRect(), u = ul.getBoundingClientRect(); ul.scrollLeft += r.left - u.left - (u.width - r.width) / 2; } } }, { passive: true });
+  if (window.UcoDesktop) desktop = window.UcoDesktop.mount({
+    app: app, data: D, escape: esc, image: img, done: decisionDone, calc: calc,
+    budget: window.__bud, setPairs: window.__setNp, setHotel: window.__setVariant
+  });
 })();
 </script>
 </body>

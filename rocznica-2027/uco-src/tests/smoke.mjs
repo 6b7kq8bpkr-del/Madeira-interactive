@@ -121,7 +121,7 @@ const CONTRAST = () => {
 const CONFIGS = [[320, 'light'], [375, 'dark'], [768, 'light'], [1024, 'dark'], [1440, 'light'], [1920, 'dark']];
 for (const [W, scheme] of CONFIGS) {
   const where = `${W}px ${scheme}`;
-  const { pg, log } = await open(W, scheme);
+  const { pg, log } = await open(W, scheme, '#pelny-plan');
   const H = await pg.evaluate(() => document.documentElement.scrollHeight);
   for (let y = 0; y < H; y += 800) { await pg.evaluate(y => scrollTo(0, y), y); await pg.waitForTimeout(40); }
   await pg.evaluate(() => { document.querySelectorAll('.reveal').forEach(e => e.classList.add('in')); document.querySelectorAll('details').forEach(d => { d.open = true; }); });
@@ -502,7 +502,7 @@ for (const width of [375, 1440]) {
 
 // karta wyjazdu na górze i skrócona galeria
 {
-  const { pg, log } = await open(1300, 'light');
+  const { pg, log } = await open(1300, 'light', '#pelny-plan');
   const r = await pg.evaluate(() => ({ koszt: document.querySelector('.tcard [data-dyn="koszt"]')?.textContent || '', zapas: document.querySelector('.tcard [data-dyn="zapas"]')?.textContent || '', teraz: document.querySelector('.tnow')?.innerText || '', noclegi: document.querySelectorAll('.tst li').length, razem: window.UCO.hotels[0].b.razem }));
   if (r.koszt.replace(/\D/g, '') !== String(Math.round(r.razem / 100) * 100)) fail('karta wyjazdu', `koszt „${r.koszt}” nie zgadza się z planem bazowym ${r.razem} zł`);
   if (!/sufit/.test(r.zapas)) fail('karta wyjazdu', 'brak zapasu do sufitu');
@@ -624,6 +624,81 @@ for (const width of [375, 1440]) {
   if (!await pg.getByText('Wpiszcie kod grupy.',{exact:true}).isVisible() || calls.length) fail('skrót','pusty kod uruchomił odczyt');
   if(await pg.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) fail('skrót','przewijanie poziome na telefonie');
   await pg.close();
+}
+
+// Nowy pulpit i pełny plan współdzielą odczyty oraz ustawienia, również po zmianie widoku.
+for (const [width, colorScheme] of [[1366,'light'], [1024,'dark']]) {
+  const pg = await newLocalPage({ viewport:{width,height:768}, colorScheme, reducedMotion:'reduce' });
+  const where = 'Pulpit ' + width;
+  pg.on('pageerror', e => fail(where,e.message));
+  const M = structuredClone(loty);
+  M.oferty = [flightFixture(4200)];
+  M.buenos = structuredClone(require('./buenos-fixture.cjs').buenos);
+  M.openJaw = [];
+  const main = M.buenos.oferty[0];
+  main.sprawdzono = new Date(Date.now()-1000).toISOString();
+  M.buenos.historia = [{...main,sprawdzono:new Date(Date.now()-86401000).toISOString(),cenaPara:12500}];
+  let outage=false;
+  await pg.route('**/loty.json',r=>r.fulfill(outage?{status:503,body:''}:{contentType:'application/json',body:JSON.stringify(M)}));
+  await pg.goto(BASE);
+  const nav = id => pg.locator('.trip-head nav [href="#'+id+'"]').click();
+  const inspect = async () => {
+    const low=await pg.evaluate(CONTRAST);
+    if(low.length)fail(where,low.slice(0,4).join(', '));
+    if(await pg.evaluate(()=>document.documentElement.scrollWidth>innerWidth ||
+      [...document.querySelectorAll('.trip-ui a[href^="#"]')].some(a=>!document.getElementById(a.hash.slice(1)))))
+      fail(where,'poziome przewijanie lub martwy link');
+  };
+  await pg.waitForFunction(()=>window.__lotyM);
+  await inspect();
+  const mainPrice = () => pg.locator('.fares strong').innerText().then(s=>s.replace(/\s/g,''));
+  if (await mainPrice()!=='8400zł' || await pg.locator('.tiles').evaluate(el=>el.getBoundingClientRect().bottom>innerHeight))
+    fail(where,'brak oferty za parę lub dni poza pierwszym ekranem');
+  await pg.click('.annlink');
+  await pg.waitForSelector('.rail [aria-current][href="#dzien-10"]');
+  await pg.keyboard.press('ArrowLeft');
+  await pg.waitForSelector('.rail [aria-current][href="#dzien-9"]');
+  await inspect();
+  await pg.keyboard.press('/');
+  await pg.fill('dialog input','Don Julio');
+  await pg.keyboard.press('Enter');
+  await pg.waitForSelector('.rail [aria-current][href="#dzien-12"]');
+  await pg.click('.guide [href="#d12-11"]');
+  await pg.waitForSelector('#d12-11',{state:'visible'});
+  await pg.goBack();
+  await pg.waitForSelector('.rail [aria-current][href="#dzien-12"]');
+  await nav('koszty');
+  await pg.selectOption('#trip-count','2');
+  await pg.click('#trip-hotel-3');
+  await inspect();
+  const quote = await pg.evaluate(()=>window.__bud());
+  if(quote.cur!==3 || quote.np!==2 || !(await pg.innerText('.prices strong')).replace(/\s/g,'').includes(String(quote.b.razem)))
+    fail(where,'koszt różni się od pełnego kalkulatora');
+  await pg.click('#trip-home a[href="#budzet"]');
+  await pg.waitForSelector('#budzet',{state:'visible'});
+  await pg.click('#grp [data-np="4"]');
+  await nav('koszty');
+  await pg.waitForSelector('#trip-count',{state:'visible'});
+  if(await pg.inputValue('#trip-count')!=='4')fail(where,'zmiana w pełnym budżecie nie wraca na pulpit');
+  await nav('przeloty');
+  await pg.waitForSelector('#trip-reading');
+  await pg.locator('.chart circle').first().hover();
+  if(!(await pg.innerText('#trip-reading')).replace(/\s/g,'').includes('12500'))fail(where,'wykres nie pokazuje ceny wskazanego dnia');
+  await inspect();
+  await pg.click('#trip-home a[href="#finder-buenos"]');
+  await pg.waitForSelector('#finder-buenos h4');
+  await nav('start');
+  M.oferty[0].sprawdzono = new Date(Date.now()-90000000).toISOString();
+  await pg.click('#trip-refresh');
+  await pg.waitForFunction(()=>window.__bestSingle===null);
+  if(await mainPrice()==='8400zł'||!(await pg.innerText('.fares')).includes('Buenos'))fail(where,'po wygaśnięciu biletu została pełna cena');
+  outage=true;
+  await pg.click('#trip-refresh');
+  await pg.waitForFunction(()=>window.__lotyM===null);
+  if((await pg.innerText('.fares')).includes('Buenos')||!(await pg.innerText('#trip-home .top')).includes('monitora'))
+    fail(where,'awaria pozostawiła cenę na pulpicie');
+  await pg.close();
+  notes.push(where+': pełna oferta, koszty, szczegóły dni, wykres, wygaśnięcie i awaria OK');
 }
 
 await browser.close(); srv.close();

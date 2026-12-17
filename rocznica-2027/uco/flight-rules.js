@@ -223,6 +223,7 @@
       buffer:match?hours(match.kierunki[0].przylot,k.wylot):null,stop:match?hours(k.przylot,match.kierunki[1].wylot):null,
       historical:priced && !fresh ? source.krajowePara : null,
       gap:total!==null?Math.max(0,cents(total-rules.celPara)):null,change:delta(previous),
+      series:same.map(o=>({day:day(o),price:o.cenaPara})),
       yesterday:delta(yesterday),minimum,days:new Set(same.map(day)).size,previous,goalReached};
   }
   const cents=n=>Math.round(n*100)/100;

@@ -16,6 +16,12 @@ Pliki `../uco/data.js`, `../uco/index.html` i `../uco/plan.ics` są generowane �
 `../uco/loty.json` i `../uco/promocje.json` nie są generowane - aktualizują je monitoring publicznych źródeł i skaner RSS. Newslettery trafiają do użytkownika; harmonogram nie czyta prywatnej skrzynki. Potwierdzone usługi są zapisane w `loty.uslugi` w `data/program.json` i widoczne w zakładce „Działania”.
 Codzienny raport lotów (`raport` w `loty.json`) powstaje według [RAPORT.md](RAPORT.md); fakty dnia liczy `../uco/tools/raport_fakty.py`.
 
+## Pulpit na komputerze
+
+Od 1000 px szerokości `../uco/desktop.js` i `desktop.css` pokazują skrót podróży. Wejście przez `../index.html` bez fragmentu na komputerze otwiera `uco/`. Archiwum kierunków jest pod `../index.html#/`. Nowe widoki to `#start`, `#przeloty`, `#podroz`, `#dzien-10` (analogicznie dla innych dni), `#koszty` i `#grupa`. Linki do szczegółów otwierają dotychczasowe sekcje pełnego planu (`#pelny-plan`). Przy druku i na węższym ekranie pozostaje pełny plan.
+
+Pulpit używa tych samych funkcji budżetu i zapamiętanych ustawień. Ceny pochodzą z `UcoFlights.projection`, a wykres z serii porównywalnych lotów przygotowanej przez `buenosDashboard`. Po zmianie danych finder przekazuje odczyt przez `uco-prices`. Przycisk odświeżenia i powrót do pulpitu po 30 minutach pobierają zapisane wyniki, bez nowego skanu cen. Pliki pulpitu są wersjonowane przez build tak jak finder.
+
 ## Budowanie
 
 ```sh
