@@ -22,6 +22,8 @@ Od 1000 px szerokości `../uco/desktop.js` i `desktop.css` pokazują skrót podr
 
 Pulpit używa tych samych funkcji budżetu i zapamiętanych ustawień. Ceny pochodzą z `UcoFlights.projection`, a wykres z serii porównywalnych lotów przygotowanej przez `buenosDashboard`. Po zmianie danych finder przekazuje odczyt przez `uco-prices`. Przycisk odświeżenia i powrót do pulpitu po 30 minutach pobierają zapisane wyniki, bez nowego skanu cen. Pliki pulpitu są wersjonowane przez build tak jak finder.
 
+W widoku Przegląd symulator liczy koszt wyłącznie w pamięci, używając `calc`. Obowiązuje mniejsza z kwot dostępnych na loty po odjęciu kosztów pobytu od budżetu i stałego limitu lotów. Przycisk zapisu decyzji oraz oznaczenie wykonania rezerwacji używają tych samych pól co pełny plan. Zakładki boczne otwierają też samodzielne sekcje mapy, hoteli, Buenos Aires, przygotowań i galerii.
+
 ## Budowanie
 
 ```sh

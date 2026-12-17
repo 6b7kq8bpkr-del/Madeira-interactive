@@ -16,7 +16,7 @@ window.UcoDesktop = { mount(options) {
   const date = v => format(v,{day:'numeric',month:'long',year:'numeric'});
   const dayKey = d => 'dzien-'+d.date.split('.')[0];
   const fullDay = d => 'd'+d.date.replace('.','-');
-  const menu = {start:'Start',przeloty:'Loty',podroz:'Plan',koszty:'Koszty',grupa:'Grupa'};
+  const menu = {start:'Przegląd',przeloty:'Loty',podroz:'Plan podróży',koszty:'Budżet',grupa:'Ustalenia'};
   const paths={start:'M3 10 12 3l9 7v11h-6v-7H9v7H3z',przeloty:'M2 14l8-5V4a2 2 0 1 1 4 0v5l8 5v3l-8-3v5l2 2v1l-4-1-4 1v-1l2-2v-5l-8 3z',podroz:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6 2V5',koszty:'M20 9V6H4a2 2 0 0 1 0-4h13v4M2 4v15q0 2 2 2h16v-6m1-5h-6a3 3 0 0 0 0 6h6z',grupa:'M14 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M2 21v-2a6 5 0 0 1 6-5h3a6 5 0 0 1 6 5v2m0-16a4 4 0 0 1 0 7m2 3q3 1 3 6',find:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0m-2 5 6 6',arrow:'M3 12h17m-6-6 6 6-6 6',ext:'M5 19 19 5M6 5h13v13'};
   const icon = key => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[key]}"/></svg>`;
   const link = (id,text,cls='link') => `<a class="${cls}" href="#${id}">${text}${icon('arrow')}</a>`;
@@ -31,11 +31,38 @@ window.UcoDesktop = { mount(options) {
   const credit = p => `<a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.cap)} · ${esc(p.au)} · ${esc(p.lic)}</a>`;
   const heading = document.createElement('header');
   heading.className='trip-ui trip-head';
-  heading.innerHTML=`<div class="frame toolbar">
-<a href="#start" class="brand"><svg viewBox="0 0 48 36" aria-hidden="true"><circle cx="30" cy="10" r="7" stroke="none" fill="#d26940"/><path d="M2 28 16 7l13 21m-9 0 11-16 14 16M3 32h42M10 16l5 2 4-5m10 3 4 3 3-1" stroke-width="2.4"/></svg><span>Argentyna <span class="year">2027</span></span></a>
-    <nav aria-label="Główne widoki">${Object.entries(menu).map(([k,t])=>`<a href="#${k}">${icon(k)}${t}</a>`).join('')}</nav>
-    <div class="tools-right"><button id="trip-find">${icon('find')} Szukaj <kbd>/</kbd></button>
-    <button id="trip-theme" aria-label="Przełącz jasny lub ciemny motyw" title="Zmień motyw">${byId('theme').innerHTML}</button></div>
+  // One navigation for the daily overview and all the detailed tools.
+  const extras={
+    trasa:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6 2V5',
+    hotele:'M3 19V5m18 14v-7a2 2 0 0 0-2-2H9v6M3 16h18M3 10h3a2 2 0 0 1 2 2v4',
+    buenos:'M4 21h16M6 20V9h5v11m0-14h7v14M14 6V3m0 7h1m-1 4h1',
+    przygotowania:'M9 5H5v16h14V5h-4M9 3h6v4H9zM8 13l3 3 5-6',
+    galeria:'M3 4h18v16H3zM4 18l6-7 4 4 3-3 4 4M16 8h.1',
+    calendar:'M4 5h16v16H4zM8 3v4m8-4v4M4 10h16',
+    settings:'M3 7h9m4 0h5M3 17h3m4 0h11M12 5h4v4h-4zM6 15h4v4H6z',
+    timer:'M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9M12 7v5l3 2',
+    reload:'M20 5v6h-6m6 0a8 8 0 1 0-1 6',
+    small:'M9 6l6 6-6 6',
+    full:'M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14',
+    podroz:'M5 5h12a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 0 0 7h11M3 5a2 2 0 1 1 4 0 2 2 0 1 1-4 0m14 14a2 2 0 1 1 4 0 2 2 0 1 1-4 0',
+    close:'M6 6l12 12M6 18 18 6',
+    start:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'
+  };
+  Object.assign(paths,extras);
+  const localMenu={trasa:'Mapa trasy',hotele:'Hotele',buenos:'Buenos Aires',przygotowania:'Przygotowania',galeria:'Galeria'};
+  const navLinks=items=>Object.entries(items).map(([k,t])=>`<a href="#${k}">${icon(k)}${t}</a>`).join('');
+  heading.innerHTML=`
+    <a href="#start" class="brand">
+      <svg viewBox="0 0 48 36" aria-hidden="true"><circle cx="31" cy="10" r="8" fill="#ffb965" stroke="none"/><path d="M2 29 16 7l13 22m-9 0 11-16 14 16M3 34h42M10 16l5 2 4-5m10 3 4 3 3-1" stroke-width="2.4"/></svg>
+      <span>Argentyna<small>Listopad 2027</small></span>
+    </a>
+    <button id="trip-find">${icon('find')} Szukaj <kbd>/</kbd></button>
+    <nav aria-label="Podróż"><p>Organizacja</p>${navLinks(menu)}<p>Na miejscu</p>${navLinks(localMenu)}</nav>
+    <div class="rail-foot">
+      <svg class="ridges" viewBox="0 0 220 70" aria-hidden="true"><circle cx="149" cy="30" r="18" stroke="#f8c58a"/>
+        <path d="M0 49 16 45 38 29 58 45 101 10 132 36 145 33 155 43 179 22 201 38 220 30M19 54 38 39 52 49M71 45 99 23 98 37 108 31 136 51M123 54 145 43 151 47 178 31 186 41 194 40 220 54M0 62q49-20 110-5t110-4M0 69q68-21 124-3t96-4" /></svg>
+      <a href="#pelny-plan">${icon('full')}Pełny plan</a>
+      <button id="trip-theme">${byId('theme').innerHTML}Zmień motyw</button>
     </div>`;
   const panel = document.createElement('main');
   panel.className='trip-ui frame';
@@ -82,31 +109,82 @@ window.UcoDesktop = { mount(options) {
   const amount = (offer,value=offer.price) => (offer.minimum?'od ':'')+money(value);
   function tiles(){
     return '<div class="tiles">'+D.days.map((d,i)=>`<a class="tile ${d.anniv?'ann':''}" href="#${dayKey(d)}">
-      ${image(d.img,'',false,'12vw')}<small>${esc(d.date)} · ${esc(d.dow)}</small><b>${names[i]}</b></a>`).join('')+'</div>';
+      ${image(heroPhotos[i],'',false,'22vw')}<small>${esc(d.date)} · ${esc(d.dow)}</small><b>${names[i]}</b></a>`).join('')+'</div>';
+  }
+  const cover=D.gallery.find(p=>p.cap==='Vista Flores, dolina Uco')||D.hero;
+  const heroPhotos=[49,28,25,18,30,7,52,59].map((n,i)=>D.gallery[n]||D.days[i].img);
+  const labels={pary:'Liczba par',hotele:'Wybór hoteli',wylot:'Data wylotu',kasa:'Podział płatności',planb:'Plan awaryjny',loty:'Zakup biletów',upgrade:'Dodatki',kolacja:'Kolacja w Buenos'};
+  const activity=[
+    'Transfer z lotniska i odpoczynek w Chacras de Coria.',
+    'Droga RN7, Puente del Inca i spacer nad laguną Horcones.',
+    'Lunch w Fogón i popołudniowa degustacja w Lagarde.',
+    'Galeria Killka, wizyta w Salentein i przejazd do Casa de Uco.',
+    'Wizyta w Zuccardi, piknik nad laguną i toast o zachodzie słońca.',
+    'Spacer w Manzano Histórico i asado w hotelu.',
+    'Przelot do Buenos, Palermo i kolacja w Don Julio.',
+    'Recoleta, księgarnia El Ateneo i wieczorny wylot do Europy.'
+  ];
+  const stay=(i,B)=>i===7?'Noc w samolocie':B.o.hotele[i<3?0:i<6?1:2];
+  const shortDate=d=>format(d,{day:'numeric',month:'short'});
+  // The trip and flight caps are independent. Changing a hotel never raises the flight cap.
+  function limits(b,flightLimit){
+    const fixed=Math.round((b.razem-b.loty)*100)/100;
+    const available=Math.floor((cfg.sufit-fixed)*100+1e-6)/100;
+    return {fixed,room:Math.max(0,Math.min(flightLimit,available)),available};
+  }
+  function decisionRows(list){
+    return list.map(x=>`<button class="decision ${done(x.id)?'settled':''}" id="pick-${x.id}" data-pick="${x.id}">
+      ${icon(done(x.id)?'przygotowania':'small')}<span>${esc(labels[x.id]||x.t)}</span><time>${shortDate(x.do)}</time>${icon('small')}</button>`).join('');
   }
   function home(view,B){
-    const {current:c,limit,headline,split}=view;
+    const {current:c,limit,split:s}=view;
+    const {room,available}=limits(B.b,limit);
     const cost=c?calc(B.o,B.np,c.price).razem:B.b.razem;
-    const status=!c?(split.signal?'Sprawdź Buenos':'Brak kompletu'):c.price>limit?'Czekamy':'Do sprawdzenia';
-    const decisions=pending(), first=decisions[0]?.do;
-    const nearest=decisions.filter(x=>x.do===first);
-    const all=nearest.map(x=>link('dec-'+x.id,esc(x.t),'decision')).join('');
-    const priceNote = c ? (c.price>limit ? money(c.price-limit)+' ponad limit '+money(limit) : esc(headline)) : esc(headline);
-    return `<section class="panorama">${image(D.hero,'',true,'100vw')}
-      ${label('20. rocznica ślubu · 7 nocy')}${title('Valle de Uco i Buenos Aires')}
-      <p>Wylot 4 lub 5 listopada 2027 · w Warszawie 14 listopada</p>${link('dzien-10','10.11 · Dzień rocznicy','annlink')}</section>
+    const over=c && c.price>room;
+    const status=c?(over?'Czekamy na tańsze loty':c.verified?'Sprawdź dostępność':'Sprawdź dopłaty i warunki'):
+      s.signal?'Sprawdź loty do Mendozy':'Czekamy na pełną wycenę';
+    const decisions=pending();
+    const target=room<limit?'Przy tym budżecie':'Limit za parę';
+    const fareLabel=c?.name==='Buenos + krajowe'?'Dwa bilety · Buenos Aires i Mendoza':c?.name;
+    const foot=c?(c.minimum?'Przed dopłatami, bez wspólnej ochrony.':c.verified?'Potwierdź dostępność przed zakupem.':'Warunki wymagają sprawdzenia.'):
+      s.best?'Tylko Buenos Aires za '+money(s.best.cenaPara)+'.':'Brak świeżej ceny dla wybranych dat.';
+    const budgetHint=available<0?'Sam pobyt przekracza budżet.':room<limit?'Na loty pozostaje '+money(room)+'.':'Z lotami za '+money(limit)+' wyjazd kosztuje '+money(calc(B.o,B.np,limit).razem)+'.';
+    const anniversary=Math.ceil((Date.parse('2027-11-10')-Date.parse(new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Warsaw'})))/86400000);
+    return `<section class="panorama">${image(cover,'',true,'90vw')}
+        <div>${label('20. rocznica ślubu')}${title('Mendoza i Buenos Aires')}
+        <p>${icon('calendar')}Wylot 4 lub 5.11 · powrót 14.11.2027 <i></i>${icon('grupa')}${B.np} pary <i></i>7 nocy</p></div>
+        <a class="annlink" href="#dzien-10"><span>${anniversary>0?'Do rocznicy':'Rocznica ślubu'}</span><b>${anniversary>0?anniversary+(anniversary===1?' dzień':' dni'):'10.11.2027'}</b>${icon('arrow')}</a>
+      </section>
       <div class="board">
-      ${box(`<div><div class="between">${label('Loty dla pary','przeloty')}<span class="hold">${status}</span></div>
-        <strong>${c?amount(c):'Limit '+money(limit)}</strong><div class="delta">${priceNote}</div>
-        ${note(c?(c.name==='Buenos + krajowe'?'Warszawa - Buenos Aires - Mendoza i powrót':esc(c.name))+' · z podręcznym. '+(c.minimum?'Osobne bilety. Dopłaty do sprawdzenia.':c.verified?'Potwierdź dostępność u linii.':'Sprawdź warunki oferty.'):
-          split.best?'Samo Buenos Aires: '+money(split.best.cenaPara)+' za parę.':'Bez świeżej ceny nie podejmujemy decyzji.')}</div>${link('przeloty','Porównaj loty','primary')}`,'fares')}
-      ${box(`<div>${label(c?'Cały wyjazd · za parę':'Plan wyjazdu · za parę','koszty')}
-        <strong>${c?amount(c,cost):money(cost)}</strong><div class="delta ${cost>cfg.sufit?'warn':''}">${balance(cost,cfg.sufit)} · limit ${money(cfg.sufit)}</div>
-        ${note('Plan z lotami za '+money(B.b.loty)+' wynosi <b>'+money(B.b.razem)+'</b>.<br>'+B.np+' pary · '+hotels[B.cur])}</div>
-        ${link('koszty','Porównaj koszty','navitem')}`)}
-      ${box(`<div>${label('Najbliższe decyzje','grupa')}<h2>${first?'Do '+date(first):'Wszystko ustalone'}</h2>
-        <div class="decisions">${all}</div></div>${link('grupa','Ustalenia i rezerwacje','navitem')}`,'next')}
-      </div><div class="between section"><h2>Osiem dni w Argentynie</h2>${link('podroz','Cały plan')}</div>${tiles()}`;
+        ${box(`<div class="block-title">${label('Loty dla dwóch osób','przeloty')}${link('przeloty','Porównaj loty','primary')}</div>
+          <h2>${status}</h2>
+          <div class="compare">
+            <div><small>${c?'Wycena całej trasy':'Wycena'}</small><strong>${c?amount(c):'Brak sumy'}</strong></div>
+            <div><small>${target}</small><b>${money(room)}</b></div>
+            <div><small>${over?'Ponad limit':'Zapas'}</small><b class="${over?'warn':''}">${c?money(Math.abs(c.price-room)):'-'}</b></div>
+          </div>
+          ${note((c?esc(fareLabel)+'. ':'')+foot)}
+          <div class="watch">${icon('timer')}<span>${s.best?'Samo Buenos':'Główny bilet'} ${s.best?'<b>'+money(s.best.cenaPara)+'</b>':'bez wyceny'} · cel ${money(rules.buenos.sygnalPara)}</span>
+          ${link('finder-buenos','Monitor')}</div>`,'fares')}
+        ${box(`<div class="block-title">${label('Budżet pary','koszty')}<button id="simulate">${icon('settings')}Symuluj</button></div>
+          <div class="trip-sum">${c?amount(c,cost):money(cost)}</div>
+          <div class="balance ${cost>cfg.sufit?'warn':''}">${balance(cost,cfg.sufit)}${c?'':' w planie'}</div>
+          <div class="gauge" aria-hidden="true"><i style="width:${100*Math.min(cfg.sufit/cost,1)}%"></i></div>
+          <div class="between"><span>Limit wyjazdu</span><b>${money(cfg.sufit)}</b></div>
+          ${note(budgetHint)}${link('koszty','Zobacz koszty','navitem')}`,'budget-mini')}
+        ${box(`<div class="block-title"><h2>Plan podróży</h2>${link('podroz','Wszystkie dni')}</div>
+          <div class="tiles" aria-label="Wybierz dzień listopada">${D.days.map((d,i)=>`<button type="button" class="tile" data-preview="${i}" aria-pressed="${i===preview}" aria-label="${esc(d.date+' '+names[i])}"><small>${esc(d.dow.slice(0,3))}</small><b>${d.date.split('.')[0]}</b></button>`).join('')}</div>
+          <div id="preview-day" aria-live="polite">${dayPreview(B)}</div>`,'calendar-box')}
+        ${box(`<div class="block-title"><h2>Do ustalenia</h2>${link('grupa','Wszystkie ('+decisions.length+')')}</div>
+          ${decisions.length?decisionRows(decisions.slice(0,4)):note('Wszystkie decyzje zapisane.')}
+          ${link('rezerwacje','Terminy rezerwacji','navitem')}`,'todo')}
+      </div>`;
+  }
+  let preview=Math.max(0,D.days.findIndex(d=>d.anniv));
+  function dayPreview(B){
+    const d=D.days[preview];
+    return `<a href="#${dayKey(d)}">${image(heroPhotos[preview],'',false,'180px')}
+      <span><b>${names[preview]}</b><span>${activity[preview]}</span><small>${esc(stay(preview,B))} · ok. ${money(d.cost)} za parę</small></span>${icon('small')}</a>`;
   }
   function trend(s){
     const history=Array.from(new Map(s.series.map(x=>[x.day,x.price])));
@@ -153,9 +231,11 @@ window.UcoDesktop = { mount(options) {
     chart.onfocusout=()=>show(points.length-1);
     show(points.length-1);
   }
-  function flights(v){
+  function flights(v,B){
     const {split:s,current:c,limit}=v, main=s.match||s.best;
     const duration=h=>Math.floor(h)+' h'+(h%1?' '+Math.round(h%1*60)+' min':'');
+    const cap=limits(B.b,limit).room;
+    const verdict=cap<limit && c && c.price>cap?'Wyjazd przekracza budżet.':esc(v.headline);
     const legs=[
       ['Warszawa - Buenos i z powrotem'+(main?`<small>${esc(main.nazwa)} · ${stamp(main.sprawdzono)}</small>`:''),main?money(main.cenaPara):'Brak odczytu'],
       ['Buenos - Mendoza i z powrotem'+(s.domestic!==null?`<small>${stamp(window.__lotyM?.buenos?.krajoweSprawdzono)}</small>`:''),s.domestic!==null?money(s.domestic):'Brak odczytu']
@@ -168,31 +248,31 @@ window.UcoDesktop = { mount(options) {
       return [name,item?amount(item,item.price):'Brak wyceny'];
     });
     return title('Loty z Warszawy')+note('Wylot 4.11 po 20:00 lub 5.11. Powrót z Buenos 13.11 od 18:00. W Warszawie do 14.11. Dwie osoby z podręcznym.')+
-      two(box(label(c?esc(c.name)+' · za parę':'Cała trasa · za parę')+`<h2>${esc(v.headline)}</h2>
+      two(box(label(c?esc(c.name)+' · za parę':'Cała trasa · za parę')+`<h2>${verdict}</h2>
         <div class="prices"><strong>${c?amount(c):'Brak sumy'}</strong> Limit ${money(limit)}</div>`+
         (c?'<p class="delta">'+(c.price>limit?money(c.price-limit)+' ponad limit':money(limit-c.price)+' do limitu')+'</p>':'')+
-        '<h3>Wariant na dwóch biletach</h3>'+table(legs)+note(splitNote)+
+        (cap<limit?note('Przy tym wariancie pobytu na loty zostaje '+money(cap)+'.'):'')+'<h3>Wariant na dwóch biletach</h3>'+table(legs)+note(splitNote)+
         actions(link('finder-buenos','Otwórz monitoring','primary'),link('koszty','Cały budżet'))),
         box(trend(s)+note('Przy cenie do '+money(rules.buenos.sygnalPara)+' za samo Buenos sprawdzamy krajowe. Limit kompletu to '+money(limit)+'.')+row('dzien-12','Pobyt w Buenos Aires'),'next'))+
       two(box('<h2>Warianty zakupu</h2>'+table(variants)+row('kombinacje','Porównanie połączeń')),
         box('<h2>Narzędzia monitora</h2>'+row('wyszukiwarka','Wyszukiwarka i raport')+row('finder-promos','Promocje i fora')+row('finder-plan','Formularze linii')+row('kalk','Kalkulator oferty')+row('loty','Wszystkie narzędzia lotów')));
   }
-  function plan(){
+  function plan(v,B){
     return title('Od Andów po Palermo')+note('Wybierz dzień, aby zobaczyć jego program, nocleg i wydatki dla pary.')+tiles()+
-      two(box('<h2>Gdzie śpimy</h2>'+P.etapy.map((a,i)=>row(dayKey(D.days[[0,3,6][i]]),['6-9.11 · Chacras de Coria','9-12.11 · Valle de Uco','12-13.11 · Buenos Aires'][i],esc(a.hotel)+' · '+a.noce+(a.noce===1?' noc':' noce'))).join('')+note('Wariant bazowy. Pokoje i ceny czekają na potwierdzenie.')+row('plan','Szczegółowy program')),
+      two(box('<h2>Gdzie śpimy</h2>'+P.etapy.map((a,i)=>row(dayKey(D.days[[0,3,6][i]]),['6-9.11 · Chacras de Coria','9-12.11 · Valle de Uco','12-13.11 · Buenos Aires'][i],esc(B.o.hotele[i])+' · '+a.noce+(a.noce===1?' noc':' noce'))).join('')+note('Wybrany wariant. Pokoje i ceny czekają na potwierdzenie.')+row('plan','Szczegółowy program')),
         box('<h2>Przed drogą</h2>'+row('trasa','Mapa przejazdów')+row('hotele','Wszystkie hotele')+row('buenos','Buenos Aires')+row('przygotowania','Bagaż i przygotowania')+row('galeria','Galeria zdjęć')+'<a class="navitem" href="plan.ics" download>Kalendarz podróży (.ics) ↓</a>','next'));
   }
-  function day(i){
+  function day(i,B){
     const d=D.days[i];
     const rail=`<nav class="rail" aria-label="Plan podróży"><a href="#podroz">${icon('podroz')}Przegląd trasy</a>
       ${D.days.map((x,j)=>`<a href="#${dayKey(x)}" class="${x.anniv?'ann':''}" ${i===j?'aria-current="date"':''}><time>${esc(x.date)}</time>${names[j]}</a>`).join('')}</nav>`;
     const step=(j,prev)=>D.days[j]?`<a class="${prev?'prev':''}" href="#${dayKey(D.days[j])}" aria-label="${prev?'Poprzedni':'Następny'} dzień">${icon('arrow')}</a>`:'';
     return `<div class="guide">${rail}<article><div class="between trip-top"><div>${label(esc(d.dow)+' · '+esc(d.date)+'.2027')}${title(names[i])}</div>
       <div class="keys">Zmień dzień ${step(i-1,true)}${step(i+1,false)}</div></div>
-      ${two(box(label(esc(d.title))+`<p class="story">${esc(d.krotko||d.text)}</p>`+
-        table([['Nocleg',esc(d.noc)],['Wydatki dnia za parę',money(d.cost)]])+note('Szacunek bez noclegu, lotów i busa. Program uwzględnia bazowy wariant hoteli.')+
+      ${two(box(label(esc(d.title))+`<p class="story">${esc(d.krotko?d.krotko.replace(/^Nocleg[^.]+\.\s*/,''):d.text)}</p>`+
+        table([['Nocleg',esc(stay(i,B))],['Wydatki dnia za parę',money(d.cost)]])+note('Szacunek bez noclegu, lotów i busa. Pełny opis dnia przedstawia wariant bazowy.')+
         actions(link(fullDay(d),'Szczegóły dnia','primary'),link('trasa','Mapa przejazdów'))),
-        `<aside><figure>${image(d.img,'day-photo')}<figcaption>${credit(d.img)}</figcaption></figure>
+        `<aside><figure>${image(heroPhotos[i],'day-photo')}<figcaption>${credit(heroPhotos[i])}</figcaption></figure>
           ${row('rezerwacje','Terminy rezerwacji')}${row('koszty','Sprawdź koszt wyjazdu')}${i>5?row('przeloty','Loty i przesiadki'):''}</aside>`)}
       </article></div>`;
   }
@@ -209,41 +289,106 @@ window.UcoDesktop = { mount(options) {
         ${select('trip-variant','Hotele',hotels.map((n,i)=>[i,n]),B.cur)}</div>
         ${label('Plan · limit wyjazdu '+money(cfg.sufit))}<div class="prices"><strong>${money(b.razem)}</strong><b class="${b.razem>cfg.sufit?'warn':''}">${balance(b.razem,cfg.sufit)}</b></div>
         ${table(list.filter(x=>x[1]!==null && x[1]!==0).map(([k,n])=>[k,money(n)]))}
+        ${note('Maksymalnie na loty przy wybranych kosztach: '+money(limits(b,v.limit).room)+'.')}
         ${label('Przy ostatnich cenach lotów')}<h2>${c?amount(c,calc(B.o,B.np,c.price).razem):'Brak świeżej sumy'}</h2>
         ${note(esc(v.headline))}${link('przeloty','Zobacz wycenę lotów')}`),
-        box('<h2>Porównaj hotele</h2>'+note('Koszt całego wyjazdu z lotami za '+money(b.loty)+' za parę. Limit lotów wynosi '+money(v.limit)+'.'+(b.loty>v.limit?' Symulacja powyżej limitu. Nie kupujemy.':''))+
+        box('<div class="between"><h2>Porównaj hotele</h2><button id="simulate">'+icon('settings')+'Symuluj</button></div>'+note('Koszt całego wyjazdu z lotami za '+money(b.loty)+' za parę. Limit lotów wynosi '+money(v.limit)+'.'+(b.loty>v.limit?' Symulacja powyżej limitu. Nie kupujemy.':''))+
           '<div class="variants">'+choices+'</div>'+note('Każdy wariant obejmuje noc w Palermo. Sprawdź polisę, dojazdy, wybór miejsc i eSIM.')+
           row('budzet','Pełny budżet i scenariusze lotów')+row('own-costs','Własne wyceny')+row('upgrade','Wybierz dodatki')+row('grupa','Uzgodnij wariant z grupą'),'next'));
   }
   function group(){
-    const pendingList=pending();
-    return title('Ustalenia grupy')+note('Wybory na tym urządzeniu są lokalne. Wspólne odpowiedzi par znajdziesz w ankiecie.')+
-      two(box('<h2>Otwarte decyzje</h2>'+(pendingList.map(x=>row('dec-'+x.id,esc(x.t),date(x.do))).join('')||note('Wszystko ustalone.'))+
+    const left=pending(),saved=P.decyzje.filter(x=>x.stan!=='zamknieta' && done(x.id));
+    return title('Ustalenia i rezerwacje')+note('Wybierz sprawę, żeby zapisać decyzję w tej przeglądarce. Odpowiedzi innych par są w ankiecie.')+
+      two(box('<h2>Do ustalenia ('+left.length+')</h2>'+decisionRows(left)+
+        (saved.length?'<h3>Zapisane na tym urządzeniu</h3>'+decisionRows(saved):'')+
         actions('<a class="primary" href="skrot.html">Ankieta dla par '+icon('arrow')+'</a>',link('decyzje','Wszystkie decyzje'))),
-      box('<h2>Co rezerwować</h2>'+note('Do zakupu biletów tylko z bezpłatną anulacją.')+
-        P.rezerwacje.map((x,i)=>`<details><summary>${esc(x.k)}${document.querySelector('[data-r="'+i+'"]')?.checked?' · odhaczone':''}</summary>
-          <p>${date(x.od)} - ${date(x.do)}</p>${note(esc(x.krotko))}</details>`).join('')+
+      box('<h2>Rezerwacje</h2>'+note('Przed zakupem lotów wybieraj tylko oferty z bezpłatną anulacją. Zaznaczenie zapisuje lokalny status zadania.')+
+        P.rezerwacje.map((x,i)=>`<div class="reserve"><input type="checkbox" aria-label="${esc(x.k)}" id="trip-book-${i}" data-book="${i}" ${document.querySelector('[data-r="'+i+'"]')?.checked?'checked':''}>
+          <details><summary>${esc(x.k)}<small>${shortDate(x.od)} - ${shortDate(x.do)} ${x.do.slice(0,4)}</small></summary>${note(esc(x.krotko))}</details></div>`).join('')+
         row('rezerwacje','Pełna lista rezerwacji')+row('os','Oś czasu i zadania')+row('decyzje','Płatności i podsumowanie dla par'),'next'));
   }
+  // Previews do not change the stored plan. Decisions are committed only by the explicit save action.
+  const sheet=document.createElement('dialog');
+  sheet.className='trip-ui editor';
+  sheet.setAttribute('aria-labelledby','sheet-title');
+  app.before(sheet);
+  function openSheet(title,body){
+    sheet.innerHTML=`<div class="between"><h2 id="sheet-title">${title}</h2><button aria-label="Zamknij" data-close>${icon('close')}</button></div>${body}`;
+    sheet.showModal();
+  }
+  function simulate(){
+    const B=budget(),limit=cfg.okazja*2;
+    const select=(id,label,options,selected)=>`<label>${label}<select id="${id}">${options.map(([k,t])=>`<option value="${k}" ${k===selected?'selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
+    openSheet('Ile możemy zapłacić za loty?',`
+      ${note('Symulacja dla pary. Zmiany tutaj nie nadpisują planu ani ustaleń grupy.')}
+      <div class="switch">${select('try-pairs','Liczba par',P.grupa.opcje.map(n=>[n,n+' pary']),B.np)}
+      ${select('try-hotels','Wariant hoteli',hotels.map((t,i)=>[i,t]),B.cur)}</div>
+      <label>Cena wszystkich lotów za parę
+        <output id="try-fare"></output>
+        <input aria-label="Cena wszystkich lotów za parę w złotych" id="try-price" type="range" min="0" max="${limit*2}" step="50" value="${limit}">
+      </label>
+      <div id="try-result" aria-live="polite"></div>
+      ${actions(link('koszty','Otwórz mój budżet','primary'),'<button data-close>Zamknij</button>')}`);
+    function recalculate(){
+      const fare=+byId('try-price').value;
+      const b=calc(D.hotels[+byId('try-hotels').value],+byId('try-pairs').value,fare);
+      const {room,available,fixed}=limits(b,limit);
+      byId('try-fare').textContent=money(fare);
+      byId('try-result').innerHTML=table([['Pobyt, transport i rezerwa',money(fixed)],['Cała podróż',money(b.razem)],['Budżet '+money(cfg.sufit),balance(b.razem,cfg.sufit)]])+
+        `<div class="estimate"><small>Maksymalna cena lotów dla pary</small><b>${money(room)}</b>
+        ${note(available<0?'Koszt pobytu już przekracza budżet.':fare>limit?'Cena lotów przekracza stały limit '+money(limit)+'.':fare>room?'Przy lotach za '+money(fare)+' wyjazd przekracza budżet.':'Ten wariant mieści się w obu limitach.')}</div>`;
+    }
+    sheet.oninput=recalculate;recalculate();
+  }
+  function choose(id){
+    const x=P.decyzje.find(item=>item.id===id);
+    const original=byId('dec-'+id);
+    const choices=Array.from(original.querySelectorAll('input'));
+    const current=choices.findIndex(c=>c.checked);
+    const checkbox=x.wybor===false;
+    openSheet(esc(x.t),`
+      ${note('Termin ustalenia to '+date(x.do)+'. Zapis tylko na tym urządzeniu.'+(id==='pary'||id==='hotele'?' Wybór zmienia też budżet.':''))}
+      <form>${(checkbox?[['Ustalone',x.rek]]:x.opcje).map(([name,detail],i)=>
+        `<label class="pick-option"><input type="${checkbox?'checkbox':'radio'}" name="picked" value="${i}" ${i===current?'checked':''} ${checkbox?'':'required'}>
+          <span>${esc(name)}<small>${esc(detail)}</small></span></label>`).join('')}
+        ${actions('<button class="primary" type="submit">Zapisz wybór</button>',link('dec-'+id,'Szczegóły decyzji'))}
+      </form>`);
+    sheet.oninput=null;
+    sheet.querySelector('form').onsubmit=e=>{
+      e.preventDefault();
+      const chosen=sheet.querySelector('input:checked');
+      sheet.close();
+      if(checkbox){if(!!chosen!==choices[0].checked)choices[0].click()}
+      else choices[+chosen.value].click();
+      update();
+      const next=panel.querySelector('.decision');
+      if(next)next.focus({preventScroll:true});
+    };
+  }
+  sheet.onclick=e=>{if(e.target.closest('[data-close],a'))sheet.close()};
   const pages={start:home,przeloty:flights,podroz:plan,koszty:costs,grupa:group};
   if(getComputedStyle(heading).display!=='none'){
     heading.remove(); panel.remove(); search.remove(); return;
   }
   const query=search.querySelector('input'), results=byId('trip-results');
   let active='',dayIndex=-1,previous='',selected=-1;
-  function update(){
-    if(!active)return;
+  function markup(){
     const B=budget(),monitor=window.__lotyM;
     const v=window.UcoFlights.projection(monitor,rules,cfg);
     const status=monitor?.raport?.sprawdzono?(v.report.current?'Raport lotów':'Raport archiwalny')+' · '+stamp(monitor.raport.sprawdzono):
       monitor===undefined?'Wczytuję zapisane ceny…':monitor===null?'Nie udało się odczytać monitora':'Brak raportu lotów';
     const refresh=byId('finder-refresh')?'<button id="trip-refresh" title="Pobierz zapisany raport bez uruchamiania skanu">Odśwież dane</button>':'';
-    const html=`<div class="top"><span role="status">${status}${refresh}</span><div>
-      <a href="skrot.html">Ankieta dla par</a> · <a href="#pelny-plan">Pełny plan</a> · <button id="trip-index">Wszystkie sekcje</button></div></div>
-      ${dayIndex>=0?day(dayIndex):pages[active](v,B)}
+    const html=`<div class="top"><div><b>${menu[active]}</b><span role="status">${status}${refresh}</span></div>
+      <div><button id="trip-index">Wszystkie sekcje</button><a href="skrot.html">${icon('grupa')}Ankieta dla par</a></div></div>
+      ${dayIndex>=0?day(dayIndex,B):pages[active](v,B)}
       <div class="end"><a href="#trasa">Mapa</a><a href="#hotele">Hotele</a><a href="#buenos">Buenos Aires</a><a href="#przygotowania">Przygotowania</a><a href="#galeria">Galeria</a>
       <a href="plan.ics" download>Kalendarz (.ics)</a><a href="#trip-tools">Druk i źródła</a><a href="../index.html#/">Archiwum kierunków</a>
-      <details><summary>Autorzy zdjęć i licencje</summary>${[D.hero,...D.days.map(d=>d.img)].map(p=>'<p>'+credit(p)+'</p>').join('')}</details></div>`;
+      <details><summary>Autorzy zdjęć i licencje</summary>${[cover,...heroPhotos,...D.days.map(d=>d.img)].map(p=>'<p>'+credit(p)+'</p>').join('')}</details></div>`;
+    return html;
+  }
+  function update(){
+    if(!active)return;
+    const html=markup();
     if(html===previous)return;
     const focus=content.contains(document.activeElement)?document.activeElement.id:'';
     const opened=Array.from(content.querySelectorAll('details'),x=>x.open);
@@ -254,6 +399,7 @@ window.UcoDesktop = { mount(options) {
   }
   app.querySelector('footer').id='trip-tools';
   function navigate(){
+    if(sheet.open)sheet.close();
     const id=location.hash.slice(1)||'start', target=byId(id);
     const available=wide.matches;
     document.body.classList.toggle('has-trip',available);
@@ -262,23 +408,33 @@ window.UcoDesktop = { mount(options) {
     const wasHidden=document.body.classList.contains('trip-summary');
     document.body.classList.toggle('trip-summary',!!active);
     const section=target?.closest('section.blk')?.id;
-    const current=active||({loty:'przeloty',budzet:'koszty',decyzje:'grupa',plan:'podroz',trasa:'podroz',hotele:'podroz',buenos:'podroz',galeria:'podroz',przygotowania:'podroz'})[section];
+    const leavingDetail=document.body.classList.contains('trip-detail');
+    const standalone=available && Object.hasOwn(localMenu,id);
+    document.body.classList.toggle('trip-detail',standalone);
+    app.querySelector('.trip-visible')?.classList.remove('trip-visible');
+    if(standalone)target.classList.add('trip-visible');
+    const current=active||(Object.hasOwn(localMenu,section)?section:null)||({loty:'przeloty',budzet:'koszty',decyzje:'grupa',plan:'podroz',trasa:'podroz',hotele:'podroz',buenos:'podroz',galeria:'podroz',przygotowania:'podroz'})[section];
     heading.querySelectorAll('nav a').forEach(a=>{
       if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
     });
     document.querySelector('.skip').onclick=active?e=>{e.preventDefault();panel.focus();window.scrollTo(0,0)}:null;
-    document.title=(dayIndex>=0?names[dayIndex]:menu[current]||'Valle de Uco')+' · Argentyna 2027';
+    document.title=(dayIndex>=0?names[dayIndex]:menu[current]||localMenu[current]||'Valle de Uco')+' · Argentyna 2027';
     if(active){
-      if(!previous||!wasHidden||panel.dataset.route!==id){previous='';content.replaceChildren()}
+      if(!wasHidden||panel.dataset.route!==id){previous='';content.replaceChildren()}
       panel.dataset.route=id;
       update();
       panel.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});
     }else{
       if(search.open)search.close();
       if(wasHidden){previous='';content.replaceChildren()}
-      if(wasHidden)window.dispatchEvent(new Event('uco-map-visible'));
+      if(wasHidden||id==='trasa')window.dispatchEvent(new Event('uco-map-visible'));
       if(!available && Object.hasOwn(aliases,id))byId(aliases[id])?.scrollIntoView({behavior:'instant'});
-      else if(available && target && (wasHidden||id==='pelny-plan'))target.scrollIntoView({behavior:'instant'});
+      else if(available && target && (wasHidden||leavingDetail||id==='pelny-plan')){
+        target.scrollIntoView({behavior:'instant'});
+        if(leavingDetail)requestAnimationFrame(()=>{
+          if(location.hash==='#'+id)target.scrollIntoView({behavior:'instant'});
+        });
+      }
     }
   }
   const norm=t=>t.toLowerCase().replaceAll('ł','l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
@@ -298,6 +454,11 @@ window.UcoDesktop = { mount(options) {
   search.querySelector('button').onclick=()=>search.close();
   results.onclick=e=>{if(e.target.closest('a'))search.close()};
   panel.onchange=e=>{
+    if(e.target.hasAttribute('data-book')){
+      const original=document.querySelector('[data-r="'+e.target.dataset.book+'"]');
+      if(original && original.checked!==e.target.checked)original.click();
+      update();
+    }
     if(e.target.id==='trip-count')setPairs(+e.target.value);
     if(e.target.id==='trip-variant')setHotel(+e.target.value);
   };
@@ -315,13 +476,22 @@ window.UcoDesktop = { mount(options) {
     if(trigger?.disabled){trigger.disabled=false;trigger.textContent=window.__lotyM?'Odświeżono · sprawdź ponownie':'Spróbuj ponownie'}
   });
   panel.onclick=e=>{
+    if(e.target.closest('#simulate'))simulate();
+    const pick=e.target.closest('[data-pick]');
+    if(pick)choose(pick.dataset.pick);
+    const tile=e.target.closest('[data-preview]');
+    if(tile){
+      preview=+tile.dataset.preview;
+      panel.querySelectorAll('[data-preview]').forEach(x=>x.setAttribute('aria-pressed',String(x===tile)));
+      byId('preview-day').innerHTML=dayPreview(budget());
+    }
     if(e.target.closest('#trip-refresh'))refreshPrices();
     const button=e.target.closest('[data-hotel]');
     if(button)setHotel(+button.dataset.hotel);
     if(e.target.closest('#trip-index'))find();
   };
   document.addEventListener('keydown',e=>{
-    if(!wide.matches||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||!byId('lb').hidden)return;
+    if(!wide.matches||sheet.open||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||!byId('lb').hidden)return;
     if(search.open){
       if(e.target!==query)return;
       const found=[...results.querySelectorAll('a')];

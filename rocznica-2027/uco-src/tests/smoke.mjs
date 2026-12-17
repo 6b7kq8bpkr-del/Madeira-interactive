@@ -654,6 +654,31 @@ for (const [width, colorScheme] of [[1366,'light'], [1024,'dark']]) {
   const mainPrice = () => pg.locator('.fares strong').innerText().then(s=>s.replace(/\s/g,''));
   if (await mainPrice()!=='8400zł' || await pg.locator('.tiles').evaluate(el=>el.getBoundingClientRect().bottom>innerHeight))
     fail(where,'brak oferty za parę lub dni poza pierwszym ekranem');
+  // Przymiarka ma być odwracalna, dopiero zapis decyzji zmienia wspólne ustawienia widoków.
+  const initial=await pg.evaluate(()=>window.__bud());
+  await pg.click('[data-preview="6"]');
+  if(!await pg.isVisible('#preview-day a[href="#dzien-12"]'))fail(where,'podgląd dnia prowadzi pod inny adres');
+  await pg.click('#simulate');
+  await pg.selectOption('#try-pairs','2');
+  await pg.selectOption('#try-hotels','2');
+  const limits=await pg.evaluate(()=>{
+    const x=window.UCO.prog, h=window.UCO.hotels[2].b;
+    const transfer=Math.round(x.grupa.transport_usd[2]*x.budzet.kursy.USD/20)*10;
+    const rest=h.razem-h.loty-h.auto_transfery+transfer;
+    return {room:Math.min(2*x.budzet.okazja,x.budzet.sufit-rest),shown:+document.querySelector('.estimate b').textContent.replace(/\D/g,'')};
+  });
+  if(limits.shown!==limits.room)fail(where,'symulator nie uwzględnia obu limitów');
+  await pg.keyboard.press('Escape');
+  if(await pg.evaluate(b=>JSON.stringify(b)!==JSON.stringify(window.__bud()),initial))fail(where,'symulacja nadpisała budżet');
+  await pg.click('#pick-pary');
+  await pg.check('.editor input[value="0"]');
+  await pg.click('.editor [type="submit"]');
+  if(await pg.evaluate(()=>window.__bud().np!==2 || !document.querySelector('#dec-pary input[value="2"]').checked))fail(where,'wybór grupy nie zmienił obu widoków');
+  await nav('grupa');
+  await pg.check('#trip-book-0');
+  if(!await pg.locator('#rezerwacje [data-r="0"]').first().isChecked())fail(where,'zadanie rezerwacji nie trafiło do pełnej listy');
+  await pg.uncheck('#trip-book-0');
+  await nav('start');
   await pg.click('.annlink');
   await pg.waitForSelector('.rail [aria-current][href="#dzien-10"]');
   await pg.keyboard.press('ArrowLeft');
