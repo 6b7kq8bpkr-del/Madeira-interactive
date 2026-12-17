@@ -2,7 +2,7 @@
 
 ## Tryb mieszany od 4.12.2026
 
-Nowa zgoda użytkownika zastępuje wcześniejszy zakaz API. Warszawa-Buenos-Warszawa: jedna sonda dziennie, naprzemiennie oba dopuszczalne wyloty, maks. 3 zapytania dziennie i 60 miesięcznie. Tylko wynik do 6600 zł za parę rozwijamy o powrót i wspólną ofertę linii (próg sprawdzania, nie cel). Test 4.12: 1 zapytanie bez wyników; bezpłatny kalendarz Google kończy się 29.10.2027. API czeka na potwierdzenie wszystkich listopadowych dat w kalendarzu. Sprawdź kalendarz bezpłatnie, a po rzeczywistym otwarciu dat zaktualizuj granicę w wyszukiwarka.json i opublikuj. Nie włączaj sond poza kalendarzem. Po błędzie pierwszej sondy 7 dni przerwy API. Formularze linii, fora i promocje pozostają w rytmie czterech kontroli dziennie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
+Nowa zgoda użytkownika zastępuje wcześniejszy zakaz API. Warszawa-Buenos-Warszawa: jedna sonda dziennie, naprzemiennie oba dopuszczalne wyloty, maks. 3 zapytania dziennie i 60 miesięcznie. Tylko wynik do 6600 zł za parę rozwijamy o powrót i wspólną ofertę linii (próg sprawdzania, nie cel). Test 4.12: 1 zapytanie bez wyników; bezpłatny kalendarz Google kończy się 29.10.2027. API czeka na potwierdzenie wszystkich listopadowych dat w kalendarzu. Sprawdź kalendarz bezpłatnie, a po rzeczywistym otwarciu dat zaktualizuj granicę w wyszukiwarka.json i opublikuj. Nie włączaj sond poza kalendarzem. Po błędzie pierwszej sondy 7 dni przerwy API. Formularze linii, fora i promocje pozostają w codziennym skanie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
 
 ## Cel od 5.12.2026: cała podróż do 4500 zł/os.
 
@@ -14,9 +14,9 @@ Konfiguracja nowego produktu: `program.json.loty.monitoring.buenos`. Aktualne wy
 
 Nadal porównuj pełny chroniony WAW-MDZ / MDZ-BUE / BUE-WAW oraz rozbicia open-jaw. Pełne oferty zachowują `loty.json.oferty` i progi: 9000 zł cel, 9600 zł próg, 8000 zł super okazja za parę. Nie wpisuj ceny samego Buenos (bez krajowych) do tych wskaźników ani `raport.calosc`. Rozbicia pozostają w `porownanieRozbic`.
 
-## Intensywny harmonogram od 3.12.2026
+## Codzienna kontrola od 17.12.2026
 
-Jeden istniejący monitoring, cztery kontrole codziennie: **9:00, 13:00, 18:00 i 21:00 Europe/Warsaw**. Rano pełny przegląd formularzy KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas, dla obu dopuszczalnych wylotów. Pozostałe kontrole: odświeżenie najlepszej zgodnej oferty, nowych tropów oraz luk. Nie powtarzaj niezgodnego rozkładu ani blokady w kółko bez przesłanki zmiany.
+Jeden przebieg skilla loty-mendoza o 9:00 Europe/Warsaw, do 20 minut łącznie z zapisem i kontrolą publikacji. Najpierw oba dopuszczalne wyloty z Warszawy do Buenos i powrót, następnie krajowe oraz porównanie całej trasy. Korzystaj z przeglądarki, skanerów, regulaminów kodów i międzynarodowych forów. Zapisuj pominięte źródła i wracaj do nich w kolejnym skanie. Zgłaszaj też okazje na sam bilet główny.
 
 Każdy przebieg sprawdza nowe promocje linii oraz publiczne wpisy i komentarze opisanych niżej portali i forów od ostatniego odczytu. Rano pełne pokrycie, później nowe treści; po przerwie uzupełnij pominięty okres. Sprawdź okres podróży i sprzedaży, dostępność kodu rabatowego dla użytkownika, bagaż i dwa miejsca. Ceny z API traktuj jako tropy; potwierdzaj je bezpośrednio u linii. Porównywarki tylko pomocniczo dla konkretnego tropu, bez obowiązku dwóch rodzin. Partnerzy sprzedający te same rejsy nie są niezależnymi potwierdzeniami.
 
