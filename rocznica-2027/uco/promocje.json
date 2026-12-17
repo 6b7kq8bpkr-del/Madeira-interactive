@@ -1,7 +1,7 @@
 {
  "zaktualizowano": "2026-12-17",
  "nastepny": "2026-12-18",
- "status": "17.12.2026 po południu. RSS: 13 z 15 kanałów. FlyerTalk, Reddit, Travel-Dealz, Fly4free i Secret Flying bez okazji na nasze daty. Krajowe: PPAYJS26 wymaga Visa Personal Pay i podróży do 31.05.2027. Almundo reklamuje F-DOMESTICO80, zastosowanie na 6–12.11 niepotwierdzone. Bez potwierdzonego rabatu. Program świadczeń dla stopoveru obejmuje podróże do 30.04.2027.",
+ "status": "Skan 17.12.2026 po 14:45. RSS 13 z 15 kanałów. Publiczne fora i radary nie pokazały okazji na nasze daty. ITAFORVISA dotyczy wylotów z Buenos do 30.04.2027, JetSMART PPAYJS26 podróży do 31.05.2027. FLASH150 obejmuje inny rynek i luty 2027. Zastosowanie Almundo F-DOMESTICO80 na krajowych w listopadzie niepotwierdzone.",
  "zrodla": [
   "fly4free.pl (tag argentyna, Ameryka Południowa)",
   "forum fly4free.pl",
@@ -15,6 +15,30 @@
   "hotele: Mr & Mrs Smith (Casa de Uco), Chozos, Lares de Chacras, La Morada, Legado Mítico"
  ],
  "wpisy": [
+  {
+   "data": "2026-12-17",
+   "pasuje": "nie",
+   "zrodlo": "ITA Airways",
+   "tytul": "Visa ITAFORVISA - wyloty z Buenos do kwietnia",
+   "url": "https://www.ita-airways.com/ar/es/local-page/visa-deal.html",
+   "cena": "15% od taryfy bazowej, bez podatków i dopłat",
+   "trasa": "Wylot z Buenos Aires, loty własne ITA",
+   "terminy": "Zakup 14–17.12.2026, loty 10.01–30.04.2027, z wyłączeniami",
+   "bagaz": "Kabinowy w Light zgodnie z regulaminem kampanii",
+   "ocena": "Wymagana karta Visa. Kierunek wylotu i okres podróży nie pasują do naszego biletu."
+  },
+  {
+   "data": "2026-12-17",
+   "pasuje": "nie",
+   "zrodlo": "Lufthansa",
+   "tytul": "FLASH150 - inne kierunki i luty 2027",
+   "url": "https://www.lufthansa.com/de/en/local-page/flash-promotion-dec26",
+   "cena": "Do 150 EUR rabatu na taryfę bazową economy",
+   "trasa": "Wybrane kierunki spoza Argentyny, start z Niemiec",
+   "terminy": "Zakup 14–23.12.2026, podróż w lutym 2027",
+   "bagaz": "Zależny od wybranej taryfy",
+   "ocena": "Regulamin kampanii wyklucza naszą podróż z Warszawy do Buenos Aires."
+  },
   {
    "data": "2026-12-05",
    "zrodlo": "Fly4free.pl",
