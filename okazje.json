@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-17T06:48:42.143570+01:00",
+ "sprawdzono": "2026-12-17T13:58:41.750227+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -136,7 +136,7 @@
    "zrodlo": "Fly4free.com",
    "data": "2026-12-14",
    "kategoria": "Inne huby",
-   "priorytet": 70,
+   "priorytet": 64,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -148,7 +148,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "0619a158486fb33f",
@@ -157,28 +157,6 @@
    "url": "https://promociones-aereas.com.ar/2026/12/excelente-multidestino-roma-bangkok-con-equipaje-en-bodega-desde-bs-as-ita-md-p.html",
    "zrodlo": "Promociones Aéreas",
    "data": "2026-12-14",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 70,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji",
-    "Wzmianka o postoju lub trasie złożonej"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
-  },
-  {
-   "id": "0fe77ad40067100c",
-   "tytul": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
-   "opis": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly ba",
-   "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
-   "zrodlo": "Fly4free.com",
-   "data": "2026-12-09",
    "kategoria": "Doloty / informacje",
    "priorytet": 64,
    "dlaczego": [
@@ -191,8 +169,8 @@
    "status": "trop",
    "rodzaj": "oferta",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
   },
   {
    "id": "a7721cf61bdda46f",
@@ -213,19 +191,20 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-16T22:01:47.566233+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
-   "id": "77e6cb2cee3b35d3",
-   "tytul": "Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde Bs. As.",
-   "opis": "Hay Muy Buenas Tarifas de Vuelos a Bangkok, con Equipaje en Bodega 🛄, a partir de U$D 1.588 desde Bs. As. Vuelos operados por ITA con conexión en ROMA. IMPORTANTE: […] La entrada Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde",
-   "url": "https://promociones-aereas.com.ar/2026/12/bangkok-con-equipaje-en-bodega-desde-bs-as-ita-rt-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-14",
+   "id": "0fe77ad40067100c",
+   "tytul": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
+   "opis": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly ba",
+   "url": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+   "zrodlo": "Fly4free.com",
+   "data": "2026-12-09",
    "kategoria": "Doloty / informacje",
    "priorytet": 60,
    "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
+    "Wpis zawiera cenę lub zapowiedź promocji",
+    "Wzmianka o postoju lub trasie złożonej"
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
@@ -233,8 +212,8 @@
    "status": "trop",
    "rodzaj": "oferta",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "2f9d4f78101e7ec7",
@@ -373,6 +352,27 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "77e6cb2cee3b35d3",
+   "tytul": "Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde Bs. As.",
+   "opis": "Hay Muy Buenas Tarifas de Vuelos a Bangkok, con Equipaje en Bodega 🛄, a partir de U$D 1.588 desde Bs. As. Vuelos operados por ITA con conexión en ROMA. IMPORTANTE: […] La entrada Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde",
+   "url": "https://promociones-aereas.com.ar/2026/12/bangkok-con-equipaje-en-bodega-desde-bs-as-ita-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-14",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
    "id": "8a543837cd656511",
    "tytul": "¡Gana con la ubicación! Hoteles en Madrid 🛎️ super recomendados desde U$D 88 con opciones en cuotas 💃",
    "opis": "Tanto para quienes pudieron aprovechar las excelentes tarifas a Madrid, como para aquellos que estén próximos a viajar, les dejamos muy buenas tarifas para éstos excelentes hoteles en la Capital […] La entrada ¡Gana con la ubicación! Hotele",
@@ -412,28 +412,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
-  },
-  {
-   "id": "e9cf2a93989ec496",
-   "tytul": "Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta 3 cuotas o super recomendados con muy buena ubicación",
-   "opis": "Les dejamos los mejores precios que encontramos de 2 hoteles muy bien ubicados en Roma que se pueden abonar en cuotas. Tienen tarifa con impuestos incluidos, hay otros precios más […] La entrada Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-02",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 50,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -525,28 +504,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
-  },
-  {
-   "id": "cf15f9862801b0bc",
-   "tytul": "LAST MINUTE - Egipt, Marsa Alam, All Inclusive (15 gru - 18 gru 2026)",
-   "opis": "899zł - Itaka Idealne miejsce na beztroski i komfortowy wypoczynek. Położony w spokojnej okolicy, tuż przy pięknej i rozległej piaszczystej plaży, oferuje znakomitą jakość usług i doskonały serwis. Na miejscu są 3 baseny i 4 brodziki dla dz",
-   "url": "https://www.pepper.pl/promocje/last-minute-egipt-marsa-alam-all-inclusive-15-gru-18-gru-2026-1415219",
-   "zrodlo": "Pepper.pl",
-   "data": "2026-12-14",
-   "kategoria": "Inne huby",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-14T14:59:13.723723+01:00",
-   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -680,6 +638,28 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
    "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
+  },
+  {
+   "id": "e9cf2a93989ec496",
+   "tytul": "Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta 3 cuotas o super recomendados con muy buena ubicación",
+   "opis": "Les dejamos los mejores precios que encontramos de 2 hoteles muy bien ubicados en Roma que se pueden abonar en cuotas. Tienen tarifa con impuestos incluidos, hay otros precios más […] La entrada Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-02",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "wpis starszy niż 14 dni"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-03T14:46:02.666588+01:00"
   },
   {
    "id": "f02b896d1f1b3ffb",
@@ -882,6 +862,27 @@
    "ostatniOdczyt": "2026-11-26T22:29:06.022588+01:00"
   },
   {
+   "id": "cf15f9862801b0bc",
+   "tytul": "LAST MINUTE - Egipt, Marsa Alam, All Inclusive (15 gru - 18 gru 2026)",
+   "opis": "899zł - Itaka Idealne miejsce na beztroski i komfortowy wypoczynek. Położony w spokojnej okolicy, tuż przy pięknej i rozległej piaszczystej plaży, oferuje znakomitą jakość usług i doskonały serwis. Na miejscu są 3 baseny i 4 brodziki dla dz",
+   "url": "https://www.pepper.pl/promocje/last-minute-egipt-marsa-alam-all-inclusive-15-gru-18-gru-2026-1415219",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-14",
+   "kategoria": "Inne huby",
+   "priorytet": 29,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-14T14:59:13.723723+01:00",
+   "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
+  },
+  {
    "id": "3f837f1ea6664a40",
    "tytul": "Los franceses llevaron Alerta aeropuerto a otro nivel: los tripulantes tuvieron que anotar quienes no quisieron cenar",
    "opis": "Hace una semana los tripulantes de un vuelo de Air France entre Sao Paulo y París recibieron instrucciones de la policía francesa: anotar quien no aceptó la cena del vuelo. Esto reportaron los medios brasileños con el AF459. Al bajar en el ",
@@ -900,7 +901,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "6ed5b332f4b0ee26",
@@ -921,28 +922,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
-  },
-  {
-   "id": "63c8822989abdda2",
-   "tytul": "Wakacje Egipt All Hotel MG Alexander The Great",
-   "opis": "1 099zł - Itaka • Hotel 4-gwiazdkowy • Położony tuż przy prywatnej plaży Wylot KTW Najlepsza cena w tym wariancie: 12 gru - 19 gru 2026 (8 dni, 7 noclegów)",
-   "url": "https://www.pepper.pl/promocje/wakacje-egipt-all-hotel-mg-alexander-the-great-1411862",
-   "zrodlo": "Pepper.pl",
-   "data": "2026-12-09",
-   "kategoria": "Inne huby",
-   "priorytet": 29,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-09T12:16:09.474013+01:00",
-   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "744d55ebb2d332bf",
@@ -963,7 +943,28 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
+  },
+  {
+   "id": "63c8822989abdda2",
+   "tytul": "Wakacje Egipt All Hotel MG Alexander The Great",
+   "opis": "1 099zł - Itaka • Hotel 4-gwiazdkowy • Położony tuż przy prywatnej plaży Wylot KTW Najlepsza cena w tym wariancie: 12 gru - 19 gru 2026 (8 dni, 7 noclegów)",
+   "url": "https://www.pepper.pl/promocje/wakacje-egipt-all-hotel-mg-alexander-the-great-1411862",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-09",
+   "kategoria": "Inne huby",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-09T12:16:09.474013+01:00",
+   "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -1204,7 +1205,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "5081fcd48ae9d1f0",
@@ -1225,7 +1226,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "9edaa52b85bc9141",
@@ -1246,28 +1247,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
-  },
-  {
-   "id": "2529eb9fd49a0d9b",
-   "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
-   "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
-   "url": "https://www.sirchandler.com.ar/2026/12/plus-ultra-como-avanzan-los-reintegros-de-los-pasajes/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-09",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-17T06:48:42.143570+01:00"
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "83b4fff6e77b2325",
@@ -1361,6 +1341,27 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
    "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+  },
+  {
+   "id": "2529eb9fd49a0d9b",
+   "tytul": "Plus Ultra: ¿cómo avanzan los reintegros de los pasajes?",
+   "opis": "En estos días varios lectores reportaron que les devolvieron los pagos hechos a Plus Ultra por agencias de viaje internacionales. Lo pagado menos las comisiones de la agencia en si por lo que entiendo Otros lectores con pagos mediantes agen",
+   "url": "https://www.sirchandler.com.ar/2026/12/plus-ultra-como-avanzan-los-reintegros-de-los-pasajes/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "f12d7b3c261dd84a",
@@ -1560,27 +1561,6 @@
    "ostatniOdczyt": "2026-12-06T08:27:49.527301+01:00"
   },
   {
-   "id": "14c46c0949ebae8f",
-   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
-   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego",
-   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-02",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
-   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
-  },
-  {
    "id": "79f971e9dfa31e00",
    "tytul": "Madrid + Roma a partir de U$D 1.172 desde Buenos Aires con Carry On y 2 de 3 tramos directos 🎉🥳",
    "opis": "Hay muy buenas tarifas de vuelos desde Buenos Aires a Madrid, Madrid a Roma y Roma a Buenos Aires a partir de U$D 1.172, ida y vuelta. MUY IMPORTANTE: cuando […] La entrada Madrid + Roma a partir de U$D 1.172 desde Buenos Aires con Carry On",
@@ -1595,7 +1575,8 @@
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem",
+    "wpis starszy niż 14 dni"
    ],
    "status": "trop",
    "rodzaj": "oferta",
@@ -1771,50 +1752,6 @@
    "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
-   "id": "efa467e4bfed6c96",
-   "tytul": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
-   "opis": "Bajó Madrid: Hay Vuelos a partir de U$D 843 desde Aeroparque, operados por Avianca, con Conexión y Carry On. La entrada Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque se publicó primero en Promociones Aéreas .",
-   "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-09",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 14,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": true,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
-   "id": "56d6f5857aae82d6",
-   "tytul": "Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque",
-   "opis": "Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 860 finales, ida y vuelta. Tramos con Conexión y Carry On incluido. Lindas fechas 😎 Aerolínea: […] La entrada Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-09",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 14,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": true,
-   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
-   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
-  },
-  {
    "id": "651592428c28ffcc",
    "tytul": "KLM bajará una frecuencia semanal durante tres meses de 2027",
    "opis": "KLM dejará el vuelo diario entre Amsterdam y Ezeiza, con la continuación a Santiago de Chile durante poco más de tres meses de 2027. Esto será en la temporada alta del hemisferio norte y sería por limitación de flota. Las fechas informadas",
@@ -1858,6 +1795,50 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-27T09:26:15.707049+01:00"
+  },
+  {
+   "id": "efa467e4bfed6c96",
+   "tytul": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
+   "opis": "Bajó Madrid: Hay Vuelos a partir de U$D 843 desde Aeroparque, operados por Avianca, con Conexión y Carry On. La entrada Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque se publicó primero en Promociones Aéreas .",
+   "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 10,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
+  },
+  {
+   "id": "56d6f5857aae82d6",
+   "tytul": "Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On desde Aeroparque",
+   "opis": "Siguen las buenas tarifas de Vuelos a Madrid, desde Aeroparque, a partir de U$D 860 finales, ida y vuelta. Tramos con Conexión y Carry On incluido. Lindas fechas 😎 Aerolínea: […] La entrada Vuelos a Madrid 🪭 a partir de U$D 860 con Carry On",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-09",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 10,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": true,
+   "pierwszyOdczyt": "2026-12-10T03:58:41.123411+01:00",
+   "ostatniOdczyt": "2026-12-10T03:58:41.123411+01:00"
   },
   {
    "id": "ce7365b922cbb1b2",
@@ -1945,6 +1926,27 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "14c46c0949ebae8f",
+   "tytul": "Europa sigue probando que hacer en migraciones y lanzará una aplicación para usar antes de la llegada",
+   "opis": "La Unión Europea dio un nuevo paso hacia la digitalización de los controles migratorios pero no se puede saber si es el definitivo, luego de meses donde el EES no se logra implementar en su totalidad. El EES es parte fundamental para luego",
+   "url": "https://www.sirchandler.com.ar/2026/12/europa-sigue-probando-que-hacer-en-migraciones-y-lanzara-una-aplicacion-para-usar-antes-de-la-llegada/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-02",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-03T08:12:23.410531+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "5d37a8a4394fea6d",
@@ -2331,14 +2333,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-17T06:48:42+01:00",
+  "sprawdzono": "2026-12-17T13:58:41+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2346,7 +2348,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2354,7 +2356,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2362,7 +2364,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2370,7 +2372,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2378,7 +2380,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2387,7 +2389,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2395,7 +2397,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -2404,23 +2406,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
-    "wpisy": 35,
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
+    "wpisy": 23,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
-    "wpisy": 67,
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
+    "wpisy": 64,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2428,7 +2430,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2436,7 +2438,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2444,7 +2446,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2452,7 +2454,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-17T06:48:42+01:00",
+    "sprawdzono": "2026-12-17T13:58:41+01:00",
     "wpisy": 20,
     "ok": true
    }
