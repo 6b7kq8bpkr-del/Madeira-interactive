@@ -1586,11 +1586,11 @@
    ],
    [
     "Promocje i kody",
-    "RSS odczytał 13 z 15 kanałów, bez dopasowanej promocji. Program świadczeń dla stopoveru obejmuje podróże do 30.04.2027. Google Flights kończy się na 11.11.2027, więc próba obyła się bez SerpApi."
+    "RSS: 13 z 15 kanałów. FlyerTalk, Reddit, Travel-Dealz, Fly4free i Secret Flying bez okazji na nasze daty. Krajowe: PPAYJS26 wymaga Visa Personal Pay i podróży do 31.05.2027. Almundo reklamuje F-DOMESTICO80, zastosowanie na 6–12.11 niepotwierdzone. Bez potwierdzonego rabatu."
    ],
    [
     "Zakres próby",
-    "Próba 17.12: zapis po 18 min 13 s od startu, w tym przerwa na restart. Trzy równoległe skany alternatywnych linii, promocji i forów bez wyników przed zapisem. Formularza Aerolíneas po restarcie nie odczytano."
+    "Próba 17.12: zapis po 18 min 13 s od startu, w tym przerwa na restart. Wyniki skanu forów i kodów dopisano po pierwszym zapisie. Alternatywne formularze linii i część kampanii pozostają bez ponownego odczytu."
    ]
   ],
   "teraz": [
@@ -1638,6 +1638,18 @@
    {
     "label": "NBP",
     "url": "https://api.nbp.pl/api/exchangerates/rates/B/ARS/?format=json"
+   },
+   {
+    "label": "FlyerTalk",
+    "url": "https://www.flyertalk.com/forum/argentina/310939-buenos-aires-eze-ultimate-q-thread-29-printerfriendly.html"
+   },
+   {
+    "label": "Almundo - kody krajowe",
+    "url": "https://almundo.com.ar/vuelos/ofertas/vuelos-en-oferta"
+   },
+   {
+    "label": "JetSMART - regulamin PPAYJS26",
+    "url": "https://assets-us-01.kc-usercontent.com/b2956330-c34f-0064-2c6f-27bd5c0147fc/c10543e7-30a0-4e32-b86f-b18436466096/BBLL_Personal%20pay_PC_PPAYJS26_dom_inter_4_12_2026_AR.pdf#page=1"
    }
   ]
  },
