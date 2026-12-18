@@ -1,7 +1,7 @@
 {
- "zaktualizowano": "2026-12-17",
- "nastepny": "2026-12-18",
- "status": "Skan 17.12.2026 po 14:45. RSS 13 z 15 kanałów. Publiczne fora i radary nie pokazały okazji na nasze daty. ITAFORVISA dotyczy wylotów z Buenos do 30.04.2027, JetSMART PPAYJS26 podróży do 31.05.2027. FLASH150 obejmuje inny rynek i luty 2027. Zastosowanie Almundo F-DOMESTICO80 na krajowych w listopadzie niepotwierdzone.",
+ "zaktualizowano": "2026-12-18",
+ "nastepny": "2026-12-19",
+ "status": "Brak potwierdzonego rabatu na listopad 2027. Kod Almundo F-DOMESTICO80 na JetSMART ma przykłady tylko do czerwca. Promocja Aerolíneas na krajowe obejmuje podróże do 30.06.2027.",
  "zrodla": [
   "fly4free.pl (tag argentyna, Ameryka Południowa)",
   "forum fly4free.pl",
@@ -16,6 +16,30 @@
  ],
  "wpisy": [
   {
+   "data": "2026-12-18",
+   "pasuje": "nie",
+   "zrodlo": "Promociones Aéreas / Almundo",
+   "tytul": "JetSMART - F-DOMESTICO80 na wybrane loty krajowe",
+   "url": "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
+   "cena": "10% do 80 000 ARS według wpisu",
+   "trasa": "Argentyna, w tym Mendoza",
+   "terminy": "Wpis z 17.12.2026, przykłady do czerwca 2027",
+   "bagaz": "Kabinowy niepotwierdzony",
+   "ocena": "Sprawdzono 18.12 o 09:12 CET. Bez potwierdzenia warunków na 6 i 12 listopada 2027. Nie odliczamy rabatu."
+  },
+  {
+   "data": "2026-12-18",
+   "pasuje": "nie",
+   "zrodlo": "Aerolíneas Argentinas",
+   "tytul": "10% na wybrane loty krajowe do czerwca",
+   "url": "https://www.aerolineas.com.ar/viaja-con-descuento",
+   "cena": "10% rabatu na wybranych trasach",
+   "trasa": "Argentyna, w tym Mendoza",
+   "terminy": "Podróże 15.12.2026 - 30.06.2027",
+   "bagaz": "Zależny od taryfy",
+   "ocena": "Poza terminem podróży. Bez odliczenia rabatu."
+  },
+  {
    "data": "2026-12-17",
    "pasuje": "nie",
    "zrodlo": "ITA Airways",
@@ -25,7 +49,7 @@
    "trasa": "Wylot z Buenos Aires, loty własne ITA",
    "terminy": "Zakup 14–17.12.2026, loty 10.01–30.04.2027, z wyłączeniami",
    "bagaz": "Kabinowy w Light zgodnie z regulaminem kampanii",
-   "ocena": "Wymagana karta Visa. Kierunek wylotu i okres podróży nie pasują do naszego biletu."
+   "ocena": "Wymagana karta Visa. Kierunek wylotu i okres podróży nie pasują do naszego biletu. Oferta wygasła 17.12."
   },
   {
    "data": "2026-12-17",

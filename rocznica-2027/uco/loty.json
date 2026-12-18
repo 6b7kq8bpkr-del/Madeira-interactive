@@ -1,7 +1,7 @@
 {
- "zaktualizowano": "2026-12-17",
- "status": "17.12 po 14:48 KLM potwierdził 12 022,10 zł za parę z podręcznym, bez zmiany od poprzedniego odczytu. Z poranną ceną Aerolíneas to 13 413,25 zł za loty przed transferem AEP–EZE. W skanie brak zgodnego pełnego biletu i potwierdzonego rabatu na listopad 2027.",
- "nastepny": "2026-12-18",
+ "zaktualizowano": "2026-12-18",
+ "status": "Stan na 18.12.2026. Czekamy na tańsze loty. KLM za samo Buenos kosztuje 12 078,92 zł za parę, o 56,82 zł więcej niż wczoraj. To już o 3 078,92 zł ponad limit całej trasy. Brakuje aktualnej ceny krajowych z kabinowymi. Nie potwierdzono kompletu do 9 000 zł.",
+ "nastepny": "2026-12-19",
  "prog": 4500,
  "cel": 4500,
  "serie": [
@@ -684,9 +684,28 @@
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
    "uwaga": "KLM: bilet samego Buenos 5–13.11.2027 – 12 022,10 zł za parę (+101,14 zł od 16.12). Nowość: krajowe Aerolíneas 6 i 12.11.2027 za 542 781,60 ARS (około 1 391 zł) zamiast około 4 868 zł; razem około 13 410 zł za parę. Komplet z Mendozą w Kayaku od 6 139 zł/os., poza zasadami. Bez punktu w seriach jednego biletu."
+  },
+  {
+   "data": "2026-12-18",
+   "zrodlo": "raport dzienny",
+   "faza": "Cała podróż: cel 4500 zł/os.",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak pełnego jednego biletu zgodnego z profilem"
+   },
+   "uwaga": "KLM potwierdził 12 078,92 zł za parę z kabinowymi w obie strony. To o 56,82 zł więcej niż 17.12 o 14:48 i o 157,96 zł powyżej minimum z 30 dni (16.12). WAW 5.11 o 16:55 przez AMS (2 h 50 min) do EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-18",
+   "typ": "Taryfa",
+   "kierunek": "wzrost",
+   "waga": 1,
+   "opis": "KLM potwierdził 12 078,92 zł za parę z kabinowymi w obie strony. To o 56,82 zł więcej niż 17.12 o 14:48 i o 157,96 zł powyżej minimum z 30 dni (16.12). WAW 5.11 o 16:55 przez AMS (2 h 50 min) do EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05.",
+   "url": "https://www.klm.pl/search/advanced"
+  },
   {
    "data": "2026-12-17",
    "typ": "Taryfa",
@@ -1374,14 +1393,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-17T14:46:31+01:00",
+  "sprawdzono": "2026-12-18T09:04:21+01:00",
   "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1389,7 +1408,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1397,7 +1416,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1405,7 +1424,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1413,7 +1432,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1421,7 +1440,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1430,7 +1449,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -1438,7 +1457,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1447,23 +1466,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
-    "wpisy": 25,
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
+    "wpisy": 23,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
-    "wpisy": 66,
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
+    "wpisy": 81,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1471,7 +1490,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -1479,7 +1498,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -1487,7 +1506,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1495,7 +1514,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-17T14:46:31+01:00",
+    "sprawdzono": "2026-12-18T09:04:21+01:00",
     "wpisy": 20,
     "ok": true
    }
@@ -1503,10 +1522,10 @@
   "trafienia": [
    {
     "zrodlo": "Promociones Aéreas",
-    "tytul": "¡Imperdible este Multidestino! 🌎 Estambul + Roma en Primavera de allá a partir de U$D 1.454 desde Buenos Aires 🕌🍕",
-    "url": "https://promociones-aereas.com.ar/2026/12/imperdible-este-multidestino-estambul-roma-en-primavera-de-alla-desde-buenos-aires-air-europa-md-p.html",
+    "tytul": "Iguazú, Mendoza, Córdoba y más ✈️🗻 Hasta $80.000 de Regalo en Vuelos para recorrer la Argentina",
+    "url": "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
     "data": "2026-12-17",
-    "opis": " Hay muy buenas tarifas de vuelos desde Buenos Aires a Estambul, Estambul a Roma y Roma a Buenos Aires a partir de U$D 1.454 finales, ida y vuelta. Importante: La […] \n La entrada  ¡Imperdible este Multidestino! 🌎 Estambul + Roma en Primavera de allá a partir de U$D 1.454 desde Buenos Aires 🕌🍕  se publicó primero en  Promociones Aéreas . ",
+    "opis": " Encontramos un código de descuento del 10% con tope de $80.000 para Vuelos a destinos Nacionales Seleccionados operados por JetSmart. Cuando ingresen en la web, puede que aparezcan alternativas más […] \n La entrada  Iguazú, Mendoza, Córdoba y más ✈️🗻 Hasta $80.000 de Regalo en Vuelos para recorrer la Argentina  se publicó primero en  Promociones Aéreas . ",
     "sila": "slabe",
     "tryb": "ar",
     "status": "trop",
@@ -1516,10 +1535,36 @@
    },
    {
     "zrodlo": "Promociones Aéreas",
-    "tytul": "¡Bajaron los Tickets para Disneyland París! 🏰 🪄Conseguilos a partir de U$D 84 por persona acá 👇",
-    "url": "https://promociones-aereas.com.ar/2026/12/bajaron-los-tickets-para-disneyland-paris-ac-p.html",
-    "data": "2026-12-16",
-    "opis": " Los Tickets para conocer Disneyland en París bajaron de precio así que si están planeando su próximo viaje a Europa, les recomendamos aprovechar esta promo. Se recomienda reservar las entradas […] \n La entrada  ¡Bajaron los Tickets para Disneyland París! 🏰 🪄Conseguilos a partir de U$D 84 por persona acá 👇  se publicó primero en  Promociones Aéreas . ",
+    "tytul": "Anotá estás actividades para tu Eurotrip: Lo más buscado en Roma, París, Londres, Madrid y Barcelona 📸",
+    "url": "https://promociones-aereas.com.ar/2026/12/anota-estas-actividades-para-tu-eurotrip-lo-mas-buscado-en-roma-paris-londres-madrid-y-barcelona-ac-p.html",
+    "data": "2026-12-17",
+    "opis": " En este artículo les dejamos las 5 actividades mas populares en Roma, París, Londres, Madrid y Barcelona para que las puedan reservar con anticipación 🎫 Recordá reservar tus actividades con […] \n La entrada  Anotá estás actividades para tu Eurotrip: Lo más buscado en Roma, París, Londres, Madrid y Barcelona 📸  se publicó primero en  Promociones Aéreas . ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Promociones Aéreas"
+    ]
+   },
+   {
+    "zrodlo": "Promociones Aéreas",
+    "tytul": "¿Te gustaría festejar el Año Nuevo en Europa? 🎅 Estos son los mejores Vuelos Directos a Madrid para recibir el🎄2027 allá",
+    "url": "https://promociones-aereas.com.ar/2026/12/te-gustaria-festejar-el-ano-nuevo-en-europa-estos-son-los-mejores-vuelos-directos-a-madrid-iberia-rt-p.html",
+    "data": "2026-12-17",
+    "opis": " En este artículo les dejamos las mejores tarifas de vuelos Directos a Madrid desde Buenos Aires para pasar allá la fiesta de Año Nuevo. \n La entrada  ¿Te gustaría festejar el Año Nuevo en Europa? 🎅 Estos son los mejores Vuelos Directos a Madrid para recibir el🎄2027 allá  se publicó primero en  Promociones Aéreas . ",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Promociones Aéreas"
+    ]
+   },
+   {
+    "zrodlo": "Promociones Aéreas",
+    "tytul": "Excelentes Vuelos a Málaga (hay opciones en Verano de allá 🌊) a partir de U$D 948 desde Bs. As.",
+    "url": "https://promociones-aereas.com.ar/2026/12/excelentes-vuelos-a-malaga-hay-opciones-en-verano-de-alla-desde-bs-as-klm-air-france-rt-p.html",
+    "data": "2026-12-17",
+    "opis": " Hay Excelentes Vuelos a Málaga (hay opciones en Verano de allá 🌊) a partir de U$D 948 desde Bs. As. Son Muy buenas Opciones operadas por KLM y/o Air France […] \n La entrada  Excelentes Vuelos a Málaga (hay opciones en Verano de allá 🌊) a partir de U$D 948 desde Bs. As.  se publicó primero en  Promociones Aéreas . ",
     "sila": "slabe",
     "tryb": "ar",
     "status": "trop",
@@ -1552,63 +1597,50 @@
     "kanaly": [
      "Sir Chandler"
     ]
-   },
-   {
-    "zrodlo": "Fly4free.com",
-    "tytul": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
-    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
-    "data": "2026-12-14",
-    "opis": "Discover the vibrant culture and stunning landscapes of Brazil! Book discounted flights to Sao Paulo with Iberia or Latam (available only from Madrid) starting at only €565 for a round trip.",
-    "sila": "slabe",
-    "tryb": "eu",
-    "status": "trop",
-    "kanaly": [
-     "Fly4free.com"
-    ]
    }
   ],
   "stan": "czesciowy",
   "uwaga": "RSS to tropy, nie potwierdzone oferty. Fora, komentarze, newslettery i ceny linii wymagają osobnego odczytu. Kanały jednego portalu nie są niezależnymi źródłami."
  },
  "raport": {
-  "data": "2026-12-17",
-  "sprawdzono": "2026-12-17T14:54:24+01:00",
+  "data": "2026-12-18",
+  "sprawdzono": "2026-12-18T09:14:54+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "Główny bilet bez zmiany, 6 022,10 zł powyżej celu dla Buenos",
+  "werdykt": "Czekamy. Sam bilet do Buenos przekracza limit wszystkich lotów o 3 078,92 zł.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "17.12 po 14:48 KLM potwierdził 12 022,10 zł za parę z podręcznym, bez zmiany od poprzedniego odczytu. Z poranną ceną Aerolíneas to 13 413,25 zł za loty przed transferem AEP–EZE. W skanie brak zgodnego pełnego biletu i potwierdzonego rabatu na listopad 2027.",
+  "stan": "Stan na 18.12.2026. Czekamy na tańsze loty. KLM za samo Buenos kosztuje 12 078,92 zł za parę, o 56,82 zł więcej niż wczoraj. To już o 3 078,92 zł ponad limit całej trasy. Brakuje aktualnej ceny krajowych z kabinowymi. Nie potwierdzono kompletu do 9 000 zł.",
   "punkty": [
    [
-    "Najlepszy bilet do Buenos",
-    "KLM potwierdził 12 022,10 zł za parę w podsumowaniu 17.12 o 14:48. To tyle samo co o 13:33 i o 101,14 zł więcej niż 16.12. WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45. EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05. Light z kabinowym w obu kierunkach."
+    "Buenos dla dwojga",
+    "KLM potwierdził 12 078,92 zł za parę z kabinowymi w obie strony. To o 56,82 zł więcej niż 17.12 o 14:48 i o 157,96 zł powyżej minimum z 30 dni (16.12). WAW 5.11 o 16:55 przez AMS (2 h 50 min) do EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. Loty i opłaty przewozowe 10 869,72 zł, podatki i inne opłaty 1 209,20 zł."
    ],
    [
-    "Krajowe i 32 godziny w Buenos",
-    "Aerolíneas Plus o 09:10: 542 781,60 ARS za parę z kabinowym (1 391,15 zł, NBP z 16.12). EZE 6.11 14:15 → MDZ 16:15 i MDZ 12.11 13:00 → AEP 14:40. Z KLM: 6 h 30 min na EZE oraz 32 h w Buenos. Razem 13 413,25 zł za loty przed transferem AEP–EZE. Ponowna próba krajowych bez nowej porównywalnej ceny."
+    "Krajowe i postój",
+    "KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów. Wycena Plus z 17.12 o 09:10 (1 391,15 zł) wygasła. Tylko przy tej dawnej cenie na Buenos zostałoby 7 608,85 zł, a z dzisiejszym KLM loty kosztowałyby 13 470,07 zł przed dodatkami."
    ],
    [
-    "Tańsze ceny w skanerach",
-    "KAYAK: 4.11 od 7 776 zł (wyrusza 06:05), 5.11 od 8 235 zł (przylot 15:05, powrót ponad 60 h). Skyscanner 5.11: LOT/ITA za 9 872 zł z powrotem 13:55 lub z Lufthansą za 10 130 zł o 17:45. Air France z kabinowym za 10 769 zł wraca o 22:40, ale ląduje w Buenos dopiero o 20:20."
+    "Tańsze wyniki",
+    "KAYAK za parę z wylotem 4.11 od 7 781 zł, 5.11 od 8 243 zł. Air Canada startuje o 06:05, po trzy przesiadki, podróż 37 h i 60 h 20 min. Powrót za późno do Warszawy. Skyscanner 5.11 pokazał LOT i ITA za 9 840 zł za parę. Przylot o 08:50, powrót o 13:55 zamiast od 18:00. Lufthansa 5.11 po wyborze lotu przez Rzym pokazała 17 powrotów, najpóźniejszy o 17:45. Suma stawek przez FCO 10 253,40 zł za parę, wylot z EZE o 13:55. Bez końcowego potwierdzenia."
    ],
    [
-    "Jeden bilet i otwarty powrót",
-    "Trzy odcinki od 13 736 zł w nowym odczycie KAYAK dla 5.11, z wylotem z Buenos o 14:40 zamiast od 18:00. Otwarty powrót 4 i 5.11 bez nowej ceny, wcześniejszy trop 11 809 zł za bilet główny z wylotem o 17:45. Brak zgodnej pełnej oferty."
+    "Cała trasa i rozbicia",
+    "Trzy odcinki za parę od 11 130 zł z wylotem 4.11 o 16:10 lub od 11 786 zł z wylotem 5.11. Oba warianty wracają z Mendozy o 20:00 i ruszają z EZE o 17:45, co daje tylko 21 h 45 min postoju. Ochrona niepotwierdzona. KAYAK za parę bez MDZ-Buenos od 10 796 zł na 4.11 (wylot 06:05) lub 11 616 zł na 5.11 (przylot do MDZ 7.11, zmiana EZE na AEP i powrót do WAW 15.11)."
    ],
    [
-    "Promocje i kody",
-    "RSS 13 z 15 kanałów. Publiczne fora i radary nie pokazały okazji na nasze daty. ITAFORVISA dotyczy wylotów z Buenos do 30.04.2027, JetSMART PPAYJS26 podróży do 31.05.2027. FLASH150 obejmuje inny rynek i luty 2027. Zastosowanie Almundo F-DOMESTICO80 na krajowych w listopadzie niepotwierdzone."
+    "Promocje i fora",
+    "Brak potwierdzonego rabatu na listopad 2027. Kod Almundo F-DOMESTICO80 na JetSMART ma przykłady tylko do czerwca. Promocja Aerolíneas na krajowe obejmuje podróże do 30.06.2027. Działało 13 z 15 kanałów RSS. Oba kanały Travel-Dealz bez odczytu. Fly4free, Secret Flying i radary argentyńskie bez potwierdzonego trafienia na nasze dni. Komentarze sprawdzone częściowo, w tym luki na FlyerTalk i Reddicie."
    ],
    [
     "Zakres skanu",
-    "Czterej subagenci sprawdzili alternatywne połączenia, krajowe i rozbicia, promocje i fora. Część formularzy krajowych i agregatorów bez odczytu. Google Flights udostępnia daty do 11.11.2027. SerpApi: 0 dodatkowych zapytań."
+    "Google Flights odrzuca 13.11.2027 i po otwarciu kalendarza wybiera 12.11. To ostatni dostępny dzień. Bez dodatkowych zapytań API. Bez nowej ceny bezpośrednio w Aerolíneas i JetSMART. Flybondi zablokował formularz. Nie potwierdzono dwóch pojedynczych krajowych, lotu awaryjnego ani logistyki pobytu. Bez pełnej wyceny 4.11 u linii, Iberii i części skanerów, m.in. ITA Matrix i Wego."
    ]
   ],
   "teraz": [
    "Szukaj chronionego WAW–EZE–WAW do 6 000 zł za parę.",
-   "Przy niższej cenie do Buenos sprawdź krajowe z kabinowym i koszt AEP–EZE. Na bilet główny przy celu 9 000 zł pozostaje 7 608,85 zł przed transferem."
+   "Potwierdzić krajowe z kabinowymi u Aerolíneas i sprawdzić dostępność powrotu 13.11 w Google Flights."
   ],
   "tydzien": null,
   "zrodla": [
@@ -1641,51 +1673,43 @@
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Skyscanner - Buenos 5.11",
-    "url": "https://www.skyscanner.pl/transport/flights/waw/buea/271105/271113/?adultsv2=2&cabinclass=economy"
-   },
-   {
-    "label": "Skyscanner - kabinowy i powrót od 18:00",
-    "url": "https://www.skyscanner.pl/transport/flights/waw/buea/271105/271113/?adultsv2=2&cabinclass=economy&fare-attributes=cabin-bag&departure-times=-,1080-1439"
-   },
-   {
     "label": "Google Flights",
     "url": "https://www.google.com/travel/flights?hl=pl"
    },
    {
-    "label": "ITA - warunki Visa",
-    "url": "https://www.ita-airways.com/ar/es/local-page/visa-deal.html"
+    "label": "KAYAK - krajowe",
+    "url": "https://www.kayak.pl/flights/BUE-MDZ/2027-11-06/2027-11-12/2adults?sort=price_a"
    },
    {
-    "label": "JetSMART - PPAYJS26",
-    "url": "https://assets-us-01.kc-usercontent.com/b2956330-c34f-0064-2c6f-27bd5c0147fc/c10543e7-30a0-4e32-b86f-b18436466096/BBLL_Personal%20pay_PC_PPAYJS26_dom_inter_4_12_2026_AR.pdf"
+    "label": "KAYAK - otwarty powrót 4.11",
+    "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Lufthansa - FLASH150",
-    "url": "https://www.lufthansa.com/de/en/local-page/flash-promotion-dec26"
+    "label": "Skyscanner - EZE",
+    "url": "https://www.skyscanner.pl/transport/loty/waw/eze/271105/271113/?adultsv2=2&cabinclass=economy"
    },
    {
-    "label": "Almundo - kody JetSMART",
+    "label": "Lufthansa",
+    "url": "https://www.lufthansa.com/lhg/pl/en/o-d/cy-cy/warsaw-buenos-aires"
+   },
+   {
+    "label": "Almundo - kod",
+    "url": "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html"
+   },
+   {
+    "label": "Aerolíneas - warunki",
+    "url": "https://www.aerolineas.com.ar/viaja-con-descuento"
+   },
+   {
+    "label": "Almundo - JetSMART",
     "url": "https://almundo.com.ar/vuelos/aerolineas/jetsmart"
    },
    {
-    "label": "Forum Fly4free",
-    "url": "https://forum.fly4free.pl/argentyna-z-eu,8,185200"
-   },
-   {
-    "label": "Visit Buenos Aires - regulamin stopoveru",
-    "url": "https://stopover.visitbue.app/bases-y-condiciones?lang=en"
-   },
-   {
-    "label": "AEP–EZE - transfer lotniskowy",
-    "url": "https://tienda.aeropuertosargentina.com/producto/020337.html"
-   },
-   {
-    "label": "NBP - ARS z 16.12",
-    "url": "https://api.nbp.pl/api/exchangerates/rates/B/ARS/2026-12-16/?format=json"
+    "label": "Fly4free - dyskusja",
+    "url": "https://forum.fly4free.pl/viewtopic.php?f=232&p=1820703"
    }
   ],
-  "googleDo": "2027-11-11"
+  "googleDo": "2027-11-12"
  },
  "oferty": [],
  "pokrycie": [
@@ -1698,10 +1722,10 @@
   },
   {
    "id": "fly4free",
-   "sprawdzono": "2026-12-17T14:46:31+01:00",
-   "status": "sprawdzone",
-   "wynik": "Wszystkie pięć kanałów RSS dostępne; oferta São Paulo z innych miast. Wątek „Argentyna z EU” dotyczy historycznych lotów i innych terminów.",
-   "url": "https://forum.fly4free.pl/argentyna-z-eu,8,185200"
+   "sprawdzono": "2026-12-18T09:12:31+01:00",
+   "status": "częściowe",
+   "wynik": "Archiwalny wątek UA/LH przez USA, odczytany komentarz z 6.05.2026. Bez potwierdzenia na listopad 2027.",
+   "url": "https://forum.fly4free.pl/viewtopic.php?f=232&p=1820703"
   },
   {
    "id": "traveldealz",
@@ -1712,59 +1736,59 @@
   },
   {
    "id": "pepper",
-   "sprawdzono": "2026-12-05T12:10:42+01:00",
+   "sprawdzono": "2026-12-18T09:12:31+01:00",
    "status": "częściowe",
-   "wynik": "Ponownie odczytano wyniki Buenos Aires: 0 okazji i 0 dyskusji przy bieżących filtrach. RSS 11:57 działał. Nie jest to dowód braku wszystkich promocji; komentarze innych wpisów poza zakresem.",
+   "wynik": "Bez trafienia w indeksie. Brak odczytu komentarzy.",
    "url": "https://www.pepper.pl/search?q=Buenos%20Aires"
   },
   {
    "id": "argentina",
-   "sprawdzono": "2026-12-17T14:46:31+01:00",
-   "status": "sprawdzone",
-   "wynik": "Odczyt Info Viajera, Promociones Aéreas, Sir Chandler i Aeroroutes. Nowy wpis o podróży z Buenos do Stambułu i Rzymu dotyczy przeciwnego kierunku i innych dat.",
-   "url": "https://promociones-aereas.com.ar/2026/12/imperdible-este-multidestino-estambul-roma-en-primavera-de-alla-desde-buenos-aires-air-europa-md-p.html"
+   "sprawdzono": "2026-12-18T09:12:19+01:00",
+   "status": "częściowe",
+   "wynik": "Brak potwierdzonego rabatu na listopad 2027. Kod Almundo F-DOMESTICO80 na JetSMART ma przykłady tylko do czerwca. Promocja Aerolíneas na krajowe obejmuje podróże do 30.06.2027.",
+   "url": "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html"
   },
   {
    "id": "kayak",
-   "sprawdzono": "2026-12-17T14:49:59+01:00",
+   "sprawdzono": "2026-12-18T09:12:31+01:00",
    "status": "częściowe",
-   "wynik": "Wyniki 4 i 5.11 na samym Buenos oraz pełna trasa 5.11 poza zasadami. Formularze krajowych i otwartego powrotu bez odczytanej nowej ceny.",
+   "wynik": "KAYAK za parę z wylotem 4.11 od 7 781 zł, 5.11 od 8 243 zł. Air Canada startuje o 06:05, po trzy przesiadki, podróż 37 h i 60 h 20 min. Powrót za późno do Warszawy. Trzy odcinki za parę od 11 130 zł z wylotem 4.11 o 16:10 lub od 11 786 zł z wylotem 5.11. Oba warianty wracają z Mendozy o 20:00 i ruszają z EZE o 17:45, co daje tylko 21 h 45 min postoju. Ochrona niepotwierdzona. KAYAK za parę bez MDZ-Buenos od 10 796 zł na 4.11 (wylot 06:05) lub 11 616 zł na 5.11 (przylot do MDZ 7.11, zmiana EZE na AEP i powrót do WAW 15.11). KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów.",
    "url": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/2027-11-13/2adults?sort=price_a"
   },
   {
    "id": "skyscanner",
-   "sprawdzono": "2026-12-17T14:48:00+01:00",
+   "sprawdzono": "2026-12-18T09:10:39+01:00",
    "status": "częściowe",
-   "wynik": "Ceny dla 2 podróżnych na oba wyloty. LOT/ITA 9 872 zł, powrót 13:55; LOT/ITA/Lufthansa 10 130 zł, powrót 17:45. Z kabinowym i powrotem od 18:00 Air France za 10 769 zł ląduje w EZE o 20:20. Krajowe w Skyscanner zablokowane.",
-   "url": "https://www.skyscanner.pl/transport/flights/waw/buea/271105/271113/?adultsv2=2&cabinclass=economy"
+   "wynik": "Skyscanner 5.11 pokazał LOT i ITA za 9 840 zł za parę. Przylot o 08:50, powrót o 13:55 zamiast od 18:00.",
+   "url": "https://www.skyscanner.pl/transport/loty/waw/eze/271105/271113/?adultsv2=2&cabinclass=economy"
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-17T14:52:21+01:00",
+   "sprawdzono": "2026-12-18T09:11:54+01:00",
    "status": "częściowe",
-   "wynik": "KLM potwierdził 12 022,10 zł. Porównano ceny katalogowe i kampanie LH/SWISS, Iberii, Turkish, Air Europa i innych linii. Brak nowej pełnej ceny krajowych z kabinowym.",
+   "wynik": "KLM potwierdził 12 078,92 zł za parę z kabinowymi w obie strony. To o 56,82 zł więcej niż 17.12 o 14:48 i o 157,96 zł powyżej minimum z 30 dni (16.12). WAW 5.11 o 16:55 przez AMS (2 h 50 min) do EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. Lufthansa 5.11 po wyborze lotu przez Rzym pokazała 17 powrotów, najpóźniejszy o 17:45. Suma stawek przez FCO 10 253,40 zł za parę, wylot z EZE o 13:55. Bez końcowego potwierdzenia.",
    "url": "https://www.klm.pl/search/advanced"
   },
   {
    "id": "google",
-   "sprawdzono": "2026-12-17T14:49:16+01:00",
+   "sprawdzono": "2026-12-18T09:10:56+01:00",
    "status": "poza kalendarzem",
-   "wynik": "Ostatni wybieralny dzień 11.11.2027, powrót 13.11 bez możliwości wyboru. Próba bez SerpApi.",
+   "wynik": "Google Flights odrzuca 13.11.2027 i po otwarciu kalendarza wybiera 12.11. To ostatni dostępny dzień. Bez dodatkowych zapytań API.",
    "url": "https://www.google.com/travel/flights?hl=pl"
   },
   {
    "id": "forum",
-   "sprawdzono": "2026-12-17T14:51:07+01:00",
+   "sprawdzono": "2026-12-18T09:12:31+01:00",
    "status": "częściowe",
-   "wynik": "Odczytano wątki Fly4free i Reddit o trasach do Argentyny i Mendozy. FlyerTalk dostępny w indeksie. Brak datowanego dopasowania i ceny z kabinowym.",
-   "url": "https://forum.fly4free.pl/argentyna-z-eu,8,185200"
+   "wynik": "Działało 13 z 15 kanałów RSS. Oba kanały Travel-Dealz bez odczytu. Fly4free, Secret Flying i radary argentyńskie bez potwierdzonego trafienia na nasze dni. Komentarze sprawdzone częściowo, w tym luki na FlyerTalk i Reddicie.",
+   "url": "https://forum.fly4free.pl/viewtopic.php?f=232&p=1820703"
   },
   {
    "id": "secret",
-   "sprawdzono": "2026-12-17T14:49:47+01:00",
+   "sprawdzono": "2026-12-18T09:10:10+01:00",
    "status": "częściowe",
-   "wynik": "Oferta z Madrytu na luty–maj 2027, bez dopasowania. Część wpisów w indeksie błędów taryfowych wymaga konta.",
-   "url": "https://www.secretflying.com/posts/madrid-spain-to-buenos-aires-argentina-for-only-e397-roundtrip/"
+   "wynik": "Wpis z 16.12 dotyczy przelotu z São Paulo na Dominikanę.",
+   "url": "https://www.secretflying.com/south-america-flight-deals/"
   }
  ],
  "kontrolaListopada": {
@@ -1847,7 +1871,7 @@
   ]
  },
  "porownanieRozbic": {
-  "sprawdzono": "2026-12-17T14:52:21+01:00",
+  "sprawdzono": "2026-12-18T09:12:31+01:00",
   "dorosli": 2,
   "uwaga": "Porównanie dla 2 dorosłych z podręcznym. Kwoty w PLN za loty krajowe są przeliczeniem ceny w ARS, nie kwotą obciążenia karty. Brakujący koszt nie oznacza 0 zł. Osobne bilety nie chronią wzajemnie przesiadek. Planowany hotel i transfery stopoveru są już w budżecie pobytu; dodatkową zmianę lotniska 6.11 liczymy osobno. Starsze odczyty mają własną datę.",
   "warianty": [
@@ -1857,22 +1881,22 @@
     "trasa": "Bilet A: WAW-MDZ 4 lub 5.11 / EZE-WAW 13.11. Bilet B: MDZ-BUE 12.11.2027.",
     "cenaCzesciPara": null,
     "zakresCeny": "Brak zgodnej wyceny biletu A",
-    "braki": "Zgodny bilet WAW-MDZ / EZE-WAW, jego cena, godziny i ochrona. Krajowy jest już wyceniony osobno.",
-    "wynik": "Ponowna próba KAYAK 4 i 5.11 bez odczytanej ceny biletu A. W odczycie 13:32 bilet A od 11 809 zł za parę z wylotem z Buenos 17:45. Brak zgodnego połączenia i ceny osobnego MDZ–Buenos z dwoma kabinowymi.",
+    "braki": "Brak zgodnego biletu głównego i ceny osobnego lotu z Mendozy z kabinowymi.",
+    "wynik": "KAYAK za parę bez MDZ-Buenos od 10 796 zł na 4.11 (wylot 06:05) lub 11 616 zł na 5.11 (przylot do MDZ 7.11, zmiana EZE na AEP i powrót do WAW 15.11).",
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/BUE-WAW/2027-11-13/2adults?sort=price_a",
-    "sprawdzono": "2026-12-17T14:49:59+01:00"
+    "sprawdzono": "2026-12-18T09:12:12+01:00"
    },
    {
     "id": "bue-return",
     "nazwa": "Warszawa-Buenos-Warszawa + dwa krajowe",
     "trasa": "Bilet A: WAW-EZE 5.11 / EZE-WAW 13.11. Bilet B: BUE-MDZ 6.11 / MDZ-BUE 12.11.2027.",
-    "cenaCzesciPara": 12022.1,
+    "cenaCzesciPara": 12078.92,
     "zakresCeny": "KLM / Air France Light dla pary, z bagażem kabinowym",
-    "braki": "Cena transferu AEP–EZE i późniejszy lot awaryjny.",
-    "wynik": "Aerolíneas Plus o 09:10: 542 781,60 ARS za parę z kabinowym (1 391,15 zł, NBP z 16.12). EZE 6.11 14:15 → MDZ 16:15 i MDZ 12.11 13:00 → AEP 14:40. Z KLM: 6 h 30 min na EZE oraz 32 h w Buenos. Razem 13 413,25 zł za loty przed transferem AEP–EZE. Ponowna próba krajowych bez nowej porównywalnej ceny.",
+    "braki": "Potwierdzenie taryfy krajowej, bagażu, dopłat i lotu awaryjnego.",
+    "wynik": "KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów.",
     "url": "https://www.klm.pl/search/advanced",
-    "sprawdzono": "2026-12-17T14:48:44+01:00",
-    "podsumowanieKosztu": "Suma samych biletów: około 16 818,66 zł za parę. W tym 11 951,10 zł KLM/AF + 1 928 510,24 ARS JetSMART (około 4867,56 zł). Do tego dodatkowy transfer EZE-AEP 6.11 i ewentualne opłaty płatnicze. To przeliczenie, nie pełna cena do zapłaty."
+    "sprawdzono": "2026-12-18T09:11:24+01:00",
+    "podsumowanieKosztu": "Wycena Plus z 17.12 o 09:10 (1 391,15 zł) wygasła. Tylko przy tej dawnej cenie na Buenos zostałoby 7 608,85 zł, a z dzisiejszym KLM loty kosztowałyby 13 470,07 zł przed dodatkami."
    },
    {
     "id": "bue-lufthansa",
@@ -1908,21 +1932,21 @@
     "sprawdzono": "2026-12-02T12:32:07+01:00"
    }
   ],
-  "krajowe": "Aerolíneas Plus o 09:10: 542 781,60 ARS za parę z kabinowym (1 391,15 zł, NBP z 16.12). EZE 6.11 14:15 → MDZ 16:15 i MDZ 12.11 13:00 → AEP 14:40. Z KLM: 6 h 30 min na EZE oraz 32 h w Buenos. Razem 13 413,25 zł za loty przed transferem AEP–EZE. Ponowna próba krajowych bez nowej porównywalnej ceny.",
+  "krajowe": "KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów. Wycena Plus z 17.12 o 09:10 (1 391,15 zł) wygasła. Tylko przy tej dawnej cenie na Buenos zostałoby 7 608,85 zł, a z dzisiejszym KLM loty kosztowałyby 13 470,07 zł przed dodatkami.",
   "nastepny": "Cel od 5.12: cała podróż z Mendozą do 9000 zł za parę (4500 zł/os.), z podręcznym. Bilet do Buenos liczymy razem z krajowymi 6 i 12.11, transferami i buforem. Dziś brak oferty w celu."
  },
  "buenos": {
-  "sprawdzono": "2026-12-17T14:52:21+01:00",
+  "sprawdzono": "2026-12-18T09:12:31+01:00",
   "oferty": [
    {
-    "id": "bue-klm-20261217-1448",
+    "id": "bue-klm-20261218-0911",
     "profil": "waw-bue-return-podreczny-v1",
     "nazwa": "KLM / Air France · Light",
     "dorosli": 2,
-    "sprawdzono": "2026-12-17T14:48:44+01:00",
+    "sprawdzono": "2026-12-18T09:11:24+01:00",
     "url": "https://www.klm.pl/search/advanced",
     "potwierdzonaULinii": true,
-    "cenaPara": 12022.1,
+    "cenaPara": 12078.92,
     "waluta": "PLN",
     "pelnaCenaBiletu": true,
     "jedenBilet": true,
@@ -1930,7 +1954,7 @@
     "kabinowy": true,
     "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
     "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
-    "opis": "KLM potwierdził 12 022,10 zł za parę w podsumowaniu 17.12 o 14:48. To tyle samo co o 13:33 i o 101,14 zł więcej niż 16.12. WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45. EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05. Light z kabinowym w obu kierunkach.",
+    "opis": "KLM potwierdził 12 078,92 zł za parę z kabinowymi w obie strony. To o 56,82 zł więcej niż 17.12 o 14:48 i o 157,96 zł powyżej minimum z 30 dni (16.12). WAW 5.11 o 16:55 przez AMS (2 h 50 min) do EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. KL1316 i KL0701, powrót AF0411 i AF1246. Light HGL0KOLA / RGL0SOLA. Loty i opłaty przewozowe 10 869,72 zł, podatki i pozostałe opłaty 1 209,20 zł. Cena w PLN. Brak wcześniejszego rozbicia do porównania składników.",
     "kierunki": [
      {
       "z": "WAW",
@@ -2835,10 +2859,98 @@
       "zmianaLotniska": false
      }
     ]
+   },
+   {
+    "id": "bue-klm-20261217-1448",
+    "profil": "waw-bue-return-podreczny-v1",
+    "nazwa": "KLM / Air France · Light",
+    "dorosli": 2,
+    "sprawdzono": "2026-12-17T14:48:44+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "potwierdzonaULinii": true,
+    "cenaPara": 12022.1,
+    "waluta": "PLN",
+    "pelnaCenaBiletu": true,
+    "jedenBilet": true,
+    "ochronaPotwierdzona": true,
+    "kabinowy": true,
+    "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
+    "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
+    "opis": "KLM potwierdził 12 022,10 zł za parę w podsumowaniu 17.12 o 14:48. To tyle samo co o 13:33 i o 101,14 zł więcej niż 16.12. WAW 5.11 16:55 → AMS (2 h 50 min) → EZE 6.11 07:45. EZE 13.11 22:40 → CDG (4 h 10 min) → WAW 14.11 22:05. Light z kabinowym w obu kierunkach.",
+    "kierunki": [
+     {
+      "z": "WAW",
+      "do": "EZE",
+      "wylot": "2027-11-05T16:55:00+01:00",
+      "przylot": "2027-11-06T07:45:00-03:00",
+      "przesiadki": [
+       {
+        "lotnisko": "AMS",
+        "h": 2.8333333333333335
+       }
+      ],
+      "zmianaLotniska": false
+     },
+     {
+      "z": "EZE",
+      "do": "WAW",
+      "wylot": "2027-11-13T22:40:00-03:00",
+      "przylot": "2027-11-14T22:05:00+01:00",
+      "przesiadki": [
+       {
+        "lotnisko": "CDG",
+        "h": 4.166666666666667
+       }
+      ],
+      "zmianaLotniska": false
+     }
+    ]
    }
   ],
-  "mendoza": "Aerolíneas Plus o 09:10: 542 781,60 ARS za parę z kabinowym (1 391,15 zł, NBP z 16.12). EZE 6.11 14:15 → MDZ 16:15 i MDZ 12.11 13:00 → AEP 14:40. Z KLM: 6 h 30 min na EZE oraz 32 h w Buenos. Razem 13 413,25 zł za loty przed transferem AEP–EZE. Ponowna próba krajowych bez nowej porównywalnej ceny.",
+  "mendoza": "KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów. Wycena Plus z 17.12 o 09:10 (1 391,15 zł) wygasła. Tylko przy tej dawnej cenie na Buenos zostałoby 7 608,85 zł, a z dzisiejszym KLM loty kosztowałyby 13 470,07 zł przed dodatkami.",
   "kontrole": [
+   {
+    "linia": "KLM / Air France",
+    "sprawdzono": "2026-12-18T09:11:24+01:00",
+    "status": "12 078,92 zł za parę",
+    "wynik": "KLM potwierdził 12 078,92 zł za parę z kabinowymi w obie strony. To o 56,82 zł więcej niż 17.12 o 14:48 i o 157,96 zł powyżej minimum z 30 dni (16.12). WAW 5.11 o 16:55 przez AMS (2 h 50 min) do EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05.",
+    "url": "https://www.klm.pl/search/advanced"
+   },
+   {
+    "linia": "KAYAK",
+    "sprawdzono": "2026-12-18T09:10:39+01:00",
+    "status": "Niezgodny rozkład",
+    "wynik": "KAYAK za parę z wylotem 4.11 od 7 781 zł, 5.11 od 8 243 zł. Air Canada startuje o 06:05, po trzy przesiadki, podróż 37 h i 60 h 20 min. Powrót za późno do Warszawy.",
+    "url": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/2027-11-13/2adults?sort=price_a"
+   },
+   {
+    "linia": "Skyscanner",
+    "sprawdzono": "2026-12-18T09:10:39+01:00",
+    "status": "Za wczesny powrót",
+    "wynik": "Skyscanner 5.11 pokazał LOT i ITA za 9 840 zł za parę. Przylot o 08:50, powrót o 13:55 zamiast od 18:00.",
+    "url": "https://www.skyscanner.pl/transport/loty/waw/eze/271105/271113/?adultsv2=2&cabinclass=economy"
+   },
+   {
+    "linia": "Lufthansa / ITA",
+    "sprawdzono": "2026-12-18T09:11:54+01:00",
+    "status": "Brak powrotu od 18:00",
+    "wynik": "Lufthansa 5.11 po wyborze lotu przez Rzym pokazała 17 powrotów, najpóźniejszy o 17:45. Suma stawek przez FCO 10 253,40 zł za parę, wylot z EZE o 13:55. Bez końcowego potwierdzenia.",
+    "url": "https://www.lufthansa.com/lhg/pl/en/o-d/cy-cy/warsaw-buenos-aires"
+   },
+   {
+    "linia": "Google Flights",
+    "sprawdzono": "2026-12-18T09:10:56+01:00",
+    "status": "Poza kalendarzem",
+    "wynik": "Google Flights odrzuca 13.11.2027 i po otwarciu kalendarza wybiera 12.11. To ostatni dostępny dzień. Bez dodatkowych zapytań API.",
+    "url": "https://www.google.com/travel/flights?hl=pl"
+   },
+   {
+    "linia": "Aerolíneas w KAYAK",
+    "sprawdzono": "2026-12-18T09:12:31+01:00",
+    "status": "Nieznana dopłata",
+    "wynik": "KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów.",
+    "url": "https://www.kayak.pl/flights/BUE-MDZ/2027-11-06/2027-11-12/2adults?sort=price_a"
+   },
    {
     "linia": "KLM / Air France - ponowna wycena",
     "sprawdzono": "2026-12-17T14:48:44+01:00",
