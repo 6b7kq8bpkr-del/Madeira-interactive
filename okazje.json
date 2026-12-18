@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-18T06:18:01.511599+01:00",
+ "sprawdzono": "2026-12-18T13:40:49.702635+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -148,7 +148,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-17T23:01:33.748452+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "a122eebc482dbd72",
@@ -213,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-17T23:01:33.748452+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "a7721cf61bdda46f",
@@ -455,7 +455,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -547,7 +547,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -659,28 +659,6 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
    "ostatniOdczyt": "2026-12-04T21:48:04.186333+01:00"
-  },
-  {
-   "id": "1b2810a7f0fda7e3",
-   "tytul": "American Airlines volvió a los cuatro vuelos diarios a Miami",
-   "opis": "American tiene desde hoy, tal como sucedió el verano pasado, un total de seis vuelos en un mismo día desde Ezeiza hacia los Estados Unidos, de los cuales cuatro son a Miami. Es una operación importante para una sola aerolínea en la Argentin",
-   "url": "https://www.sirchandler.com.ar/2026/12/american-airlines-volvio-a-los-cuatro-vuelos-diarios-a-miami/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-03",
-   "kategoria": "Buenos Aires / Argentyna",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Dotyczy Argentyny lub Buenos Aires"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "e9cf2a93989ec496",
@@ -944,7 +922,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "6ed5b332f4b0ee26",
@@ -986,15 +964,15 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-17T23:01:33.748452+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
-   "id": "744d55ebb2d332bf",
-   "tytul": "Madrid se acomoda en el tercer lugar entre los aeropuertos europeos",
-   "opis": "El aeropuerto de Madrid-Barajas cerrará 2026 como el tercero más importante de Europa en cuanto a oferta de asientos, solo por detrás de Londres Heathrow y Estambul según lo que publicó Preferente. De esta manera, supera a París Charles de ",
-   "url": "https://www.sirchandler.com.ar/2026/12/madrid-se-acomoda-en-el-tercer-lugar-entre-los-aeropuertos-europeos/",
+   "id": "99081a866471aa00",
+   "tytul": "Llegó el segundo avión para JOY",
+   "opis": "En estas horas llegó el segundo CRJ200 previsto para la aerolínea JOY. Según esta publicación de los spotters cordobeses se fue de Ezeiza a la pista de FADEA donde se estima se le harán los trabajos de pintura para sacarle el diseño que aun",
+   "url": "https://www.sirchandler.com.ar/2026/12/llego-el-segundo-avion-para-joy/",
    "zrodlo": "Sir Chandler",
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "kategoria": "Doloty / informacje",
    "priorytet": 25,
    "dlaczego": [
@@ -1006,8 +984,29 @@
    "status": "trop",
    "rodzaj": "informacja",
    "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
+  },
+  {
+   "id": "a698c7d2e4282074",
+   "tytul": "Aerolíneas tiran la bronca por lo mal que anda el sistema de migraciones en Europa",
+   "opis": "Los aeropuertos y las aerolíneas de Europa volvieron a manifestar su preocupación por los problemas que está generando el nuevo sistema de control migratorio EES, justo en la previa de las fiestas de fin de año. En un comunicado conjunto di",
+   "url": "https://www.sirchandler.com.ar/2026/12/aerolineas-tiran-la-bronca-por-lo-mal-que-anda-el-sistema-de-migraciones-en-europa/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-17",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "63c8822989abdda2",
@@ -1029,6 +1028,28 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-09T12:16:09.474013+01:00",
    "ostatniOdczyt": "2026-12-09T12:16:09.474013+01:00"
+  },
+  {
+   "id": "1b2810a7f0fda7e3",
+   "tytul": "American Airlines volvió a los cuatro vuelos diarios a Miami",
+   "opis": "American tiene desde hoy, tal como sucedió el verano pasado, un total de seis vuelos en un mismo día desde Ezeiza hacia los Estados Unidos, de los cuales cuatro son a Miami. Es una operación importante para una sola aerolínea en la Argentin",
+   "url": "https://www.sirchandler.com.ar/2026/12/american-airlines-volvio-a-los-cuatro-vuelos-diarios-a-miami/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-03",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
+   "ostatniOdczyt": "2026-12-12T10:31:12.497819+01:00"
   },
   {
    "id": "de03560554c75be3",
@@ -1251,6 +1272,27 @@
    "ostatniOdczyt": "2026-12-16T09:31:12.460208+01:00"
   },
   {
+   "id": "744d55ebb2d332bf",
+   "tytul": "Madrid se acomoda en el tercer lugar entre los aeropuertos europeos",
+   "opis": "El aeropuerto de Madrid-Barajas cerrará 2026 como el tercero más importante de Europa en cuanto a oferta de asientos, solo por detrás de Londres Heathrow y Estambul según lo que publicó Preferente. De esta manera, supera a París Charles de ",
+   "url": "https://www.sirchandler.com.ar/2026/12/madrid-se-acomoda-en-el-tercer-lugar-entre-los-aeropuertos-europeos/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-15",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 19,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
+  },
+  {
    "id": "3967c5b772c41a0e",
    "tytul": "Volando con KLM de Roma a Ámsterdam: un gran aeropuerto y una llegada entre la niebla",
    "opis": "Estuve casi dos noches en Roma luego de hacer todo el tour por los Balcanes. Y en una madrugada, a las 6am de Roma tenía que tomar el vuelo a Amsterdam para combinar con el siguiente y volver a casa. Por eso como a las 2am y monedas me pasó",
@@ -1269,7 +1311,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "5081fcd48ae9d1f0",
@@ -1290,28 +1332,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
-  },
-  {
-   "id": "9edaa52b85bc9141",
-   "tytul": "Arajet y Air Europa firman una alianza para conectar Europa y América a través de República Dominicana",
-   "opis": "Las aerolíneas Arajet y Air Europa anunciaron un acuerdo interlínea que permitirá ampliar las opciones de viaje entre Europa, el Caribe y América. La alianza utilizará a República Dominicana como punto de conexión y permitirá combinar vuelo",
-   "url": "https://www.infoviajera.com/2026/12/arajet-y-air-europa-firman-una-alianza-para-conectar-europa-y-america-a-traves-de-republica-dominicana/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-10",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "a6bf54a653190f84",
@@ -1334,7 +1355,7 @@
    "rodzaj": "informacja",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-17T23:01:33.748452+01:00",
-   "ostatniOdczyt": "2026-12-18T06:18:01.511599+01:00"
+   "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
   },
   {
    "id": "83b4fff6e77b2325",
@@ -1428,6 +1449,27 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
    "ostatniOdczyt": "2026-12-11T16:00:13.399793+01:00"
+  },
+  {
+   "id": "9edaa52b85bc9141",
+   "tytul": "Arajet y Air Europa firman una alianza para conectar Europa y América a través de República Dominicana",
+   "opis": "Las aerolíneas Arajet y Air Europa anunciaron un acuerdo interlínea que permitirá ampliar las opciones de viaje entre Europa, el Caribe y América. La alianza utilizará a República Dominicana como punto de conexión y permitirá combinar vuelo",
+   "url": "https://www.infoviajera.com/2026/12/arajet-y-air-europa-firman-una-alianza-para-conectar-europa-y-america-a-traves-de-republica-dominicana/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-10",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "2529eb9fd49a0d9b",
@@ -2420,14 +2462,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-18T06:18:01+01:00",
+  "sprawdzono": "2026-12-18T13:40:49+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2435,7 +2477,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2443,7 +2485,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2451,7 +2493,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2459,7 +2501,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2467,7 +2509,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2476,7 +2518,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2484,7 +2526,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -2493,23 +2535,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
-    "wpisy": 26,
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
+    "wpisy": 29,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
-    "wpisy": 81,
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
+    "wpisy": 69,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2517,7 +2559,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2525,7 +2567,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2533,7 +2575,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2541,7 +2583,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-18T06:18:01+01:00",
+    "sprawdzono": "2026-12-18T13:40:49+01:00",
     "wpisy": 20,
     "ok": true
    }
