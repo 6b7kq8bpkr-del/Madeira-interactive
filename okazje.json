@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-19T16:25:57.303466+01:00",
+ "sprawdzono": "2026-12-19T17:02:36.486543+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -213,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T12:59:38.163372+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "cd1b2430a9e05012",
@@ -234,7 +234,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "31dc2df92590c596",
@@ -518,7 +518,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -610,7 +610,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T16:15:55.728832+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "72c392470ef2f7a4",
@@ -633,7 +633,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -970,7 +970,7 @@
   {
    "id": "3f837f1ea6664a40",
    "tytul": "Los franceses llevaron Alerta aeropuerto a otro nivel: los tripulantes tuvieron que anotar quienes no quisieron cenar",
-   "opis": "Hace una semana los tripulantes de un vuelo de Air France entre Sao Paulo y París recibieron instrucciones de la policía francesa: anotar quien no aceptó la cena del vuelo. Esto reportaron los medios brasileños con el AF459. Al bajar en el ",
+   "opis": "Hace una semana los tripulantes de un vuelo de Air France entre Sao Paulo y París recibieron instrucciones de la policía francesa: anotar quien no aceptó la cena del vuelo. Esto reportaron los medios brasileños con el AF459. Al bajar en el",
    "url": "https://www.sirchandler.com.ar/2026/12/los-franceses-llevaron-alerta-aeropuerto-a-otro-nivel-los-tripulantes-tuvieron-que-anotar-quienes-no-quisieron-cenar/",
    "zrodlo": "Sir Chandler",
    "data": "2026-12-12",
@@ -1028,7 +1028,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "7d06a2e72b7fc9a0",
@@ -1070,7 +1070,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "a698c7d2e4282074",
@@ -1091,7 +1091,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "63c8822989abdda2",
@@ -1375,7 +1375,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "3967c5b772c41a0e",
@@ -1396,7 +1396,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "8130b4764baca286",
@@ -1419,7 +1419,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T16:25:57.303466+01:00"
+   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
   },
   {
    "id": "8eccad01f17a1ce7",
@@ -2560,9 +2560,9 @@
    "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
   },
   "buenos-2027-11-05": {
-   "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
-   "status": "luka",
-   "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit"
+   "sprawdzono": "2026-12-19T17:02:36.486543+01:00",
+   "status": "sonda",
+   "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "buenos-2027-11-04": {
    "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
@@ -2573,15 +2573,16 @@
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-19",
-  "miesiacZapytania": 2,
-  "dzienZapytania": 1
+  "miesiacZapytania": 3,
+  "dzienZapytania": 2
  },
  "konfiguracjaLimitow": {
   "kalendarzPotwierdzonyDo": "2027-11-13",
   "kalendarzSprawdzono": "2026-12-19",
-  "limitDzien": 3,
+  "terminyDziennie": 2,
+  "limitDzien": 6,
   "limitMiesiac": 60,
-  "limitPrzebieg": 3,
+  "limitPrzebieg": 6,
   "waznoscGodziny": 24,
   "odGodziny": 6,
   "enabled": true,
@@ -2617,14 +2618,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-19T16:25:57+01:00",
+  "sprawdzono": "2026-12-19T17:02:36+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2632,7 +2633,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2640,7 +2641,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2648,7 +2649,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2656,7 +2657,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2664,16 +2665,15 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "The read operation timed out"
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "wpisy": 8,
+    "ok": true
    },
    {
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2681,7 +2681,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -2690,7 +2690,7 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2698,7 +2698,7 @@
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 37,
     "ok": true
    },
@@ -2706,7 +2706,7 @@
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2714,7 +2714,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2722,7 +2722,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2730,7 +2730,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2738,28 +2738,55 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-19T16:25:57+01:00",
+    "sprawdzono": "2026-12-19T17:02:36+01:00",
     "wpisy": 20,
     "ok": true
    }
   ]
  },
  "ceny": {
-  "status": "bez wyników",
-  "opis": "Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli.",
-  "ostatniaProba": "2026-12-19T16:15:55.728832+01:00",
-  "zapytaniaOstatniejProby": 1
+  "status": "aktywny",
+  "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
+  "ostatniaProba": "2026-12-19T17:02:36.486543+01:00",
+  "zapytaniaOstatniejProby": 1,
+  "obaTerminyMiesiac": "2026-12",
+  "ostatniSukces": "2026-12-19T17:02:36.486543+01:00",
+  "rezerwaNaSkany": 24,
+  "wolneNaWeryfikacje": 33
  },
  "sondy": {
   "buenos-2027-11-05": {
-   "sprawdzono": "2026-12-04T14:56:29.802638+01:00",
+   "sprawdzono": "2026-12-19T17:02:36.486543+01:00",
    "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "waluta": "PLN",
-   "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
-   "status": "luka",
-   "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit",
-   "zapytania": 1
+   "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoyEgoyMDI3LTExLTA1KAJAAEgXUABYC2CIDmoHCAESA1dBV3IHCAESA0VaRYgBeJAB4AMaLhIKMjAyNy0xMS0xMygCQBJIF2CIDmoHCAESA0VaRXIHCAESA1dBV4gBeJAB4ANAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB",
+   "status": "sonda",
+   "zapytania": 1,
+   "wyniki": 3,
+   "zgodneWyloty": 2,
+   "cenaWstepnaPara": 12075,
+   "wylot": [
+    {
+     "z": "WAW",
+     "do": "AMS",
+     "wylotLokalny": "2027-11-05 16:55",
+     "przylotLokalny": "2027-11-05 19:00",
+     "linia": "KLM",
+     "rejs": "KL 1316",
+     "minuty": 125
+    },
+    {
+     "z": "AMS",
+     "do": "EZE",
+     "wylotLokalny": "2027-11-05 21:50",
+     "przylotLokalny": "2027-11-06 07:45",
+     "linia": "KLM",
+     "rejs": "KL 701",
+     "minuty": 835
+    }
+   ],
+   "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "buenos-2027-11-04": {
    "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
