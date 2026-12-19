@@ -70,6 +70,60 @@
     });
   }
 
+  function comparison(monitor,scan,rules,data) {
+    const {groups,summaries}=root.UcoFlights.compareBuenos(monitor,scan,rules,data);
+    const block=document.createElement('section');
+    block.className='fare-choice';
+    const add=(parent,tag,text)=>{
+      const el=document.createElement(tag);
+      if(text)el.textContent=text;
+      parent.append(el);
+      return el;
+    };
+    const pln=n=>n.toLocaleString('pl-PL',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})
+      .replace(/^(\d)(\d{3})(?=,|$)/,'$1 $2')+' zł';
+    const when=s=>s.slice(8,10)+'.11 '+s.slice(11,16);
+    const span=h=>Math.floor(Math.round(h*60)/60)+' h '+Math.round(h*60)%60+' min';
+    const time=s=>new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+    add(block,'h3','Porównanie połączeń przez Buenos');
+    add(block,'p','Ocena dotyczy rozkładu. Limit dla pary to '+pln(rules.celPara)+'. W wynikach API trzeba jeszcze potwierdzić powrót, 24 h w Buenos, bagaż i ochronę biletu.');
+    const list=add(block,'div');list.className='fare-grid';
+    for (const [i,g] of groups.entries()) {
+      const col=add(list,'div');
+      add(col,'h4',g.title);
+      add(col,'small',['Standardowe godziny i potwierdzony powrót','Do weryfikacji lub jedno odstępstwo','Dodatkowa noc lub kilka odstępstw'][i]);
+      const show=(host,x)=>{
+        const unit=add(host,'div');
+        add(unit,'strong',x.total===null?'Brak pełnej kwoty':(x.confirmed?'Od ':'Szac. ')+pln(x.total));
+        add(unit,'b',x.name+(x.via.length?' · '+x.via.map(([airport,h])=>airport+' '+span(h)).join(', '):''));
+        add(unit,'p',when(x.dep)+' → '+when(x.arrival)+' · '+span(x.buffer)+' do lotu krajowego');
+        add(unit,'p',(x.confirmed?'Linia':'API')+' · '+time(x.stamp)+' · '+pln(x.price)+' + '+pln(data.domestic)+(x.overnight?' + '+(data.room===null?'nocleg do wyceny':pln(data.room)+' za noc'):'')+(data.extra>0?' + '+pln(data.extra)+' dopłat':''));
+        add(unit,'small',[...x.changes,x.confirmed?'Postój '+span(x.stop)+' · powrót '+when(x.offer.kierunki[1].wylot):'Powrót do potwierdzenia'].join(' · '));
+      };
+      if(!g.items.length) add(col,'p','Brak pasujących połączeń z aktualną ceną krajowych.');
+      else show(col,g.items[0]);
+      if(g.items.length>1){
+        const more=add(col,'details');
+        add(more,'summary','Pozostałe połączenia ('+(g.items.length-1)+')');
+        for(const x of g.items.slice(1))show(more,x);
+      }
+    }
+    for(const s of summaries){
+      const x=s.first;
+      const prefix='Wylot '+s.day.slice(8)+'.11 · ';
+      add(block,'p',prefix+(x?'Po filtrach '+s.count+' wylotów. Najtaniej '+x.name+' za '+pln(x.price)+' bez krajowych. '+
+        (x.fits?'':x.buffer===null?'Brak zgodnej wyceny krajowych.':span(x.buffer)+' do lotu krajowego. Potrzebny inny lot do Mendozy.'):s.status==='luka'?'Brak wiarygodnego odczytu. Sprawdź formularz linii.':'Brak pasującego wylotu w ostatnim odczycie.'));
+    }
+    if(summaries.length)add(block,'small','Odczyt API · '+[...new Set(summaries.map(s=>time(s.stamp)))].join(' / '));
+    const room=monitor?.buenos?.noclegDodatkowy;
+    if(data.room!==null){
+      const note=add(block,'p','Noc 5-6.11 tylko przy wcześniejszym przylocie. '+(data.roomConfirmed?'Cena ':'Szacunek ')+pln(data.room)+' za parę, '+room.nazwa+' ('+room.data+'). ');
+      const source=add(note,'a',room.zrodlo);source.href=safeURL(room.url);source.target='_blank';source.rel='noopener';
+      note.append('. Dojazdy i godziny zameldowania do sprawdzenia. Noc 12-13.11 jest już w budżecie pobytu.');
+    }
+    return block;
+  }
+
   function mount(host, program) {
     if (!host) return;
     const rules = program.loty.monitoring.reguly;
@@ -102,7 +156,7 @@
       '<details class="finder-quotes"><summary>Archiwum wycen z porównywarki</summary><p>Starsze próby mogą dotyczyć innych lotnisk i dat. Nie są ofertami na tę podróż.</p><div id="finder-quotes"></div></details>';
     const $ = id => host.querySelector('#finder-' + id);
     const day = s => new Intl.DateTimeFormat('pl-PL',{day:'2-digit',month:'2-digit',timeZone:'Europe/Warsaw'}).format(new Date(s+'T12:00:00Z'));
-    [['WAW','Warszawa',day(rules.wylotAlternatywny)+' po 20:00 / '+day(rules.wylot)],['MDZ','Mendoza','przylot '+day(rules.mendoza)],['BUE','Buenos Aires',day(rules.buenosOd)+'-'+day(rules.buenosDo)+' · stopover'],['WAW','Warszawa','powrót do '+day(rules.powrot)]].forEach(([code,city,when])=>{
+    [['WAW','Warszawa',day(rules.wylotAlternatywny)+' od 16:00 / '+day(rules.wylot)],['MDZ','Mendoza','przylot '+day(rules.mendoza)],['BUE','Buenos Aires',day(rules.buenosOd)+'-'+day(rules.buenosDo)+' · stopover'],['WAW','Warszawa','powrót do '+day(rules.powrot)]].forEach(([code,city,when])=>{
       const stop=el('li'); stop.append(el('strong',code),el('span',city),el('small',when)); $('itinerary').append(stop);
     });
     Object.entries(labels).forEach(([value, label]) => { const o = el('option', label); o.value = value; $('scenario').append(o); });
@@ -114,7 +168,7 @@
       const data=view.split, b=data.best, source=monitorState?.buenos, report=monitorState?.raport;
       const zl=n=>n.toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2}).replace(/^(\d)(\d{3}),/,'$1\u00a0$2,')+' zł';
       const signed=n=>n===null?'brak porównania':(n>0?'+':'')+zl(n);
-      const pending=data.extra===null;
+      const pending=data.pending;
       box.dataset.state=data.goalReached?'ready':'search';
       box.append(el('p','LISTOPAD 2027 · 2 OSOBY · PODRĘCZNY','finder-status-badge'),
         el('h4',data.available?view.headline:'Brak danych. Odśwież zapisane wyniki.'),
@@ -146,6 +200,7 @@
       if (b) box.append(el('p','Buenos · względem poprzedniego dnia '+signed(data.yesterday)+' · od ostatniej ceny '+signed(data.change)+
         (data.days?' · minimum z 30 dni '+zl(data.minimum)+' ('+data.days+' dni z ceną).':''),'fare-trend'));
       box.append(el('p','Ostatni skan '+date(report?.sprawdzono)+' czasu polskiego. '+(view.report.current?'':'Raport wymaga aktualizacji. ')+'Kontrola codziennie o 9:00, do 20 minut.','finder-note'));
+      box.append(comparison(monitorState,state,r,data));
       const technical=el('details');technical.open=!!opened[2];technical.append(el('summary','Kalendarz Google Flights i zużycie API'));
       if (published && monitorState) technical.append(el('p','Wersja pliku na Pages z '+date(published)+' (czas serwera). Odczyty cen mają własne godziny.'));
       if(program.apiCenWlaczone) {
@@ -182,7 +237,7 @@
       const domestic=el('div',null,'finder-buenos-next');domestic.append(el('h4','Mendoza - koszt doliczany do celu'),el('p',(source?.mendoza && 'Zapis z kontroli '+date(source.sprawdzono)+'. '+source.mendoza) || 'Przed zakupem głównego biletu trzeba sprawdzić dostępność krajowych 6 i 12.11 oraz bufor na osobne bilety. Brak ceny nie oznacza 0 zł.'));
       domestic.append(el('p','Główny bilet nie zabezpiecza osobnych krajowych. Pobyt w Buenos 12-13.11 zostaje w planie, ale wymaga odpowiedniego MDZ-BUE 12.11. Nie oznaczamy zakupu Buenos jako zakupu całej podróży.','finder-note'));box.append(domestic);
       const plan=el('details');plan.open=!!opened[0];plan.append(el('summary','Sprawdź sam bilet Warszawa-Buenos-Warszawa'));
-      const links=el('div',null,'finder-links');[['KLM / Air France','https://www.klm.pl/search/advanced'],['Iberia','https://www.iberia.com/'],['Air Europa','https://www.aireuropa.com/ot/en/home'],['ITA','https://www.ita-airways.com/'],['Turkish','https://www.turkishairlines.com/'],['Ethiopian','https://www.ethiopianairlines.com/']].forEach(([name,url])=>links.append(link(name+' ↗',url)));plan.append(links,el('p','Formularze linii: tam i z powrotem, WAW-EZE, 2 dorosłych, 5-13.11.2027. Alternatywa 4.11 tylko po 20:00. Linki nie przenoszą dat. Maks. 2 przesiadki, 30 h w stronę, przesiadki 2-8 h; bez self-transferu.','finder-note'));box.append(plan);
+      const links=el('div',null,'finder-links');[['KLM / Air France','https://www.klm.pl/search/advanced'],['Iberia','https://www.iberia.com/'],['Air Europa','https://www.aireuropa.com/ot/en/home'],['ITA','https://www.ita-airways.com/'],['Turkish','https://www.turkishairlines.com/'],['Ethiopian','https://www.ethiopianairlines.com/']].forEach(([name,url])=>links.append(link(name+' ↗',url)));plan.append(links,el('p','Formularze linii: tam i z powrotem, WAW-EZE, 2 dorosłych, 5-13.11.2027. Alternatywa 4.11 od 16:00. Przylot 5.11 z dodatkową nocą lub 6.11 przed południem. Powrót 13.11 od 16:00 po minimum 24 h w Buenos. Do 2 przesiadek, 36 h w stronę, przesiadki 90-600 min. Bez samodzielnych przesiadek na bilecie głównym.','finder-note'));box.append(plan);
       const checks=el('details');checks.open=!!opened[1];checks.append(el('summary','Wyniki kontroli innych linii i luki'));
       (monitorState?.buenos?.kontrole || []).forEach(x=>{const row=el('details',null,'buenos-check');row.append(el('summary',x.linia+' · '+x.status),el('p',x.wynik),el('p','Sprawdzono: '+date(x.sprawdzono),'finder-note'),link('Formularz linii ↗',x.url));row.open=openChecks.has(row.querySelector('summary').textContent);checks.append(row);});box.append(checks,technical);
     }
@@ -216,7 +271,7 @@
       }
       if (b) box.append(el('p', 'Sprawdzono: ' + date(b.offer.sprawdzono) + '. ' + (b.cena <= program.budzet.prog ? 'Cena mieści się w progu.' : 'Nie kupujemy powyżej limitu.'), 'finder-note'), link('Otwórz ofertę u linii ↗', b.offer.url));
       else if (summary.candidates && !c) box.append(el('p', 'Zapisane wyceny do sprawdzenia: ' + summary.candidates + '. Żadna nie spełnia obecnie wszystkich kryteriów.', 'finder-note'));
-      const criteria = el('p', 'Wylot 4.11 po 20:00 lub 5.11 → Mendoza 6.11. Buenos 12-13.11, powrót do Warszawy najpóźniej 14.11. Standardowo maks. 2 przesiadki i 30 h w stronę; zwykłe przesiadki 2-8 h, w Buenos min. 3 h.', 'finder-note');
+      const criteria = el('p', 'Na jednym bilecie preferujemy 4.11 po 20:00 lub 5.11 → Mendoza 6.11. Buenos 12-13.11, powrót do Warszawy najpóźniej 14.11. Standardowo maks. 2 przesiadki i 30 h w stronę; zwykłe przesiadki 2-8 h, w Buenos min. 3 h.', 'finder-note');
       if (c) {
         const option = el('div', null, 'finder-route');
         option.append(el('h4', 'Super okazja z kompromisem: ' + money(c.cena * 2) + ' zł / 2 osoby'));
@@ -476,6 +531,7 @@
       if (monitorResult.status === 'fulfilled') monitorState = monitorResult.value;
       // A failed price-ledger read must not suggest a currently verified offer.
       else monitorState = null;
+      root.__ucoScan=scanResult.status==='fulfilled'?scanResult.value:null;
       root.dispatchEvent(new CustomEvent('uco-prices',{detail:monitorState}));
       dashboard();
       if (scanResult.status === 'fulfilled') {
@@ -500,7 +556,7 @@
     setInterval(() => { dashboard(); if (state) quotes(monitorState || {}); }, 60000);
     research(); routes(); refresh();
   }
-  const api = {mount, filterLeads, currentPlan, searchPlan, overview, latestChecks, reverseLead, usefulLead, fresh, safeURL};
+  const api = {mount, comparison, filterLeads, currentPlan, searchPlan, overview, latestChecks, reverseLead, usefulLead, fresh, safeURL};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.UcoFinder = api;
 })(typeof window !== 'undefined' ? window : globalThis);

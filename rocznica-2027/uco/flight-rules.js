@@ -160,8 +160,31 @@
       goalReached: !!best && best.cena*2 <= target};
   }
   // Bilet główny WAW-BUE-WAW: składnik całej podróży, liczony razem z krajowymi. Nie zasila rankingu pełnej trasy.
+  const BA='America/Argentina/Buenos_Aires';
+  // Klasa opisuje wygodę, a nie cenę ani gotowość do zakupu.
+  function comfort(rules, dep, hourOut, overnight, durations, gaps, returnHour) {
+    const changes=[];
+    if(dep===rules.wylotAlternatywny && hourOut<20) changes.push('start przed 20:00');
+    if(returnHour!==undefined && returnHour<rules.buenosWylotMin) changes.push('powrót przed 18:00');
+    if(durations.some(n=>n>rules.max_podroz_h)) changes.push('podróż ponad 30 h');
+    for(const n of gaps) if(n<rules.przesiadkaH*60 || n>rules.max_przesiadka_h*60)
+      changes.push('przesiadka '+Math.floor(n/60)+' h '+Math.round(n%60)+' min');
+    if(overnight) changes.push('noc 5-6.11');
+    return {tier:overnight || changes.length>1 ? 2 : changes.length,changes,overnight};
+  }
+  function connection(out, domestic, overnight, rules) {
+    if(!domestic || out.do!==domestic.z) return {fits:false,buffer:null};
+    const buffer=hours(out.przylot,domestic.wylot);
+    const fits=buffer>=rules.buforH && (overnight || buffer<=rules.szukanie.maxPrzesiadkaMin/60);
+    return {fits,buffer};
+  }
+  function flightCost(price, domestic, extra, overnight, room) {
+    if(domestic===null || (overnight && room===null)) return null;
+    return cents(price+domestic+(extra??0)+(overnight?room:0));
+  }
   function assessBuenos(o, rules, now = Date.now()) {
     const reasons = [], directions = o?.kierunki;
+    let category;
     const age = (now - stamp(o?.sprawdzono)) / 36e5;
     if (!(age >= 0 && age < rules.waznosc_h)) reasons.push('Cena wymaga ponownego sprawdzenia.');
     if (o?.profil !== rules.profil || o.dorosli !== 2 || o.potwierdzonaULinii !== true || !safeURL(o.url)) reasons.push('Brak potwierdzonej oferty dla pary.');
@@ -175,13 +198,18 @@
       const [out, back] = directions;
       if (out.z !== 'WAW' || !BUE(out.do) || !BUE(back.z) || back.do !== 'WAW') reasons.push('Inna trasa niż Warszawa-Buenos-Warszawa.');
       const dep = date(out.wylot,'Europe/Warsaw');
-      if (!(dep === rules.wylot || dep === rules.wylotAlternatywny && hour(out.wylot,'Europe/Warsaw')>=20)) reasons.push('Niezgodny wylot z Warszawy.');
-      if (date(out.przylot,'America/Argentina/Buenos_Aires') !== rules.przylot || hour(out.przylot,'America/Argentina/Buenos_Aires')>=12) reasons.push('Wymagany przylot do Buenos rano 6.11.');
-      if (date(back.wylot,'America/Argentina/Buenos_Aires') !== rules.buenosDo || hour(back.wylot,'America/Argentina/Buenos_Aires')<rules.buenosWylotMin || date(back.przylot,'Europe/Warsaw')>rules.powrot) reasons.push('Powrót narusza terminy pobytu.');
-      if (directions.some(d => hours(d.wylot,d.przylot)>rules.max_podroz_h || d.przesiadki.length>rules.max_przesiadki || d.przesiadki.some(p=>p.h<rules.przesiadkaH || p.h>rules.max_przesiadka_h))) reasons.push('Poza standardem czasu lub przesiadek.');
+      const wide=rules.szukanie, start=hour(out.wylot,'Europe/Warsaw'), end=hour(back.wylot,BA);
+      const overnight=dep===rules.wylotAlternatywny && date(out.przylot,BA)===wide.noclegOd;
+      if (!(dep===rules.wylot || dep===rules.wylotAlternatywny && start>=wide.wylot4Od)) reasons.push('Niezgodny wylot z Warszawy.');
+      if (!overnight && (date(out.przylot,BA)!==rules.przylot || hour(out.przylot,BA)>=12)) reasons.push('Przylot poza oknem 5-6.11.');
+      if (date(back.wylot,BA)!==rules.buenosDo || end<wide.powrotOd || date(back.przylot,'Europe/Warsaw')>rules.powrot) reasons.push('Powrót narusza terminy pobytu.');
+      const durations=directions.map(d=>hours(d.wylot,d.przylot)), gaps=directions.flatMap(d=>d.przesiadki.map(p=>Math.round(p.h*60)));
+      if (durations.some(h=>h>wide.maxGodzin) || directions.some(d=>d.przesiadki.length>rules.max_przesiadki) ||
+          gaps.some(n=>n<wide.minPrzesiadkaMin || n>wide.maxPrzesiadkaMin)) reasons.push('Przekroczony limit czasu lub przesiadek.');
+      category=comfort(rules,dep,start,overnight,durations,gaps,end);
       if (directions.some(d=>d.zmianaLotniska !== false)) reasons.push('Niepotwierdzony brak zmiany lotniska.');
     }
-    return {offer:o, ready:reasons.length===0, reasons};
+    return {offer:o, ready:reasons.length===0, reasons,...category};
   }
   function buenosDashboard(monitor, rules, now = Date.now()) {
     const source=monitor?.buenos;
@@ -209,22 +237,78 @@
       date(k.powrot,zone)===rules.buenosOd && date(k.przylot,zone)===rules.buenosOd &&
       hour(k.przylot,zone)<=rules.buenosPrzylotMax;
     const domestic=valid ? source.krajowePara : null;
-    // Najtańszy główny bilet może nie pasować do krajowych. Sprawdzamy każdy.
-    const fits=({offer:{kierunki:[out,back]}})=>out.do===k.z &&
-      hours(out.przylot,k.wylot)>=rules.buforH && hours(out.przylot,k.wylot)<=rules.max_przesiadka_h &&
-      hours(out.wylot,k.mendoza)<=rules.max_podroz_h && out.przesiadki.length+1<=rules.max_przesiadki &&
-      hours(k.przylot,back.wylot)>=rules.stop_min_h;
-    const match=valid ? ranked.find(fits)?.offer : null;
+    const hotel=source?.noclegDodatkowy;
+    const room=hotel?.od===rules.szukanie.noclegOd && hotel.do===rules.przylot && hotel.dorosli===2 &&
+      hotel.waluta==='PLN' && finite(hotel.cenaPara) && hotel.cenaPara>0 && safeURL(hotel.url) ? hotel.cenaPara : null;
+    const roomConfirmed=room!==null && hotel.potwierdzony===true && now>=stamp(hotel.sprawdzono) &&
+      now-stamp(hotel.sprawdzono)<rules.waznosc_h*36e5;
     const extra=valid && finite(k.dodatkiPara) && k.dodatkiPara>=0 ? k.dodatkiPara : null;
-    const total=match ? cents(match.cenaPara+domestic+(extra??0)) : null;
-    const goalReached=total!==null && total<=rules.celPara && extra!==null && k.awaryjny===true && k.planBUE===true;
+    const matches=valid ? ranked.flatMap(row=>{
+      const {offer,overnight}=row,[out,back]=offer.kierunki;
+      const {fits,buffer}=connection(out,k,overnight,rules);
+      const stop=hours(k.przylot,back.wylot);
+      if(!fits || !(stop>=rules.stop_min_h)) return [];
+      const total=flightCost(offer.cenaPara,domestic,extra,overnight,room);
+      const changes=[...row.changes];
+      if(!overnight && buffer>rules.max_przesiadka_h) changes.push('ponad 8 h do lotu krajowego');
+      const tier=overnight?2:Math.min(changes.length,2);
+      return [{...row,changes,tier,total,buffer,stop}];
+    }).sort((a,b)=>(a.total??Infinity)-(b.total??Infinity)) : [];
+    const selected=matches[0], match=selected?.offer??null, total=selected?.total??null;
+    const hotelCost=selected?.overnight?room:0;
+    const pending=extra===null || (!!selected?.overnight && !roomConfirmed);
+    const goalReached=total!==null && total<=rules.celPara && !pending && k.awaryjny===true && k.planBUE===true;
     return {available:Array.isArray(source?.oferty),best,ranked,target:rules.celPara,domestic,total,extra,match,
+      matches,room,hotelCost,pending,roomConfirmed,
       signal:!!best && best.cenaPara<=rules.sygnalPara,
       buffer:match?hours(match.kierunki[0].przylot,k.wylot):null,stop:match?hours(k.przylot,match.kierunki[1].wylot):null,
       historical:priced && !fresh ? source.krajowePara : null,
       gap:total!==null?Math.max(0,cents(total-rules.celPara)):null,change:delta(previous),
       series:same.map(o=>({day:day(o),price:o.cenaPara})),
       yesterday:delta(yesterday),minimum,days:new Set(same.map(day)).size,previous,goalReached};
+  }
+  function compareBuenos(monitor, scan, rules, data, now=Date.now()) {
+    const groups=['Idealne','Akceptowalne','Wymagające kompromisu'].map(title=>({title,items:[]}));
+    const summaries=[], k=data.domestic===null?null:monitor.buenos.krajowe;
+    for(const m of data.matches) {
+      const o=m.offer, out=o.kierunki[0];
+      groups[m.tier].items.push({...m,confirmed:true,price:o.cenaPara,name:o.nazwa,
+        dep:out.wylot,arrival:out.przylot,stamp:o.sprawdzono, via:out.przesiadki.map(p=>[p.lotnisko,p.h])});
+    }
+    for(const day of [rules.wylotAlternatywny,rules.wylot]) {
+      const q=scan?.sondy?.['buenos-'+day], age=(now-Date.parse(q?.sprawdzono))/36e5;
+      if(!(age>=0 && age<rules.waznosc_h) || q.dorosli!==2 || q.waluta!=='PLN') continue;
+      const rows=[];
+      for(const v of Array.isArray(q.warianty)?q.warianty:[]) {
+        const legs=v?.odcinki;
+        if(!Array.isArray(legs) || !legs.length || legs.some(l=>!l || typeof l.wylotLokalny!=='string' || typeof l.przylotLokalny!=='string'))continue;
+        const a=legs[0], z=legs.at(-1);
+        if(a?.z!=='WAW' || z?.do!=='EZE' || !finite(v.cenaPara) || v.cenaPara<=0 ||
+           !Array.isArray(v.przesiadkiMin) || !finite(v.minuty) || a.wylotLokalny?.slice(0,10)!==day) continue;
+        const overnight=z.przylotLokalny.slice(0,10)===rules.szukanie.noclegOd;
+        // EZE i WAW mają w dniach podróży odpowiednio UTC-3 i UTC+1.
+        const arrival=z.przylotLokalny.replace(' ','T')+'-03:00';
+        const {fits,buffer}=connection({do:z.do,przylot:arrival},k,overnight,rules);
+        const info=comfort(rules,day,Number(a.wylotLokalny.slice(11,13)),overnight,[v.minuty/60],v.przesiadkiMin,undefined);
+        const total=fits?flightCost(v.cenaPara,data.domestic,data.extra,overnight,data.room):null;
+        const item={...info,price:v.cenaPara,total,buffer,fits,arrival,dep:a.wylotLokalny,stamp:q.sprawdzono,
+          via:legs.slice(0,-1).map((l,i)=>[l.do,v.przesiadkiMin[i]/60]),
+          name:[...new Set(legs.map(l=>l.linia))].join(' / ')};
+        rows.push(item);
+        // Bez godzin powrotu nie można potwierdzić idealnego planu ani stopoveru.
+        const duplicate=data.matches.some(m=>{
+          const out=m.offer.kierunki[0];
+          return out.wylot.slice(0,16)===item.dep.replace(' ','T').slice(0,16) && out.przylot.slice(0,16)===arrival.slice(0,16)
+            && out.przesiadki.map(p=>p.lotnisko).join()===legs.slice(0,-1).map(l=>l.do).join()
+            && Math.abs(m.offer.cenaPara-v.cenaPara)<1;
+        });
+        if(fits && !duplicate) groups[Math.max(1,info.tier)].items.push(item);
+      }
+      summaries.push({day,stamp:q.sprawdzono,status:q.status,count:q.zgodneWyloty,first:rows.sort((a,b)=>a.price-b.price)[0]});
+    }
+    for(const g of groups) g.items.sort((a,b)=>Number(!!b.confirmed)-Number(!!a.confirmed) ||
+      (a.total??Infinity)-(b.total??Infinity) || a.price-b.price);
+    return {groups,summaries};
   }
   const cents=n=>Math.round(n*100)/100;
   function projection(monitor, settings, budget, now=Date.now()) {
@@ -233,7 +317,7 @@
     const options=[];
     if (report.best) options.push({name:'Jeden bilet',price:cents(report.best.cena*2),verified:true});
     if (report.compromise) options.push({name:'Bilet z kompromisem',price:cents(report.compromise.cena*2),verified:false});
-    if (split.total!==null) options.push({name:'Buenos + krajowe',price:split.total,verified:split.goalReached,minimum:split.extra===null});
+    if (split.total!==null) options.push({name:'Buenos + krajowe',price:split.total,verified:split.goalReached,minimum:split.pending});
     const openJaw=Array.isArray(monitor?.openJaw)?monitor.openJaw:[];
     for (const o of openJaw) {
       // Oddzielny bilet tylko na MDZ-BUE. Nie trafia do rankingu chronionych ofert.
@@ -259,7 +343,7 @@
     const age=(Date.parse(report.data)-Date.parse(week.do))/864e5;
     return age>=0 && age<7 ? 'Tydzień zakończony '+week.do+' (archiwum)\n'+week.tekst : '';
   }
-  const api = {assess, rank, reportState, dashboardData, assessBuenos, buenosDashboard, projection, weekly};
+  const api = {assess, rank, reportState, dashboardData, assessBuenos, buenosDashboard, compareBuenos, projection, weekly};
   if (typeof module !== 'undefined' && module.exports) module.exports=api;
   else root.UcoFlights=api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -94,7 +94,7 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   for(const change of [{dorosli:1},{cenaPara:null},{cenaPara:0},{jedenBilet:false},{ochronaPotwierdzona:false},{kabinowy:false},{pelnaCenaBiletu:false},{waluta:'EUR'},{profil:'other'},{kierunki:[]}]) {
     assert.equal(assessBuenos({...offer,...change},cfg,now).ready,false);
   }
-  for(const mutate of [o=>o.kierunki[1].wylot='2027-11-13T17:45:00-03:00',o=>o.kierunki[0].wylot='2027-11-04T19:59:00+01:00',o=>o.kierunki[0].przylot='2027-11-06T12:00:00-03:00',o=>o.kierunki[0].przesiadki[0].h=1.5,o=>o.kierunki[0].zmianaLotniska=true]) {
+  for(const mutate of [o=>o.kierunki[1].wylot='2027-11-13T15:59:00-03:00',o=>o.kierunki[0].wylot='2027-11-04T15:59:00+01:00',o=>o.kierunki[0].przylot='2027-11-06T12:00:00-03:00',o=>o.kierunki[0].przesiadki[0].h=1.49,o=>o.kierunki[0].zmianaLotniska=true]) {
     const bad=structuredClone(offer);mutate(bad);assert.equal(assessBuenos(bad,cfg,now).ready,false);
   }
   assert.equal(buenosDashboard(source,cfg,now).gap,null); // bez ceny krajowych brak porównania z celem
@@ -113,6 +113,43 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   const cheap={...offer,cenaPara:6000};
   const combo=(changes={},details={})=>buenosDashboard({buenos:{oferty:[cheap],krajowePara:3000,
     krajoweSprawdzono:offer.sprawdzono,krajowe:{...local,...details},...changes}},cfg,now);
+  const early=structuredClone(cheap);
+  early.kierunki[1].wylot='2027-11-13T16:00:00-03:00';
+  assert.equal(assessBuenos(early,cfg,now).tier,1);
+  assert.equal(combo({oferty:[early]}).stop,25+1/3);
+  assert.equal(combo({oferty:[early]}, {przylot:'2027-11-12T15:59:00-03:00'}).total,9000);
+  assert.equal(combo({oferty:[early]}, {przylot:'2027-11-12T16:01:00-03:00'}).total,null);
+  assert.equal(combo({oferty:[early]}, {przylot:'2027-11-12T15:30:00-05:00'}).total,null);
+  Object.assign(early.kierunki[0],{wylot:'2027-11-04T16:00:00+01:00',przylot:'2027-11-05T08:50:00-03:00'});
+  const room={od:'2027-11-05',do:'2027-11-06',dorosli:2,waluta:'PLN',cenaPara:490,url:'https://example.com/'};
+  const overnight={oferty:[{...early,cenaPara:5400}],noclegDodatkowy:room};
+  assert.equal(combo(overnight).matches[0].tier,2);
+  assert.equal(combo(overnight).total,8890);
+  assert.equal(combo(overnight).goalReached,false);
+  assert.equal(combo(overnight,{dodatkiPara:150}).total,9040);
+  assert.equal(combo({oferty:[early]}).total,null);
+  assert.equal(combo({noclegDodatkowy:room}).total,9000);
+  assert.equal(combo({oferty:[early,cheap],noclegDodatkowy:room}).match.id,cheap.id);
+  assert.equal(combo({oferty:[early,cheap],noclegDodatkowy:room}).hotelCost,0);
+  const {compareBuenos}=require('../../uco/flight-rules.js');
+  const model={buenos:{...source.buenos,noclegDodatkowy:room}};
+  const screen=buenosDashboard(model,cfg,now);
+  const apiRow=day=>({cenaPara:5000,minuty:1240,przesiadkiMin:[],odcinki:[{z:'WAW',do:'EZE',
+    wylotLokalny:'2027-11-0'+day+' 16:10',przylotLokalny:'2027-11-0'+(day+1)+' 08:50'}]});
+  const scan={sondy:Object.fromEntries([4,5].map(day=>['buenos-2027-11-0'+day,
+    {sprawdzono:offer.sprawdzono,dorosli:2,waluta:'PLN',warianty:[apiRow(day)]}]))};
+  const shown=compareBuenos(model,scan,cfg,screen,now);
+  assert.equal(shown.groups[0].items.length,1);
+  assert.equal(shown.groups[2].items[0].total,10357.56);
+  assert.equal(shown.summaries[1].first.total,null);
+  assert.equal(compareBuenos(model,scan,cfg,screen,now+25*36e5).summaries.length,0);
+  assert.equal(screen.total,16818.66);
+  const overnightOk=combo({...overnight,noclegDodatkowy:{...room,potwierdzony:true,sprawdzono:offer.sprawdzono}});
+  assert.equal(overnightOk.goalReached,true);
+  const two=structuredClone(early);
+  two.kierunki[0].przesiadki[0].h=10.01;
+  assert.equal(assessBuenos(two,cfg,now).ready,false);
+  assert.equal(combo().matches[0].tier,0);
   assert.equal(combo().goalReached,true);
   assert.equal(combo().stop,32);assert.equal(combo().buffer,6.5);
   for (const krajoweSprawdzono of [undefined,'2026-12-03','bad',new Date(now-24*36e5).toISOString(), new Date(now+1000).toISOString()]) {

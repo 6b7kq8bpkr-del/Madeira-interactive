@@ -233,7 +233,7 @@ hot = [("20271106", "20271109", "Lares de Chacras, Chacras de Coria"), ("2027110
 assert all(x in P["hotels"][0]["name"] for x in ("Lares de Chacras", "Casa de Uco", "Buenos Aires")), "ics: wariant polecany się zmienił"
 for a, z, n in hot:
     ev.append(f"BEGIN:VEVENT\r\nUID:rocznica2027-hotel-{a}@uco\r\nDTSTAMP:20261028T120000Z\r\nDTSTART;VALUE=DATE:{a}\r\nDTEND;VALUE=DATE:{z}\r\nSUMMARY:{ics_esc('Nocleg: ' + n)}\r\nEND:VEVENT")
-for a, z, s, t in (("20271105", "20271106", "Wylot z Warszawy do Mendozy", "Wylot w piątek 5.11 albo w czwartek 4.11 najwcześniej o 20:00 – zależnie od kupionych biletów."), ("20271114", "20271115", "Powrót do Warszawy", "Lądowanie w Warszawie najpóźniej w niedzielę 14.11 (nocny lot z Buenos Aires 13.11).")):
+for a, z, s, t in (("20271105", "20271106", "Wylot z Warszawy do Mendozy", "Wylot w piątek 5.11 albo w czwartek 4.11 od 16:00 – zależnie od kupionych biletów."), ("20271114", "20271115", "Powrót do Warszawy", "Lądowanie w Warszawie najpóźniej w niedzielę 14.11 (nocny lot z Buenos Aires 13.11).")):
     ev.append(f"BEGIN:VEVENT\r\nUID:rocznica2027-lot-{a}@uco\r\nDTSTAMP:20261028T120000Z\r\nDTSTART;VALUE=DATE:{a}\r\nDTEND;VALUE=DATE:{z}\r\nSUMMARY:{ics_esc(s)}\r\nDESCRIPTION:{ics_esc(t)}\r\nEND:VEVENT")
 def fold(line):
     out, cur = [], ""

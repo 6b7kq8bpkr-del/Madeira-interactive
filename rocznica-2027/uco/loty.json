@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-19",
- "status": "Stan na 19.12.2026. Odrzucamy oba najtańsze wyniki z Google Flights. Z Air Canada wrócilibyśmy do Warszawy dopiero 16.11. KLM i Aerolíneas pasują godzinowo, ale same bilety dla pary kosztują około 14 040,98 zł. To o 5 040,98 zł ponad limit.",
+ "status": "Stan na 19.12.2026. Odrzucamy oba poranne wyloty Air Canada. Z Air Canada wrócilibyśmy do Warszawy dopiero 16.11. KLM i Aerolíneas pasują godzinowo, ale same bilety dla pary kosztują około 14 040,98 zł. To o 5 040,98 zł ponad limit.",
  "nastepny": "2026-12-20",
  "prog": 4500,
  "cel": 4500,
@@ -1542,12 +1542,12 @@
   "data": "2026-12-19",
   "sprawdzono": "2026-12-19T16:15:43+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "Odrzucamy oba tanie loty. Powrót do Warszawy dopiero 16 listopada.",
+  "werdykt": "Air Canada odpada w obu terminach. Powrót do Warszawy dopiero 16 listopada.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Stan na 19.12.2026. Odrzucamy oba najtańsze wyniki z Google Flights. Z Air Canada wrócilibyśmy do Warszawy dopiero 16.11. KLM i Aerolíneas pasują godzinowo, ale same bilety dla pary kosztują około 14 040,98 zł. To o 5 040,98 zł ponad limit.",
+  "stan": "Stan na 19.12.2026. Odrzucamy oba poranne wyloty Air Canada. Z Air Canada wrócilibyśmy do Warszawy dopiero 16.11. KLM i Aerolíneas pasują godzinowo, ale same bilety dla pary kosztują około 14 040,98 zł. To o 5 040,98 zł ponad limit.",
   "punkty": [
    [
     "Ceny pośrednika",
@@ -1555,7 +1555,7 @@
    ],
    [
     "4 listopada",
-    "Air Canada Basic za parę 2 805 CAD (około 8 056,24 zł). Wylot 4.11 o 06:05 zamiast po 20:00. Lądowanie 5.11 o 15:05, czyli dodatkowa noc i 23 h 10 min do lotu krajowego. Same bilety z Mendozą kosztowałyby około 10 022,84 zł, bez noclegu i dojazdów. To o 1 022,84 zł ponad limit."
+    "Air Canada Basic za parę 2 805 CAD (około 8 056,24 zł). Wylot 4.11 o 06:05 przed 16:00. Lądowanie 5.11 o 15:05, czyli dodatkowa noc i 23 h 10 min do lotu krajowego. Same bilety z Mendozą kosztowałyby około 10 022,84 zł, bez noclegu i dojazdów. To o 1 022,84 zł ponad limit."
    ],
    [
     "5 listopada",
@@ -1576,7 +1576,7 @@
   ],
   "teraz": [
    "Szukamy biletu do Buenos do 6 000 zł za parę. Limit z Mendozą pozostaje na poziomie 9 000 zł.",
-   "Kalendarz jest otwarty. API sprawdza jeden termin dziennie, a wynik weryfikujemy u przewoźnika."
+   "API sprawdza oba terminy. Przed zakupem potwierdzamy powrót, bagaż, postój i wszystkie dopłaty."
   ],
   "tydzien": null,
   "zrodla": [
@@ -2860,7 +2860,7 @@
     "linia": "Air Canada 4.11",
     "sprawdzono": "2026-12-19T16:08:53+01:00",
     "status": "Odrzucony",
-    "wynik": "Air Canada Basic za parę 2 805 CAD (około 8 056,24 zł). Wylot 4.11 o 06:05 zamiast po 20:00. Lądowanie 5.11 o 15:05, czyli dodatkowa noc i 23 h 10 min do lotu krajowego. Same bilety z Mendozą kosztowałyby około 10 022,84 zł, bez noclegu i dojazdów. To o 1 022,84 zł ponad limit. Oba wyloty o 06:05. LH1617 do Monachium (4 h 10 min), AC837 do Toronto (7 h 40 min), AC90 przez São Paulo (postój 1 h 40 min) do EZE. Przylot o 15:05 następnego dnia po 37 h podróży. Z EZE 13.11 o 16:45 po 27 h 30 min w Buenos. AC91 przez São Paulo (postój 2 h 05 min) do Toronto (14 h 35 min), AC880 do Zurychu (20 h 40 min), LX1342 do WAW. Podróż trwa 60 h 20 min. Lądowanie 16.11 o 09:05, dwa dni po terminie.",
+    "wynik": "Air Canada Basic za parę 2 805 CAD (około 8 056,24 zł). Wylot 4.11 o 06:05 przed 16:00. Lądowanie 5.11 o 15:05, czyli dodatkowa noc i 23 h 10 min do lotu krajowego. Same bilety z Mendozą kosztowałyby około 10 022,84 zł, bez noclegu i dojazdów. To o 1 022,84 zł ponad limit. Oba wyloty o 06:05. LH1617 do Monachium (4 h 10 min), AC837 do Toronto (7 h 40 min), AC90 przez São Paulo (postój 1 h 40 min) do EZE. Przylot o 15:05 następnego dnia po 37 h podróży. Z EZE 13.11 o 16:45 po 27 h 30 min w Buenos. AC91 przez São Paulo (postój 2 h 05 min) do Toronto (14 h 35 min), AC880 do Zurychu (20 h 40 min), LX1342 do WAW. Podróż trwa 60 h 20 min. Lądowanie 16.11 o 09:05, dwa dni po terminie.",
     "url": "https://www.aircanada.com/ca/en/aco/home.html"
    },
    {
@@ -3326,13 +3326,25 @@
     "wynik": "12 398,24 zł za parę, Light z kabinowym 8 kg. WAW 5.11 14:40 → EZE 6.11 07:55, FRA 5 h 35 min; EZE 13.11 17:45 → WAW 14.11 17:50, FRA 5 h 10 min. Wylot z Buenos przed wymaganym 18:00."
    }
   ],
+  "noclegDodatkowy": {
+   "od": "2027-11-05",
+   "do": "2027-11-06",
+   "dorosli": 2,
+   "cenaPara": 490,
+   "waluta": "PLN",
+   "potwierdzony": false,
+   "nazwa": "Bohemian dream, Monte Grande",
+   "zrodlo": "Trivago / Booking.com",
+   "data": "2026-12-19",
+   "url": "https://www.trivago.pl/pl/lm/ca%C5%82y-dom-apartament-bohemian-dream-monte-grande?currencyCode=PLN&search=100-52596138%3Bdr-20271105-20271106%3Bdrs-40%3Brc-1-2"
+  },
   "monitoringApi": {
    "sprawdzono": "2026-12-19T16:07:58+01:00",
-   "test": "2026-12-04T14:56:29.802638+01:00",
-   "zapytania": 1,
+   "test": "2026-12-19T17:17:44+01:00",
+   "zapytania": 2,
    "kalendarzDo": "2027-11-13",
    "status": "Kalendarz otwarty. Bieżące wykorzystanie pokazuje licznik skanera.",
-   "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/47348686447"
+   "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/50510028467"
   },
   "krajowePara": 1966.6,
   "krajoweSprawdzono": "2026-12-19T16:10:17+01:00",

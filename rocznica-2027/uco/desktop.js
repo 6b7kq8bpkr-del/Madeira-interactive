@@ -240,6 +240,7 @@ window.UcoDesktop = { mount(options) {
       ['Warszawa - Buenos i z powrotem'+(main?`<small>${esc(main.nazwa)} · ${stamp(main.sprawdzono)}</small>`:''),main?money(main.cenaPara):'Brak odczytu'],
       ['Buenos - Mendoza i z powrotem'+(s.domestic!==null?`<small>${stamp(window.__lotyM?.buenos?.krajoweSprawdzono)}</small>`:''),s.domestic!==null?money(s.domestic):'Brak odczytu']
     ];
+    if(s.hotelCost!==0)legs.push(['Dodatkowa noc 5-6.11',s.hotelCost===null?'Do wyceny':(s.roomConfirmed?'':'Szac. ')+money(s.hotelCost)]);
     if(s.extra!==null)legs.push(['Dopłaty',money(s.extra)]);
     const splitNote=s.match?'Osobne bilety bez wspólnej ochrony. Przesiadka w Buenos trwa '+duration(s.buffer)+', a pobyt w drodze powrotnej '+duration(s.stop)+'.'+(s.extra===null?' Dopłaty wymagają wyceny.':''):'Brak potwierdzonego zestawu z odpowiednim zapasem na przesiadkę.';
     const report=window.__lotyM?.raport;
@@ -252,13 +253,14 @@ window.UcoDesktop = { mount(options) {
       const item=v.options.find(x=>x.name===name);
       return [name,item?amount(item,item.price):'Brak wyceny'];
     });
-    return title('Loty z Warszawy')+note('Wylot 4.11 po 20:00 lub 5.11. Powrót z Buenos 13.11 od 18:00. W Warszawie do 14.11. Dwie osoby z podręcznym.')+
+    return title('Loty z Warszawy')+note('Wylot 4.11 od 16:00 lub 5.11. Powrót 13.11 od 16:00 po minimum 24 h w Buenos. Warszawa do 14.11. Dwie osoby z podręcznym.')+
       two(box(label(c?esc(c.name)+' · za parę':'Cała trasa · za parę')+`<h2>${verdict}</h2>
         <div class="prices"><strong>${c?amount(c):'Brak sumy'}</strong> Limit ${money(limit)}</div>`+
         (c?'<p class="delta">'+(c.price>limit?money(c.price-limit)+' ponad limit':money(limit-c.price)+' do limitu')+'</p>':'')+
         (cap<limit?note('Przy tym wariancie pobytu na loty zostaje '+money(cap)+'.'):'')+'<h3>Wariant na dwóch biletach</h3>'+table(legs)+note(splitNote)+
         actions(link('finder-buenos','Otwórz monitoring','primary'),link('koszty','Cały budżet'))),
         box(trend(s)+note('Przy cenie do '+money(rules.buenos.sygnalPara)+' za samo Buenos sprawdzamy krajowe. Limit kompletu to '+money(limit)+'.')+row('dzien-12','Pobyt w Buenos Aires'),'next'))+
+      (window.UcoFinder?.comparison?box(window.UcoFinder.comparison(window.__lotyM,window.__ucoScan,rules.buenos,s).outerHTML):'')+
       two(box('<h2>Warianty zakupu</h2>'+table(variants)+row('kombinacje','Porównanie połączeń')),
         box('<h2>Narzędzia monitora</h2>'+row('wyszukiwarka','Wyszukiwarka i raport')+row('finder-promos','Promocje i fora')+row('finder-plan','Formularze linii')+row('kalk','Kalkulator oferty')+row('loty','Wszystkie narzędzia lotów')))+review;
   }
@@ -476,6 +478,7 @@ window.UcoDesktop = { mount(options) {
     source.click();
   }
   window.addEventListener('uco-prices',()=>{
+    if(active==='przeloty')queueMicrotask(update);
     lastRead=Date.now();
     const trigger=byId('trip-refresh');
     if(trigger?.disabled){trigger.disabled=false;trigger.textContent=window.__lotyM?'Odświeżono · sprawdź ponownie':'Spróbuj ponownie'}

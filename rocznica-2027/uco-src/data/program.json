@@ -160,14 +160,14 @@
    "opis": "12–13.11: przed południem lot z Mendozy (2 h), wieczór w Palermo i kameralne tango w Palermo Hollywood; 13.11 Recoleta, El Ateneo i Café Tortoni, wieczorem lot z Ezeizy do Europy."
   }
  ],
- "dojazd": "Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+ "dojazd": "Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
  "pogoda": "W listopadzie jest tu późna wiosna. W Luján de Cuyo (ok. 900–1 000 m) zwykle 27–29 °C w dzień i 12–14 °C w nocy, w dolinie Uco (1 000–1 300 m) ok. 25–28 °C i chłodne noce 8–10 °C; ok. 3 dni z deszczem w miesiącu, dużo słońca i bardzo suche powietrze. Wieczorem na tarasie przyda się polar. Czasem wieje zonda, gorący i suchy wiatr z Andów (sezon maj–listopad; przy alercie zamiast szlaku dzień w hotelu). W górach powyżej 2 500 m bywa chłodno i leży jeszcze śnieg; drogę do pomnika Cristo Redentor odśnieżają dopiero w grudniu, a Laguna del Diamante otwiera się w połowie stycznia. Indeks UV w listopadzie sięga 9–12 – filtr 50 codziennie, nie tylko w górach. Słońce wschodzi ok. 6:30; 10.11 w Tunuyán zachodzi ok. 20:12 (zmierzch cywilny ok. 20:39), a złota godzina zaczyna się ok. 19:40 – za grzbietem Andów na zachodzie gaśnie nieco wcześniej.",
  "days": [
   {
    "date": "6.11",
    "dow": "sobota",
    "title": "Przez Atlantyk i Andy do Mendozy",
-   "text": "Nocleg w Lares de Chacras lub w wybranym hotelu bazy 1. Wylot z Warszawy 4.11 po 20:00 albo 5.11. Przylot do Mendozy 6.11. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00. Kierowca czeka według godziny przylotu do MDZ. Przy lądowaniu o 16:15 zostaje spokojny wieczór w Chacras. Kolacja blisko hotelu i odpoczynek przed Andami.",
+   "text": "Nocleg w Lares de Chacras lub w wybranym hotelu bazy 1. Wylot z Warszawy 4.11 od 16:00 albo 5.11. Przylot 5.11 wymaga dodatkowego noclegu w Buenos i dojazdów. Przylot do Mendozy 6.11. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00. Odbiór z lotniska zgodnie z godziną lądowania. Przy lądowaniu o 16:15 zostaje spokojny wieczór w Chacras. Kolacja blisko hotelu i odpoczynek przed Andami.",
    "cost": 220,
    "anniv": false,
    "krotko": "Nocleg w Lares de Chacras. Transfer po przylocie do Mendozy. Przy wczesnym przylocie basen i odpoczynek, przy późnym tylko kolacja.",
@@ -255,7 +255,7 @@
   },
   {
    "when": "od otwarcia sprzedaży (XI–XII 2026) do 31.08.2027",
-   "what": "Za wszystkie loty z podręcznym płacimy maksymalnie 9 000 zł za parę. Jeśli do 31.08.2027 nie znajdziemy takiej oferty, rezygnujemy z wyjazdu. Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+   "what": "Za wszystkie loty z podręcznym płacimy maksymalnie 9 000 zł za parę. Jeśli do 31.08.2027 nie znajdziemy takiej oferty, rezygnujemy z wyjazdu. Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
    "krotko": "Za wszystkie loty z podręcznym płacimy maksymalnie 9 000 zł za parę. Jeśli do 31.08.2027 nie znajdziemy takiej oferty, rezygnujemy z wyjazdu. Codziennie o 9:00 sprawdzamy najpierw Buenos, potem krajowe i całą trasę.",
    "od": "2026-11-11",
    "do": "2027-08-31",
@@ -382,7 +382,7 @@
   },
   {
    "kat": "Trasa, drogi i lot krajowy",
-   "t": "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00. {regula:bagaz}"
+   "t": "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00. {regula:bagaz}"
   },
   {
    "kat": "Zdrowie i bezpieczeństwo",
@@ -1029,7 +1029,7 @@
    ]
   ],
   "zasady": [
-   "Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+   "Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
    "{regula:przesiadki}",
    "{regula:bagaz}",
    "Jedna rezerwacja w portalu nie dowodzi ochrony. Sprawdzamy bilety i odpowiedzialność linii. Hacker Fare, self-transfer i gwarancja pośrednika nie są biletem chronionym przez przewoźnika.",
@@ -1056,7 +1056,7 @@
    "kroki": [
     "Wycenić trzy odcinki dla 2 dorosłych: WAW-MDZ 5.11, MDZ-AEP lub EZE 12.11, EZE-WAW 13.11. Powtórzyć dla wylotu 4.11 po 20:00, bez zmiany pobytów.",
     "Policzyć godziny postoju z dat i stref czasowych. Kryterium komfortu: co najmniej 24 godziny, przylot 12.11 do 15:59, wylot 13.11 od 18:00. Powrót do Warszawy najpóźniej 14.11.",
-    "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+    "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
     "Hotel 12-13.11, przechowalnię i transfer AEP/EZE sprawdź przed zakupem. Są w budżecie pobytu - nie doliczaj ich drugi raz do ceny biletu.",
     "Po wystawieniu sprawdzić wszystkie odcinki i numery biletów, a po zmianie rozkładu ponownie policzyć nocleg i bufory. Nie pomijać żadnego odcinka. Alternatywny lot MDZ-BUE 12.11 to plan awaryjny do sprawdzenia, nie gwarantowane miejsce."
    ],
@@ -1151,7 +1151,7 @@
     "Finalna wycena dla 2 dorosłych u linii, nie starsza niż 24 godziny; ponowna kontrola bezpośrednio przed zapłatą. Dane pasażerów i dokumentów wpisuje kupujący.",
     "Wszystkie odcinki, godziny lokalne i strefy; MDZ 6.11, BUE 12-13.11, WAW do 14.11. Maksymalnie 2 przesiadki i do 30 h w każdą stronę, bez pobytu BUE.",
     "Na każdym odcinku podręczny na osobę; rejestrowany opcjonalnie; wszystkie podatki i dodatki, waluta oraz kurs. Cena na osobę wynika z rzeczywistej wyceny pary.",
-    "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+    "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
     "Pobyt BUE co najmniej 24 h, hotel 12-13.11 i przechowanie walizek dostępne, plan transferów oraz plan awaryjny lotu krajowego sprawdzone. Żadnych założonych benefitów na listopad 2027.",
     "Zapisane warunki taryfy, zmian i anulowania, zakres odpowiedzialności linii. Przy błędnej taryfie weryfikacja wystawienia biletów przed dalszymi bezzwrotnymi wydatkami.",
     "Dostępność dla pozostałych par sprawdzona oddzielnie; nie mnożyć najniższej ceny dla jednej pary przez całą grupę.",
@@ -1510,7 +1510,7 @@
    },
    "intro": "Najpierw sprawdzamy Warszawa - Buenos Aires - Warszawa. Do 6 000 zł za parę od razu wyceniamy krajowe do Mendozy. Porównujemy też całość na jednym bilecie oraz Warszawa - Mendoza i Buenos Aires - Warszawa z osobnym powrotem z Mendozy. Za wszystkie loty z podręcznym płacimy maksymalnie 9 000 zł za parę. Jeśli do 31.08.2027 nie znajdziemy takiej oferty, rezygnujemy z wyjazdu.",
    "kryteria": [
-    "Najpierw WAW-BUE-WAW: 5.11 (albo 4.11 po 20:00), przylot Buenos rano 6.11, wylot 13.11 od 18:00, WAW do 14.11.2027. Mendoza 6-12.11, Buenos 12-13.11.",
+    "WAW-BUE-WAW 5.11 lub 4.11 od 16:00. Przylot 5.11 z dodatkową nocą albo 6.11 przed południem. Do 36 h w stronę i do dwóch przesiadek po 90-600 min. Powrót 13.11 od 16:00 po minimum 24 h w Buenos, Warszawa do 14.11.2027. Mendoza 6-12.11, Buenos 12-13.11.",
     "{regula:przesiadki}",
     "{regula:lot_krajowy}",
     "{regula:bagaz}",
@@ -1523,7 +1523,7 @@
     {
      "id": "buenos",
      "n": "1. Bilet do Buenos + krajowe do Mendozy",
-     "trasa": "WAW-EZE 5.11 / EZE-WAW 13.11.2027; alternatywa wylotu 4.11 po 20:00",
+     "trasa": "WAW-EZE 5.11 / EZE-WAW 13.11.2027; alternatywa wylotu 4.11 od 16:00",
      "co": "Bilet główny WAW-BUE-WAW z podręcznym plus osobne krajowe BUE-MDZ 6.11 i MDZ-BUE 12.11, z zapasem. Razem muszą zmieścić się w 9000 zł za parę; krajowe nie mają wspólnej ochrony z biletem głównym.",
      "url": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/2027-11-13/2adults?sort=price_a"
     },
@@ -1656,7 +1656,7 @@
     "ustawiono": "4.12.2026",
     "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
     "sygnaly": "Sygnały do weryfikacji to Buenos do 6 000 zł, komplet do 9 000 zł, spadek o co najmniej 600 zł lub ważna zmiana warunków.",
-    "ograniczenia": "Google Flights udostępnił powrót 13.11.2027. Najpierw oba wyloty, potem szczegóły od najtańszego wyniku do 6600 zł za parę. Maksymalnie 2 zapytania podstawowe i 4 dodatkowe dziennie, łącznie 60 miesięcznie. Jeśli limit nie wystarczy na oba terminy przez cały miesiąc i weryfikację, zachowaj codzienny odczyt, rotację dat i rezerwę na okazje. Po pustym wyniku lub chwilowej awarii skaner wraca następnego dnia. Tylko odmowa dostępu lub limit dostawcy (HTTP 401, 403, 429) wstrzymuje API na 7 dni."
+    "ograniczenia": "Google Flights udostępnił powrót 13.11.2027. Najpierw oba wyloty, potem szczegóły ofert do 6600 zł za parę, od najtańszej. Maksymalnie 2 zapytania podstawowe i 4 dodatkowe dziennie, łącznie 60 miesięcznie. Jeśli limit nie wystarczy na oba terminy przez cały miesiąc i weryfikację, zachowaj codzienny odczyt, rotację dat i rezerwę na okazje. Po pustym wyniku lub chwilowej awarii skaner wraca następnego dnia. Tylko odmowa dostępu lub limit dostawcy (HTTP 401, 403, 429) wstrzymuje API na 7 dni."
    }
   },
   "uslugi": [
@@ -2809,8 +2809,8 @@
    "kto": "wszystkie pary",
    "opcje": [
     [
-     "Czwartek 4.11 po 20:00",
-     "bez urlopu w czwartek, przylot do Mendozy 6.11 rano; nocny lot od razu po pracy",
+     "Czwartek 4.11 od 16:00",
+     "Preferowany start od 20:00. Wcześniejszy wylot może wymagać urlopu i noclegu w Buenos.",
      false,
      "4"
     ],
@@ -2821,7 +2821,7 @@
      "5"
     ]
    ],
-   "rek": "Porównujemy oba terminy. W czwartek wylot najwcześniej o 20:00. W obu wariantach przylot do Mendozy 6.11.",
+   "rek": "Porównujemy oba terminy. W czwartek od 16:00, najlepiej po 20:00. W obu wariantach przylot do Mendozy 6.11.",
    "wplyw": "jeden dzień urlopu na osobę; lądowanie w Warszawie zawsze najpóźniej w niedzielę 14.11",
    "sekcja": "#kalendarz"
   },
@@ -2899,7 +2899,7 @@
    "opcje": [
     [
      "Warianty biletów",
-     "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+     "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
      true
     ]
    ],
@@ -2937,7 +2937,7 @@
   "noclegi": "Noclegi: Chacras 6–9.11 (3 noce), Uco 9–12.11 (3 noce), Buenos Aires 12–13.11 (1 noc). Wylot z Buenos Aires 13.11, przylot do Warszawy 14.11. Wylot z Warszawy 4.11 po 20:00 lub 5.11 tylko z przylotem do Mendozy 6.11.",
   "przesiadki": "",
   "lotniska": "12.11 preferowany MDZ–AEP: transfer do Palermo orientacyjnie 20–40 min, 20–35 USD za auto. MDZ–EZE jest alternatywą: 60–90 min i 40–60 USD za auto. To założenia do wyceny, z zapasem na ruch i liczbę walizek. Przy 6–8 osobach wycenić van. Cały transport liczyć raz, w limicie transportu.",
-  "lot_krajowy": "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 18:00.",
+  "lot_krajowy": "Na osobnych biletach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powrót z Mendozy 12.11 do 15:59, co najmniej 24 h w Buenos i wylot 13.11 od 16:00, najlepiej od 18:00.",
   "transfer_eze": "Transfer między Palermo a EZE: planistycznie 60–90 min i 40–60 USD za zwykłe auto, do potwierdzenia przed rezerwacją. Dla 6–8 osób z bagażami wycenić van. Koszt ująć tylko raz w limicie transportu.",
   "wylot_eze": "Bagaż odbieramy przed wyjazdem z Palermo. Zakładamy 90 min na przejazd i 3 h na lotnisku. Przy wylocie o 18:00 ruszamy najpóźniej o 13:30, przy 22:40 o 18:10. Przy dużym ruchu wyjeżdżamy wcześniej."
  }

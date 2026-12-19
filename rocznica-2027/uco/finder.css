@@ -219,3 +219,19 @@
   .finder-buenos .finder-stats dt {line-height:1.35}
   .finder-buenos > .finder-stats dd {margin-top:5px}
 }
+
+/* Porównanie rozkładów w głównym widoku i szczegółach monitoringu. */
+.fare-choice {margin-block:14px;min-width:0;overflow-wrap:anywhere}
+.fare-choice .fare-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-block:16px;align-items:start}
+.fare-choice .fare-grid>div {border-top:3px solid #309582;padding-top:10px}
+.fare-choice .fare-grid>div:nth-child(2) {border-color:#5583b8}
+.fare-choice .fare-grid>div:nth-child(3) {border-color:#cc8b38}
+.fare-choice .fare-grid h4 {font-size:16px;line-height:1.35;margin:0 0 4px}
+.fare-choice .fare-grid strong {display:block;font-size:20px;letter-spacing:-.4px;margin:12px 0 6px}
+.fare-choice .fare-grid b {font-size:14px}
+.fare-choice .fare-grid small,.fare-choice p {display:block;line-height:1.45;font-size:13px;margin:6px 0}
+.fare-choice .fare-grid small {opacity:.85}
+.fare-choice .fare-grid details {margin-top:10px;padding:0;border:0;background:transparent}
+.fare-choice .fare-grid details>div {border-top:1px solid #8885;margin-top:12px}
+.fare-choice .fare-grid summary {cursor:pointer;font-size:13px}
+@media (max-width:780px){.fare-choice .fare-grid {grid-template-columns:1fr}}

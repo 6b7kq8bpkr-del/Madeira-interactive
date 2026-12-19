@@ -4,7 +4,6 @@
  "przechowywanieDni": 30,
  "maxTropy": 150,
  "koniec": "2027-08-31",
- "testPoZmianieFiltrow": "2026-12-19T17:02:36.486543+01:00",
  "serpapi": {
   "kalendarzPotwierdzonyDo": "2027-11-13",
   "kalendarzSprawdzono": "2026-12-19",

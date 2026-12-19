@@ -10,13 +10,14 @@ DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:6.11 Przez Atlantyk i Andy do Mendozy
 DESCRIPTION:Nocleg w Lares de Chacras lub w wybranym hotelu bazy 1. Wylot z
-  Warszawy 4.11 po 20:00 albo 5.11. Przylot do Mendozy 6.11. Na osobnych bi
- letach linia nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zosta
- wiamy minimum 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awar
- yjny. Powrót z Mendozy 12.11 do 15:59\, co najmniej 24 h w Buenos i wylot
-  13.11 od 18:00. Kierowca czeka według godziny przylotu do MDZ. Przy ląd
- owaniu o 16:15 zostaje spokojny wieczór w Chacras. Kolacja blisko hotelu 
- i odpoczynek przed Andami.
+  Warszawy 4.11 od 16:00 albo 5.11. Przylot 5.11 wymaga dodatkowego noclegu
+  w Buenos i dojazdów. Przylot do Mendozy 6.11. Na osobnych biletach linia
+  nie chroni dalszej przesiadki. Na dolot do Mendozy 6.11 zostawiamy minimu
+ m 6 h na tym samym lotnisku i sprawdzamy późniejszy lot awaryjny. Powró
+ t z Mendozy 12.11 do 15:59\, co najmniej 24 h w Buenos i wylot 13.11 od 16
+ :00\, najlepiej od 18:00. Odbiór z lotniska zgodnie z godziną lądowania
+ . Przy lądowaniu o 16:15 zostaje spokojny wieczór w Chacras. Kolacja bli
+ sko hotelu i odpoczynek przed Andami.
 END:VEVENT
 BEGIN:VEVENT
 UID:rocznica2027-20271107@uco
@@ -248,8 +249,8 @@ DTSTAMP:20261028T120000Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:Wylot z Warszawy do Mendozy
-DESCRIPTION:Wylot w piątek 5.11 albo w czwartek 4.11 najwcześniej o 20:00
-  – zależnie od kupionych biletów.
+DESCRIPTION:Wylot w piątek 5.11 albo w czwartek 4.11 od 16:00 – zależni
+ e od kupionych biletów.
 END:VEVENT
 BEGIN:VEVENT
 UID:rocznica2027-lot-20271114@uco
