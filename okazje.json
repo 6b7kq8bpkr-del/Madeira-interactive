@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-19T17:02:36.486543+01:00",
+ "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -213,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T12:59:38.163372+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "cd1b2430a9e05012",
@@ -234,7 +234,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "31dc2df92590c596",
@@ -518,7 +518,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -610,7 +610,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T16:15:55.728832+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "72c392470ef2f7a4",
@@ -633,7 +633,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -1028,7 +1028,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "7d06a2e72b7fc9a0",
@@ -1070,7 +1070,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "a698c7d2e4282074",
@@ -1091,7 +1091,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "63c8822989abdda2",
@@ -1375,7 +1375,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "3967c5b772c41a0e",
@@ -1396,7 +1396,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "8130b4764baca286",
@@ -1419,7 +1419,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T17:02:36.486543+01:00"
+   "ostatniOdczyt": "2026-12-19T17:17:44.859241+01:00"
   },
   {
    "id": "8eccad01f17a1ce7",
@@ -2560,21 +2560,21 @@
    "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
   },
   "buenos-2027-11-05": {
-   "sprawdzono": "2026-12-19T17:02:36.486543+01:00",
+   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
    "status": "sonda",
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "buenos-2027-11-04": {
-   "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
-   "status": "bez wyników",
-   "opis": "Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli."
+   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
+   "status": "sonda",
+   "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
  },
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-19",
-  "miesiacZapytania": 3,
-  "dzienZapytania": 2
+  "miesiacZapytania": 5,
+  "dzienZapytania": 4
  },
  "konfiguracjaLimitow": {
   "kalendarzPotwierdzonyDo": "2027-11-13",
@@ -2618,14 +2618,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-19T17:02:36+01:00",
+  "sprawdzono": "2026-12-19T17:17:44+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2633,7 +2633,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2641,7 +2641,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2649,7 +2649,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2657,7 +2657,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2665,15 +2665,16 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
-    "wpisy": 8,
-    "ok": true
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "The read operation timed out"
    },
    {
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2681,7 +2682,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -2690,7 +2691,7 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2698,15 +2699,15 @@
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
-    "wpisy": 37,
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
+    "wpisy": 36,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2714,7 +2715,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2722,7 +2723,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2730,7 +2731,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2738,7 +2739,7 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-19T17:02:36+01:00",
+    "sprawdzono": "2026-12-19T17:17:44+01:00",
     "wpisy": 20,
     "ok": true
    }
@@ -2747,58 +2748,1346 @@
  "ceny": {
   "status": "aktywny",
   "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
-  "ostatniaProba": "2026-12-19T17:02:36.486543+01:00",
-  "zapytaniaOstatniejProby": 1,
+  "ostatniaProba": "2026-12-19T17:17:44.859241+01:00",
+  "zapytaniaOstatniejProby": 2,
   "obaTerminyMiesiac": "2026-12",
-  "ostatniSukces": "2026-12-19T17:02:36.486543+01:00",
+  "ostatniSukces": "2026-12-19T17:17:44.859241+01:00",
   "rezerwaNaSkany": 24,
-  "wolneNaWeryfikacje": 33
+  "wolneNaWeryfikacje": 31,
+  "porownanieFiltrow": {
+   "poprzedniSkan": "2026-12-19T17:02:36.486543+01:00",
+   "zapytaniaPrzedTestem": 2
+  }
  },
  "sondy": {
   "buenos-2027-11-05": {
-   "sprawdzono": "2026-12-19T17:02:36.486543+01:00",
+   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
    "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "waluta": "PLN",
-   "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoyEgoyMDI3LTExLTA1KAJAAEgXUABYC2CIDmoHCAESA1dBV3IHCAESA0VaRYgBeJAB4AMaLhIKMjAyNy0xMS0xMygCQBJIF2CIDmoHCAESA0VaRXIHCAESA1dBV4gBeJAB4ANAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB",
+   "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoyEgoyMDI3LTExLTA1KAJAAEgXUABYC2DwEGoHCAESA1dBV3IHCAESA0VaRYgBWpAB2AQaLhIKMjAyNy0xMS0xMygCQBBIF2DwEGoHCAESA0VaRXIHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB",
    "status": "sonda",
    "zapytania": 1,
-   "wyniki": 3,
-   "zgodneWyloty": 2,
-   "cenaWstepnaPara": 12075,
+   "wyniki": 29,
+   "zgodneWyloty": 28,
+   "warianty": [
+    {
+     "cenaPara": 10674,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FCO",
+       "wylotLokalny": "2027-11-05 16:10",
+       "przylotLokalny": "2027-11-05 18:35",
+       "linia": "LOT",
+       "rejs": "LO 303",
+       "minuty": 145
+      },
+      {
+       "z": "FCO",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:40",
+       "przylotLokalny": "2027-11-06 08:50",
+       "linia": "ITA",
+       "rejs": "AZ 680",
+       "minuty": 850
+      }
+     ],
+     "minuty": 1240,
+     "przesiadkiMin": [
+      245
+     ]
+    },
+    {
+     "cenaPara": 11527,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "ZRH",
+       "wylotLokalny": "2027-11-05 14:30",
+       "przylotLokalny": "2027-11-05 16:35",
+       "linia": "SWISS",
+       "rejs": "LX 1349",
+       "minuty": 125
+      },
+      {
+       "z": "ZRH",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 22:30",
+       "przylotLokalny": "2027-11-06 06:35",
+       "linia": "SWISS",
+       "rejs": "LX 92",
+       "minuty": 725
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-06 08:50",
+       "przylotLokalny": "2027-11-06 11:50",
+       "linia": "SWISS",
+       "rejs": "LX 92",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1520,
+     "przesiadkiMin": [
+      355,
+      135
+     ]
+    },
+    {
+     "cenaPara": 12075,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-05 16:55",
+       "przylotLokalny": "2027-11-05 19:00",
+       "linia": "KLM",
+       "rejs": "KL 1316",
+       "minuty": 125
+      },
+      {
+       "z": "AMS",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 21:50",
+       "przylotLokalny": "2027-11-06 07:45",
+       "linia": "KLM",
+       "rejs": "KL 701",
+       "minuty": 835
+      }
+     ],
+     "minuty": 1130,
+     "przesiadkiMin": [
+      170
+     ]
+    },
+    {
+     "cenaPara": 12405,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-05 12:45",
+       "przylotLokalny": "2027-11-05 14:50",
+       "linia": "KLM",
+       "rejs": "KL 1314",
+       "minuty": 125
+      },
+      {
+       "z": "AMS",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 21:50",
+       "przylotLokalny": "2027-11-06 07:45",
+       "linia": "KLM",
+       "rejs": "KL 701",
+       "minuty": 835
+      }
+     ],
+     "minuty": 1380,
+     "przesiadkiMin": [
+      420
+     ]
+    },
+    {
+     "cenaPara": 13641,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "ZRH",
+       "wylotLokalny": "2027-11-05 17:00",
+       "przylotLokalny": "2027-11-05 19:05",
+       "linia": "LOT",
+       "rejs": "LO 409",
+       "minuty": 125
+      },
+      {
+       "z": "ZRH",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 22:30",
+       "przylotLokalny": "2027-11-06 06:35",
+       "linia": "SWISS",
+       "rejs": "LX 92",
+       "minuty": 725
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-06 08:50",
+       "przylotLokalny": "2027-11-06 11:50",
+       "linia": "SWISS",
+       "rejs": "LX 92",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1370,
+     "przesiadkiMin": [
+      205,
+      135
+     ]
+    },
+    {
+     "cenaPara": 13947,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 14:40",
+       "przylotLokalny": "2027-11-05 16:30",
+       "linia": "Lufthansa",
+       "rejs": "LH 1345",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1275,
+     "przesiadkiMin": [
+      335
+     ]
+    },
+    {
+     "cenaPara": 13947,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:35",
+       "przylotLokalny": "2027-11-05 20:25",
+       "linia": "Lufthansa",
+       "rejs": "LH 1347",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1040,
+     "przesiadkiMin": [
+      100
+     ]
+    },
+    {
+     "cenaPara": 14159,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 15:00",
+       "przylotLokalny": "2027-11-05 16:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 109",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1790,
+     "przesiadkiMin": [
+      440,
+      365
+     ]
+    },
+    {
+     "cenaPara": 14159,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 16:00",
+       "przylotLokalny": "2027-11-05 17:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 111",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1790,
+     "przesiadkiMin": [
+      500,
+      305
+     ]
+    },
+    {
+     "cenaPara": 14159,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 17:00",
+       "przylotLokalny": "2027-11-05 18:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 113",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1790,
+     "przesiadkiMin": [
+      560,
+      245
+     ]
+    },
+    {
+     "cenaPara": 14159,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 12:00",
+       "przylotLokalny": "2027-11-05 13:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 103",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1790,
+     "przesiadkiMin": [
+      260,
+      545
+     ]
+    },
+    {
+     "cenaPara": 14159,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 14:00",
+       "przylotLokalny": "2027-11-05 15:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 107",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1790,
+     "przesiadkiMin": [
+      380,
+      425
+     ]
+    },
+    {
+     "cenaPara": 15855,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 13:20",
+       "przylotLokalny": "2027-11-05 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 17:00",
+       "przylotLokalny": "2027-11-05 18:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 113",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1355,
+     "przesiadkiMin": [
+      125,
+      245
+     ]
+    },
+    {
+     "cenaPara": 15855,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 13:20",
+       "przylotLokalny": "2027-11-05 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 19:00",
+       "przylotLokalny": "2027-11-05 20:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 117",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1355,
+     "przesiadkiMin": [
+      245,
+      125
+     ]
+    },
+    {
+     "cenaPara": 15855,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 13:20",
+       "przylotLokalny": "2027-11-05 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:00",
+       "przylotLokalny": "2027-11-05 19:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 115",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1355,
+     "przesiadkiMin": [
+      185,
+      185
+     ]
+    },
+    {
+     "cenaPara": 19483,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "VIE",
+       "wylotLokalny": "2027-11-05 15:00",
+       "przylotLokalny": "2027-11-05 16:20",
+       "linia": "Austrian",
+       "rejs": "OS 664",
+       "minuty": 80
+      },
+      {
+       "z": "VIE",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:30",
+       "przylotLokalny": "2027-11-05 19:50",
+       "linia": "Lufthansa",
+       "rejs": "LH 1239",
+       "minuty": 80
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1255,
+     "przesiadkiMin": [
+      130,
+      135
+     ]
+    },
+    {
+     "cenaPara": 25197,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FCO",
+       "wylotLokalny": "2027-11-05 08:15",
+       "przylotLokalny": "2027-11-05 10:45",
+       "linia": "LOT",
+       "rejs": "LO 301",
+       "minuty": 150
+      },
+      {
+       "z": "FCO",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 12:20",
+       "przylotLokalny": "2027-11-05 20:15",
+       "linia": "LATAM",
+       "rejs": "LA 8121",
+       "minuty": 715
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:15",
+       "przylotLokalny": "2027-11-06 01:15",
+       "linia": "LATAM",
+       "rejs": "LA 8130",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1260,
+     "przesiadkiMin": [
+      95,
+      120
+     ]
+    },
+    {
+     "cenaPara": 25242,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MXP",
+       "wylotLokalny": "2027-11-05 07:30",
+       "przylotLokalny": "2027-11-05 09:45",
+       "linia": "LOT",
+       "rejs": "LO 317",
+       "minuty": 135
+      },
+      {
+       "z": "MXP",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 12:10",
+       "przylotLokalny": "2027-11-05 20:00",
+       "linia": "LATAM",
+       "rejs": "LA 8073",
+       "minuty": 710
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:15",
+       "przylotLokalny": "2027-11-06 01:15",
+       "linia": "LATAM",
+       "rejs": "LA 8130",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1305,
+     "przesiadkiMin": [
+      145,
+      135
+     ]
+    },
+    {
+     "cenaPara": 25266,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "CDG",
+       "wylotLokalny": "2027-11-05 07:20",
+       "przylotLokalny": "2027-11-05 09:55",
+       "linia": "LOT",
+       "rejs": "LO 331",
+       "minuty": 155
+      },
+      {
+       "z": "CDG",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 12:25",
+       "przylotLokalny": "2027-11-05 20:15",
+       "linia": "LATAM",
+       "rejs": "LA 8133",
+       "minuty": 710
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:15",
+       "przylotLokalny": "2027-11-06 01:15",
+       "linia": "LATAM",
+       "rejs": "LA 8130",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1315,
+     "przesiadkiMin": [
+      150,
+      120
+     ]
+    },
+    {
+     "cenaPara": 46748,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 13:55",
+       "przylotLokalny": "2027-11-05 15:55",
+       "linia": "LOT",
+       "rejs": "LO 377",
+       "minuty": 120
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1320,
+     "przesiadkiMin": [
+      370
+     ]
+    },
+    {
+     "cenaPara": 46748,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 17:00",
+       "przylotLokalny": "2027-11-05 19:00",
+       "linia": "LOT",
+       "rejs": "LO 379",
+       "minuty": 120
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1135,
+     "przesiadkiMin": [
+      185
+     ]
+    },
+    {
+     "cenaPara": 51243,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "WRO",
+       "wylotLokalny": "2027-11-05 10:40",
+       "przylotLokalny": "2027-11-05 11:40",
+       "linia": "LOT",
+       "rejs": "LO 3853",
+       "minuty": 60
+      },
+      {
+       "z": "WRO",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 14:15",
+       "przylotLokalny": "2027-11-05 15:45",
+       "linia": "Lufthansa",
+       "rejs": "LH 1375",
+       "minuty": 90
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1515,
+     "przesiadkiMin": [
+      155,
+      380
+     ]
+    },
+    {
+     "cenaPara": 51252,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 11:45",
+       "przylotLokalny": "2027-11-05 20:15",
+       "linia": "Lufthansa",
+       "rejs": "LH 504",
+       "minuty": 750
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:15",
+       "przylotLokalny": "2027-11-06 01:15",
+       "linia": "LATAM",
+       "rejs": "LA 8130",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1390,
+     "przesiadkiMin": [
+      245,
+      120
+     ]
+    },
+    {
+     "cenaPara": 60537,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:35",
+       "przylotLokalny": "2027-11-05 20:25",
+       "linia": "Lufthansa",
+       "rejs": "LH 1347",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-05 21:55",
+       "przylotLokalny": "2027-11-06 06:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 506",
+       "minuty": 725
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-06 08:50",
+       "przylotLokalny": "2027-11-06 11:50",
+       "linia": "SWISS",
+       "rejs": "LX 92",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1275,
+     "przesiadkiMin": [
+      90,
+      170
+     ]
+    },
+    {
+     "cenaPara": 82798,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "VNO",
+       "wylotLokalny": "2027-11-05 11:55",
+       "przylotLokalny": "2027-11-05 14:00",
+       "linia": "LOT",
+       "rejs": "LO 771",
+       "minuty": 65
+      },
+      {
+       "z": "VNO",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 16:00",
+       "przylotLokalny": "2027-11-05 17:15",
+       "linia": "Lufthansa",
+       "rejs": "LH 895",
+       "minuty": 135
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1440,
+     "przesiadkiMin": [
+      120,
+      290
+     ]
+    },
+    {
+     "cenaPara": 82901,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "PRG",
+       "wylotLokalny": "2027-11-05 16:00",
+       "przylotLokalny": "2027-11-05 17:15",
+       "linia": "LOT",
+       "rejs": "LO 521",
+       "minuty": 75
+      },
+      {
+       "z": "PRG",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 19:00",
+       "przylotLokalny": "2027-11-05 20:10",
+       "linia": "Air Dolomiti",
+       "rejs": "EN 1399",
+       "minuty": 70
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1195,
+     "przesiadkiMin": [
+      105,
+      115
+     ]
+    },
+    {
+     "cenaPara": 82948,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "VIE",
+       "wylotLokalny": "2027-11-05 15:30",
+       "przylotLokalny": "2027-11-05 16:50",
+       "linia": "LOT",
+       "rejs": "LO 221",
+       "minuty": 80
+      },
+      {
+       "z": "VIE",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:30",
+       "przylotLokalny": "2027-11-05 19:50",
+       "linia": "Lufthansa",
+       "rejs": "LH 1239",
+       "minuty": 80
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1225,
+     "przesiadkiMin": [
+      100,
+      135
+     ]
+    },
+    {
+     "cenaPara": 82974,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "BRU",
+       "wylotLokalny": "2027-11-05 13:50",
+       "przylotLokalny": "2027-11-05 16:00",
+       "linia": "LOT",
+       "rejs": "LO 237",
+       "minuty": 130
+      },
+      {
+       "z": "BRU",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 19:15",
+       "przylotLokalny": "2027-11-05 20:15",
+       "linia": "Lufthansa",
+       "rejs": "LH 1015",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1325,
+     "przesiadkiMin": [
+      195,
+      110
+     ]
+    }
+   ],
+   "cenaWstepnaPara": 10674,
    "wylot": [
     {
      "z": "WAW",
-     "do": "AMS",
-     "wylotLokalny": "2027-11-05 16:55",
-     "przylotLokalny": "2027-11-05 19:00",
-     "linia": "KLM",
-     "rejs": "KL 1316",
-     "minuty": 125
+     "do": "FCO",
+     "wylotLokalny": "2027-11-05 16:10",
+     "przylotLokalny": "2027-11-05 18:35",
+     "linia": "LOT",
+     "rejs": "LO 303",
+     "minuty": 145
     },
     {
-     "z": "AMS",
+     "z": "FCO",
      "do": "EZE",
-     "wylotLokalny": "2027-11-05 21:50",
-     "przylotLokalny": "2027-11-06 07:45",
-     "linia": "KLM",
-     "rejs": "KL 701",
-     "minuty": 835
+     "wylotLokalny": "2027-11-05 22:40",
+     "przylotLokalny": "2027-11-06 08:50",
+     "linia": "ITA",
+     "rejs": "AZ 680",
+     "minuty": 850
     }
    ],
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "buenos-2027-11-04": {
-   "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
+   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
    "trasa": "WAW-EZE 2027-11-04 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "waluta": "PLN",
-   "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
-   "status": "bez wyników",
-   "opis": "Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli.",
+   "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYPAQagcIARIDV0FXcgcIARIDRVpFiAFakAHYBBouEgoyMDI3LTExLTEzKAJAEEgXYPAQagcIARIDRVpFcgcIARIDV0FXiAFakAHYBEABQAFIAWoCEAJwAZgBAQ&tfu=EgQIAhAB",
+   "status": "sonda",
    "zapytania": 1,
-   "wyniki": 0,
-   "zgodneWyloty": 0
+   "wyniki": 9,
+   "zgodneWyloty": 9,
+   "warianty": [
+    {
+     "cenaPara": 10374,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FCO",
+       "wylotLokalny": "2027-11-04 16:10",
+       "przylotLokalny": "2027-11-04 18:35",
+       "linia": "LOT",
+       "rejs": "LO 303",
+       "minuty": 145
+      },
+      {
+       "z": "FCO",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-04 22:40",
+       "przylotLokalny": "2027-11-05 08:50",
+       "linia": "ITA",
+       "rejs": "AZ 680",
+       "minuty": 850
+      }
+     ],
+     "minuty": 1240,
+     "przesiadkiMin": [
+      245
+     ]
+    },
+    {
+     "cenaPara": 12465,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-04 16:55",
+       "przylotLokalny": "2027-11-04 19:00",
+       "linia": "KLM",
+       "rejs": "KL 1316",
+       "minuty": 125
+      },
+      {
+       "z": "AMS",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-04 21:50",
+       "przylotLokalny": "2027-11-05 07:45",
+       "linia": "KLM",
+       "rejs": "KL 701",
+       "minuty": 835
+      }
+     ],
+     "minuty": 1130,
+     "przesiadkiMin": [
+      170
+     ]
+    },
+    {
+     "cenaPara": 12619,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-04 18:35",
+       "przylotLokalny": "2027-11-04 20:25",
+       "linia": "Lufthansa",
+       "rejs": "LH 1347",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-04 22:05",
+       "przylotLokalny": "2027-11-05 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1040,
+     "przesiadkiMin": [
+      100
+     ]
+    },
+    {
+     "cenaPara": 13633,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-04 17:00",
+       "przylotLokalny": "2027-11-04 19:00",
+       "linia": "LOT",
+       "rejs": "LO 379",
+       "minuty": 120
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-04 22:05",
+       "przylotLokalny": "2027-11-05 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1135,
+     "przesiadkiMin": [
+      185
+     ]
+    },
+    {
+     "cenaPara": 13641,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "ZRH",
+       "wylotLokalny": "2027-11-04 17:00",
+       "przylotLokalny": "2027-11-04 19:05",
+       "linia": "LOT",
+       "rejs": "LO 409",
+       "minuty": 125
+      },
+      {
+       "z": "ZRH",
+       "do": "GRU",
+       "wylotLokalny": "2027-11-04 22:30",
+       "przylotLokalny": "2027-11-05 06:35",
+       "linia": "SWISS",
+       "rejs": "LX 92",
+       "minuty": 725
+      },
+      {
+       "z": "GRU",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 13:00",
+       "przylotLokalny": "2027-11-05 16:00",
+       "linia": "LATAM",
+       "rejs": "LA 8022",
+       "minuty": 180
+      }
+     ],
+     "minuty": 1620,
+     "przesiadkiMin": [
+      205,
+      385
+     ]
+    },
+    {
+     "cenaPara": 13890,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-04 19:40",
+       "przylotLokalny": "2027-11-04 21:45",
+       "linia": "KLM",
+       "rejs": "KL 1318",
+       "minuty": 125
+      },
+      {
+       "z": "AMS",
+       "do": "CDG",
+       "wylotLokalny": "2027-11-05 07:25",
+       "przylotLokalny": "2027-11-05 08:50",
+       "linia": "KLM",
+       "rejs": "KL 1403",
+       "minuty": 85
+      },
+      {
+       "z": "CDG",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 10:25",
+       "przylotLokalny": "2027-11-05 20:20",
+       "linia": "Air France",
+       "rejs": "AF 412",
+       "minuty": 835
+      }
+     ],
+     "minuty": 1720,
+     "przesiadkiMin": [
+      580,
+      95
+     ]
+    },
+    {
+     "cenaPara": 15376,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-04 19:40",
+       "przylotLokalny": "2027-11-04 21:45",
+       "linia": "KLM",
+       "rejs": "KL 1318",
+       "minuty": 125
+      },
+      {
+       "z": "AMS",
+       "do": "CDG",
+       "wylotLokalny": "2027-11-05 06:55",
+       "przylotLokalny": "2027-11-05 08:10",
+       "linia": "KLM",
+       "rejs": "KL 1401",
+       "minuty": 75
+      },
+      {
+       "z": "CDG",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 10:25",
+       "przylotLokalny": "2027-11-05 20:20",
+       "linia": "Air France",
+       "rejs": "AF 412",
+       "minuty": 835
+      }
+     ],
+     "minuty": 1720,
+     "przesiadkiMin": [
+      550,
+      135
+     ]
+    },
+    {
+     "cenaPara": 18994,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "DXB",
+       "wylotLokalny": "2027-11-04 20:35",
+       "przylotLokalny": "2027-11-05 05:35",
+       "linia": "flydubai",
+       "rejs": "FZ 1840",
+       "minuty": 360
+      },
+      {
+       "z": "DXB",
+       "do": "GIG",
+       "wylotLokalny": "2027-11-05 08:05",
+       "przylotLokalny": "2027-11-05 15:55",
+       "linia": "Emirates",
+       "rejs": "EK 247",
+       "minuty": 890
+      },
+      {
+       "z": "GIG",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 17:45",
+       "przylotLokalny": "2027-11-05 21:10",
+       "linia": "Emirates",
+       "rejs": "EK 247",
+       "minuty": 205
+      }
+     ],
+     "minuty": 1715,
+     "przesiadkiMin": [
+      150,
+      110
+     ]
+    },
+    {
+     "cenaPara": 82901,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "PRG",
+       "wylotLokalny": "2027-11-04 16:00",
+       "przylotLokalny": "2027-11-04 17:15",
+       "linia": "LOT",
+       "rejs": "LO 521",
+       "minuty": 75
+      },
+      {
+       "z": "PRG",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-04 19:00",
+       "przylotLokalny": "2027-11-04 20:10",
+       "linia": "Air Dolomiti",
+       "rejs": "EN 1399",
+       "minuty": 70
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-04 22:05",
+       "przylotLokalny": "2027-11-05 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1195,
+     "przesiadkiMin": [
+      105,
+      115
+     ]
+    }
+   ],
+   "cenaWstepnaPara": 10374,
+   "wylot": [
+    {
+     "z": "WAW",
+     "do": "FCO",
+     "wylotLokalny": "2027-11-04 16:10",
+     "przylotLokalny": "2027-11-04 18:35",
+     "linia": "LOT",
+     "rejs": "LO 303",
+     "minuty": 145
+    },
+    {
+     "z": "FCO",
+     "do": "EZE",
+     "wylotLokalny": "2027-11-04 22:40",
+     "przylotLokalny": "2027-11-05 08:50",
+     "linia": "ITA",
+     "rejs": "AZ 680",
+     "minuty": 850
+    }
+   ],
+   "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
  },
  "uwaga": "Tropy i ceny porównywarki wymagają weryfikacji. Gotowe do zakupu oferty pokazuje osobny panel z pełnymi warunkami."
