@@ -230,7 +230,6 @@
 .fare-choice .fare-grid strong {display:block;font-size:20px;letter-spacing:-.4px;margin:12px 0 6px}
 .fare-choice .fare-grid b {font-size:14px}
 .fare-choice .fare-grid small,.fare-choice p {display:block;line-height:1.45;font-size:13px;margin:6px 0}
-.fare-choice .fare-grid small {opacity:.85}
 .fare-choice .fare-grid details {margin-top:10px;padding:0;border:0;background:transparent}
 .fare-choice .fare-grid details>div {border-top:1px solid #8885;margin-top:12px}
 .fare-choice .fare-grid summary {cursor:pointer;font-size:13px}
