@@ -152,8 +152,8 @@
         const api=el('section',null,'finder-buenos-next'), limits=program.apiCenLimity || {}, usage=state?.limity, prices=state?.ceny;
         api.append(el('h4','API: oszczędny radar cen'),el('p','Jedna sonda dziennie, naprzemiennie 5 lub 4.11. Dalsza kontrola tylko do '+money(limits.progRozwinieciaPara)+' zł za parę. Cel: cała podróż z krajowymi do '+money(r.celPara)+' zł za parę.'));
         api.append(el('p','Limity: '+limits.limitDzien+' zapytania dziennie / '+limits.limitMiesiac+' miesięcznie. '+(usage?'Zapisane zużycie: '+usage.dzienZapytania+' ('+usage.dzien+'), '+usage.miesiacZapytania+' w miesiącu '+usage.miesiac+'.':'Odczyt licznika jeszcze niedostępny.'),'finder-note'));
-        if(report?.googleDo) api.append(el('p','Odczyt '+date(report.googleSprawdzono || report.data)+' · ostatnia data w Google Flights '+date(report.googleDo)+'. '+(report.googleDo<r.buenosDo?'API wstrzymane do otwarcia powrotu '+date(r.buenosDo)+'.':'Termin dostępny w kalendarzu. Wynik wyszukiwania wymaga potwierdzenia.'),'finder-note'));
-        if(prices && fresh(prices.sprawdzono)) api.append(el('p',prices.opis || 'Brak wyniku API.', 'finder-note'));
+        if(report?.googleDo) api.append(el('p','Odczyt '+date(report.googleSprawdzono || report.data)+' · potwierdzone daty w Google Flights do '+date(report.googleDo)+'. '+(report.googleDo<r.buenosDo?'API wstrzymane do otwarcia powrotu '+date(r.buenosDo)+'.':'Termin dostępny w kalendarzu. Wynik wyszukiwania wymaga potwierdzenia.'),'finder-note'));
+        if(prices && fresh(prices.sprawdzono || state.sprawdzono) && !(prices.status==='oczekuje na kalendarz' && report?.googleDo>=r.buenosDo && Date.parse(state.sprawdzono)<Date.parse(report.googleSprawdzono))) api.append(el('p',prices.opis || 'Brak wyniku API.', 'finder-note'));
         if(Date.parse(prices?.ponowPo)>Date.now()) api.append(el('p','Następna próba API najwcześniej: '+date(prices.ponowPo)+'. Kontrole u linii trwają.','finder-note'));
         Object.values(state?.sondy || {}).sort((a,b)=>String(b.sprawdzono).localeCompare(String(a.sprawdzono))).forEach(q=>{
           const row=el('p');row.append(el('strong',q.trasa),el('span',' · '+date(q.sprawdzono)+' · '+q.zapytania+' zapyt. '+(Number.isFinite(q.cenaWstepnaPara)?'Wstępne wskazanie: '+money(q.cenaWstepnaPara)+' zł dla pary. ':'')+q.opis));api.append(row);
@@ -223,7 +223,7 @@
       }
       const flex = el('details'); flex.append(el('summary', 'Przy super okazji dopuszczamy mały kompromis'), el('p', program.zasady_podrozy.super_okazje, 'finder-note'), criteria); actions.append(flex);
       const next = el('a', 'Sprawdź pełną trasę u linii →', 'finder-primary'); next.href = '#finder-plan'; actions.prepend(next);
-      actions.append(el('p', 'Automatycznie zbieramy publikacje o promocjach. Cena i dostępność całej trasy wymagają sprawdzenia w formularzu linii. API cen pozostaje wyłączone.', 'finder-note'));
+      actions.append(el('p', 'Cena i dostępność całej trasy wymagają sprawdzenia u linii. '+(program.apiCenWlaczone?'API sprawdza loty do Buenos dla dwóch osób.':'API cen pozostaje wyłączone.'), 'finder-note'));
       const services = el('a', 'Co już działa: monitoring i newslettery →'); services.href = '#zadania'; services.dataset.lgo = 'zadania'; actions.append(services);
     }
 

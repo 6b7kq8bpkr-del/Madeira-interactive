@@ -242,6 +242,11 @@ window.UcoDesktop = { mount(options) {
     ];
     if(s.extra!==null)legs.push(['Dopłaty',money(s.extra)]);
     const splitNote=s.match?'Osobne bilety bez wspólnej ochrony. Przesiadka w Buenos trwa '+duration(s.buffer)+', a pobyt w drodze powrotnej '+duration(s.stop)+'.'+(s.extra===null?' Dopłaty wymagają wyceny.':''):'Brak potwierdzonego zestawu z odpowiednim zapasem na przesiadkę.';
+    const report=window.__lotyM?.raport;
+    const points=Array.isArray(report?.punkty)?report.punkty.filter(p=>Array.isArray(p)&&p.length===2&&p.every(x=>typeof x==='string')):[];
+    const review=v.report.current&&points.length?box(label('Weryfikacja ofert · '+stamp(report.sprawdzono))+
+      '<h2>'+esc(report.werdykt||'Raport lotów')+'</h2>'+
+      points.map(([title,text])=>'<details><summary>'+esc(title)+'</summary>'+note(esc(text))+'</details>').join('')):'';
     const scenarios=['Jeden bilet','Bilet z kompromisem','Buenos + krajowe','Osobno Mendoza - Buenos'];
     const variants=scenarios.map(name=>{
       const item=v.options.find(x=>x.name===name);
@@ -255,7 +260,7 @@ window.UcoDesktop = { mount(options) {
         actions(link('finder-buenos','Otwórz monitoring','primary'),link('koszty','Cały budżet'))),
         box(trend(s)+note('Przy cenie do '+money(rules.buenos.sygnalPara)+' za samo Buenos sprawdzamy krajowe. Limit kompletu to '+money(limit)+'.')+row('dzien-12','Pobyt w Buenos Aires'),'next'))+
       two(box('<h2>Warianty zakupu</h2>'+table(variants)+row('kombinacje','Porównanie połączeń')),
-        box('<h2>Narzędzia monitora</h2>'+row('wyszukiwarka','Wyszukiwarka i raport')+row('finder-promos','Promocje i fora')+row('finder-plan','Formularze linii')+row('kalk','Kalkulator oferty')+row('loty','Wszystkie narzędzia lotów')));
+        box('<h2>Narzędzia monitora</h2>'+row('wyszukiwarka','Wyszukiwarka i raport')+row('finder-promos','Promocje i fora')+row('finder-plan','Formularze linii')+row('kalk','Kalkulator oferty')+row('loty','Wszystkie narzędzia lotów')))+review;
   }
   function plan(v,B){
     return title('Od Andów po Palermo')+note('Wybierz dzień, aby zobaczyć jego program, nocleg i wydatki dla pary.')+tiles()+

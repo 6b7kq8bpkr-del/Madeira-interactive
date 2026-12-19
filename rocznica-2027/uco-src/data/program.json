@@ -1648,7 +1648,7 @@
     "ustawiono": "4.12.2026",
     "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
     "sygnaly": "Sygnały do weryfikacji to Buenos do 6 000 zł, komplet do 9 000 zł, spadek o co najmniej 600 zł lub ważna zmiana warunków.",
-    "ograniczenia": "Test API 4.12: 1 zapytanie, brak wyników. Kalendarz Google kończy się 29.10.2027, więc dalsze API czekają na potwierdzone otwarcie listopada. Kontrole u linii trwają. CAPTCHA lub brak dostępu to luka, nie brak lotów. Harmonogram nie odświeża starych cen."
+    "ograniczenia": "Google Flights udostępnił powrót 13.11.2027. API sprawdza naprzemiennie wyloty 4 i 5.11, najwyżej raz na dobę. Przy cenie do 6 600 zł za parę sprawdza też powrót i sprzedawcę. Limit wynosi 3 zapytania dziennie i 60 miesięcznie. Po błędzie pierwszego zapytania następuje 7 dni przerwy."
    }
   },
   "uslugi": [
@@ -1686,7 +1686,7 @@
    }
   ],
   "uslugi_info": "Uruchomione usługi i data potwierdzenia. Newslettery trafiają do skrzynki użytkownika; stały monitoring korzysta z publicznych źródeł.",
-  "uslugi_oczekujace": "Google Flights: 26.11 kalendarz nie udostępniał 5 i 13.11.2027. Ponowna kontrola w połowie grudnia w ramach istniejącego monitoringu; alert dopiero po udostępnieniu dat i funkcji śledzenia właściwej trasy. Nie jest jeszcze aktywny. KAYAK: w sprawdzonej pełnej trasie multi-city nie było przełącznika alertu. Zachowujemy go jako wyszukiwarkę, bez obietnicy powiadomień.",
+  "uslugi_oczekujace": "Google Flights pokazuje oba terminy dla dwóch osób od 19.12.2026. Osobny alert e-mail pozostaje niepotwierdzony. KAYAK: w sprawdzonej pełnej trasie multi-city nie było przełącznika alertu. Zachowujemy go jako wyszukiwarkę, bez obietnicy powiadomień.",
   "uslugi_rezygnacje": "Usunięto z planu ExpertFlyer Premium, płatne abonamenty portali, masowe zapisy do ogólnych newsletterów, zakładanie Iberia Club dla każdej pary. Promocje Iberii i pozostałych linii nadal sprawdzamy publicznie. Newslettera Iberii nie aktywowano: formularz nie pojawił się na sprawdzonych stronach ofert; konto nie jest potrzebne do przeglądania promocji."
  },
  "hotele_karty": [

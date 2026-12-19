@@ -265,10 +265,12 @@ class Tests(unittest.TestCase):
             self.assertEqual(s['ceny']['status'],'błąd źródła')
 
     def test_future_calendar_never_constructs_provider_or_charges(self):
+        closed=copy.deepcopy(CONFIG)
+        closed['serpapi']['kalendarzPotwierdzonyDo']='2027-11-12'
         old={'limity':dict(finder.Quota({},CONFIG['serpapi'],NOW).state,dzienZapytania=4,miesiacZapytania=4)}
         with tempfile.TemporaryDirectory() as d:
             for date in (NOW,NOW+dt.timedelta(days=60)):
-                s=finder.collect(Path(d)/'out.json',CONFIG,PROGRAM,old,RSS,'FAKE',date,
+                s=finder.collect(Path(d)/'out.json',closed,PROGRAM,old,RSS,'FAKE',date,
                                  client_factory=lambda *a: self.fail('API must stay blocked'))
                 self.assertEqual(s['ceny']['status'],'oczekuje na kalendarz')
                 self.assertTrue(all(q['status']=='oczekuje na kalendarz' for q in s['zapytania'].values()))
@@ -405,7 +407,7 @@ class Tests(unittest.TestCase):
     def mixed_run(self, replies, previous=None, now=NOW):
         calls=[]
         config=copy.deepcopy(PRODUCTION_CONFIG)
-        config['serpapi']['sondaPozaKalendarzem']=True  # tylko atrapy listopada
+        config['serpapi']['kalendarzPotwierdzonyDo']='2027-11-13'  # otwarty kalendarz bez omijania blokady
         class Fake:
             def __init__(self,key,quota,checkpoint): self.quota,self.checkpoint=quota,checkpoint
             def search(self,params):
@@ -484,8 +486,10 @@ class Tests(unittest.TestCase):
         self.assertEqual(calls,[])
 
     def test_mixed_closed_calendar_blocks_api_until_free_verification(self):
+        closed=copy.deepcopy(PRODUCTION_CONFIG)
+        closed['serpapi']['kalendarzPotwierdzonyDo']='2027-11-12'
         with tempfile.TemporaryDirectory() as d:
-            state=finder.collect(Path(d)/'out.json',PRODUCTION_CONFIG,PROGRAM,rss_result=RSS,key='FAKE',now=NOW,
+            state=finder.collect(Path(d)/'out.json',closed,PROGRAM,rss_result=RSS,key='FAKE',now=NOW,
                                  client_factory=lambda *a:self.fail('Closed calendar must not cost queries'))
             self.assertEqual(state['ceny']['status'],'oczekuje na kalendarz')
             self.assertEqual(state['limity']['dzienZapytania'],0)
