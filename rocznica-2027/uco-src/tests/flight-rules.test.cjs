@@ -143,6 +143,26 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
   assert.equal(shown.groups[2].items[0].total,10357.56);
   assert.equal(shown.summaries[1].first.total,null);
   assert.equal(compareBuenos(model,scan,cfg,screen,now+25*36e5).summaries.length,0);
+  const ride={url:'https://example.org/',arsPara:[28000,40000]};
+  const extra=structuredClone(model);
+  extra.buenos.krajowe={...local,waluta:'USD',kurs:4};
+  extra.buenos.noclegDodatkowy.nazwa='Hotel';
+  extra.buenos.dojazdy={krajoweSprawdzono:offer.sprawdzono,arsZaUsd:1600,
+    hotel:{...ride,nazwa:'Hotel',arsPara:[46000,56000]},
+    zmiana:{...ride,z:'AEP',rejs:'AR1400',taSamaCenaIPowrot:true,
+      wylot:'2027-11-06T19:05:00-03:00',mendoza:'2027-11-06T21:05:00-03:00'}};
+  const alternatives=()=>compareBuenos(extra,scan,cfg,buenosDashboard(extra,cfg,now),now);
+  const [night,late]=alternatives().summaries.map(s=>s.first);
+  assert.deepEqual(night.transfer.range,[10473,10498]);
+  assert.deepEqual(late.transfer.range,[9938,9968]);
+  assert.equal(late.transfer.buffer,10.25);
+  assert.equal(late.fits,false);
+  assert.equal(late.total,null);
+  assert.deepEqual(alternatives().groups.map(g=>g.items.length),shown.groups.map(g=>g.items.length));
+  extra.buenos.dojazdy.zmiana.taSamaCenaIPowrot=false;
+  assert.equal(alternatives().summaries[1].first.transfer,null);
+  extra.buenos.krajoweSprawdzono=new Date(now).toISOString();
+  assert.equal(alternatives().summaries[0].first.transfer,null);
   assert.equal(screen.total,16818.66);
   const overnightOk=combo({...overnight,noclegDodatkowy:{...room,potwierdzony:true,sprawdzono:offer.sprawdzono}});
   assert.equal(overnightOk.goalReached,true);

@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-19",
- "status": "Stan na 19.12.2026. Odrzucamy oba poranne wyloty Air Canada. Z Air Canada wrócilibyśmy do Warszawy dopiero 16.11. KLM i Aerolíneas pasują godzinowo, ale same bilety dla pary kosztują około 14 040,98 zł. To o 5 040,98 zł ponad limit.",
+ "status": "LOT i ITA przez Rzym. Brak potwierdzonego biletu w obie strony. Z Mendozą i dodatkowymi dojazdami szacujemy 12 950-12 976 zł za parę na 4.11 lub 12 713-12 744 zł na 5.11. Oba warianty powyżej limitu 9 000 zł.",
  "nastepny": "2026-12-20",
  "prog": 4500,
  "cel": 4500,
@@ -705,7 +705,7 @@
     "cena": null,
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
-   "uwaga": "Weryfikacja dwóch ofert Air Canada i wariantu na dwóch biletach. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte."
+   "uwaga": "Weryfikacja dwóch ofert Air Canada i wariantu na dwóch biletach. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte. LOT i ITA przez Rzym. Brak potwierdzonego biletu w obie strony. Z Mendozą i dodatkowymi dojazdami szacujemy 12 950-12 976 zł za parę na 4.11 lub 12 713-12 744 zł na 5.11. Oba warianty powyżej limitu 9 000 zł."
   }
  ],
  "sygnaly": [
@@ -1540,46 +1540,98 @@
  },
  "raport": {
   "data": "2026-12-19",
-  "sprawdzono": "2026-12-19T16:15:43+01:00",
+  "sprawdzono": "2026-12-19T17:56:33+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "Air Canada odpada w obu terminach. Powrót do Warszawy dopiero 16 listopada.",
+  "werdykt": "LOT i ITA powyżej limitu. Późniejszy lot do Mendozy wymaga zmiany lotniska. Powrót do Warszawy niepotwierdzony.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Stan na 19.12.2026. Odrzucamy oba poranne wyloty Air Canada. Z Air Canada wrócilibyśmy do Warszawy dopiero 16.11. KLM i Aerolíneas pasują godzinowo, ale same bilety dla pary kosztują około 14 040,98 zł. To o 5 040,98 zł ponad limit.",
+  "stan": "LOT i ITA przez Rzym. Brak potwierdzonego biletu w obie strony. Z Mendozą i dodatkowymi dojazdami szacujemy 12 950-12 976 zł za parę na 4.11 lub 12 713-12 744 zł na 5.11. Oba warianty powyżej limitu 9 000 zł.",
   "punkty": [
    [
-    "Ceny pośrednika",
-    "Google Flights pokazuje oba wyloty z powrotem 13.11.2027. Najniższe ceny za dwie osoby pochodzą z Gotogate. Po odświeżeniu 7 753 zł zamiast 7 757 zł na 4.11 i 8 208 zł zamiast 8 213 zł na 5.11. Kursy NBP z 18.12.2026 wynoszą 2,8721 zł za CAD i 4,1458 zł za USD. Rozliczenie kartą może się różnić."
+    "Warszawa - Rzym - Buenos Aires",
+    "Dla 4 i 5.11 wcześniejszy odczyt wskazał LO303 z Warszawy 16:10 do Rzymu 18:35, przesiadkę 4 h 05 min i AZ680 o 22:40 do EZE o 08:50 następnego dnia. LOT potwierdził tylko LO303 na 4.11. Formularz nie przyjął EZE, a ITA zablokowała wyszukiwanie. Brak potwierdzenia jednego biletu do Buenos i z powrotem."
    ],
    [
-    "4 listopada",
-    "Air Canada Basic za parę 2 805 CAD (około 8 056,24 zł). Wylot 4.11 o 06:05 przed 16:00. Lądowanie 5.11 o 15:05, czyli dodatkowa noc i 23 h 10 min do lotu krajowego. Same bilety z Mendozą kosztowałyby około 10 022,84 zł, bez noclegu i dojazdów. To o 1 022,84 zł ponad limit."
+    "4.11 z noclegiem, szac. 12 950-12 976 zł",
+    "Przylot 5.11. Do AR1426 z EZE 6.11 o 14:15 zostaje 29 h 25 min. Wstępna cena za parę 10 374 zł + krajowe 1 966,60 zł + noc w Monte Grande ok. 490 zł + dwie taksówki ok. 119-145 zł. Wczesne zameldowanie i cena pokoju do potwierdzenia."
    ],
    [
-    "5 listopada",
-    "Air Canada Basic za parę 2 967 CAD (około 8 521,52 zł). Przylot 6.11 o 15:05, już 50 min po odlocie AR1426. Lot z AEP o 19:05 wymaga zmiany lotniska i daje tylko 4 h. Suma 10 488,12 zł z AR1426 jest wyłącznie porównaniem cen. Tego połączenia nie da się wykonać."
+    "5.11 ze zmianą lotniska, szac. 12 713-12 744 zł",
+    "Przylot 6.11. Do AR1426 zostaje 5 h 25 min, brakuje 35 min. Aerolíneas nie pokazały późniejszego wylotu z EZE. AR1400 z AEP 19:05 do Mendozy 21:05 daje 10 h 15 min na zmianę lotniska. Wstępne 10 674 zł + krajowe 1 966,60 zł + autobus ok. 73-104 zł. Osobne bilety bez ochrony przesiadki. Potrzebny późny odbiór w Mendozie i zameldowanie w hotelu."
    ],
    [
-    "Wspólny rozkład",
-    "Oba wyloty o 06:05. LH1617 do Monachium (4 h 10 min), AC837 do Toronto (7 h 40 min), AC90 przez São Paulo (postój 1 h 40 min) do EZE. Przylot o 15:05 następnego dnia po 37 h podróży. Z EZE 13.11 o 16:45 po 27 h 30 min w Buenos. AC91 przez São Paulo (postój 2 h 05 min) do Toronto (14 h 35 min), AC880 do Zurychu (20 h 40 min), LX1342 do WAW. Podróż trwa 60 h 20 min. Lądowanie 16.11 o 09:05, dwa dni po terminie."
+    "Powrót ITA przed 16:00",
+    "AR1407 z Mendozy 12.11 o 11:35 ląduje na EZE o 13:15. Wyjazd z Casa de Uco ok. 07:05. W rozkładzie sobotnim ITA jest AZ681 o 13:55 do Rzymu o 06:35 następnego dnia. Zostałoby 24 h 40 min w Buenos, ale wylot jest o 2 h 05 min za wcześnie. Wieczornego AZ683 nie ma w sobotnim rozkładzie. Brak potwierdzenia rejsów na 13-14.11 i dalszego lotu do Warszawy."
    ],
    [
-    "Mendoza na osobnym bilecie",
-    "Aerolíneas Plus w amerykańskim serwisie, 474,36 USD za parę z podatkami (około 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. AR1426 z EZE 6.11 o 14:15 do MDZ o 16:15. AR1407 z MDZ 12.11 o 11:35 do EZE o 13:15. Na główny bilet zostaje 7 033,40 zł przed dopłatami."
+    "Bagaż podręczny dla dwóch osób",
+    "LOT w Europie i ITA przewidują po 8 kg kabinowego 55 × 40 × 23 cm na osobę i przedmiot osobisty (w LOT do 2 kg). Warunki konkretnej taryfy w obie strony wymagają sprawdzenia. Aerolíneas Plus potwierdzone dla dwóch osób za 474,36 USD z podatkami, po 8 kg kabinowego i 3 kg rzeczy osobistych. Bagaż rejestrowany za dopłatą."
    ],
    [
-    "Wariant zgodny godzinowo",
-    "KLM i Air France Light dla dwóch osób z kabinowymi za 12 074,38 zł. WAW 5.11 o 16:55 przez AMS (2 h 50 min), EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. O 4,54 zł mniej niż 18.12 i 153,42 zł powyżej minimum z 16.12. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte."
+    "Późniejszy powrót przez Frankfurt",
+    "Rozkładowo LH511 z EZE o 17:45 do Frankfurtu o 11:00 i LH1346 o 16:00 do Warszawy o 17:40 dałyby 28 h 30 min w Buenos i 5 h na przesiadkę. To osobny trop bez wyceny i potwierdzenia na 13-14.11. Nie wliczamy go do cen LOT i ITA. Noc 12-13.11 i zwykłe dojazdy w Buenos są w budżecie pobytu."
    ]
   ],
   "teraz": [
-   "Szukamy biletu do Buenos do 6 000 zł za parę. Limit z Mendozą pozostaje na poziomie 9 000 zł.",
-   "API sprawdza oba terminy. Przed zakupem potwierdzamy powrót, bagaż, postój i wszystkie dopłaty."
+   "Szukamy chronionego biletu do Buenos do 6 000 zł za parę z powrotem 13.11 od 16:00 i lądowaniem w Warszawie do 14.11.",
+   "Przed zakupem potwierdzić taryfę, kabinowy, krajowe i dojazdy. Limit z Mendozą wynosi 9 000 zł za parę."
   ],
   "tydzien": null,
   "zrodla": [
+   {
+    "label": "LOT",
+    "url": "https://www.lot.com/pl/pl"
+   },
+   {
+    "label": "Rozkład ITA",
+    "url": "https://www.ita-airways.com/lhg/it/en/o-d/cy-cy/buenos-aires-rome"
+   },
+   {
+    "label": "Bagaż LOT",
+    "url": "https://www.lot.com/pl/pl/podrozuj/bagaz/bagaz-na-lotach-krotkodystansowych"
+   },
+   {
+    "label": "Bagaż ITA",
+    "url": "https://www.ita-airways.com/es/en/book-and-prepare/travel-information/baggage/carry-on-baggage"
+   },
+   {
+    "label": "Bagaż Aerolíneas",
+    "url": "https://www.aerolineas.com.ar/es-cl/franquicia-de-equipaje"
+   },
+   {
+    "label": "Aerolíneas Argentinas",
+    "url": "https://www.aerolineas.com.ar/en-us"
+   },
+   {
+    "label": "EZE - AEP",
+    "url": "https://tienda.aeropuertosargentina.com/producto/010326.html?lang=es_AR"
+   },
+   {
+    "label": "Taksówka do Monte Grande",
+    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
+   },
+   {
+    "label": "Nocleg",
+    "url": "https://www.trivago.pl/pl/lm/ca%C5%82y-dom-apartament-bohemian-dream-monte-grande?currencyCode=PLN&search=100-52596138%3Bdr-20271105-20271106%3Bdrs-40%3Brc-1-2"
+   },
+   {
+    "label": "Kurs ARS",
+    "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523"
+   },
+   {
+    "label": "NBP 18.12",
+    "url": "https://api.nbp.pl/api/exchangerates/tables/a/2026-12-18/?format=json"
+   },
+   {
+    "label": "EZE - FRA",
+    "url": "https://www.lufthansa.com/lhg/ar/en/o-d/cy-cy/buenos-aires-frankfurt"
+   },
+   {
+    "label": "FRA - WAW",
+    "url": "https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-warsaw"
+   },
    {
     "label": "Google Flights 4.11",
     "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
@@ -1587,26 +1639,6 @@
    {
     "label": "Google Flights 5.11",
     "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
-   },
-   {
-    "label": "Air Canada",
-    "url": "https://www.aircanada.com/ca/en/aco/home.html"
-   },
-   {
-    "label": "Bagaż Air Canada",
-    "url": "https://www.aircanada.com/ca/en/aco/home/legal/conditions-carriage-tariffs.html"
-   },
-   {
-    "label": "KLM",
-    "url": "https://www.klm.pl/search/advanced"
-   },
-   {
-    "label": "Aerolíneas Argentinas",
-    "url": "https://www.aerolineas.com.ar/en-us"
-   },
-   {
-    "label": "NBP 18.12",
-    "url": "https://api.nbp.pl/api/exchangerates/tables/a/2026-12-18/?format=json"
    }
   ],
   "googleDo": "2027-11-13",
@@ -1837,7 +1869,7 @@
   "nastepny": "Cel od 5.12: cała podróż z Mendozą do 9000 zł za parę (4500 zł/os.), z podręcznym. Bilet do Buenos liczymy razem z krajowymi 6 i 12.11, transferami i buforem. Dziś brak oferty w celu."
  },
  "buenos": {
-  "sprawdzono": "2026-12-19T16:12:44+01:00",
+  "sprawdzono": "2026-12-19T17:52:00+01:00",
   "oferty": [
    {
     "id": "bue-klm-20261219-1612",
@@ -2854,8 +2886,64 @@
     ]
    }
   ],
-  "mendoza": "Aerolíneas Plus w amerykańskim serwisie, 474,36 USD za parę z podatkami (około 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. AR1426 z EZE 6.11 o 14:15 do MDZ o 16:15. AR1407 z MDZ 12.11 o 11:35 do EZE o 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte.",
+  "mendoza": "Aerolíneas Plus za parę w obie strony z podatkami 474,36 USD (ok. 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. 6.11 do Mendozy z EZE 14:15-16:15 (AR1426) lub z AEP 19:05-21:05 (AR1400). W obu wariantach 12.11 AR1407 z Mendozy 11:35 do EZE 13:15. Bez wspólnej ochrony z lotami z Europy.",
   "kontrole": [
+   {
+    "linia": "LOT i ITA 4 i 5.11",
+    "sprawdzono": "2026-12-19T17:52:00+01:00",
+    "status": "Tylko LO303 na 4.11 potwierdzony",
+    "wynik": "Dla 4 i 5.11 wcześniejszy odczyt wskazał LO303 z Warszawy 16:10 do Rzymu 18:35, przesiadkę 4 h 05 min i AZ680 o 22:40 do EZE o 08:50 następnego dnia. LOT potwierdził tylko LO303 na 4.11. Formularz nie przyjął EZE, a ITA zablokowała wyszukiwanie. Brak potwierdzenia jednego biletu do Buenos i z powrotem. LOT w Europie i ITA przewidują po 8 kg kabinowego 55 × 40 × 23 cm na osobę i przedmiot osobisty (w LOT do 2 kg). Warunki konkretnej taryfy w obie strony wymagają sprawdzenia. Aerolíneas Plus potwierdzone dla dwóch osób za 474,36 USD z podatkami, po 8 kg kabinowego i 3 kg rzeczy osobistych. Bagaż rejestrowany za dopłatą.",
+    "url": "https://www.lot.com/pl/pl"
+   },
+   {
+    "linia": "ITA 13.11",
+    "sprawdzono": "2026-12-19T17:50:00+01:00",
+    "status": "Rozkład bez wyceny",
+    "wynik": "AR1407 z Mendozy 12.11 o 11:35 ląduje na EZE o 13:15. Wyjazd z Casa de Uco ok. 07:05. W rozkładzie sobotnim ITA jest AZ681 o 13:55 do Rzymu o 06:35 następnego dnia. Zostałoby 24 h 40 min w Buenos, ale wylot jest o 2 h 05 min za wcześnie. Wieczornego AZ683 nie ma w sobotnim rozkładzie. Brak potwierdzenia rejsów na 13-14.11 i dalszego lotu do Warszawy.",
+    "url": "https://www.ita-airways.com/lhg/it/en/o-d/cy-cy/buenos-aires-rome"
+   },
+   {
+    "linia": "Aerolíneas 6 i 12.11",
+    "sprawdzono": "2026-12-19T17:49:00+01:00",
+    "status": "Późniejszy lot z AEP",
+    "wynik": "Aerolíneas Plus za parę w obie strony z podatkami 474,36 USD (ok. 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. 6.11 do Mendozy z EZE 14:15-16:15 (AR1426) lub z AEP 19:05-21:05 (AR1400). W obu wariantach 12.11 AR1407 z Mendozy 11:35 do EZE 13:15. Bez wspólnej ochrony z lotami z Europy. Przylot 6.11. Do AR1426 zostaje 5 h 25 min, brakuje 35 min. Aerolíneas nie pokazały późniejszego wylotu z EZE. AR1400 z AEP 19:05 do Mendozy 21:05 daje 10 h 15 min na zmianę lotniska. Wstępne 10 674 zł + krajowe 1 966,60 zł + autobus ok. 73-104 zł. Osobne bilety bez ochrony przesiadki. Potrzebny późny odbiór w Mendozie i zameldowanie w hotelu.",
+    "url": "https://www.aerolineas.com.ar/en-us"
+   },
+   {
+    "linia": "EZE - AEP",
+    "sprawdzono": "2026-12-19T17:50:00+01:00",
+    "status": "Szacunek dla pary",
+    "wynik": "Autobus Tienda León ok. 1 h 20 min bez oczekiwania. Stawka promocyjna 28 000 ARS za dwie osoby, zwykła 40 000 ARS. Sprzedaż do 30 dni naprzód. Kurs orientacyjny 1 USD = 1 600 ARS = 4,1458 zł z 18.12.2026.",
+    "url": "https://tienda.aeropuertosargentina.com/producto/010326.html?lang=es_AR"
+   },
+   {
+    "linia": "EZE - Monte Grande - EZE",
+    "sprawdzono": "2026-12-19T17:50:00+01:00",
+    "status": "Szacunek dla pary",
+    "wynik": "Orientacyjnie 23 000-28 000 ARS za taksówkę w jedną stronę. Przylot 5.11. Do AR1426 z EZE 6.11 o 14:15 zostaje 29 h 25 min. Wstępna cena za parę 10 374 zł + krajowe 1 966,60 zł + noc w Monte Grande ok. 490 zł + dwie taksówki ok. 119-145 zł. Wczesne zameldowanie i cena pokoju do potwierdzenia.",
+    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
+   },
+   {
+    "linia": "Lufthansa 13-14.11",
+    "sprawdzono": "2026-12-19T17:56:00+01:00",
+    "status": "Do wyceny",
+    "wynik": "Rozkładowo LH511 z EZE o 17:45 do Frankfurtu o 11:00 i LH1346 o 16:00 do Warszawy o 17:40 dałyby 28 h 30 min w Buenos i 5 h na przesiadkę. To osobny trop bez wyceny i potwierdzenia na 13-14.11. Nie wliczamy go do cen LOT i ITA. Noc 12-13.11 i zwykłe dojazdy w Buenos są w budżecie pobytu.",
+    "url": "https://www.lufthansa.com/lhg/ar/en/o-d/cy-cy/buenos-aires-frankfurt"
+   },
+   {
+    "linia": "JetSMART, Flybondi i GOL",
+    "sprawdzono": "2026-12-19T17:49:00+01:00",
+    "status": "Bez wyceny",
+    "wynik": "JetSMART przyjął daty i dwóch dorosłych, ale zatrzymał wyszukiwanie na CAPTCHA. Flybondi i GOL zablokowały dostęp. Nie wyklucza to późniejszych rejsów z EZE.",
+    "url": "https://jetsmart.com/ofertas/es-ar/vuelos-desde-buenos-aires-a-mendoza"
+   },
+   {
+    "linia": "Google Flights, LOT i ITA",
+    "sprawdzono": "2026-12-19T17:46:00+01:00",
+    "status": "Cena wstępna",
+    "wynik": "4.11 pojawiło się 9 950 zł za parę. Po wyborze wylotu wystąpił błąd. Na 5.11 również brak pełnego wyniku. Kwoty nie używamy jako ceny potwierdzonej.",
+    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
+   },
    {
     "linia": "Air Canada 4.11",
     "sprawdzono": "2026-12-19T16:08:53+01:00",
@@ -3347,7 +3435,7 @@
    "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/50510028467"
   },
   "krajowePara": 1966.6,
-  "krajoweSprawdzono": "2026-12-19T16:10:17+01:00",
+  "krajoweSprawdzono": "2026-12-19T17:49:00+01:00",
   "krajowe": {
    "dorosli": 2,
    "kabinowy": true,
@@ -3372,6 +3460,32 @@
     "AR1426",
     "AR1407"
    ]
+  },
+  "dojazdy": {
+   "krajoweSprawdzono": "2026-12-19T17:49:00+01:00",
+   "arsZaUsd": 1600,
+   "kursZrodlo": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523",
+   "kursData": "2026-12-18",
+   "hotel": {
+    "nazwa": "Bohemian dream, Monte Grande",
+    "arsPara": [
+     46000,
+     56000
+    ],
+    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
+   },
+   "zmiana": {
+    "arsPara": [
+     28000,
+     40000
+    ],
+    "url": "https://tienda.aeropuertosargentina.com/producto/010326.html?lang=es_AR",
+    "z": "AEP",
+    "rejs": "AR1400",
+    "wylot": "2027-11-06T19:05:00-03:00",
+    "mendoza": "2027-11-06T21:05:00-03:00",
+    "taSamaCenaIPowrot": true
+   }
   }
  }
 }

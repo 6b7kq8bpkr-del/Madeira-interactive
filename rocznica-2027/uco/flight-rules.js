@@ -267,6 +267,27 @@
       series:same.map(o=>({day:day(o),price:o.cenaPara})),
       yesterday:delta(yesterday),minimum,days:new Set(same.map(day)).size,previous,goalReached};
   }
+  // Dodatkowy dojazd dotyczy tylko tej samej wyceny krajowych. Nie zmienia rankingu ani ochrony przesiadki.
+  function withTransfer(source, data, item, rules) {
+    const d=source?.dojazdy, k=source?.krajowe;
+    if(!d || !k || data.domestic===null || data.extra>0 || d.krajoweSprawdzono!==source.krajoweSprawdzono ||
+       k.z!=='EZE' || k.waluta!=='USD' || !finite(k.kurs) || k.kurs<=0 || !finite(d.arsZaUsd) || d.arsZaUsd<=0) return null;
+    const ride=item.overnight?d.hotel:d.zmiana, amounts=ride?.arsPara;
+    if(!safeURL(ride?.url) || !Array.isArray(amounts) || amounts.length!==2 ||
+       !amounts.every(n=>finite(n) && n>0) || amounts[0]>amounts[1]) return null;
+    let base=item.total, buffer=item.buffer;
+    if(item.overnight) {
+      if(base===null || !ride.nazwa || ride.nazwa!==source.noclegDodatkowy?.nazwa) return null;
+    } else {
+      buffer=hours(item.arrival,ride.wylot);
+      if(item.fits || ride.z!=='AEP' || !ride.rejs || ride.taSamaCenaIPowrot!==true ||
+         !(buffer>=rules.buforH && hours(ride.wylot,ride.mendoza)>0) ||
+         date(ride.wylot,BA)!==rules.przylot || date(ride.mendoza,BA)!==rules.przylot) return null;
+      base=flightCost(item.price,data.domestic,null,false,null);
+    }
+    const costs=amounts.map(n=>n*k.kurs/d.arsZaUsd);
+    return {ride,buffer,costs:costs.map(Math.round),range:costs.map(n=>Math.round(base+n))};
+  }
   function compareBuenos(monitor, scan, rules, data, now=Date.now()) {
     const groups=['Idealne','Akceptowalne','Wymagające kompromisu'].map(title=>({title,items:[]}));
     const summaries=[], k=data.domestic===null?null:monitor.buenos.krajowe;
@@ -294,6 +315,7 @@
         const item={...info,price:v.cenaPara,total,buffer,fits,arrival,dep:a.wylotLokalny,stamp:q.sprawdzono,
           via:legs.slice(0,-1).map((l,i)=>[l.do,v.przesiadkiMin[i]/60]),
           name:[...new Set(legs.map(l=>l.linia))].join(' / ')};
+        item.transfer=withTransfer(monitor.buenos,data,item,rules);
         rows.push(item);
         // Bez godzin powrotu nie można potwierdzić idealnego planu ani stopoveru.
         const duplicate=data.matches.some(m=>{

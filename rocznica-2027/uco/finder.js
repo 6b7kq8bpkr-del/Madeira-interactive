@@ -80,8 +80,10 @@
       parent.append(el);
       return el;
     };
-    const pln=n=>n.toLocaleString('pl-PL',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})
-      .replace(/^(\d)(\d{3})(?=,|$)/,'$1 $2')+' zł';
+    const amount=n=>n.toLocaleString('pl-PL',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})
+      .replace(/^(\d)(\d{3})(?=,|$)/,'$1 $2');
+    const pln=n=>amount(n)+' zł';
+    const range=values=>values.map(amount).join('-')+' zł';
     const when=s=>s.slice(8,10)+'.11 '+s.slice(11,16);
     const span=h=>Math.floor(Math.round(h*60)/60)+' h '+Math.round(h*60)%60+' min';
     const time=s=>new Date(s).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
@@ -94,10 +96,10 @@
       add(col,'small',['Standardowe godziny i potwierdzony powrót','Do weryfikacji lub jedno odstępstwo','Dodatkowa noc lub kilka odstępstw'][i]);
       const show=(host,x)=>{
         const unit=add(host,'div');
-        add(unit,'strong',x.total===null?'Brak pełnej kwoty':(x.confirmed?'Od ':'Szac. ')+pln(x.total));
+        add(unit,'strong',x.transfer?'Szac. '+range(x.transfer.range):x.total===null?'Brak pełnej kwoty':(x.confirmed?'Od ':'Szac. ')+pln(x.total));
         add(unit,'b',x.name+(x.via.length?' · '+x.via.map(([airport,h])=>airport+' '+span(h)).join(', '):''));
         add(unit,'p',when(x.dep)+' → '+when(x.arrival)+' · '+span(x.buffer)+' do lotu krajowego');
-        add(unit,'p',(x.confirmed?'Linia':'API')+' · '+time(x.stamp)+' · '+pln(x.price)+' + '+pln(data.domestic)+(x.overnight?' + '+(data.room===null?'nocleg do wyceny':pln(data.room)+' za noc'):'')+(data.extra>0?' + '+pln(data.extra)+' dopłat':''));
+        add(unit,'p',(x.confirmed?'Linia':'API')+' · '+time(x.stamp)+' · '+pln(x.price)+' + '+pln(data.domestic)+(x.overnight?' + '+(data.room===null?'nocleg do wyceny':pln(data.room)+' za noc'):'')+(x.transfer?' + '+range(x.transfer.costs)+' za dojazdy':'')+(data.extra>0?' + '+pln(data.extra)+' dopłat':''));
         add(unit,'small',[...x.changes,x.confirmed?'Postój '+span(x.stop)+' · powrót '+when(x.offer.kierunki[1].wylot):'Powrót do potwierdzenia'].join(' · '));
       };
       if(!g.items.length) add(col,'p','Brak pasujących połączeń z aktualną ceną krajowych.');
@@ -111,15 +113,23 @@
     for(const s of summaries){
       const x=s.first;
       const prefix='Wylot '+s.day.slice(8)+'.11 · ';
-      add(block,'p',prefix+(x?'Po filtrach '+s.count+' wylotów. Najtaniej '+x.name+' za '+pln(x.price)+' bez krajowych. '+
-        (x.fits?'':x.buffer===null?'Brak zgodnej wyceny krajowych.':span(x.buffer)+' do lotu krajowego. Potrzebny inny lot do Mendozy.'):s.status==='luka'?'Brak wiarygodnego odczytu. Sprawdź formularz linii.':'Brak pasującego wylotu w ostatnim odczycie.'));
+      const note=add(block,'p',prefix+(x?'Po filtrach '+s.count+' wylotów. Najtaniej '+x.name+' za '+pln(x.price)+' bez krajowych. '+
+        (x.fits?'':x.buffer===null?'Brak zgodnej wyceny krajowych.':span(x.buffer)+' do lotu z EZE. '+(x.transfer?'':'Potrzebny inny lot do Mendozy.')):s.status==='luka'?'Brak wiarygodnego odczytu. Sprawdź formularz linii.':'Brak pasującego wylotu w ostatnim odczycie.'));
+      if(x?.transfer) {
+        const {ride,buffer,costs,range:total}=x.transfer;
+        add(note,'b','Z Mendozą szac. '+range(total)+'. ');
+        note.append(x.overnight?'W tym nocleg. ':'Poza rankingiem. '+ride.rejs+' z AEP '+when(ride.wylot)+' do Mendozy o '+ride.mendoza.slice(11,16)+'. '+span(buffer)+' na zmianę lotniska. ');
+        const link=add(note,'a',x.overnight?'Taksówki w obie strony':'Autobus EZE - AEP');
+        link.href=safeURL(ride.url);link.target='_blank';link.rel='noopener';
+        note.append(' ok. '+range(costs)+'. Powrót do Warszawy do potwierdzenia.');
+      }
     }
     if(summaries.length)add(block,'small','Odczyt API · '+[...new Set(summaries.map(s=>time(s.stamp)))].join(' / '));
     const room=monitor?.buenos?.noclegDodatkowy;
     if(data.room!==null){
       const note=add(block,'p','Noc 5-6.11 tylko przy wcześniejszym przylocie. '+(data.roomConfirmed?'Cena ':'Szacunek ')+pln(data.room)+' za parę, '+room.nazwa+' ('+room.data+'). ');
       const source=add(note,'a',room.zrodlo);source.href=safeURL(room.url);source.target='_blank';source.rel='noopener';
-      note.append('. Dojazdy i godziny zameldowania do sprawdzenia. Noc 12-13.11 jest już w budżecie pobytu.');
+      note.append('. Potwierdź dojazdy i godzinę zameldowania. Noc 12-13.11 jest już w budżecie pobytu.');
     }
     return block;
   }
@@ -239,7 +249,7 @@
       const plan=el('details');plan.open=!!opened[0];plan.append(el('summary','Sprawdź sam bilet Warszawa-Buenos-Warszawa'));
       const links=el('div',null,'finder-links');[['KLM / Air France','https://www.klm.pl/search/advanced'],['Iberia','https://www.iberia.com/'],['Air Europa','https://www.aireuropa.com/ot/en/home'],['ITA','https://www.ita-airways.com/'],['Turkish','https://www.turkishairlines.com/'],['Ethiopian','https://www.ethiopianairlines.com/']].forEach(([name,url])=>links.append(link(name+' ↗',url)));plan.append(links,el('p','Formularze linii: tam i z powrotem, WAW-EZE, 2 dorosłych, 5-13.11.2027. Alternatywa 4.11 od 16:00. Przylot 5.11 z dodatkową nocą lub 6.11 przed południem. Powrót 13.11 od 16:00 po minimum 24 h w Buenos. Do 2 przesiadek, 36 h w stronę, przesiadki 90-600 min. Bez samodzielnych przesiadek na bilecie głównym.','finder-note'));box.append(plan);
       const checks=el('details');checks.open=!!opened[1];checks.append(el('summary','Wyniki kontroli innych linii i luki'));
-      (monitorState?.buenos?.kontrole || []).forEach(x=>{const row=el('details',null,'buenos-check');row.append(el('summary',x.linia+' · '+x.status),el('p',x.wynik),el('p','Sprawdzono: '+date(x.sprawdzono),'finder-note'),link('Formularz linii ↗',x.url));row.open=openChecks.has(row.querySelector('summary').textContent);checks.append(row);});box.append(checks,technical);
+      (monitorState?.buenos?.kontrole || []).forEach(x=>{const row=el('details',null,'buenos-check');row.append(el('summary',x.linia+' · '+x.status),el('p',x.wynik),el('p','Sprawdzono: '+date(x.sprawdzono),'finder-note'),link('Źródło ↗',x.url));row.open=openChecks.has(row.querySelector('summary').textContent);checks.append(row);});box.append(checks,technical);
     }
     function dashboard() {
       buenosPanel();
