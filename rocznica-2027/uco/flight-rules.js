@@ -315,7 +315,7 @@
         const item={...info,price:v.cenaPara,total,buffer,fits,arrival,dep:a.wylotLokalny,stamp:q.sprawdzono,
           via:legs.slice(0,-1).map((l,i)=>[l.do,v.przesiadkiMin[i]/60]),
           name:[...new Set(legs.map(l=>l.linia))].join(' / ')};
-        item.transfer=withTransfer(monitor.buenos,data,item,rules);
+        item.transfer=withTransfer(monitor?.buenos,data,item,rules);
         rows.push(item);
         // Bez godzin powrotu nie można potwierdzić idealnego planu ani stopoveru.
         const duplicate=data.matches.some(m=>{

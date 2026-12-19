@@ -138,6 +138,10 @@ console.log('Super okazje: progi, granice czasów, najwyżej 2 odstępstwa, ochr
     wylotLokalny:'2027-11-0'+day+' 16:10',przylotLokalny:'2027-11-0'+(day+1)+' 08:50'}]});
   const scan={sondy:Object.fromEntries([4,5].map(day=>['buenos-2027-11-0'+day,
     {sprawdzono:offer.sprawdzono,dorosli:2,waluta:'PLN',warianty:[apiRow(day)]}]))};
+  const outage=compareBuenos(null,scan,cfg,buenosDashboard(null,cfg,now),now);
+  assert.equal(outage.summaries.length,2);
+  assert.ok(outage.summaries.every(s=>s.first.total===null && !s.first.transfer));
+  assert.ok(outage.groups.every(g=>!g.items.length));
   const shown=compareBuenos(model,scan,cfg,screen,now);
   assert.equal(shown.groups[0].items.length,1);
   assert.equal(shown.groups[2].items[0].total,10357.56);
