@@ -301,10 +301,14 @@ def parameters(query, rules):
     if query.get('linie'):
         out['include_airlines'] = query['linie']
     if query.get('scenariusz') == 'buenos':
+        wide = rules['szukanie']
+        # Noc 5/6.11 jest dopuszczalna. Filtr godzin nie rozróżnia dat przylotu.
         out.update(type=1, departure_id='WAW', arrival_id='EZE',
                    outbound_date=legs[0]['data'], return_date=legs[1]['data'],
-                   outbound_times=('20,23,0,11' if legs[0]['data'] == rules['wylotAlternatywny'] else '0,23,0,11'),
-                   return_times='18,23', layover_duration='120,480', max_duration=1800)
+                   outbound_times=(f"{wide['wylot4Od']},23" if legs[0]['data'] == rules['wylotAlternatywny'] else '0,23,0,11'),
+                   return_times=f"{wide['powrotOd']},23",
+                   layover_duration=f"{wide['minPrzesiadkaMin']},{wide['maxPrzesiadkaMin']}",
+                   max_duration=wide['maxGodzin']*60)
         return out
     slices = []
     for leg in legs:
@@ -356,16 +360,18 @@ def usable(choice, expected, rules):
         destinations = ('AEP', 'EZE') if expected['do'] == 'BUE' else (expected['do'],)
         if departure['id'] not in origins or arrival['id'] not in destinations or begin.date().isoformat() != expected['data']:
             return False
-        if expected['z'] == 'WAW' and expected['data'] == rules['wylotAlternatywny'] and begin.hour < 20:
+        wide = rules.get('szukanie', {})
+        if expected['z'] == 'WAW' and expected['data'] == rules['wylotAlternatywny'] and begin.hour < wide.get('wylot4Od', 20):
             return False
         if expected['do'] == 'MDZ' and end.date().isoformat() != rules['mendoza']:
             return False
         if expected['z'] == 'WAW' and expected['do'] in ('EZE', 'AEP', 'BUE'):
-            if end.date().isoformat() != rules.get('przylot', rules['mendoza']) or end.hour >= 12:
+            overnight = (expected['data'] == rules['wylotAlternatywny'] and end.date().isoformat() == wide.get('noclegOd'))
+            if not overnight and (end.date().isoformat() != rules.get('przylot', rules['mendoza']) or end.hour >= 12):
                 return False
         if expected['z'] == 'MDZ' and (end.date().isoformat() != rules['buenosOd'] or end.hour > rules['buenosPrzylotMax']):
             return False
-        if expected['z'] in ('BUE','EZE','AEP') and expected['data'] == rules['buenosDo'] and begin.hour < rules['buenosWylotMin']:
+        if expected['z'] in ('BUE','EZE','AEP') and expected['data'] == rules['buenosDo'] and begin.hour < wide.get('powrotOd', rules['buenosWylotMin']):
             return False
         if expected['do'] == 'WAW' and end.date().isoformat() > rules['powrot']:
             return False
@@ -377,12 +383,12 @@ def usable(choice, expected, rules):
                 return False
             minimum = rules['buePrzesiadkaH'] if connection.get('id') in ('AEP', 'EZE') else rules['przesiadkaH']
             minutes = connection.get('duration')
-            if not isinstance(minutes, (int, float)) or not minimum * 60 <= minutes <= rules['max_przesiadka_h'] * 60:
+            if not isinstance(minutes, (int, float)) or not wide.get('minPrzesiadkaMin', minimum * 60) <= minutes <= wide.get('maxPrzesiadkaMin', rules['max_przesiadka_h'] * 60):
                 return False
         if any(a['arrival_airport']['id'] != b['departure_airport']['id'] for a, b in zip(legs, legs[1:])):
             return False
         duration = choice.get('total_duration')
-        if isinstance(duration, bool) or not isinstance(duration, (int,float)) or not math.isfinite(duration) or not 0 < duration <= rules['max_podroz_h'] * 60:
+        if isinstance(duration, bool) or not isinstance(duration, (int,float)) or not math.isfinite(duration) or not 0 < duration <= wide.get('maxGodzin', rules['max_podroz_h']) * 60:
             return False
         return True
     except (KeyError, IndexError, TypeError, ValueError):
@@ -652,6 +658,9 @@ def scan_departure(client, query, rules, probe):
     probe.update(wyniki=len(results), zgodneWyloty=len(available), status='sonda')
     if available:
         best = available[0]
+        probe['warianty'] = [{'cenaPara': row['price'], 'odcinki': route_from(row),
+                               'minuty': row['total_duration'], 'przesiadkiMin': [l['duration'] for l in row.get('layovers', [])]}
+                              for row in available]
         probe.update(cenaWstepnaPara=best['price'], wylot=route_from(best),
                      opis='Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia.')
         return response
@@ -696,9 +705,20 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     done = {q['id']: state['sondy'][q['id']] for q in permitted if checked_today(state['sondy'].get(q['id'], {}))}
     # Nie ponawiaj po przerwanym zapisie, gdy licznik wyprzedza opublikowane wyniki.
     accounted = sum(p['zapytania'] for p in done.values())
+    prior = state['ceny'].get('porownanieFiltrow', {})
+    if str(prior.get('poprzedniSkan', '')).startswith(quota.state['dzien']):
+        accounted += prior['zapytaniaPrzedTestem']
     unknown = accounted != quota.state['dzienZapytania'] or (last and last.astimezone(WARSAW).date() >= now.date() and not done)
     pending = sorted((q for q in permitted if q['id'] not in done),
                      key=lambda q: state['zapytania'].get(q['id'], {}).get('sprawdzono', ''))
+    # Jednorazowe porównanie wymaga dokładnego znacznika poprzedniego skanu,
+    # zgodności licznika i miejsca ponad rezerwę. Nie resetuje zużycia.
+    compare = (not unknown and len(done) == today == 2 and accounted == 2 and last is not None
+               and last.isoformat() == config.get('testPoZmianieFiltrow')
+               and limits['limitMiesiac'] - quota.state['miesiacZapytania'] >= reserve + 2
+               and limits['limitDzien'] - accounted >= 2 and limits['limitPrzebieg'] >= 2)
+    if compare:
+        pending, done = permitted, {}
     if not key:
         state['ceny'].update(status='wymaga podłączenia', opis='Brak klucza SerpApi w środowisku skanera; bez zapytań.')
     elif not permitted:
@@ -727,6 +747,8 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
         client = client_factory(key, quota, checkpoint)
         candidates = []
         prices = state['ceny']
+        if compare:
+            prices['porownanieFiltrow'] = {'poprzedniSkan': last.isoformat(), 'zapytaniaPrzedTestem': accounted}
         for query in pending[:today-len(done)]:
             if not quota.available():
                 break
@@ -736,7 +758,7 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
             try:
                 response = scan_departure(client, query, rules, probe)
                 prices['ostatniSukces'] = now.isoformat()
-                if response and probe['cenaWstepnaPara'] <= limits['progRozwinieciaPara']:
+                if response and not compare and probe['cenaWstepnaPara'] <= limits['progRozwinieciaPara']:
                     candidates.append((query, probe, response))
             except ProviderError as error:
                 probe['opis'] = str(error)

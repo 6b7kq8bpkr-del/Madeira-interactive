@@ -1634,6 +1634,14 @@
     "max_przesiadki": 2,
     "przesiadkaH": 2,
     "max_przesiadka_h": 8,
+    "szukanie": {
+     "wylot4Od": 16,
+     "powrotOd": 16,
+     "noclegOd": "2027-11-05",
+     "maxGodzin": 36,
+     "minPrzesiadkaMin": 90,
+     "maxPrzesiadkaMin": 600
+    },
     "profil": "waw-bue-return-podreczny-v1",
     "celPara": 9000,
     "przylot": "2027-11-06",

@@ -433,7 +433,7 @@ class Tests(unittest.TestCase):
         p=calls[0]
         self.assertEqual((p['type'],p['adults'],p['bags']),(1,2,2))
         self.assertEqual((p['outbound_date'],p['return_date']),('2027-11-05','2027-11-13'))
-        self.assertEqual(p['return_times'],'18,23')
+        self.assertEqual(p['return_times'],'16,23')
         self.assertEqual(state['wyceny'],[])
         self.assertEqual(state['limity']['dzienZapytania'],1)
         self.assertEqual(state['sondy']['buenos-2027-11-05']['cenaWstepnaPara'],11000)
@@ -442,7 +442,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(repeated['sondy'],state['sondy'])
         rotated,newcalls=self.mixed_run([self.mixed_outbound(day='2027-11-04')],state,NOW+dt.timedelta(days=1))
         self.assertEqual(newcalls[0]['outbound_date'],'2027-11-04')
-        self.assertEqual(newcalls[0]['outbound_times'],'20,23,0,11')
+        self.assertEqual(newcalls[0]['outbound_times'],'16,23')
 
     def test_mixed_cheap_probe_reuses_first_response_and_gets_booking(self):
         out=self.mixed_outbound(5800)
@@ -464,7 +464,7 @@ class Tests(unittest.TestCase):
         state,calls=self.mixed_run([late])
         self.assertEqual(state['sondy']['buenos-2027-11-05']['zgodneWyloty'],0)
         back=response('EZE','WAW','2027-11-13',5500)
-        back['best_flights'][0]['flights'][0]['departure_airport']['time']='2027-11-13 17:45'
+        back['best_flights'][0]['flights'][0]['departure_airport']['time']='2027-11-13 15:59'
         state,calls=self.mixed_run([self.mixed_outbound(5000),back])
         self.assertEqual(len(calls),2)
         self.assertEqual(state['wyceny'],[])
@@ -590,6 +590,28 @@ class Tests(unittest.TestCase):
             self.assertEqual(len(set(q['outbound_date'] for q in calls)),len(calls))
             self.assertLessEqual(state['limity']['miesiacZapytania'],58)
             self.assertEqual(self.mixed_run([],state,stamp,single=False)[1],[])
+
+    def test_wide_filters_and_single_comparison(self):
+        stamp = dt.datetime(2026,12,19,17,2,36,486543,tzinfo=finder.WARSAW)
+        old, _ = self.mixed_run([self.mixed_outbound(),self.mixed_outbound(day='2027-11-04')],now=stamp,single=False)
+        early = self.mixed_outbound(5800,'2027-11-04')
+        leg = early['best_flights'][0]['flights'][0]
+        leg['departure_airport']['time']='2027-11-04 16:00'
+        leg['arrival_airport']['time']='2027-11-05 15:05'
+        with patch.dict(PRODUCTION_CONFIG, testPoZmianieFiltrow=stamp.isoformat()):
+            state,calls = self.mixed_run([self.mixed_outbound(5800),early],old,stamp+dt.timedelta(minutes=1),single=False)
+        self.assertEqual(len(calls),2)
+        self.assertEqual(state['limity']['dzienZapytania'],4)
+        self.assertEqual(state['sondy']['buenos-2027-11-04']['zgodneWyloty'],1)
+        self.assertEqual(state['wyceny'],[])
+        self.assertEqual(calls[1]['outbound_times'],'16,23')
+        for q in calls:
+            self.assertEqual((q['return_times'],q['max_duration'],q['layover_duration']),('16,23',2160,'90,600'))
+        self.assertEqual(self.mixed_run([],state,stamp+dt.timedelta(hours=2),single=False)[1],[])
+        leg['departure_airport']['time']='2027-11-04 15:59'
+        next_day,calls = self.mixed_run([self.mixed_outbound(),early],state,stamp+dt.timedelta(days=1),single=False)
+        self.assertEqual(len(calls),2)
+        self.assertEqual(next_day['sondy']['buenos-2027-11-04']['zgodneWyloty'],0)
 
     def test_mixed_monthly_cap_and_error_backoff(self):
         old={'limity':dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,miesiacZapytania=59)}
