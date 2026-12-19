@@ -1,6 +1,6 @@
 {
  "zaktualizowano": "2026-12-19",
- "status": "LOT i ITA przez Rzym. Brak potwierdzonego biletu w obie strony. Z Mendozą i dodatkowymi dojazdami szacujemy 12 950-12 976 zł za parę na 4.11 lub 12 713-12 744 zł na 5.11. Oba warianty powyżej limitu 9 000 zł.",
+ "status": "Stan na 19.12.2026. Qatar Airways pokazał 6 510 zł dla dwóch osób na 4.11. Brakuje potwierdzenia obu kierunków, godzin i kabinowego. Z Mendozą warunkowo od 8 476,60 zł, z dodatkowym noclegiem i taksówkami ok. 9 091-9 117 zł. Lufthansa przez Frankfurt pozwoliłaby na 28 h 30 min w Buenos, ale cena powrotu jest niepotwierdzona.",
  "nastepny": "2026-12-20",
  "prog": 4500,
  "cel": 4500,
@@ -705,10 +705,18 @@
     "cena": null,
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
-   "uwaga": "Weryfikacja dwóch ofert Air Canada i wariantu na dwóch biletach. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte. LOT i ITA przez Rzym. Brak potwierdzonego biletu w obie strony. Z Mendozą i dodatkowymi dojazdami szacujemy 12 950-12 976 zł za parę na 4.11 lub 12 713-12 744 zł na 5.11. Oba warianty powyżej limitu 9 000 zł."
+   "uwaga": "Air Canada wraca po terminie, KLM z Mendozą przekracza limit, a LOT i ITA bez potwierdzonego powrotu. Qatar 6 510 zł to wskazanie kalendarza 4.11, powrót LH przez Frankfurt sprawdzono oddzielnie w rozkładzie."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-19",
+   "typ": "Kalendarz",
+   "kierunek": "neutralnie",
+   "waga": 3,
+   "opis": "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne.",
+   "url": "https://www.qatarairways.com/en-pl/homepage.html"
+  },
   {
    "data": "2026-12-19",
    "typ": "Kalendarz",
@@ -1540,89 +1548,57 @@
  },
  "raport": {
   "data": "2026-12-19",
-  "sprawdzono": "2026-12-19T17:56:33+01:00",
+  "sprawdzono": "2026-12-19T18:15:05+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "LOT i ITA powyżej limitu. Późniejszy lot do Mendozy wymaga zmiany lotniska. Powrót do Warszawy niepotwierdzony.",
+  "werdykt": "Qatar Airways 4.11 od 6 510 zł za parę w kalendarzu. Do sprawdzenia oba kierunki i stopover. Wstrzymujemy zakup.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "LOT i ITA przez Rzym. Brak potwierdzonego biletu w obie strony. Z Mendozą i dodatkowymi dojazdami szacujemy 12 950-12 976 zł za parę na 4.11 lub 12 713-12 744 zł na 5.11. Oba warianty powyżej limitu 9 000 zł.",
+  "stan": "Stan na 19.12.2026. Qatar Airways pokazał 6 510 zł dla dwóch osób na 4.11. Brakuje potwierdzenia obu kierunków, godzin i kabinowego. Z Mendozą warunkowo od 8 476,60 zł, z dodatkowym noclegiem i taksówkami ok. 9 091-9 117 zł. Lufthansa przez Frankfurt pozwoliłaby na 28 h 30 min w Buenos, ale cena powrotu jest niepotwierdzona.",
   "punkty": [
    [
-    "Warszawa - Rzym - Buenos Aires",
-    "Dla 4 i 5.11 wcześniejszy odczyt wskazał LO303 z Warszawy 16:10 do Rzymu 18:35, przesiadkę 4 h 05 min i AZ680 o 22:40 do EZE o 08:50 następnego dnia. LOT potwierdził tylko LO303 na 4.11. Formularz nie przyjął EZE, a ITA zablokowała wyszukiwanie. Brak potwierdzenia jednego biletu do Buenos i z powrotem."
+    "Qatar Airways 4.11 i 5.11",
+    "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne. Dla sąsiedniej daty 5.11 pokazano 12 334 zł."
    ],
    [
-    "4.11 z noclegiem, szac. 12 950-12 976 zł",
-    "Przylot 5.11. Do AR1426 z EZE 6.11 o 14:15 zostaje 29 h 25 min. Wstępna cena za parę 10 374 zł + krajowe 1 966,60 zł + noc w Monte Grande ok. 490 zł + dwie taksówki ok. 119-145 zł. Wczesne zameldowanie i cena pokoju do potwierdzenia."
+    "Z Mendozą od 8 476,60 zł warunkowo",
+    "Jeśli 6 510 zł obejmuje oba kierunki i kabinowy, z Mendozą byłoby 8 476,60 zł. Z nocą 5-6.11 za ok. 490 zł zostaje 33,40 zł na dojazdy i dopłaty. Z taksówkami ok. 9 091-9 117 zł. Przy autobusie orientacyjnie 8 977-9 001 zł bez dojazdu z przystanku do hotelu. Potrzebne godziny kursów i cena pokoju. Noc 12-13.11 jest w budżecie pobytu."
    ],
    [
-    "5.11 ze zmianą lotniska, szac. 12 713-12 744 zł",
-    "Przylot 6.11. Do AR1426 zostaje 5 h 25 min, brakuje 35 min. Aerolíneas nie pokazały późniejszego wylotu z EZE. AR1400 z AEP 19:05 do Mendozy 21:05 daje 10 h 15 min na zmianę lotniska. Wstępne 10 674 zł + krajowe 1 966,60 zł + autobus ok. 73-104 zł. Osobne bilety bez ochrony przesiadki. Potrzebny późny odbiór w Mendozie i zameldowanie w hotelu."
+    "Powrót Lufthansą przez Frankfurt",
+    "Po AR1407 z Mendozy 12.11 o 11:35 do EZE o 13:15 zostaje 28 h 30 min w Buenos. Według rozkładu LH511 13.11 o 17:45 do Frankfurtu o 11:00 następnego dnia, potem 5 h przerwy i LH1346 o 16:00 do Warszawy o 17:40. Spełnia warunki czasowe. Nie potwierdzono miejsc na 13-14.11 ani ceny tego powrotu. Nie łączymy go z ceną Qatar ani LOT i ITA."
    ],
    [
-    "Powrót ITA przed 16:00",
-    "AR1407 z Mendozy 12.11 o 11:35 ląduje na EZE o 13:15. Wyjazd z Casa de Uco ok. 07:05. W rozkładzie sobotnim ITA jest AZ681 o 13:55 do Rzymu o 06:35 następnego dnia. Zostałoby 24 h 40 min w Buenos, ale wylot jest o 2 h 05 min za wcześnie. Wieczornego AZ683 nie ma w sobotnim rozkładzie. Brak potwierdzenia rejsów na 13-14.11 i dalszego lotu do Warszawy."
+    "Lufthansa 4 i 5.11 z Mendozą",
+    "Wstępne kwoty z odczytu o 17:17 za parę, bez wyboru powrotu. LH1347 z WAW 18:35 do FRA 20:25, po 1 h 40 min LH510 o 22:05 do EZE o 07:55 następnego dnia. Wylot 4.11 za 12 619 zł, z Mendozą, noclegiem i taksówkami ok. 15 200-15 226 zł. Wylot 5.11 za 13 947 zł, z Mendozą ok. 15 914 zł i 6 h 20 min na przesiadkę. Formularz linii zablokowany."
    ],
    [
-    "Bagaż podręczny dla dwóch osób",
-    "LOT w Europie i ITA przewidują po 8 kg kabinowego 55 × 40 × 23 cm na osobę i przedmiot osobisty (w LOT do 2 kg). Warunki konkretnej taryfy w obie strony wymagają sprawdzenia. Aerolíneas Plus potwierdzone dla dwóch osób za 474,36 USD z podatkami, po 8 kg kabinowego i 3 kg rzeczy osobistych. Bagaż rejestrowany za dopłatą."
+    "Osobne loty krajowe 6 i 12.11",
+    "Aerolíneas Plus z podatkami 474,36 USD za parę (1 966,60 zł, sprawdzone o 17:49). Po 8 kg kabinowego i 3 kg rzeczy osobistych. AR1426 z EZE 6.11 o 14:15 do MDZ 16:15 wymaga przylotu do 08:15. Przy przylocie 6.11 potrzeba 6-10 h. Alternatywny AR1400 z AEP 19:05-21:05 wymaga zmiany lotniska. Osobne bilety bez wzajemnej ochrony."
    ],
    [
-    "Późniejszy powrót przez Frankfurt",
-    "Rozkładowo LH511 z EZE o 17:45 do Frankfurtu o 11:00 i LH1346 o 16:00 do Warszawy o 17:40 dałyby 28 h 30 min w Buenos i 5 h na przesiadkę. To osobny trop bez wyceny i potwierdzenia na 13-14.11. Nie wliczamy go do cen LOT i ITA. Noc 12-13.11 i zwykłe dojazdy w Buenos są w budżecie pobytu."
+    "Pozostałe linie",
+    "TAP zablokował wybór 13.11 po obu wylotach. Aerolíneas nie pokazały WAW - EZE w obu terminach. LATAM, Air Europa, KLM i Air France zwróciły błędy. W odczycie o 16:12 KLM i Air France 5.11 kosztowały ok. 14 041 zł z Mendozą. Nie udało się odświeżyć tej ceny."
    ]
   ],
   "teraz": [
-   "Szukamy chronionego biletu do Buenos do 6 000 zł za parę z powrotem 13.11 od 16:00 i lądowaniem w Warszawie do 14.11.",
-   "Przed zakupem potwierdzić taryfę, kabinowy, krajowe i dojazdy. Limit z Mendozą wynosi 9 000 zł za parę."
+   "Najpierw potwierdzić w Qatar Airways cenę obu kierunków, wylot 4.11 od 16:00, godziny, ochronę biletu i bagaż u wszystkich przewoźników.",
+   "Wylot z EZE 13.11 od 16:00 po minimum 24 h w Buenos. Powrót do Warszawy do 14.11. Sprawdzić LH511 i LH1346 w jednej rezerwacji i ponownie wycenić krajowe."
   ],
   "tydzien": null,
   "zrodla": [
    {
-    "label": "LOT",
-    "url": "https://www.lot.com/pl/pl"
+    "label": "Qatar Airways",
+    "url": "https://www.qatarairways.com/en-pl/homepage.html"
    },
    {
-    "label": "Rozkład ITA",
-    "url": "https://www.ita-airways.com/lhg/it/en/o-d/cy-cy/buenos-aires-rome"
+    "label": "Kabinowy Qatar",
+    "url": "https://www.qatarairways.com/en/optional-services-and-fees.html"
    },
    {
-    "label": "Bagaż LOT",
-    "url": "https://www.lot.com/pl/pl/podrozuj/bagaz/bagaz-na-lotach-krotkodystansowych"
-   },
-   {
-    "label": "Bagaż ITA",
-    "url": "https://www.ita-airways.com/es/en/book-and-prepare/travel-information/baggage/carry-on-baggage"
-   },
-   {
-    "label": "Bagaż Aerolíneas",
-    "url": "https://www.aerolineas.com.ar/es-cl/franquicia-de-equipaje"
-   },
-   {
-    "label": "Aerolíneas Argentinas",
-    "url": "https://www.aerolineas.com.ar/en-us"
-   },
-   {
-    "label": "EZE - AEP",
-    "url": "https://tienda.aeropuertosargentina.com/producto/010326.html?lang=es_AR"
-   },
-   {
-    "label": "Taksówka do Monte Grande",
-    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
-   },
-   {
-    "label": "Nocleg",
-    "url": "https://www.trivago.pl/pl/lm/ca%C5%82y-dom-apartament-bohemian-dream-monte-grande?currencyCode=PLN&search=100-52596138%3Bdr-20271105-20271106%3Bdrs-40%3Brc-1-2"
-   },
-   {
-    "label": "Kurs ARS",
-    "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523"
-   },
-   {
-    "label": "NBP 18.12",
-    "url": "https://api.nbp.pl/api/exchangerates/tables/a/2026-12-18/?format=json"
+    "label": "Lufthansa",
+    "url": "https://www.lufthansa.com/pl/pl/homepage"
    },
    {
     "label": "EZE - FRA",
@@ -1633,12 +1609,44 @@
     "url": "https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-warsaw"
    },
    {
-    "label": "Google Flights 4.11",
-    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
+    "label": "WAW - FRA",
+    "url": "https://www.lufthansa.com/lhg/pl/en/o-d/cy-cy/warsaw-frankfurt"
    },
    {
-    "label": "Google Flights 5.11",
-    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
+    "label": "FRA - EZE",
+    "url": "https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-buenos-aires"
+   },
+   {
+    "label": "Kabinowy Lufthansa",
+    "url": "https://www.lufthansa.com/pl/pl/carry-on-baggage"
+   },
+   {
+    "label": "Aerolíneas",
+    "url": "https://www.aerolineas.com.ar/en-us"
+   },
+   {
+    "label": "TAP",
+    "url": "https://www.flytap.com/en-pl/"
+   },
+   {
+    "label": "Monte Grande",
+    "url": "https://www.trivago.pl/pl/lm/ca%C5%82y-dom-apartament-bohemian-dream-monte-grande?currencyCode=PLN&search=100-52596138%3Bdr-20271105-20271106%3Bdrs-40%3Brc-1-2"
+   },
+   {
+    "label": "Z EZE",
+    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
+   },
+   {
+    "label": "Na EZE",
+    "url": "https://www.rome2rio.com/s/Monte-Grande/Ezeiza-Airport-EZE"
+   },
+   {
+    "label": "Kurs ARS",
+    "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523"
+   },
+   {
+    "label": "Kurs USD",
+    "url": "https://api.nbp.pl/api/exchangerates/tables/a/2026-12-18/?format=json"
    }
   ],
   "googleDo": "2027-11-13",
@@ -1697,10 +1705,10 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-19T16:12:44+01:00",
+   "sprawdzono": "2026-12-19T18:12:20+01:00",
    "status": "częściowe",
-   "wynik": "Air Canada dla 4 i 5.11, Aerolíneas 6 i 12.11 oraz KLM dla 5.11. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte.",
-   "url": "https://www.aircanada.com/ca/en/aco/home.html"
+   "wynik": "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne.",
+   "url": "https://www.qatarairways.com/en-pl/homepage.html"
   },
   {
    "id": "google",
@@ -2889,6 +2897,97 @@
   "mendoza": "Aerolíneas Plus za parę w obie strony z podatkami 474,36 USD (ok. 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. 6.11 do Mendozy z EZE 14:15-16:15 (AR1426) lub z AEP 19:05-21:05 (AR1400). W obu wariantach 12.11 AR1407 z Mendozy 11:35 do EZE 13:15. Bez wspólnej ochrony z lotami z Europy.",
   "kontrole": [
    {
+    "linia": "Qatar Airways 4.11",
+    "sprawdzono": "2026-12-19T18:11:13+01:00",
+    "status": "6 510 zł w kalendarzu",
+    "wynik": "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne. Jeśli 6 510 zł obejmuje oba kierunki i kabinowy, z Mendozą byłoby 8 476,60 zł. Z nocą 5-6.11 za ok. 490 zł zostaje 33,40 zł na dojazdy i dopłaty. Z taksówkami ok. 9 091-9 117 zł. Przy autobusie orientacyjnie 8 977-9 001 zł bez dojazdu z przystanku do hotelu. Potrzebne godziny kursów i cena pokoju. Noc 12-13.11 jest w budżecie pobytu.",
+    "url": "https://www.qatarairways.com/en-pl/homepage.html"
+   },
+   {
+    "linia": "Qatar Airways 5.11",
+    "sprawdzono": "2026-12-19T18:11:13+01:00",
+    "status": "Tylko sąsiednia data",
+    "wynik": "Przy 5.11 widniało 12 334 zł na pasku sąsiednich dat w wyszukiwaniu 4-13.11. Przy założeniu ceny w obie strony i zgodnych godzin z Mendozą byłoby to ok. 14 301 zł przed dopłatami. To nie jest osobna wycena na 5-13.11.",
+    "url": "https://www.qatarairways.com/en-pl/homepage.html"
+   },
+   {
+    "linia": "Lufthansa 13-14.11",
+    "sprawdzono": "2026-12-19T18:06:34+01:00",
+    "status": "28 h 30 min w Buenos według rozkładu",
+    "wynik": "Po AR1407 z Mendozy 12.11 o 11:35 do EZE o 13:15 zostaje 28 h 30 min w Buenos. Według rozkładu LH511 13.11 o 17:45 do Frankfurtu o 11:00 następnego dnia, potem 5 h przerwy i LH1346 o 16:00 do Warszawy o 17:40. Spełnia warunki czasowe. Nie potwierdzono miejsc na 13-14.11 ani ceny tego powrotu. Nie łączymy go z ceną Qatar ani LOT i ITA.",
+    "url": "https://www.lufthansa.com/lhg/ar/en/o-d/cy-cy/buenos-aires-frankfurt"
+   },
+   {
+    "linia": "Lufthansa 4 i 5.11",
+    "sprawdzono": "2026-12-19T18:12:43+01:00",
+    "status": "Brak końcowej wyceny",
+    "wynik": "Wstępne kwoty z odczytu o 17:17 za parę, bez wyboru powrotu. LH1347 z WAW 18:35 do FRA 20:25, po 1 h 40 min LH510 o 22:05 do EZE o 07:55 następnego dnia. Wylot 4.11 za 12 619 zł, z Mendozą, noclegiem i taksówkami ok. 15 200-15 226 zł. Wylot 5.11 za 13 947 zł, z Mendozą ok. 15 914 zł i 6 h 20 min na przesiadkę. Formularz linii zablokowany. W międzykontynentalnej Economy co do zasady 8 kg 55 × 40 × 23 cm i przedmiot osobisty. Warunki konkretnego biletu do potwierdzenia.",
+    "url": "https://www.lufthansa.com/pl/pl/homepage"
+   },
+   {
+    "linia": "Monte Grande 5-6.11",
+    "sprawdzono": "2026-12-19T18:13:12+01:00",
+    "status": "Szacunek w obie strony",
+    "wynik": "Taksówka z EZE 23 000-28 000 ARS, powrót 25 000-30 000 ARS. Razem ok. 124-150 zł za parę. Wskazania autobusowe są rozbieżne, przyjmujemy ok. 11-34 zł za cztery przejazdy. Do sprawdzenia godziny i odległość od hotelu. 1 600 ARS za 1 USD, 4,1458 zł za 1 USD.",
+    "url": "https://www.rome2rio.com/s/Monte-Grande/Ezeiza-Airport-EZE"
+   },
+   {
+    "linia": "TAP 4 i 5.11",
+    "sprawdzono": "2026-12-19T18:11:39+01:00",
+    "status": "Niedostępny powrót 13.11",
+    "wynik": "Warszawa - Buenos Aires, dwóch dorosłych. Przy 5.11 kalendarz podał orientacyjne 2 906 zł dla jednej osoby. Dla obu wylotów 13.11 nie można było wybrać jako powrotu. Nie przeliczamy na cenę pary.",
+    "url": "https://www.flytap.com/en-pl/"
+   },
+   {
+    "linia": "Aerolíneas z Warszawy 4 i 5.11",
+    "sprawdzono": "2026-12-19T18:11:27+01:00",
+    "status": "Bez połączeń w wynikach",
+    "wynik": "Po wyszukaniu obu terminów dla dwóch osób w Economy z powrotem 13.11 linia zgłosiła brak lotów. Dotyczy wyłącznie formularza WAW - EZE. Cena krajowych bez zmian w zapisie z 17:49.",
+    "url": "https://www.aerolineas.com.ar/en-us"
+   },
+   {
+    "linia": "Air Europa 4 i 5.11",
+    "sprawdzono": "2026-12-19T18:11:39+01:00",
+    "status": "Brak nowej ceny",
+    "wynik": "Wysłano oba wyszukiwania WAW - Buenos Aires z powrotem 13.11 dla dwóch dorosłych. Błąd przy przejściu do wyników. Poprzednich wycen nie odświeżono.",
+    "url": "https://www.aireuropa.com/ot/en/home"
+   },
+   {
+    "linia": "LATAM 4 i 5.11",
+    "sprawdzono": "2026-12-19T18:10:38+01:00",
+    "status": "Brak nowej ceny",
+    "wynik": "Wysłano oba wyszukiwania WAW - Buenos Aires z powrotem 13.11 dla dwóch dorosłych. Błąd przy przejściu do wyników. Poprzednich wycen nie odświeżono.",
+    "url": "https://www.latamairlines.com/us/en"
+   },
+   {
+    "linia": "KLM i Air France 4 i 5.11",
+    "sprawdzono": "2026-12-19T18:11:01+01:00",
+    "status": "Brak nowej ceny",
+    "wynik": "Wysłano oba wyszukiwania WAW - Buenos Aires z powrotem 13.11 dla dwóch dorosłych. Błąd przy przejściu do wyników. Poprzednich wycen nie odświeżono.",
+    "url": "https://www.klm.pl/"
+   },
+   {
+    "linia": "Ethiopian Airlines",
+    "sprawdzono": "2026-12-19T18:11:24+01:00",
+    "status": "Brak wyceny",
+    "wynik": "Obie daty widoczne w kalendarzu. Próba 4-13.11 dla pary zatrzymała się na ładowaniu. Dla 5.11 tylko kalendarz.",
+    "url": "https://www.ethiopianairlines.com/pl"
+   },
+   {
+    "linia": "Iberia i Condor",
+    "sprawdzono": "2026-12-19T18:11:48+01:00",
+    "status": "Nie udało się ustawić trasy",
+    "wynik": "Iberia nie potwierdziła wyboru Warszawy. Condor nie pokazał Buenos Aires jako celu z WAW. Bez dostępu do wyceny dat.",
+    "url": "https://www.iberia.com/ar/flight-search-engine/"
+   },
+   {
+    "linia": "Pozostałe próby",
+    "sprawdzono": "2026-12-19T18:12:20+01:00",
+    "status": "Dostęp do wyników ograniczony",
+    "wynik": "SWISS, Austrian, Brussels Airlines, Turkish, Emirates, British Airways, United i Air Canada nie udostępniły działającego formularza. Ponowne otwarcie Qatar Airways zakończyło się odmową dostępu. Brak wyceny nie wyklucza połączeń.",
+    "url": "https://www.swiss.com/pl/en/homepage"
+   },
+   {
     "linia": "LOT i ITA 4 i 5.11",
     "sprawdzono": "2026-12-19T17:52:00+01:00",
     "status": "Tylko LO303 na 4.11 potwierdzony",
@@ -3469,10 +3568,12 @@
    "hotel": {
     "nazwa": "Bohemian dream, Monte Grande",
     "arsPara": [
-     46000,
-     56000
+     48000,
+     58000
     ],
-    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
+    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande",
+    "urlPowrot": "https://www.rome2rio.com/s/Monte-Grande/Ezeiza-Airport-EZE",
+    "sprawdzono": "2026-12-19T18:13:12+01:00"
    },
    "zmiana": {
     "arsPara": [
