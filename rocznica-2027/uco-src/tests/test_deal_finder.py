@@ -467,6 +467,63 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(calls),2)
         self.assertEqual(state['wyceny'],[])
 
+    def provider_probe(self, response, now=NOW):
+        with patch.object(finder.urllib.request, 'urlopen') as get, tempfile.TemporaryDirectory() as d:
+            if isinstance(response, Exception):
+                get.side_effect = response
+            else:
+                get.return_value.__enter__.return_value.read.return_value = json.dumps(response).encode()
+            state = finder.collect(Path(d)/'out.json', PRODUCTION_CONFIG, PROGRAM,
+                                   rss_result=RSS, key='FAKE', now=now)
+            self.assertEqual(get.call_count, 1)
+            return state
+
+    def test_empty_probe_rotates_next_morning_even_after_late_start(self):
+        for response in ({"error": "Google Flights hasn't returned any results for this query."},
+                         {"search_parameters": {"adults": 2, "currency": "PLN"}, "best_flights": []}):
+            late = NOW.replace(hour=21)
+            state = self.provider_probe(response, late)
+            self.assertEqual(state['ceny']['status'], 'bez wyników')
+            self.assertNotIn('ponowPo', state['ceny'])
+            self.assertEqual(state['wyceny'], [])
+            for hours in (2, 4):
+                state, calls = self.mixed_run([], state, late + dt.timedelta(hours=hours))
+                self.assertEqual(calls, [])
+                self.assertEqual(state['limity']['miesiacZapytania'], 1)
+            morning = (late + dt.timedelta(hours=10)).astimezone(dt.timezone.utc)
+            state, calls = self.mixed_run([self.mixed_outbound(day='2027-11-04')], state, morning)
+            self.assertEqual([q['outbound_date'] for q in calls], ['2027-11-04'])
+            self.assertEqual(state['limity']['miesiacZapytania'], 2)
+
+    def test_migrate_only_documented_empty_pause_without_new_charge(self):
+        state = self.provider_probe(finder.urllib.error.HTTPError('https://example.org',403,'',{},None))
+        probe = state['sondy']['buenos-2027-11-05']
+        probe.update(opis=finder.LEGACY_EMPTY, sprawdzono=(NOW-dt.timedelta(days=1)).isoformat())
+        kept, _ = self.mixed_run([], state)
+        self.assertIn('ponowPo', kept['ceny'])
+        probe['sprawdzono'] = NOW.isoformat()
+        fixed, calls = self.mixed_run([], state)
+        self.assertNotIn('ponowPo', fixed['ceny'])
+        self.assertEqual(fixed['limity'], state['limity'])
+        self.assertEqual(fixed['zapytania']['buenos-2027-11-05']['status'], 'bez wyników')
+        self.assertEqual(calls, [])
+
+    def test_transient_outage_does_not_skip_tomorrow(self):
+        state = self.provider_probe(TimeoutError())
+        self.assertEqual(state['ceny']['status'], 'luka')
+        self.assertNotIn('ponowPo', state['ceny'])
+        self.assertEqual(self.mixed_run([], state)[1], [])
+        _, calls = self.mixed_run([self.mixed_outbound(day='2027-11-04')], state, NOW+dt.timedelta(days=1))
+        self.assertEqual(len(calls), 1)
+
+    def test_reserve_daily_checks_until_month_end(self):
+        state = {'limity': dict(finder.Quota({}, PRODUCTION_CONFIG['serpapi'], NOW).state, miesiacZapytania=55)}
+        for day in range(6):
+            reply = self.mixed_outbound(5000) if day == 0 else finder.ProviderError('empty', empty_results=True)
+            state, calls = self.mixed_run([reply], state, NOW+dt.timedelta(days=day))
+            self.assertEqual(len(calls), 1)
+            self.assertEqual(state['limity']['miesiacZapytania'], 56+day if day < 5 else 1)
+
     def test_mixed_monthly_cap_and_error_backoff(self):
         old={'limity':dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,miesiacZapytania=59)}
         state,calls=self.mixed_run([self.mixed_outbound(5000)],old)
@@ -474,7 +531,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(state['limity']['miesiacZapytania'],60)
         state,calls=self.mixed_run([],state,NOW+dt.timedelta(days=1))
         self.assertEqual(calls,[])
-        failed,calls=self.mixed_run([finder.ProviderError('źródło zwróciło HTTP 400')])
+        failed=self.provider_probe(finder.urllib.error.HTTPError('https://example.org',429,'',{},None))
         resumed,calls=self.mixed_run([],failed,NOW+dt.timedelta(days=1))
         self.assertEqual(calls,[])
         self.assertEqual(resumed['sondy'],failed['sondy'])

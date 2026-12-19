@@ -11,7 +11,7 @@
   "limitMiesiac": 60,
   "limitPrzebieg": 3,
   "waznoscGodziny": 24,
-  "minPrzerwaMinuty": 1440,
+  "odGodziny": 6,
   "enabled": true,
   "tryb": "buenos-oszczedny",
   "progRozwinieciaPara": 6600,

@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-19T12:59:38.163372+01:00",
+ "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -213,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T12:59:38.163372+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "cd1b2430a9e05012",
@@ -234,7 +234,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "31dc2df92590c596",
@@ -277,27 +277,6 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-17T23:01:33.748452+01:00",
    "ostatniOdczyt": "2026-12-18T13:40:49.702635+01:00"
-  },
-  {
-   "id": "a7721cf61bdda46f",
-   "tytul": "¡Bajaron los Tickets para Disneyland París! 🏰 🪄Conseguilos a partir de U$D 84 por persona acá 👇",
-   "opis": "Los Tickets para conocer Disneyland en París bajaron de precio así que si están planeando su próximo viaje a Europa, les recomendamos aprovechar esta promo. Se recomienda reservar las entradas […] La entrada ¡Bajaron los Tickets para Disney",
-   "url": "https://promociones-aereas.com.ar/2026/12/bajaron-los-tickets-para-disneyland-paris-ac-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-16",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 60,
-   "dlaczego": [
-    "Wpis zawiera cenę lub zapowiedź promocji"
-   ],
-   "braki": [
-    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
-   ],
-   "status": "trop",
-   "rodzaj": "oferta",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-16T22:01:47.566233+01:00",
-   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
    "id": "0fe77ad40067100c",
@@ -458,6 +437,27 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "a7721cf61bdda46f",
+   "tytul": "¡Bajaron los Tickets para Disneyland París! 🏰 🪄Conseguilos a partir de U$D 84 por persona acá 👇",
+   "opis": "Los Tickets para conocer Disneyland en París bajaron de precio así que si están planeando su próximo viaje a Europa, les recomendamos aprovechar esta promo. Se recomienda reservar las entradas […] La entrada ¡Bajaron los Tickets para Disney",
+   "url": "https://promociones-aereas.com.ar/2026/12/bajaron-los-tickets-para-disneyland-paris-ac-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-16",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 54,
+   "dlaczego": [
+    "Wpis zawiera cenę lub zapowiedź promocji"
+   ],
+   "braki": [
+    "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji"
+   ],
+   "status": "trop",
+   "rodzaj": "oferta",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-16T22:01:47.566233+01:00",
+   "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
+  },
+  {
    "id": "77e6cb2cee3b35d3",
    "tytul": "Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde Bs. As.",
    "opis": "Hay Muy Buenas Tarifas de Vuelos a Bangkok, con Equipaje en Bodega 🛄, a partir de U$D 1.588 desde Bs. As. Vuelos operados por ITA con conexión en ROMA. IMPORTANTE: […] La entrada Bangkok con Equipaje en Bodega 🛄 a partir de U$D 1.588 desde",
@@ -486,7 +486,7 @@
    "zrodlo": "Promociones Aéreas",
    "data": "2026-12-11",
    "kategoria": "Doloty / informacje",
-   "priorytet": 54,
+   "priorytet": 50,
    "dlaczego": [
     "Wpis zawiera cenę lub zapowiedź promocji"
    ],
@@ -518,7 +518,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -590,6 +590,29 @@
    "ostatniOdczyt": "2026-12-01T02:58:34.547115+01:00"
   },
   {
+   "id": "6c2e2224797edf3e",
+   "tytul": "El cabotaje sigue sin recuperarse y las restricciones en Ezeiza afectaron el tráfico internacional en noviembre",
+   "opis": "Los números de noviembre que publicó la ANAC muestran una nueva caída en la cantidad de pasajeros transportados en la Argentina, pero con la particularidad de que esta vez bajaron tanto los vuelos de cabotaje como los internacionales. Esto ",
+   "url": "https://www.sirchandler.com.ar/2026/12/el-cabotaje-sigue-sin-recuperarse-y-las-restricciones-en-ezeiza-afectaron-el-trafico-internacional-en-noviembre/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-18",
+   "kategoria": "Buenos Aires / Argentyna",
+   "priorytet": 30,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Dotyczy Argentyny lub Buenos Aires",
+    "Wzmianka o listopadzie"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-19T16:15:55.728832+01:00",
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
+  },
+  {
    "id": "72c392470ef2f7a4",
    "tytul": "ITA vuelve a poner un avión más chico en algunos meses de 2027",
    "opis": "ITA volverá a tener el Airbus 330 neo en varios vuelos entre Roma y Buenos Aires. Esto saltó por los avisos de cambio de al menos de dos lectores que lo reportaron en estos días. El Airbus 330 neo tiene menos asientos que el Airbus 350-900 ",
@@ -610,7 +633,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -677,28 +700,6 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
    "ostatniOdczyt": "2026-12-13T22:29:12.117765+01:00"
-  },
-  {
-   "id": "8e977a4fb8078036",
-   "tytul": "LATAM Chile NS27 Auckland Service Increases",
-   "opis": "Published at 1800PCT 03DEC26 / 0100GMT 04DEC26 LATAM Airlines Chile in Northern summer 2027 season plans to increase service on Santiago de Chile – Auckland route, with the addition of 4th weekly flight from the week of 28MAR27, compared to",
-   "url": "https://www.aeroroutes.com/eng/261203-lans27akl",
-   "zrodlo": "Aeroroutes",
-   "data": "2026-12-04",
-   "kategoria": "Inne huby",
-   "priorytet": 30,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
-    "Wzmianka o 2027 - zakres dat nadal do kontroli"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
-   "ostatniOdczyt": "2026-12-04T21:48:04.186333+01:00"
   },
   {
    "id": "d357593a43806565",
@@ -985,7 +986,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T05:22:57.651435+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "6ed5b332f4b0ee26",
@@ -1027,7 +1028,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "7d06a2e72b7fc9a0",
@@ -1069,7 +1070,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "a698c7d2e4282074",
@@ -1090,7 +1091,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "63c8822989abdda2",
@@ -1374,7 +1375,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "3967c5b772c41a0e",
@@ -1395,28 +1396,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
-  },
-  {
-   "id": "5081fcd48ae9d1f0",
-   "tytul": "Mi vuelo más Ryanair de todos los que tomé en Ryanair: de Sofía a Roma Ciampino",
-   "opis": "Cuando terminé el tour por los Balcanes me quedé tres noches en Sofía. Desde ahí me fui a Roma por dos noches. Ese viaje lo compré con Ryanair que era mucho más económico que las otras opciones de aerolíneas, aunque obviamente no había tant",
-   "url": "https://www.sirchandler.com.ar/2026/12/mi-vuelo-mas-ryanair-de-todos-los-que-tome-en-ryanair-de-sofia-a-roma-ciampino/",
-   "zrodlo": "Sir Chandler",
-   "data": "2026-12-11",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 19,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "8130b4764baca286",
@@ -1439,7 +1419,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
+   "ostatniOdczyt": "2026-12-19T16:15:55.728832+01:00"
   },
   {
    "id": "8eccad01f17a1ce7",
@@ -1556,6 +1536,27 @@
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
    "ostatniOdczyt": "2026-12-15T14:54:28.897627+01:00"
+  },
+  {
+   "id": "5081fcd48ae9d1f0",
+   "tytul": "Mi vuelo más Ryanair de todos los que tomé en Ryanair: de Sofía a Roma Ciampino",
+   "opis": "Cuando terminé el tour por los Balcanes me quedé tres noches en Sofía. Desde ahí me fui a Roma por dos noches. Ese viaje lo compré con Ryanair que era mucho más económico que las otras opciones de aerolíneas, aunque obviamente no había tant",
+   "url": "https://www.sirchandler.com.ar/2026/12/mi-vuelo-mas-ryanair-de-todos-los-que-tome-en-ryanair-de-sofia-a-roma-ciampino/",
+   "zrodlo": "Sir Chandler",
+   "data": "2026-12-11",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 15,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-11T16:00:13.399793+01:00",
+   "ostatniOdczyt": "2026-12-19T12:59:38.163372+01:00"
   },
   {
    "id": "35d34639b3c3a642",
@@ -1755,48 +1756,6 @@
    "ostatniOdczyt": "2026-12-08T02:57:23.816235+01:00"
   },
   {
-   "id": "3ab0724a67f97db7",
-   "tytul": "Las 5 actividades mas buscadas de Europa tienen Descuento 🤯 Reservá a partir de U$D 20 por persona",
-   "opis": "En este artículo les dejamos las 5 actividades mas populares en distintos paises de Europa para que las puedan reservar con 5% de Descuento 🎫 MUY IMPORTANTE: el 5% de […] La entrada Las 5 actividades mas buscadas de Europa tienen Descuento",
-   "url": "https://promociones-aereas.com.ar/2026/12/actividades-mas-buscadas-de-europa-tienen-descuento-reserva-por-persona-ac-p.html",
-   "zrodlo": "Promociones Aéreas",
-   "data": "2026-12-04",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
-   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
-  },
-  {
-   "id": "21b2a3535320a418",
-   "tytul": "El grupo Air France-KLM cambiará su nombre a Aravel Group",
-   "opis": "El grupo Air France-KLM anunció la renovación de su identidad corporativa: comenzará a utilizar el nombre Aravel Group, con el objetivo de reforzar su dimensión europea y representar mejor las distintas actividades y marcas que lo integran.",
-   "url": "https://www.infoviajera.com/2026/12/el-grupo-air-france-klm-cambiara-su-nombre-a-aravel-group/",
-   "zrodlo": "Infoviajera",
-   "data": "2026-12-04",
-   "kategoria": "Doloty / informacje",
-   "priorytet": 15,
-   "dlaczego": [
-    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
-   ],
-   "braki": [
-    "znaczenie informacji dla planowanego połączenia"
-   ],
-   "status": "trop",
-   "rodzaj": "informacja",
-   "odwrotny": false,
-   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
-   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
-  },
-  {
    "id": "f42063797b1da65b",
    "tytul": "¡GENIAL! 💥 Vuelos a MADRID a partir de U$D 860 con Carry On desde Buenos Aires 🔥🔥",
    "opis": "Hay buenas tarifas de vuelos a Madrid desde Buenos Aires a partir de U$D 860 finales, ida y vuelta, con Carry On incluido y abonando con Débito. Estos viajes cuentan […] La entrada ¡GENIAL! 💥 Vuelos a MADRID a partir de U$D 860 con Carry On",
@@ -1811,7 +1770,8 @@
    ],
    "braki": [
     "daty 4/5-14.11.2027, dwa miejsca, pełna cena i bagaż do weryfikacji",
-    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem"
+    "prawdopodobnie podróż w przeciwną stronę; nie porównywać z naszym biletem",
+    "wpis starszy niż 14 dni"
    ],
    "status": "trop",
    "rodzaj": "oferta",
@@ -2011,6 +1971,28 @@
    "ostatniOdczyt": "2026-12-14T14:59:13.723723+01:00"
   },
   {
+   "id": "8e977a4fb8078036",
+   "tytul": "LATAM Chile NS27 Auckland Service Increases",
+   "opis": "Published at 1800PCT 03DEC26 / 0100GMT 04DEC26 LATAM Airlines Chile in Northern summer 2027 season plans to increase service on Santiago de Chile – Auckland route, with the addition of 4th weekly flight from the week of 28MAR27, compared to",
+   "url": "https://www.aeroroutes.com/eng/261203-lans27akl",
+   "zrodlo": "Aeroroutes",
+   "data": "2026-12-04",
+   "kategoria": "Inne huby",
+   "priorytet": 13,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej",
+    "Wzmianka o 2027 - zakres dat nadal do kontroli"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T08:53:53.871959+01:00",
+   "ostatniOdczyt": "2026-12-04T21:48:04.186333+01:00"
+  },
+  {
    "id": "651592428c28ffcc",
    "tytul": "KLM bajará una frecuencia semanal durante tres meses de 2027",
    "opis": "KLM dejará el vuelo diario entre Amsterdam y Ezeiza, con la continuación a Santiago de Chile durante poco más de tres meses de 2027. Esto será en la temporada alta del hemisferio norte y sería por limitación de flota. Las fechas informadas",
@@ -2185,6 +2167,48 @@
    "odwrotny": false,
    "pierwszyOdczyt": "2026-11-26T11:03:15.709322+01:00",
    "ostatniOdczyt": "2026-11-26T12:45:49.198353+01:00"
+  },
+  {
+   "id": "3ab0724a67f97db7",
+   "tytul": "Las 5 actividades mas buscadas de Europa tienen Descuento 🤯 Reservá a partir de U$D 20 por persona",
+   "opis": "En este artículo les dejamos las 5 actividades mas populares en distintos paises de Europa para que las puedan reservar con 5% de Descuento 🎫 MUY IMPORTANTE: el 5% de […] La entrada Las 5 actividades mas buscadas de Europa tienen Descuento",
+   "url": "https://promociones-aereas.com.ar/2026/12/actividades-mas-buscadas-de-europa-tienen-descuento-reserva-por-persona-ac-p.html",
+   "zrodlo": "Promociones Aéreas",
+   "data": "2026-12-04",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-04T21:48:04.186333+01:00",
+   "ostatniOdczyt": "2026-12-07T09:03:50.299441+01:00"
+  },
+  {
+   "id": "21b2a3535320a418",
+   "tytul": "El grupo Air France-KLM cambiará su nombre a Aravel Group",
+   "opis": "El grupo Air France-KLM anunció la renovación de su identidad corporativa: comenzará a utilizar el nombre Aravel Group, con el objetivo de reforzar su dimensión europea y representar mejor las distintas actividades y marcas que lo integran.",
+   "url": "https://www.infoviajera.com/2026/12/el-grupo-air-france-klm-cambiara-su-nombre-a-aravel-group/",
+   "zrodlo": "Infoviajera",
+   "data": "2026-12-04",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 0,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-05T21:27:19.093072+01:00",
+   "ostatniOdczyt": "2026-12-10T23:36:36.437708+01:00"
   },
   {
    "id": "14c46c0949ebae8f",
@@ -2541,24 +2565,25 @@
    "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit"
   },
   "buenos-2027-11-04": {
-   "status": "sprawdzanie ręczne",
-   "opis": "Wyszukaj całą trasę w bezpłatnym formularzu linii lub porównywarki."
+   "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
+   "status": "bez wyników",
+   "opis": "Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli."
   }
  },
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-19",
-  "miesiacZapytania": 1,
-  "dzienZapytania": 0
+  "miesiacZapytania": 2,
+  "dzienZapytania": 1
  },
  "konfiguracjaLimitow": {
-  "kalendarzPotwierdzonyDo": "2027-10-29",
-  "kalendarzSprawdzono": "2026-12-04",
+  "kalendarzPotwierdzonyDo": "2027-11-13",
+  "kalendarzSprawdzono": "2026-12-19",
   "limitDzien": 3,
   "limitMiesiac": 60,
   "limitPrzebieg": 3,
   "waznoscGodziny": 24,
-  "minPrzerwaMinuty": 1440,
+  "odGodziny": 6,
   "enabled": true,
   "tryb": "buenos-oszczedny",
   "progRozwinieciaPara": 6600,
@@ -2592,14 +2617,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-19T12:59:38+01:00",
+  "sprawdzono": "2026-12-19T16:15:55+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2607,7 +2632,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2615,7 +2640,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2623,7 +2648,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2631,7 +2656,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2639,7 +2664,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 8,
     "ok": true
    },
@@ -2647,7 +2672,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2655,7 +2680,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -2664,23 +2689,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 31,
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
+    "wpisy": 30,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 51,
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
+    "wpisy": 45,
     "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2688,7 +2713,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2696,7 +2721,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2704,7 +2729,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2712,17 +2737,16 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-19T16:15:55+01:00",
     "wpisy": 20,
     "ok": true
    }
   ]
  },
  "ceny": {
-  "status": "oczekuje na kalendarz",
-  "opis": "API włączone, ale listopad czeka na dostępność w Google Flights. Potwierdzony kalendarz do 2027-10-29. Bez nowych zapytań; linie i promocje są sprawdzane dalej.",
-  "ostatniaProba": "2026-12-04T14:56:29.802638+01:00",
-  "ponowPo": "2026-12-11T14:56:29.802638+01:00",
+  "status": "bez wyników",
+  "opis": "Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli.",
+  "ostatniaProba": "2026-12-19T16:15:55.728832+01:00",
   "zapytaniaOstatniejProby": 1
  },
  "sondy": {
@@ -2735,6 +2759,18 @@
    "status": "luka",
    "opis": "źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit",
    "zapytania": 1
+  },
+  "buenos-2027-11-04": {
+   "sprawdzono": "2026-12-19T16:15:55.728832+01:00",
+   "trasa": "WAW-EZE 2027-11-04 / EZE-WAW 2027-11-13",
+   "dorosli": 2,
+   "waluta": "PLN",
+   "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN",
+   "status": "bez wyników",
+   "opis": "Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli.",
+   "zapytania": 1,
+   "wyniki": 0,
+   "zgodneWyloty": 0
   }
  },
  "uwaga": "Tropy i ceny porównywarki wymagają weryfikacji. Gotowe do zakupu oferty pokazuje osobny panel z pełnymi warunkami."

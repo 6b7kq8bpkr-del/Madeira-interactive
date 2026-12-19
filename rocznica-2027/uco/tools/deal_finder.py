@@ -3,6 +3,7 @@
 Nie rezerwuje, nie wysyła wiadomości i nigdy nie zmienia loty.json.oferty.
 """
 import argparse
+import calendar
 import copy
 import datetime as dt
 import hashlib
@@ -224,10 +225,18 @@ def merge_leads(old, fresh, now, config):
     return sorted(by_id.values(), key=lambda x: (x['priorytet'], x['data']), reverse=True)[:config['maxTropy']]
 
 
+LEGACY_EMPTY = 'Google Flights nie zwrócił wyników dla tego zapytania; nie oznacza to braku lotów u linii.'
+NO_FLIGHTS = 'Brak wyników dla wybranych dat i filtrów. Pusty wynik nie wstrzymuje codziennych kontroli.'
+
+
 class ProviderError(Exception):
     def __init__(self, message, path_id=None, empty_results=False):
         super().__init__(message)
         self.path_id, self.empty_results = path_id, empty_results
+
+
+class AccessError(ProviderError):
+    """Odmowa dostępu lub przekroczony limit dostawcy."""
 
 
 def path_id(routes):
@@ -270,15 +279,18 @@ class SerpApi:
                 raise ProviderError('odpowiedź przekracza limit rozmiaru')
             result = json.loads(raw)
         except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 429):
+                raise AccessError('Odmowa dostępu lub limit API (HTTP ' + str(e.code) + '). Sprawdź konto.') from None
             raise ProviderError('źródło zwróciło HTTP ' + str(e.code)) from None
         except (urllib.error.URLError, TimeoutError, ValueError, OSError):
             raise ProviderError('nie udało się odczytać źródła; poprzednie wyniki zachowane') from None
+        if not isinstance(result, dict):
+            raise ProviderError('niepoprawny format odpowiedzi dostawcy')
         if result.get('error'):
             # Nie publikujemy surowego błędu: może zawierać URL z kluczem.
             if result['error'] == "Google Flights hasn't returned any results for this query.":
-                raise ProviderError('Google Flights nie zwrócił wyników dla tego zapytania; nie oznacza to braku lotów u linii.', empty_results=True)
-            raise ProviderError('źródło nie zwróciło wyników; sprawdź konto, daty i pozostały limit',
-                                empty_results=result['error'] == "Google Flights hasn't returned any results for this query.")
+                raise ProviderError(NO_FLIGHTS, empty_results=True)
+            raise ProviderError('Błąd dostawcy. Sprawdź konto, daty i pozostały limit.')
         return result
 
 
@@ -587,6 +599,25 @@ def test_prices(output, config, program, previous, key, now, state_path, client_
     return result
 
 
+def record_empty(prices, probe):
+    prices.pop('ponowPo', None)
+    prices.update(status='bez wyników', opis=NO_FLIGHTS)
+    probe.update(status='bez wyników', opis=NO_FLIGHTS, wyniki=0, zgodneWyloty=0)
+
+
+def migrate_empty_pause(state):
+    """Zdejmij wyłącznie dawną blokadę z udokumentowanym pustym wynikiem."""
+    prices = state['ceny']
+    if not prices.get('ponowPo') or not prices.get('ostatniaProba'):
+        return
+    for route, probe in state['sondy'].items():
+        if (probe.get('sprawdzono') == prices['ostatniaProba'] and probe.get('zapytania') == 1
+                and probe.get('status') == 'luka' and probe.get('opis') == LEGACY_EMPTY):
+            record_empty(prices, probe)
+            state['zapytania'][route] = {k: probe[k] for k in ('sprawdzono', 'status', 'opis')}
+            return
+
+
 def collect_mixed(state, config, program, quota, key, now, output, state_path, client_factory):
     """Jedna sonda dziennie; najwyżej dwa dalsze wywołania dla taniej ścieżki.
     Sonda nigdy nie trafia do listy kompletnych wycen ani potwierdzonych ofert.
@@ -594,6 +625,7 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     limits = config['serpapi']
     rules = dict(program['loty']['monitoring']['reguly'], **program['loty']['monitoring']['buenos'])
     state.setdefault('sondy', {})
+    migrate_empty_pause(state)
     plan = [q for q in state['plan'] if q['scenariusz'] == 'buenos']
     for q in state['plan']:
         if q not in plan:
@@ -607,8 +639,11 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
         state['ceny'].update(status='oczekuje na kalendarz', opis='API włączone, ale listopad czeka na dostępność w Google Flights. Potwierdzony kalendarz do '+limits['kalendarzPotwierdzonyDo']+'. Bez nowych zapytań; linie i promocje są sprawdzane dalej.')
     elif resume and now < resume:
         state['ceny']['opis'] = 'Przerwa po błędzie dostawcy do ' + resume.isoformat() + '. Formularze linii i RSS działają niezależnie.'
-    elif quota.state['dzienZapytania'] > 0 or (last and (now-last).total_seconds() < limits['minPrzerwaMinuty']*60):
-        state['ceny']['opis'] = 'Zachowano wynik ostatniej próby. Maksymalnie jeden skan API dziennie; bez ponownego zużycia.'
+    elif quota.state['dzienZapytania'] > 0 or (last and last.astimezone(WARSAW).date() >= now.date()):
+        # Kolejne przebiegi RSS mają zachować wynik i koszt dzisiejszej próby.
+        state['ceny'].setdefault('opis', 'Dzisiejsze zapytanie już zarezerwowano.')
+    elif now.hour < limits['odGodziny']:
+        state['ceny'].update(status='oczekuje na skan', opis='Kolejna kontrola przy porannym uruchomieniu skanera.')
     elif not quota.available():
         state['ceny'].update(status='limit', opis='Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.')
     else:
@@ -637,13 +672,19 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
             if str(echoed.get('adults')) != '2' or echoed.get('currency') != 'PLN':
                 raise ProviderError('źródło nie potwierdziło dwóch dorosłych i waluty PLN')
             probe['url'] = public_url(response.get('search_metadata', {}).get('google_flights_url')) or query['google']
-            available = [row for row in choices(response) if not separate_ticket(row) and usable(row, query['odcinki'][0], rules)]
-            probe.update(wyniki=len(choices(response)), zgodneWyloty=len(available), status='sonda',
+            results = choices(response)
+            available = [row for row in results if not separate_ticket(row) and usable(row, query['odcinki'][0], rules)]
+            probe.update(wyniki=len(results), zgodneWyloty=len(available), status='sonda',
                          opis='Odczyt listy wylotów. Powrót, finalna cena i bagaż wymagają potwierdzenia; to nie oferta do zakupu.')
             if available:
                 best = available[0]
                 probe.update(cenaWstepnaPara=best['price'], wylot=route_from(best))
-                remaining = min(limits['limitPrzebieg']-quota.run, limits['limitDzien']-quota.state['dzienZapytania'], limits['limitMiesiac']-quota.state['miesiacZapytania'])
+                # Zostaw po jednym zapytaniu na każdy pozostały dzień monitoringu w miesiącu.
+                month_end = now.date().replace(day=calendar.monthrange(now.year, now.month)[1])
+                reserve = (min(month_end, dt.date.fromisoformat(config['koniec'])) - now.date()).days
+                remaining = min(limits['limitPrzebieg'] - quota.run,
+                                limits['limitDzien'] - quota.state['dzienZapytania'],
+                                limits['limitMiesiac'] - quota.state['miesiacZapytania'] - reserve)
                 if best['price'] <= limits['progRozwinieciaPara'] and remaining >= 2:
                     # quote odczytuje pierwszą odpowiedź z pamięci, bez nowego HTTP.
                     class ReuseFirst:
@@ -657,14 +698,22 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
                     state['wyceny'] = [x for x in state['wyceny'] if x.get('zapytanie') != query['id']] + [candidate]
                     probe.update(status='wynik do weryfikacji', opis='Pobrano oba kierunki i wspólną ofertę linii przez API. Potwierdź cenę, podręczny i ochronę bezpośrednio u linii.')
                 else:
-                    probe['opis'] += ' Oszczędzono dalsze zapytania: cena powyżej progu rozwinięcia lub niewystarczający pozostały limit.'
+                    probe['opis'] += (' Cena przekracza próg dalszej kontroli.' if best['price'] > limits['progRozwinieciaPara']
+                                      else ' Sprawdź ofertę u linii. Pozostały limit rezerwujemy na codzienne kontrole.')
+            elif not response.get('best_flights') and not response.get('other_flights'):
+                record_empty(state['ceny'], probe)
             else:
                 probe['opis'] = 'Brak zgodnego wylotu w otrzymanych wynikach. Nie oznacza braku lotów na rynku; dalsze kontrole u linii.'
             state['ceny']['ostatniSukces'] = now.isoformat()
         except ProviderError as error:
             probe['opis'] = str(error)
-            if quota.run == 1 and (error.empty_results or 'HTTP' in str(error) or 'odczytać źródła' in str(error)):
+            if quota.run == 1 and error.empty_results:
+                record_empty(state['ceny'], probe)
+                state['ceny']['ostatniSukces'] = now.isoformat()
+            elif quota.run == 1 and isinstance(error, AccessError):
                 state['ceny'].update(status='błąd źródła', ponowPo=(now+dt.timedelta(days=limits['ponowienieBleduDni'])).isoformat())
+            elif quota.run == 1:
+                state['ceny']['status'] = 'luka'
         probe['zapytania'] = quota.run
         state['sondy'][query['id']] = probe
         state['zapytania'][query['id']] = {'sprawdzono': now.isoformat(), 'status': probe['status'], 'opis': probe['opis']}
@@ -676,7 +725,7 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
 
 
 def collect(output, config, program, previous=None, rss_result=None, key=None, now=None, state_path=None, client_factory=SerpApi):
-    now = now or dt.datetime.now(WARSAW)
+    now = (now or dt.datetime.now(WARSAW)).astimezone(WARSAW)
     previous = previous or {}
     plan = build_plan(program)
     rules = program['loty']['monitoring']['reguly']
@@ -714,7 +763,7 @@ def collect(output, config, program, previous=None, rss_result=None, key=None, n
         state['ceny'] = {'status': 'wymaga podłączenia', 'opis': 'Automatyczne ceny czekają na konto SerpApi i klucz zapisany jako sekret repozytorium. Tropy RSS działają bez konta.'}
     elif not eligible:
         state['ceny'] = dict(state['ceny'], status='oczekuje na kalendarz', opis=waiting)
-    elif last_attempt and (now - last_attempt).total_seconds() < config['serpapi']['minPrzerwaMinuty'] * 60:
+    elif last_attempt and (now - last_attempt).total_seconds() < config['serpapi'].get('minPrzerwaMinuty', 1440) * 60:
         state['ceny']['opis'] = 'Zachowano poprzedni odczyt; trwa przerwa ograniczająca zużycie zapytań.'
     else:
         state['ceny'] = dict(state['ceny'], status='aktywny', opis='Wyniki porównywarki wymagają kontroli u linii.', ostatniaProba=now.isoformat())
