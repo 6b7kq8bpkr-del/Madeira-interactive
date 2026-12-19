@@ -150,8 +150,11 @@
       if (published && monitorState) technical.append(el('p','Wersja pliku na Pages z '+date(published)+' (czas serwera). Odczyty cen mają własne godziny.'));
       if(program.apiCenWlaczone) {
         const api=el('section',null,'finder-buenos-next'), limits=program.apiCenLimity || {}, usage=state?.limity, prices=state?.ceny;
-        api.append(el('h4','API: oszczędny radar cen'),el('p','Raz dziennie od godz. '+limits.odGodziny+':00 czasu polskiego, naprzemiennie dla wylotów 4 i 5.11. Skaner rezerwuje po jednym zapytaniu na każdy kolejny dzień miesiąca. Sprawdza szczegóły tylko przy wolnym limicie i cenie do '+money(limits.progRozwinieciaPara)+' zł za parę. Cel: cała podróż z krajowymi do '+money(r.celPara)+' zł za parę.'));
-        api.append(el('p','Limity: '+limits.limitDzien+' zapytania dziennie / '+limits.limitMiesiac+' miesięcznie. '+(usage?'Zapisane zużycie: '+usage.dzienZapytania+' ('+usage.dzien+'), '+usage.miesiacZapytania+' w miesiącu '+usage.miesiac+'.':'Odczyt licznika jeszcze niedostępny.'),'finder-note'));
+        api.append(el('h4','API: oszczędny radar cen'),el('p','Raz dziennie od godz. '+limits.odGodziny+':00 czasu polskiego. Najpierw oba wyloty 4 i 5.11, potem weryfikacja od najtańszej oferty. Przy ograniczonym limicie daty sprawdzamy na zmianę. Próg weryfikacji to '+money(limits.progRozwinieciaPara)+' zł za parę. Cel: cała podróż z krajowymi do '+money(r.celPara)+' zł za parę.'));
+        api.append(el('p','Limity: '+limits.limitDzien+' zapytań dziennie / '+limits.limitMiesiac+' miesięcznie. '+(usage?'Zapisane zużycie: '+usage.dzienZapytania+' ('+usage.dzien+'), '+usage.miesiacZapytania+' w miesiącu '+usage.miesiac+'.':'Odczyt licznika jeszcze niedostępny.'),'finder-note'));
+        if(usage && prices?.ostatniaProba?.slice(0,10)===usage.dzien && Number.isInteger(prices?.wolneNaWeryfikacje)) {
+          api.append(el('p','Do końca miesiąca pozostało '+(limits.limitMiesiac-usage.miesiacZapytania)+' zapytań. Na codzienne skany przeznaczamy '+prices.rezerwaNaSkany+', na weryfikację okazji '+prices.wolneNaWeryfikacje+'.','finder-note'));
+        }
         if(report?.googleDo) api.append(el('p','Odczyt '+date(report.googleSprawdzono || report.data)+' · potwierdzone daty w Google Flights do '+date(report.googleDo)+'. '+(report.googleDo<r.buenosDo?'API wstrzymane do otwarcia powrotu '+date(r.buenosDo)+'.':'Termin dostępny w kalendarzu. Wynik wyszukiwania wymaga potwierdzenia.'),'finder-note'));
         if(prices && prices.status!=='bez wyników' && fresh(prices.sprawdzono || state.sprawdzono) && !(prices.status==='oczekuje na kalendarz' && report?.googleDo>=r.buenosDo && Date.parse(state.sprawdzono)<Date.parse(report.googleSprawdzono))) api.append(el('p',prices.opis || 'Brak wyniku API.', 'finder-note'));
         if(Date.parse(prices?.ponowPo)>Date.now()) api.append(el('p','Następna próba API najwcześniej: '+date(prices.ponowPo)+'. Kontrole u linii trwają.','finder-note'));
@@ -443,7 +446,7 @@
         row.append(link(s.nazwa + ' ↗', 'https://www.google.com/search?' + new URLSearchParams({q:'site:' + s.domena + ' (Mendoza OR "Buenos Aires" OR Argentyna OR Argentina) 2027', tbs:'qdr:m'})), el('span', ' · ' + s.opis)); box.append(row);
       });
       const limits = state.konfiguracjaLimitow || {};
-      if (program.apiCenWlaczone) box.append(el('p', 'Tryb mieszany API: do ' + program.apiCenLimity.limitDzien + ' zapytań dziennie i ' + program.apiCenLimity.limitMiesiac + ' miesięcznie. Jedna sonda dziennie; dalsze zapytania tylko dla obiecującej ceny. Odczyt API nie zastępuje weryfikacji u przewoźnika.', 'finder-note'));
+      if (program.apiCenWlaczone) box.append(el('p', 'Tryb mieszany API: do ' + program.apiCenLimity.limitDzien + ' zapytań dziennie i ' + program.apiCenLimity.limitMiesiac + ' miesięcznie. Do dwóch terminów dziennie. Dalsze zapytania tylko dla obiecującej ceny. Odczyt API nie zastępuje weryfikacji u przewoźnika.', 'finder-note'));
     }
 
     async function refresh() {

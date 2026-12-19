@@ -1622,7 +1622,7 @@
     }
    ],
    "frazy": "Mendoza / MDZ, Buenos Aires / BUE / EZE / AEP, Argentina / Argentyna, Santiago / SCL, São Paulo / GRU; listopad / November / noviembre 2027; multidestino, stopover, open-jaw, error fare. Sprawdzać datę wpisu, kierunek podróży i okres obowiązywania.",
-   "rytm": "Codziennie o 9:00 czasu polskiego sprawdzamy przez maksymalnie 20 minut loty do Buenos, następnie krajowe do Mendozy, promocje, kody i fora. API sprawdza ceny raz dziennie od godz. 6:00, naprzemiennie dla wylotów 4 i 5.11. Po pustym wyniku wraca następnego dnia. RSS odświeża się co 6 godzin. Limit całej podróży z lotami krajowymi wynosi 9000 zł za parę. Daty przy wynikach pokazują rzeczywiste odczyty.",
+   "rytm": "Codziennie o 9:00 czasu polskiego sprawdzamy przez maksymalnie 20 minut loty do Buenos, następnie krajowe do Mendozy, promocje, kody i fora. API sprawdza ceny raz dziennie od godz. 6:00 dla wylotów 4 i 5.11. Gdy brakuje limitu, daty sprawdzamy na zmianę. Po pustym wyniku wraca następnego dnia. RSS odświeża się co 6 godzin. Limit całej podróży z lotami krajowymi wynosi 9000 zł za parę. Daty przy wynikach pokazują rzeczywiste odczyty.",
    "buenos": {
     "wylot": "2027-11-05",
     "wylotAlternatywny": "2027-11-04",
@@ -1648,7 +1648,7 @@
     "ustawiono": "4.12.2026",
     "zakres": "Bezpośrednio u linii: KLM/AF, Iberia, Air Europa, ITA, Lufthansa/SWISS, British Airways, Turkish, Ethiopian, TAP, LATAM i Aerolíneas. Promocje, fora i komentarze: Fly4free, Pepper, Travel-Dealz, Secret Flying oraz źródła argentyńskie. Każdy wykonany przebieg zapisuje wyniki i luki na dashboardzie.",
     "sygnaly": "Sygnały do weryfikacji to Buenos do 6 000 zł, komplet do 9 000 zł, spadek o co najmniej 600 zł lub ważna zmiana warunków.",
-    "ograniczenia": "Google Flights udostępnił powrót 13.11.2027. API sprawdza naprzemiennie wyloty 4 i 5.11, raz dziennie. Przy cenie do 6 600 zł za parę i wolnym limicie sprawdza też powrót i sprzedawcę. Limit wynosi 3 zapytania dziennie i 60 miesięcznie. Na każdy kolejny dzień miesiąca skaner zachowuje jedno zapytanie. Po pustym wyniku lub chwilowej awarii skaner wraca następnego dnia. Tylko odmowa dostępu lub limit dostawcy przy pierwszym zapytaniu (HTTP 401, 403, 429) wstrzymuje API na 7 dni."
+    "ograniczenia": "Google Flights udostępnił powrót 13.11.2027. Najpierw oba wyloty, potem szczegóły od najtańszego wyniku do 6600 zł za parę. Maksymalnie 2 zapytania podstawowe i 4 dodatkowe dziennie, łącznie 60 miesięcznie. Jeśli limit nie wystarczy na oba terminy przez cały miesiąc i weryfikację, zachowaj codzienny odczyt, rotację dat i rezerwę na okazje. Po pustym wyniku lub chwilowej awarii skaner wraca następnego dnia. Tylko odmowa dostępu lub limit dostawcy (HTTP 401, 403, 429) wstrzymuje API na 7 dni."
    }
   },
   "uslugi": [

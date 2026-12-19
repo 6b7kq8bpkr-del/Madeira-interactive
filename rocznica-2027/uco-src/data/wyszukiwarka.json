@@ -7,9 +7,10 @@
  "serpapi": {
   "kalendarzPotwierdzonyDo": "2027-11-13",
   "kalendarzSprawdzono": "2026-12-19",
-  "limitDzien": 3,
+  "terminyDziennie": 2,
+  "limitDzien": 6,
   "limitMiesiac": 60,
-  "limitPrzebieg": 3,
+  "limitPrzebieg": 6,
   "waznoscGodziny": 24,
   "odGodziny": 6,
   "enabled": true,

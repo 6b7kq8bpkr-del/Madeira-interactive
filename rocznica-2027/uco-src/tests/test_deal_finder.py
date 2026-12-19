@@ -404,9 +404,11 @@ class Tests(unittest.TestCase):
                 s=finder.collect(Path(d)/'out.json',CONFIG,PROGRAM,now=NOW.replace(year=2027,month=9,day=1))
             self.assertEqual(s['ceny']['status'],'zakończony')
 
-    def mixed_run(self, replies, previous=None, now=NOW):
+    def mixed_run(self, replies, previous=None, now=NOW, *, single=True):
         calls=[]
         config=copy.deepcopy(PRODUCTION_CONFIG)
+        if single:
+            config['serpapi']['terminyDziennie'] = 1
         config['serpapi']['kalendarzPotwierdzonyDo']='2027-11-13'  # otwarty kalendarz bez omijania blokady
         class Fake:
             def __init__(self,key,quota,checkpoint): self.quota,self.checkpoint=quota,checkpoint
@@ -473,7 +475,9 @@ class Tests(unittest.TestCase):
                 get.side_effect = response
             else:
                 get.return_value.__enter__.return_value.read.return_value = json.dumps(response).encode()
-            state = finder.collect(Path(d)/'out.json', PRODUCTION_CONFIG, PROGRAM,
+            config = copy.deepcopy(PRODUCTION_CONFIG)
+            config['serpapi']['terminyDziennie'] = 1
+            state = finder.collect(Path(d)/'out.json', config, PROGRAM,
                                    rss_result=RSS, key='FAKE', now=now)
             self.assertEqual(get.call_count, 1)
             return state
@@ -523,6 +527,69 @@ class Tests(unittest.TestCase):
             state, calls = self.mixed_run([reply], state, NOW+dt.timedelta(days=day))
             self.assertEqual(len(calls), 1)
             self.assertEqual(state['limity']['miesiacZapytania'], 56+day if day < 5 else 1)
+
+    def test_both_dates_after_single_probe_without_repeat(self):
+        now = NOW.replace(month=12,day=19)
+        empty = finder.ProviderError(finder.NO_FLIGHTS, empty_results=True)
+        old, _ = self.mixed_run([empty], now=now-dt.timedelta(days=15))
+        old, _ = self.mixed_run([empty], old, now)
+        state, calls = self.mixed_run([empty], old, now+dt.timedelta(hours=6), single=False)
+        self.assertEqual([q['outbound_date'] for q in calls], ['2027-11-05'])
+        self.assertEqual(state['ceny']['rezerwaNaSkany'], 24)
+        self.assertEqual(state['ceny']['wolneNaWeryfikacje'], 33)
+        for day in range(13):
+            stamp = now + dt.timedelta(days=day)
+            if day:
+                state, calls = self.mixed_run([empty, empty], state, stamp, single=False)
+                self.assertEqual(sorted(q['outbound_date'] for q in calls), ['2027-11-04','2027-11-05'])
+                self.assertTrue(all(q['return_date']=='2027-11-13' for q in calls))
+            self.assertEqual(state['limity']['dzienZapytania'], 2)
+            self.assertEqual(state['ceny']['wolneNaWeryfikacje'], 33)
+            self.assertEqual(self.mixed_run([], state, stamp+dt.timedelta(hours=6), single=False)[1], [])
+        self.assertEqual(state['limity']['miesiacZapytania'], 27)
+
+    def test_both_cheap_verify_lower_price_first_with_protected_future_days(self):
+        def followups(out):
+            back = response('EZE','WAW','2027-11-13',5900)
+            back['best_flights'][0]['booking_token'] = 'sensitive'
+            booking = {'search_parameters':{'adults':2,'currency':'PLN'},
+                       'selected_flights':[out['best_flights'][0],back['best_flights'][0]],
+                       'booking_options':[{'together':{'airline':True,'book_with':'TEST','price':5950}}]}
+            return [back, booking]
+        first = self.mixed_outbound(6200)
+        cheaper = self.mixed_outbound(5800,'2027-11-04')
+        for used, expected in ((46,6),(48,4),(50,2)):
+            old = {'limity': dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,miesiacZapytania=used)}
+            old['ceny'] = {'obaTerminyMiesiac': NOW.strftime('%Y-%m')}
+            state, calls = self.mixed_run([first,cheaper]+followups(cheaper)+followups(first), old, single=False)
+            self.assertEqual(len(calls),expected)
+            self.assertEqual([p['outbound_date'] for p in calls[:2]],['2027-11-05','2027-11-04'])
+            self.assertEqual([p['zapytanie'] for p in state['wyceny']],
+                             ['buenos-2027-11-04','buenos-2027-11-05'][:(expected-2)//2])
+            self.assertEqual(sum(p['zapytania'] for p in state['sondy'].values()), expected)
+            self.assertEqual(state['limity']['miesiacZapytania'],52)
+            self.assertNotIn('sensitive',json.dumps(state))
+            self.assertEqual(self.mixed_run([], state, single=False)[1], [])
+
+    def test_production_no_duplicate_if_checkpoint_ahead_and_stop_on_denial(self):
+        denial = finder.AccessError('HTTP 429')
+        state, calls = self.mixed_run([denial],single=False)
+        self.assertEqual(len(calls),1)
+        self.assertIn('ponowPo',state['ceny'])
+        state, _ = self.mixed_run([self.mixed_outbound()])
+        state['limity']['dzienZapytania'] += 1
+        self.assertEqual(self.mixed_run([],state,single=False)[1],[])
+
+    def test_long_month_keeps_daily_scan_and_quota(self):
+        state = {}
+        empty = finder.ProviderError(finder.NO_FLIGHTS, empty_results=True)
+        for day in range(1,32):
+            stamp = NOW.replace(year=2027,month=1,day=day)
+            state, calls = self.mixed_run([empty,empty],state,stamp,single=False)
+            self.assertIn(len(calls),(1,2))
+            self.assertEqual(len(set(q['outbound_date'] for q in calls)),len(calls))
+            self.assertLessEqual(state['limity']['miesiacZapytania'],58)
+            self.assertEqual(self.mixed_run([],state,stamp,single=False)[1],[])
 
     def test_mixed_monthly_cap_and_error_backoff(self):
         old={'limity':dict(finder.Quota({},PRODUCTION_CONFIG['serpapi'],NOW).state,miesiacZapytania=59)}

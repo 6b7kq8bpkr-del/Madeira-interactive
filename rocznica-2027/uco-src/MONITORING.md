@@ -2,7 +2,7 @@
 
 ## Tryb mieszany od 4.12.2026
 
-Warszawa-Buenos-Warszawa. Jeden skan API dziennie od 6:00 czasu polskiego, naprzemiennie dla obu wylotów. Do 3 zapytań dziennie i 60 miesięcznie. Tylko przy cenie do 6600 zł za parę i wolnym limicie sprawdzamy powrót i wspólną ofertę linii. Na każdy kolejny dzień miesiąca skaner zachowuje jedno zapytanie. Po pustym wyniku lub chwilowej awarii skaner wraca następnego dnia. Tylko odmowa dostępu lub limit dostawcy przy pierwszym zapytaniu (HTTP 401, 403, 429) wstrzymuje API na 7 dni. Nie włączaj sond poza kalendarzem. Formularze linii, fora i promocje pozostają w codziennym skanie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
+Warszawa-Buenos-Warszawa. Jeden skan API dziennie od 6:00 czasu polskiego. Najpierw oba wyloty, potem szczegóły od najtańszego wyniku do 6600 zł za parę. Maksymalnie 2 zapytania podstawowe i 4 dodatkowe dziennie, łącznie 60 miesięcznie. Jeśli limit nie wystarczy na oba terminy przez cały miesiąc i weryfikację, zachowaj codzienny odczyt, rotację dat i rezerwę na okazje. Po pustym wyniku lub chwilowej awarii skaner wraca następnego dnia. Tylko odmowa dostępu lub limit dostawcy (HTTP 401, 403, 429) wstrzymuje API na 7 dni. Nie włączaj sond poza kalendarzem. Formularze linii, fora i promocje pozostają w codziennym skanie. Szczegóły i mechanizm licznika w [WYSZUKIWARKA.md](WYSZUKIWARKA.md). Nie wywołuj API poza istniejącym workflow, nie zwiększaj budżetu, nie zeruj zużycia. Nie uruchamiaj ponownie testu po już wykonanym automatycznym skanie.
 
 ## Cel od 5.12.2026: cała podróż do 4500 zł/os.
 
