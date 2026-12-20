@@ -1,0 +1,81 @@
+{
+ "profil": "waw-sfo-2027-v1",
+ "sprawdzono": "2026-12-20T11:53:45+01:00",
+ "limity": {
+  "miesiac": "2026-12",
+  "dzien": "2026-12-20",
+  "miesiacZapytania": 7,
+  "dzienZapytania": 2
+ },
+ "plan": [
+  {
+   "id": "sfo-2027-11-04",
+   "scenariusz": "sfo",
+   "trasa": "WAW-SFO-WAW",
+   "nazwa": "San Francisco 2027-11-04",
+   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-04+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
+   "odcinki": [
+    {
+     "z": "WAW",
+     "do": "SFO",
+     "data": "2027-11-04",
+     "od": 16
+    },
+    {
+     "z": "SFO",
+     "do": "WAW",
+     "data": "2027-11-13"
+    }
+   ],
+   "braki": [],
+   "wspolnaOferta": true
+  },
+  {
+   "id": "sfo-2027-11-05",
+   "scenariusz": "sfo",
+   "trasa": "WAW-SFO-WAW",
+   "nazwa": "San Francisco 2027-11-05",
+   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-05+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
+   "odcinki": [
+    {
+     "z": "WAW",
+     "do": "SFO",
+     "data": "2027-11-05",
+     "od": 0
+    },
+    {
+     "z": "SFO",
+     "do": "WAW",
+     "data": "2027-11-13"
+    }
+   ],
+   "braki": [],
+   "wspolnaOferta": true
+  }
+ ],
+ "rss": {
+  "Fly4free.pl": true,
+  "Fly4free.com": true,
+  "Travel-dealz": false,
+  "Wakacyjni Piraci": true,
+  "HolidayPirates": true,
+  "Pepper.pl": true,
+  "Aeroroutes": true,
+  "Fly4free.pl - San Francisco": true,
+  "Fly4free.pl - Kalifornia": true
+ },
+ "tropy": [
+  {
+   "zrodlo": "Fly4free.pl - Kalifornia",
+   "tytul": "Rodzinny wypad do Kalifornii za 2607 PLN 🌤️😎 Loty, 7 noclegów i wynajem auta",
+   "url": "https://www.fly4free.pl/rodzinny-wypad-do-kalifornii/",
+   "data": "2026-12-12"
+  }
+ ],
+ "ceny": {
+  "opis": "Pierwszy odczyt API dla SFO jest jeszcze przed nami. Ceny u linii sprawdzamy osobno."
+ },
+ "sondy": {},
+ "zapytania": {},
+ "wyceny": []
+}
