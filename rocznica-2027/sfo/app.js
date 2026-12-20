@@ -65,7 +65,12 @@ function render(c,r,s,live){
     '<h2>Sprawdź terminy</h2><div class="box">'+s.plan.map(q=>probe(q,s,current)).join('')+'<p class="muted foot">Wyniki porównywarek wymagają potwierdzenia u linii.</p></div>'+
     '<h2>Warunki podróży</h2><div class="box"><p>Wylot '+day(c.wyloty[0].data)+' od '+c.wyloty[0].od+':00 lub '+day(c.wyloty[1].data)+' przez cały dzień. Z SFO '+day(c.powrot)+', w Warszawie najpóźniej '+day(c.warszawaDo)+'.</p>'+
     '<p>Klasa ekonomiczna, podręczny dla każdego. Do '+c.maxZmian+' przesiadek po '+c.minPrzesiadka+' min - '+c.maxPrzesiadka/60+' h. Do '+c.maxGodzin+' h w jedną stronę. Bez zmiany lotniska.</p>'+
-    '<details><summary>Jak oceniamy wygodę?</summary><p>Idealna trasa ma najwyżej jedną przesiadkę 2-5 h w każdą stronę. Krótsza lub do 6 h jest akceptowalna. Dłuższy postój albo dwie przesiadki to kompromis.</p></details></div></aside></div>'+
+    '<details><summary>Jak oceniamy wygodę?</summary><p>Idealna trasa ma najwyżej jedną przesiadkę 2-5 h w każdą stronę. Krótsza lub do 6 h jest akceptowalna. Dłuższy postój albo dwie przesiadki to kompromis.</p></details></div>'+
+    (c.transport ? '<section id="transport" class="box"><p class="label">Na miejscu · San Francisco</p>'+
+      '<div class="row"><h3>'+escapeText(c.transport.samochod)+'</h3><b>Wynajem '+money(c.transport.wynajemPLN)+'</b></div>'+
+      '<p class="muted">'+escapeText(c.transport.status)+'. Paliwo, parkingi i opłaty drogowe liczymy osobno.</p>'+
+      '<p>Do ustalenia pozostają odbiór i zwrot auta oraz ubezpieczenie kierowców.</p></section>' : '')+
+    '</aside></div>'+
     '<section id="monitoring"><h2>Monitoring i promocje</h2><div class="box">'+
     '<p><b>'+(ended?'Monitoring zakończony':'Codziennie o 9:00 czasu polskiego')+'</b> · ostatni raport '+stamp(r.sprawdzono)+'</p>'+
     '<p>'+escapeText(s.ceny.opis)+' Licznik wspólny dla konta '+s.limity.miesiac+' · '+s.limity.miesiacZapytania+' z '+c.serpapi.limitMiesiac+' zapytań.</p>'+

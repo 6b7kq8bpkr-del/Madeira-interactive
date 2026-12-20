@@ -4,6 +4,7 @@
   "powrot":"2027-11-13", "warszawaDo":"2027-11-14",
   "dorosli":2, "cel":4500, "limit":6000, "roboczy":true, "koniec":"2027-08-31",
   "minPrzesiadka":90, "maxPrzesiadka":600, "maxGodzin":30, "maxZmian":2,
+  "transport":{"samochod":"Auto od znajomej", "wynajemPLN":0, "status":"Założenie do budżetu"},
   "serpapi":{
     "enabled":true, "kalendarzPotwierdzonyDo":"2027-11-13", "odGodziny":6,
     "limitDzien":6, "limitMiesiac":60, "limitPrzebieg":6, "terminyDziennie":2,
