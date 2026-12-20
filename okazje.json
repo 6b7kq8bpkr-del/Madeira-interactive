@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzono": "2026-12-20T05:56:11.846120+01:00",
+ "sprawdzono": "2026-12-20T09:10:50.690720+01:00",
  "plan": [
   {
    "id": "calosc-2027-11-05",
@@ -213,7 +213,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T12:59:38.163372+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "cd1b2430a9e05012",
@@ -234,7 +234,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "31dc2df92590c596",
@@ -518,7 +518,7 @@
    "rodzaj": "oferta",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-08T19:19:18.762034+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "cfabcd42300d1baa",
@@ -610,7 +610,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-19T16:15:55.728832+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "72c392470ef2f7a4",
@@ -633,7 +633,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "8c41b58b3298b66e",
@@ -1010,6 +1010,27 @@
    "ostatniOdczyt": "2026-12-17T13:58:41.750227+01:00"
   },
   {
+   "id": "aae668b4bdc2b854",
+   "tytul": "ADIDAS HANDBALL SPEZIAL",
+   "opis": "269,99zł - JD Sports Nieważne, gdzie się znajdziesz, model Handball Spezial od adidas Originals pozwoli Ci cieszyć się stylem retro inspirowanym latami 70. Buty są utrzymane w granatowej kolorystyce, a na pięcie znalazły się błękitne detale",
+   "url": "https://www.pepper.pl/promocje/adidas-handball-spezial-1418838",
+   "zrodlo": "Pepper.pl",
+   "data": "2026-12-20",
+   "kategoria": "Doloty / informacje",
+   "priorytet": 25,
+   "dlaczego": [
+    "Wiadomość lotnicza - brak potwierdzonej oferty cenowej"
+   ],
+   "braki": [
+    "znaczenie informacji dla planowanego połączenia"
+   ],
+   "status": "trop",
+   "rodzaj": "informacja",
+   "odwrotny": false,
+   "pierwszyOdczyt": "2026-12-20T09:10:50.690720+01:00",
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
+  },
+  {
    "id": "d7417b5b0366aa38",
    "tytul": "Odkryj jedno z najpiękniejszych miasteczek Polski 🌿 Romantyczny Kazimierz Dolny ♥️",
    "opis": "Ahoj Piraci! 🏴‍☠️ Latamy po świecie, ale warto sprawdzić również lokalne propozycje. Co powiecie na city break w małym romantycznym miasteczku, wśród renesansowych kamieniczek? To nadwiślański Kazimierz Dolny, Wasz apartament znajduje się n",
@@ -1028,7 +1049,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "7d06a2e72b7fc9a0",
@@ -1070,7 +1091,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "a698c7d2e4282074",
@@ -1091,7 +1112,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-18T13:40:49.702635+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "63c8822989abdda2",
@@ -1375,7 +1396,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-15T14:54:28.897627+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "3967c5b772c41a0e",
@@ -1396,7 +1417,7 @@
    "rodzaj": "informacja",
    "odwrotny": false,
    "pierwszyOdczyt": "2026-12-13T22:29:12.117765+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "8130b4764baca286",
@@ -1419,7 +1440,7 @@
    "rodzaj": "oferta",
    "odwrotny": true,
    "pierwszyOdczyt": "2026-12-18T22:56:48.604615+01:00",
-   "ostatniOdczyt": "2026-12-20T05:56:11.846120+01:00"
+   "ostatniOdczyt": "2026-12-20T09:10:50.690720+01:00"
   },
   {
    "id": "8eccad01f17a1ce7",
@@ -2560,12 +2581,12 @@
    "opis": "Bez zapytań API poza potwierdzonym kalendarzem Google Flights (do 2027-10-21). Listopad czeka na potwierdzenie dat w bezpłatnym formularzu. RSS i monitoring portali działają nadal."
   },
   "buenos-2027-11-05": {
-   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
+   "sprawdzono": "2026-12-20T09:10:50.690720+01:00",
    "status": "sonda",
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "buenos-2027-11-04": {
-   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
+   "sprawdzono": "2026-12-20T09:10:50.690720+01:00",
    "status": "sonda",
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
@@ -2573,12 +2594,12 @@
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-20",
-  "miesiacZapytania": 5,
-  "dzienZapytania": 0
+  "miesiacZapytania": 7,
+  "dzienZapytania": 2
  },
  "konfiguracjaLimitow": {
   "kalendarzPotwierdzonyDo": "2027-11-13",
-  "kalendarzSprawdzono": "2026-12-19",
+  "kalendarzSprawdzono": "2026-12-20",
   "terminyDziennie": 2,
   "limitDzien": 6,
   "limitMiesiac": 60,
@@ -2618,14 +2639,14 @@
   }
  ],
  "rss": {
-  "sprawdzono": "2026-12-20T05:56:11+01:00",
+  "sprawdzono": "2026-12-20T09:10:50+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2633,7 +2654,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2641,7 +2662,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -2649,7 +2670,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2657,7 +2678,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2665,7 +2686,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -2674,7 +2695,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -2682,7 +2703,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -2691,15 +2712,15 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
-    "wpisy": 29,
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
+    "wpisy": 27,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 27,
     "ok": true
    },
@@ -2707,7 +2728,7 @@
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -2715,7 +2736,7 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 10,
     "ok": true
    },
@@ -2723,7 +2744,7 @@
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 15,
     "ok": true
    },
@@ -2731,7 +2752,7 @@
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -2739,35 +2760,37 @@
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-20T05:56:11+01:00",
+    "sprawdzono": "2026-12-20T09:10:50+01:00",
     "wpisy": 20,
     "ok": true
    }
   ]
  },
  "ceny": {
-  "status": "oczekuje na skan",
-  "opis": "Kolejna kontrola przy porannym uruchomieniu skanera.",
-  "ostatniaProba": "2026-12-19T17:17:44.859241+01:00",
+  "status": "aktywny",
+  "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
+  "ostatniaProba": "2026-12-20T09:10:50.690720+01:00",
   "zapytaniaOstatniejProby": 2,
   "obaTerminyMiesiac": "2026-12",
-  "ostatniSukces": "2026-12-19T17:17:44.859241+01:00",
+  "ostatniSukces": "2026-12-20T09:10:50.690720+01:00",
   "porownanieFiltrow": {
    "poprzedniSkan": "2026-12-19T17:02:36.486543+01:00",
    "zapytaniaPrzedTestem": 2
-  }
+  },
+  "rezerwaNaSkany": 22,
+  "wolneNaWeryfikacje": 31
  },
  "sondy": {
   "buenos-2027-11-05": {
-   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
+   "sprawdzono": "2026-12-20T09:10:50.690720+01:00",
    "trasa": "WAW-EZE 2027-11-05 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "waluta": "PLN",
    "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoyEgoyMDI3LTExLTA1KAJAAEgXUABYC2DwEGoHCAESA1dBV3IHCAESA0VaRYgBWpAB2AQaLhIKMjAyNy0xMS0xMygCQBBIF2DwEGoHCAESA0VaRXIHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB",
    "status": "sonda",
    "zapytania": 1,
-   "wyniki": 29,
-   "zgodneWyloty": 28,
+   "wyniki": 34,
+   "zgodneWyloty": 33,
    "warianty": [
     {
      "cenaPara": 10674,
@@ -2925,7 +2948,7 @@
      ]
     },
     {
-     "cenaPara": 13947,
+     "cenaPara": 13929,
      "odcinki": [
       {
        "z": "WAW",
@@ -2952,7 +2975,7 @@
      ]
     },
     {
-     "cenaPara": 13947,
+     "cenaPara": 13929,
      "odcinki": [
       {
        "z": "WAW",
@@ -3164,81 +3187,7 @@
      ]
     },
     {
-     "cenaPara": 15855,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "MUC",
-       "wylotLokalny": "2027-11-05 13:20",
-       "przylotLokalny": "2027-11-05 14:55",
-       "linia": "Lufthansa",
-       "rejs": "LH 1613",
-       "minuty": 95
-      },
-      {
-       "z": "MUC",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 17:00",
-       "przylotLokalny": "2027-11-05 18:00",
-       "linia": "Lufthansa",
-       "rejs": "LH 113",
-       "minuty": 60
-      },
-      {
-       "z": "FRA",
-       "do": "EZE",
-       "wylotLokalny": "2027-11-05 22:05",
-       "przylotLokalny": "2027-11-06 07:55",
-       "linia": "Lufthansa",
-       "rejs": "LH 510",
-       "minuty": 830
-      }
-     ],
-     "minuty": 1355,
-     "przesiadkiMin": [
-      125,
-      245
-     ]
-    },
-    {
-     "cenaPara": 15855,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "MUC",
-       "wylotLokalny": "2027-11-05 13:20",
-       "przylotLokalny": "2027-11-05 14:55",
-       "linia": "Lufthansa",
-       "rejs": "LH 1613",
-       "minuty": 95
-      },
-      {
-       "z": "MUC",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 19:00",
-       "przylotLokalny": "2027-11-05 20:00",
-       "linia": "Lufthansa",
-       "rejs": "LH 117",
-       "minuty": 60
-      },
-      {
-       "z": "FRA",
-       "do": "EZE",
-       "wylotLokalny": "2027-11-05 22:05",
-       "przylotLokalny": "2027-11-06 07:55",
-       "linia": "Lufthansa",
-       "rejs": "LH 510",
-       "minuty": 830
-      }
-     ],
-     "minuty": 1355,
-     "przesiadkiMin": [
-      245,
-      125
-     ]
-    },
-    {
-     "cenaPara": 15855,
+     "cenaPara": 14159,
      "odcinki": [
       {
        "z": "WAW",
@@ -3275,7 +3224,145 @@
      ]
     },
     {
-     "cenaPara": 19483,
+     "cenaPara": 15745,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 13:20",
+       "przylotLokalny": "2027-11-05 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 17:00",
+       "przylotLokalny": "2027-11-05 18:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 113",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1355,
+     "przesiadkiMin": [
+      125,
+      245
+     ]
+    },
+    {
+     "cenaPara": 15745,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 13:20",
+       "przylotLokalny": "2027-11-05 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 19:00",
+       "przylotLokalny": "2027-11-05 20:00",
+       "linia": "Lufthansa",
+       "rejs": "LH 117",
+       "minuty": 60
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1355,
+     "przesiadkiMin": [
+      245,
+      125
+     ]
+    },
+    {
+     "cenaPara": 19414,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MAD",
+       "wylotLokalny": "2027-11-05 10:45",
+       "przylotLokalny": "2027-11-05 14:40",
+       "linia": "LOT",
+       "rejs": "LO 433",
+       "minuty": 235
+      },
+      {
+       "z": "MAD",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 23:59",
+       "przylotLokalny": "2027-11-06 08:40",
+       "linia": "Iberia",
+       "rejs": "IB 103",
+       "minuty": 761
+      }
+     ],
+     "minuty": 1555,
+     "przesiadkiMin": [
+      559
+     ]
+    },
+    {
+     "cenaPara": 19537,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "VIE",
+       "wylotLokalny": "2027-11-05 15:30",
+       "przylotLokalny": "2027-11-05 16:50",
+       "linia": "LOT",
+       "rejs": "LO 221",
+       "minuty": 80
+      },
+      {
+       "z": "VIE",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:30",
+       "przylotLokalny": "2027-11-05 19:50",
+       "linia": "Lufthansa",
+       "rejs": "LH 1239",
+       "minuty": 80
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1225,
+     "przesiadkiMin": [
+      100,
+      135
+     ]
+    },
+    {
+     "cenaPara": 19723,
      "odcinki": [
       {
        "z": "WAW",
@@ -3477,6 +3564,43 @@
      ]
     },
     {
+     "cenaPara": 51131,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-05 13:20",
+       "przylotLokalny": "2027-11-05 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "FCO",
+       "wylotLokalny": "2027-11-05 19:05",
+       "przylotLokalny": "2027-11-05 20:40",
+       "linia": "ITA",
+       "rejs": "AZ 433",
+       "minuty": 95
+      },
+      {
+       "z": "FCO",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:40",
+       "przylotLokalny": "2027-11-06 08:50",
+       "linia": "ITA",
+       "rejs": "AZ 680",
+       "minuty": 850
+      }
+     ],
+     "minuty": 1410,
+     "przesiadkiMin": [
+      250,
+      120
+     ]
+    },
+    {
      "cenaPara": 51243,
      "odcinki": [
       {
@@ -3548,6 +3672,43 @@
      "przesiadkiMin": [
       245,
       120
+     ]
+    },
+    {
+     "cenaPara": 51278,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "KRK",
+       "wylotLokalny": "2027-11-05 10:25",
+       "przylotLokalny": "2027-11-05 11:20",
+       "linia": "LOT",
+       "rejs": "LO 3907",
+       "minuty": 55
+      },
+      {
+       "z": "KRK",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 12:50",
+       "przylotLokalny": "2027-11-05 14:30",
+       "linia": "Lufthansa",
+       "rejs": "LH 1365",
+       "minuty": 100
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1530,
+     "przesiadkiMin": [
+      90,
+      455
      ]
     },
     {
@@ -3625,6 +3786,80 @@
      ]
     },
     {
+     "cenaPara": 82891,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "BUD",
+       "wylotLokalny": "2027-11-05 10:50",
+       "przylotLokalny": "2027-11-05 12:10",
+       "linia": "LOT",
+       "rejs": "LO 535",
+       "minuty": 80
+      },
+      {
+       "z": "BUD",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 14:25",
+       "przylotLokalny": "2027-11-05 16:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 1337",
+       "minuty": 105
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1505,
+     "przesiadkiMin": [
+      135,
+      355
+     ]
+    },
+    {
+     "cenaPara": 82891,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "BUD",
+       "wylotLokalny": "2027-11-05 10:50",
+       "przylotLokalny": "2027-11-05 12:10",
+       "linia": "LOT",
+       "rejs": "LO 535",
+       "minuty": 80
+      },
+      {
+       "z": "BUD",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 18:35",
+       "przylotLokalny": "2027-11-05 20:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1339",
+       "minuty": 105
+      },
+      {
+       "z": "FRA",
+       "do": "EZE",
+       "wylotLokalny": "2027-11-05 22:05",
+       "przylotLokalny": "2027-11-06 07:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 510",
+       "minuty": 830
+      }
+     ],
+     "minuty": 1505,
+     "przesiadkiMin": [
+      385,
+      105
+     ]
+    },
+    {
      "cenaPara": 82901,
      "odcinki": [
       {
@@ -3659,43 +3894,6 @@
      "przesiadkiMin": [
       105,
       115
-     ]
-    },
-    {
-     "cenaPara": 82948,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "VIE",
-       "wylotLokalny": "2027-11-05 15:30",
-       "przylotLokalny": "2027-11-05 16:50",
-       "linia": "LOT",
-       "rejs": "LO 221",
-       "minuty": 80
-      },
-      {
-       "z": "VIE",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 18:30",
-       "przylotLokalny": "2027-11-05 19:50",
-       "linia": "Lufthansa",
-       "rejs": "LH 1239",
-       "minuty": 80
-      },
-      {
-       "z": "FRA",
-       "do": "EZE",
-       "wylotLokalny": "2027-11-05 22:05",
-       "przylotLokalny": "2027-11-06 07:55",
-       "linia": "Lufthansa",
-       "rejs": "LH 510",
-       "minuty": 830
-      }
-     ],
-     "minuty": 1225,
-     "przesiadkiMin": [
-      100,
-      135
      ]
     },
     {
@@ -3760,7 +3958,7 @@
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "buenos-2027-11-04": {
-   "sprawdzono": "2026-12-19T17:17:44.859241+01:00",
+   "sprawdzono": "2026-12-20T09:10:50.690720+01:00",
    "trasa": "WAW-EZE 2027-11-04 / EZE-WAW 2027-11-13",
    "dorosli": 2,
    "waluta": "PLN",
