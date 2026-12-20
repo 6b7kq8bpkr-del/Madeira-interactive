@@ -1,0 +1,161 @@
+:root{--ink:#142f40;--teal:#115f68;--line:#dce4e3;--clay:#ad3e22}
+html{scroll-padding-top:82px}
+header{position:sticky;top:0;z-index:10}
+header .wrap{height:62px}
+header nav{gap:26px}
+.hero div{padding:34px 32px}
+h1{margin:8px 0}
+#podroz button,#podroz input,#podroz select{font:inherit;color:inherit}
+#podroz button,#podroz select,#podroz label,#podroz input[type="checkbox"]{cursor:pointer}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px 0}
+.summary a{padding:0 22px;display:grid;gap:3px}
+.summary a+a{border-left:1px solid var(--line)}
+.summary b{color:var(--ink);font-size:clamp(20px,2.1vw,28px);letter-spacing:-.04em}
+.summary a:nth-child(3) b{color:var(--teal)}
+.summary small{font-weight:550}
+.trip-heading,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.trip-heading{margin:26px 0 12px}
+.trip-heading h2{margin:0}
+.trip-intro{margin:-3px 0 15px;color:#516674;font-size:14px}
+.meal{display:block;margin-top:12px}
+#comparison{margin-top:14px;border-top:1px solid #ffffff50;padding-top:12px;font-size:14px}
+.trip-day summary:focus-visible{outline:2px solid #125965;outline-offset:-3px}
+#podroz button{font-weight:600;background:white;font-size:13px;border-radius:8px;border:1px solid var(--line);padding:8px 12px;color:var(--teal)}
+#podroz button:hover{background:#e2f1f0}
+.trip-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(330px,1fr);gap:22px;align-items:start}
+#days,.mapbox,.ledger{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+details.trip-day{padding:0;margin:0;border-top:0}
+details.trip-day+details{border-top:1px solid var(--line)}
+.trip-day summary{list-style:none;padding:17px 20px;display:flex;align-items:center;gap:18px}
+.trip-day summary::-webkit-details-marker{display:none}
+.trip-day summary:after{content:'+';font-size:21px;color:#367179;font-weight:450;margin-left:auto}
+.trip-day[open] summary:after{content:'−'}
+.trip-day summary:hover,.trip-day[open] summary{background:#f0f7f6}
+.trip-day .date{display:grid;text-align:center;padding-right:15px;min-width:68px;border-right:1px solid var(--line);font-size:12px;color:#657479;font-weight:500}
+.date b{font-size:16px;color:var(--teal)}
+.day-desc{display:grid;gap:2px;font-size:17px;letter-spacing:-.015em}
+.day-desc small{font-weight:450;letter-spacing:normal}
+.special summary,.special[open] summary,.special summary:hover{background:#fff2e9}
+.special summary strong,.special .date b{color:var(--clay)}
+.agenda{padding:18px 22px 22px;font-size:14px;line-height:1.55}
+.agenda p:has(>span){display:grid;grid-template-columns:68px 1fr;gap:16px;margin-bottom:12px}
+.agenda p b{color:var(--teal);font-weight:650}
+.advice{color:#4b606c;padding:10px 14px;border-left:3px solid #90b4b1;background:#f5f8f7}
+.sleep{margin-top:14px}
+.source-links{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px;margin-top:12px}
+.guide{display:grid;gap:16px}
+.ca-map{width:100%;display:block;background:#cbe3e7}
+.ca-map .points{fill:#fff;stroke:var(--teal);stroke-width:2.5}
+.ca-map .road,.ca-map .coast{fill:none;stroke-width:3;stroke-linecap:round}
+.ca-map .coast{stroke:#be502e;stroke-dasharray:4 5}
+.ca-map text{font:650 13px system-ui;fill:var(--ink);stroke:#f3efdf;stroke-width:3px;paint-order:stroke}
+.ca-map .minor{font-size:11px;font-weight:500;stroke:none}
+.ca-map .sea{font:italic 20px Georgia;fill:#3e7787;stroke:none}
+.padded,.anniversary,.budget-settings .box{padding:18px 20px}
+.padded p{margin-top:10px}
+fieldset{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0;border:0;margin:12px 0}
+fieldset legend{font-size:13px;color:#52666e;padding:0 0 6px}
+fieldset label{position:relative}
+fieldset input{position:absolute;opacity:0}
+fieldset span{display:block;text-align:center;border-radius:7px;background:#edf2f2;padding:8px;font-size:14px;font-weight:600}
+fieldset input:checked+span{background:var(--teal);color:white}
+fieldset input:focus-visible+span{outline:2px solid #ba4b31;outline-offset:2px}
+.anniversary{background:#f8e8d9;border-radius:16px}
+.anniversary .label{color:#98442a}
+.anniversary h3{margin:8px 0;font:normal 25px/1.16 Georgia,serif;letter-spacing:-.02em}
+.anniversary p:not(.label){font-size:14px}
+#podroz .anniversary button{color:#9e3b24;border:0;background:transparent;padding:12px 0 0}
+#noclegi>p{max-width:900px}
+#stays,.prep{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:15px 0}
+#stays article,.prep article{padding:20px 22px;background:#fff;border-radius:15px;border:1px solid var(--line)}
+#stays article:target{border-color:var(--teal)}
+#stays .label{color:var(--teal)}
+#stays .row b{font-size:19px}
+#stays h3{margin-top:8px}
+#stays p,.prep p{margin:10px 0;font-size:14px}
+#stays a,.references{font-size:13px}
+.prep{grid-template-columns:repeat(3,1fr)}
+.prep p{margin-bottom:0}
+.cost{display:flex;justify-content:space-between;gap:12px;padding:12px 21px;font-size:14px}
+.cost+.cost{border-top:1px solid var(--line)}
+.cost small{display:block;margin-top:2px}
+.cost strong{white-space:nowrap;font-size:16px}
+.cost:last-child{background:#ecf5f3;align-items:center}
+.cost:last-child strong{font-size:21px}
+.total-box{background:#153e4c;color:white;border-radius:16px;padding:22px;margin-bottom:14px}
+.total-box strong{display:block;font-size:34px;letter-spacing:-.045em}
+.total-box p:last-child{color:#c8e8e7}
+.budget-settings label{display:block;font-size:14px;font-weight:600}
+.budget-settings select,.budget-settings input[type=number]{background:white;padding:10px;border:1px solid #c9d6d5;border-radius:7px;width:100%;margin:5px 0 16px}
+.budget-settings .check{display:flex;align-items:center;gap:6px}
+.budget-settings input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px}
+.budget-settings .muted,.references p{margin-top:12px}
+#ceny{margin-top:34px;padding-top:24px;border-top:2px solid var(--line);margin-bottom:14px}
+#ceny h2{margin:0 0 4px}
+#termin{color:#506877}
+@media(max-width:950px){
+  .trip-grid{grid-template-columns:1fr}
+  .guide{grid-template-columns:1fr 1fr;align-items:start}
+  .summary a{padding:0 14px}
+  .prep{grid-template-columns:1fr}
+  .budget-settings{grid-row:1}
+}
+@media(max-width:700px){
+  html{scroll-padding-top:105px}
+  header .wrap{height:auto;gap:4px;padding-block:8px}
+  header nav{gap:6px;font-size:12px}
+  .hero div{padding:19px 16px 31%}
+  .summary{grid-template-columns:1fr 1fr;row-gap:14px;padding:13px 0}
+  .summary a{padding:0 9px}
+  .summary small{font-size:11px}
+  .summary b{font-size:19px}
+  .summary a:nth-child(3){border-left:0}
+  .trip-heading{align-items:flex-start;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .actions{gap:7px}
+  #podroz button{font-size:12px;padding:7px 9px}
+  .trip-grid,.guide,#stays{grid-template-columns:minmax(0,1fr);gap:12px}
+  .trip-day summary{gap:10px;padding:14px 12px}
+  .trip-day .date{min-width:48px;padding-right:8px}
+  .date b{font-size:13px}
+  .day-desc{font-size:15px}
+  .day-desc small{font-size:12px}
+  .agenda{padding:14px}
+  .agenda p:has(>span){grid-template-columns:43px 1fr;gap:9px}
+  .cost,#stays article,.prep article{padding:14px}
+  .cost strong{font-size:14px}
+  .budget-settings{min-width:0}
+  .padded,.budget-settings .box{padding:15px}
+}
+@media print{
+  header,footer,.actions,.guide,#ceny,#panel,.budget-settings .box,.references,.source-links,.summary a:last-child,.trip-day summary:after{display:none!important}
+  body{background:white;color:black;font-size:10pt}
+  .hero,.hero div{background:none;margin:0;padding:0}
+  h1{font-size:30pt}
+  .trip-grid,#days,.ledger{display:block;overflow:visible}
+  .trip-day,#stays article,.cost,.prep article{break-inside:avoid}
+  #noclegi,#budzet{break-before:page}
+  .agenda,.trip-day summary,.cost{padding:7px}
+  .total-box,.total-box p:last-child{background:white;color:black}
+  .wrap{padding:0}
+}
+@media print{
+  .total-box{break-inside:avoid;padding:8px 0;margin:0}
+  .total-box strong{font-size:23px}
+  .total-box p:last-child{color:#243d4a}
+  #comparison{margin:0;padding:0}
+  .ledger .cost{padding:5px 7px;font-size:12px}
+  .ledger .cost b,.ledger .cost strong{font-size:13px}
+  .ledger .cost small{margin:0;font-size:11px}
+  .summary{grid-template-columns:repeat(3,1fr)}
+  .summary a{padding:0 12px}
+  .summary small{font-size:11px}
+  .summary b{font-size:17px}
+  .trip-day summary:after{display:none}
+  .prep{grid-template-columns:1fr}
+  .prep article{padding:15px}
+  .prep p{margin-top:5px}
+  #przed{break-before:page}
+  #przed:after{content:"Wyceny z 20.12.2026. Rezerwacje i godziny atrakcji wymagają potwierdzenia. Aktualny plan i mapy znajdziecie na 6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/sfo/";display:block;margin-top:22px;color:#415969}
+  #days summary,#days p,#days small{font-size:12px;line-height:1.42}
+  #days .agenda p{margin-bottom:7px}
+}

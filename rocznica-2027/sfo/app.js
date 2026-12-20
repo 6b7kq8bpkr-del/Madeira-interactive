@@ -47,6 +47,7 @@ function render(c,r,s,live){
   byId('termin').textContent='Wylot '+c.wyloty.map(d=>day(d.data)).join(' lub ')+' · Powrót '+day(c.powrot)+' · 2027 · 2 osoby';
   const ordered=[...r.oferty].sort((a,b)=>a.cena-b.cena);
   const current=ordered.filter(x=>fresh(x.sprawdzono)), best=current[0];
+  showTrip(c,best);
   const gap=best?.cena-c.limit, ended=c.zakupiono||new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'})>c.koniec;
   const status=ended?'Zakończono':!best?'Brak świeżej ceny':gap>0?'Czekaj':best.cena<=c.cel?'Superokazja':'W limicie';
   const channels=Object.keys(s.rss),ok=channels.filter(x=>s.rss[x]);
@@ -85,11 +86,19 @@ async function load(path){
   return response.json();
 }
 async function refresh(){
-  const [c,r,s]=await Promise.all(['profil.json','raport.json','skan.json'].map(load));
+  const c=await load('profil.json');
+  showTrip(c,null);
+  const [r,s]=await Promise.all(['raport.json','skan.json'].map(load));
   render(c,r,s,false);
   try{
     const newer=await load('https://raw.githubusercontent.com/6b7kq8bpkr-del/Madeira-interactive/sfo-monitor-data/skan.json');
     if(newer.profil===c.id && Date.parse(newer.sprawdzono)>=Date.parse(s.sprawdzono)) render(c,r,newer,true);
   }catch{ /* Pokazano lokalny zapis z datą. */ }
 }
-refresh().catch(()=>{byId('panel').textContent='Nie można połączyć danych raportu. Odśwież stronę za chwilę.'});
+refresh().catch(()=>{
+  if(!byId('plan')) byId('podroz').textContent='Nie udało się odczytać planu. Odśwież stronę.';
+  byId('panel').textContent='Nie można połączyć danych raportu. Odśwież stronę za chwilę.';
+}).finally(()=>{
+  const target=document.getElementById(location.hash.slice(1));
+  if(target) target.scrollIntoView({behavior:'instant'});
+});

@@ -1,0 +1,108 @@
+'use strict';
+// Ceny hoteli z wyszukiwania trivago 20.12.2026 za cały pobyt w pokoju dla pary.
+// Przejazdy, posiłki i dodatkowe wydatki to szacunki, kwoty lokalne w USD.
+const California = (() => {
+  const hotel = {
+    sf: ['San Francisco','Holiday Inn Express & Suites Fisherman’s Wharf',1954,'eSky','Śniadanie w cenie. Blisko nabrzeża. Auto odbierzcie dopiero w niedzielę, bo parking kosztuje 65 USD za dobę plus podatek.','https://www.ihg.com/holidayinnexpress/hotels/us/en/san-francisco/sfonp/hoteldetail','550 North Point St, San Francisco, CA'],
+    yo: ['El Portal','Yosemite View Lodge',1400,'Trip.com','Bez śniadania. Parking i aneks kuchenny pozwolą rano szybko ruszyć do doliny. Pokój nad rzeką wyłącznie po potwierdzeniu kategorii.','https://yosemiteresorts.com/yosemite-view-lodge/','Yosemite View Lodge, El Portal, CA'],
+    so: ['Sonoma','Inn at Sonoma',2070,'Booking.com','Oferta bez śniadania według sprzedawcy. Blisko Sonoma Plaza, na miejscu parking. Sprawdźcie, co obejmuje wybrana taryfa.','https://www.innatsonoma.com/experience','Inn at Sonoma, CA'],
+    ca: ['Carmel-by-the-Sea','Coachman’s Inn',3480,'Booking.com','Śniadanie w cenie. Kameralny hotel w centrum, do restauracji i na plażę pójdziecie pieszo. Parking do wyczerpania miejsc. Poproście o cichy pokój z kominkiem i cenę ewentualnej dopłaty.','https://www.coachmansinn.com/experience/','Coachmans Inn, Carmel-by-the-Sea, CA'],
+    air: ['Millbrae','The Millwood',807,'Trip.com','Śniadanie i parking. Ostatnia noc obok lotniska SFO daje zapas na zwrot auta i odprawę.','https://www.themillwoodsfo.com/overview','The Millwood, Millbrae, CA']
+  };
+  const nps='https://www.nps.gov/yose/planyourvisit/';
+  const road='https://roads.dot.ca.gov/?roadnumber=1';
+  const route=[
+    {d:5, title:'Pierwszy wieczór nad zatoką',base:'sf',km:0,time:'Transfer 40-75 min',food:60,
+      path:['San Francisco International Airport',hotel.sf[6]],
+      steps:[['10:15','Przykładowy lot SAS z Warszawy. W Kopenhadze 2 godz. 20 min na przesiadkę. Bilety pozostają do kupienia.'],['17:10','Przylot na SFO. Po kontroli granicznej przejazd taksówką do hotelu. Nie odbierajcie jeszcze auta.'],['20:00','Lekka kolacja na Fisherman’s Wharf. Jeśli macie siłę, przespacerujcie się nad zatoką. Przy opóźnieniu od razu do hotelu.']],
+      tip:'Przy wylocie z Polski 4.11 i porannym przylocie 5.11 zostawcie bagaże w hotelu. Dodatkowy czas wykorzystajcie na Ferry Building.'},
+    {d:6,title:'Golden Gate i włoskie North Beach',base:'sf',km:0,time:'Pieszo i komunikacją',food:155,walk:true,
+      path:['Presidio Tunnel Tops','Crissy Field East Beach','Fort Point National Historic Site'],
+      steps:[['08:30','Po śniadaniu podjedźcie do Presidio Tunnel Tops. Zejdźcie do Crissy Field i idźcie promenadą w stronę Fort Point. Około 4 km z postojami na zdjęcia.'],['12:30','Przejazd do Ferry Building na lunch. Wróćcie wzdłuż Embarcadero do Pier 39 i poszukajcie lwów morskich.'],['17:00','Przez Washington Square na kolację w North Beach. Wróćcie wcześniej do hotelu, żeby wypocząć przed wyjazdem z miasta.']],
+      tip:'Gdy most znika we mgle, odwróćcie kolejność spacerów. W nocy z 6 na 7 listopada Kalifornia cofa zegarki o godzinę.',
+      refs:[['Promenada w Presidio','https://presidio.gov/explore/attractions/golden-gate-promenade-bay-trail'],['Zmiana czasu','https://www.timeanddate.com/time/change/usa/san-francisco?year=2027']]},
+    {d:7,title:'Wzdłuż rzeki Merced do El Portal',base:'yo',km:325,time:'4 godz. 30 min - 5 godz.',food:135,
+      path:[hotel.sf[6],'Merced, California','Mariposa, California',hotel.yo[6]],
+      steps:[['08:00','Umówcie odbiór auta w San Francisco. Sprawdźcie opony, wyposażenie zimowe i stan dróg. Wyjazd około 08:30.'],['11:45','W Merced kupcie prowiant na śniadania i piknik. Przez Mariposę po lunchu jedźcie drogą CA-140 wzdłuż rzeki.'],['15:00','Przyjazd do El Portal jeszcze za dnia. Krótki odpoczynek nad Merced i spokojny wieczór w hotelu.']],
+      tip:'Nie planuję przejazdu przez Tioga Pass ani wjazdu na Glacier Point. CA-140 także może wymagać łańcuchów. W razie problemów wybierzcie wariant Sonoma przed terminem bezpłatnej anulacji.',
+      refs:[['Warunki zimowe',nps+'winterfaq.htm'],['Dojazd do Yosemite',nps+'driving.htm'],['Stan CA-140','https://roads.dot.ca.gov/?roadnumber=140']]},
+    {d:8,title:'Yosemite Valley bez pośpiechu',base:'yo',km:70,time:'1 godz. 30 min - 2 godz.',food:140,
+      path:[hotel.yo[6],'Tunnel View, Yosemite','Yosemite Village Parking, CA','Valley View, Yosemite',hotel.yo[6]],
+      steps:[['07:30','Przez Arch Rock do doliny. Jeśli jezdnia jest sucha i otwarta, zacznijcie od Tunnel View. Przy lodzie omińcie ten podjazd.'],['09:30','Zostawcie samochód przy Yosemite Village. Przejdźcie Cook’s Meadow Loop (1,6 km) i, jeśli szlak jest otwarty, do dolnego wodospadu. W listopadzie wody bywa mało.'],['12:30','Piknik, widok na El Capitan i postój przy Valley View w drodze na zachód. Około 15:00 ruszcie do hotelu, zanim zapadnie zmrok.']],
+      tip:'Przed podróżą sprawdźcie zasady wjazdu w 2027 r. Przy śniegu lub ostrzeżeniach nie próbujcie realizować trasy za wszelką cenę.',
+      refs:[['Komunikaty NPS',nps+'conditions.htm'],['Cook’s Meadow',nps+'cooksmeadowtrail.htm'],['Opłaty',nps+'fees.htm']]},
+    {d:9,title:'Z gór prosto nad Pacyfik',base:'ca',km:315,time:'4 godz. 30 min - 5 godz.',food:140,
+      path:[hotel.yo[6],'Merced, CA','Los Banos, CA','Gilroy, CA',hotel.ca[6]],
+      steps:[['08:00','Wyjazd CA-140 przez Mariposę i Merced. Dalej przez Los Banos i przełęcz Pacheco drogą CA-152.'],['11:30','Przerwa na lunch po drodze. Wybierzcie miejsce, gdzie auto pozostanie w zasięgu wzroku.'],['15:00','Zameldowanie lub pozostawienie bagaży w Coachman’s Inn. Pieszo przez Ocean Avenue na plażę. Kolacja blisko hotelu.']],
+      tip:'To ostatni długi przejazd przed rocznicą. Przy opóźnieniu spacer po Carmel zostawcie na jutro.'},
+    {d:10,title:'20. rocznica w Carmel',base:'ca',km:20,time:'30-45 min',food:60,
+      path:[hotel.ca[6],'Point Lobos State Natural Reserve',hotel.ca[6]],
+      steps:[['08:00','Point Lobos na otwarcie. Od Sea Lion Point przejdźcie pętlę Cypress Grove (ok. 1,3 km). Przy wolnym parkingu zajrzyjcie jeszcze do zatoki Whalers Cove.'],['12:00','Powrót do hotelu, odstawienie auta do rana i lekki lunch. O 14:30 pieszo na degustację pinot noir i chardonnay w Albatross Ridge przy Dolores Street.'],['16:15','Spacer wzdłuż Scenic Road i zachód słońca na Carmel Beach. Na 18:30 zaplanujcie rocznicową kolację w Casanova. Poproście o spokojny stolik dla dwojga.']],
+      tip:'Jeśli parking w Point Lobos jest pełny albo pogoda nie sprzyja, wybierzcie galerie Carmel Plaza i dłuższy lunch. Zamiast Casanovy sprawdzi się La Bicyclette.',
+      refs:[['Point Lobos','https://parks.ca.gov/?page_id=571'],['Albatross Ridge','https://www.albatrossridge.com/tasting-rooms/'],['Casanova','https://www.casanovacarmel.com/'],['La Bicyclette','https://www.labicycletterestaurant.com/visit/']],},
+    {d:11,title:'Klify Big Sur i sekwoje',base:'ca',km:100,time:'2-3 godz.',food:150,
+      path:[hotel.ca[6],'Garrapata State Park','Bixby Creek Bridge','Pfeiffer Big Sur State Park',hotel.ca[6]],
+      steps:[['08:00','Sprawdźcie CA-1. Jeżeli jest otwarta, jedźcie na południe. Zacznijcie od wybrzeża Garrapata. Przy moście Bixby korzystajcie tylko z legalnych miejsc postojowych.'],['11:00','Pfeiffer Big Sur State Park. Spacer wzdłuż rzeki szlakiem River Path do Redwood Deck, następnie piknik pod sekwojami.'],['14:00','Wracajcie tą samą drogą do Carmel. Zostawcie czas na punkty widokowe i powrót przed zmrokiem.']],
+      tip:'Trasa kończy się w parku. Nie wymaga przejazdu całej Highway 1. Przy zamknięciu odcinka lub złej pogodzie wybierzcie Monterey w ustawieniach planu.',
+      refs:[['Stan Highway 1',road],['Garrapata','https://www.parks.ca.gov/?page_id=579'],['Szlaki w Big Sur','https://www.parks.ca.gov/?page_id=29833']]},
+    {d:12,title:'Santa Cruz i latarnia Pigeon Point',base:'air',km:185,time:'3 godz. 30 min - 4 godz.',food:150,
+      path:[hotel.ca[6],'Natural Bridges State Beach','Pigeon Point Light Station State Historic Park','Half Moon Bay, CA',hotel.air[6]],
+      steps:[['08:00','Wyjazd w kierunku Santa Cruz. Około 09:30 spacer po kładce w Natural Bridges. Listopad sprzyja obserwacji motyli monarchów, ale ich obecność nie jest pewna.'],['11:30','Zobaczcie z zewnątrz latarnię Pigeon Point. Lunch w Half Moon Bay. Przy złych warunkach pomińcie wybrzeże i jedźcie do Millbrae przez US-101.'],['15:30','Przez CA-92 do hotelu w Millbrae. Tankowanie, pakowanie i uzgodnienie miejsca oddania samochodu.']],
+      tip:'Spakujcie bagaż do zamkniętego bagażnika przed wyjazdem. Dokumenty i elektronikę zabierajcie ze sobą na każdym postoju.',
+      refs:[['Natural Bridges','https://parks.ca.gov/541'],['Pigeon Point','https://parks.ca.gov/?page_id=533'],['Stan Highway 1',road]]},
+    {d:13,title:'Pożegnanie i lot do Polski',base:null,km:15,time:'20-40 min',food:90,
+      path:[hotel.air[6],'Bayfront Park Millbrae','San Francisco International Airport'],
+      steps:[['09:00','Śniadanie, krótki spacer w Bayfront Park i powrót do hotelu. Wymeldowanie zgodnie z regulaminem.'],['12:00','Lunch i przekazanie auta znajomej w Millbrae około 13:00, jeśli jej to odpowiada. Na lotnisko taksówką. Przy zwrocie w mieście wyjedźcie odpowiednio wcześniej.'],['14:30','Bądźcie w terminalu na lot SAS o 18:05. Powrót przez Kopenhagę, 4 godz. 10 min na przesiadkę. Noc w samolocie.']],
+      tip:'Przy innym locie przesuńcie zwrot samochodu. Na SFO zaplanujcie minimum 3 godz. przed odlotem międzynarodowym. Dla KLM o 15:10 oznacza to 12:10.',
+      refs:[['Wskazówki SFO','https://www.flysfo.com/passengers/travel-tips']]},
+    {d:14,title:'Przylot do Warszawy',base:null,km:0,time:'Bez samochodu',food:0,
+      steps:[['13:35','Planowe lądowanie SAS w Kopenhadze. Kontrola paszportowa i przejście do bramki na lot do Polski.'],['17:45','Wylot do Warszawy. Planowy przylot na Lotnisko Chopina o 19:05 czasu polskiego.']],
+      tip:'Godziny oparto na sprawdzonym wariancie SAS z 5.11. Po zakupie biletów potwierdźcie rozkład.'}
+  ];
+  const sonoma=[
+    {d:7,title:'Przez Golden Gate do Sonomy',base:'so',km:95,time:'1 godz. 30 min - 2 godz.',food:135,
+      path:[hotel.sf[6],'Sausalito, CA',hotel.so[6]],
+      steps:[['08:30','Odbierzcie samochód i przejedźcie przez Golden Gate na północ. Kawa i spacer w Sausalito.'],['12:00','Przejazd do Sonomy. Zostawcie bagaże w hotelu, lunch w okolicy Sonoma Plaza.'],['15:30','Spacer po historycznym centrum, lokalne sklepy i kolacja blisko hotelu.']],
+      tip:'Ta zamiana obejmuje dwie noce. Termin rocznicy i wszystkie pozostałe noclegi zostają bez zmian.',refs:[['Sonoma Plaza','https://www.sonomavalley.com/things-to-do/attractions/sonoma-plaza/']]},
+    {d:8,title:'Wino i zabytki Sonoma Plaza',base:'so',km:0,time:'Pieszo',walk:true,food:140,
+      path:[hotel.so[6],'Sonoma State Historic Park','Sonoma Plaza','Three Sticks Wines Sonoma'],
+      steps:[['10:00','Sonoma State Historic Park i dawna misja przy placu. Sprawdźcie, które budynki są dostępne.'],['12:00','Lunch przy Sonoma Plaza i czas na galerie.'],['14:30','Degustacja Taste of Three Sticks w zabytkowym Adobe, po wcześniejszej rezerwacji. Potem już tylko pieszo do hotelu i na kolację.']],
+      tip:'Samochód zostaje na parkingu przez cały dzień. Do budżetu wliczam 85 USD od osoby za degustację i 20 USD rezerwy na zwiedzanie.',
+      refs:[['Park historyczny','https://www.parks.ca.gov/?page_id=479'],['Three Sticks','https://threestickswines.com/experience/taste-of-three-sticks/']]},
+    {...route[4],km:270,time:'3 godz. 45 min - 5 godz.',path:[hotel.so[6],'Oakland, CA','San Jose, CA',hotel.ca[6]],
+      steps:[['08:30','Wyjazd z Sonomy w stronę Oakland. Dalej przez San Jose i US-101 w kierunku Carmel.'],['12:00','Lunch po drodze, zależnie od ruchu w Bay Area.'],route[4].steps[2]]}
+  ];
+  const aquarium={d:11,title:'Akwarium i zatoka Monterey',base:'ca',km:25,time:'40-60 min',food:150,
+    path:[hotel.ca[6],'Monterey Bay Aquarium','Lovers Point Park',hotel.ca[6]],
+    steps:[['09:00','Po śniadaniu pojedźcie na Cannery Row. Wejście do Monterey Bay Aquarium zaplanujcie według godzin na kupionym bilecie.'],['10:00','Około 3 godzin na wydry, podwodny las wodorostów i ekspozycję otwartego oceanu. Później lunch na Cannery Row.'],['14:00','Jeśli przestanie padać, spacer w Pacific Grove przy Lovers Point. Powrót do Carmel przed wieczorem.']],
+    tip:'W kalkulacji przyjęto bieżącą cenę 65 USD od osoby. Potwierdźcie godziny i bilety, kiedy otworzy się sprzedaż na listopad 2027.',
+    refs:[['Monterey Bay Aquarium','https://www.montereybayaquarium.org/visit/admission-tickets/']]};
+  function calculate({wine=false,rain=false,rate=4.2,esta=true,flight,rental=0}){
+    const days=route.map(x=>wine&&x.d>=7&&x.d<=9?sonoma[x.d-7]:rain&&x.d===11?aquarium:x);
+    const bases=[...new Set(days.map(x=>x.base).filter(Boolean))].map(id=>{
+      const dates=days.filter(x=>x.base===id).map(x=>x.d);
+      const [city,name,price,seller,food,url]=hotel[id];
+      return {id,city,name,price,seller,food,url,start:dates[0],end:dates.at(-1)+1,nights:dates.length};
+    });
+    const km=days.reduce((a,b)=>a+b.km,0);
+    const costs=[
+      ['Noclegi',bases.reduce((a,b)=>a+b.price,0),'PLN','8 nocy, jeden pokój dla dwóch osób.'],
+      ['Wynajem samochodu',rental,'PLN','Zakładamy użyczenie przez znajomą.'],
+      ['Paliwo',Math.ceil(km*0.09/3.785*5.5),'USD',km+' km, spalanie 9 l/100 km i 5,50 USD za galon.'],
+      ['Parkingi i opłaty drogowe',85,'USD','Zapas na parkingi poza hotelami i opłaty naliczone właścicielce.'],
+      ['Transfery i przejazdy po SF',165,'USD','SFO do hotelu, komunikacja w mieście i powrót na SFO po oddaniu auta.'],
+      ['Posiłki na co dzień',days.reduce((a,b)=>a+b.food,0),'USD','Jedzenie dla pary, z podatkami i napiwkami. Bez rocznicowej kolacji.'],
+      ['Rocznica w Carmel',320,'USD','Degustacja 80 USD i kolacja 240 USD łącznie dla dwojga.'],
+      wine?['Sonoma',190,'USD','Degustacja 2 × 85 USD i 20 USD na park historyczny.']:['Yosemite',235,'USD','35 USD za auto i 2 × 100 USD dla osób spoza USA bez odpowiedniego karnetu.'],
+      ['Wybrzeże',20+(rain?130:10),'USD','Point Lobos i Natural Bridges po 10 USD za auto. '+(rain?'Akwarium 2 × 65 USD.':'Pfeiffer Big Sur 10 USD za auto.')],
+      ['ESTA',esta?81.24:0,'USD',esta?'Dwa nowe wnioski po 40,62 USD, jeśli potrzebne.':'Zakładamy ważne uprawnienia do podróży.'],
+      ['Polisa turystyczna',550,'PLN','Szacunek dla pary. Ubezpieczenie pożyczonego auta sprawdźcie osobno.'],
+      ['Internet i dojazd do WAW',400,'PLN','Orientacyjnie 100 zł na eSIM i 300 zł na transport w Polsce w obie strony.']
+    ].map(([label,amount,unit,desc])=>({label,amount,unit,desc,pln:Math.round(amount*(unit==='USD'?rate:1))}));
+    const ground=costs.reduce((sum,c)=>sum+c.pln,0);
+    const reserve=Math.ceil(ground*.1);
+    return {days,bases,km,costs,ground,reserve,total:ground+reserve+flight};
+  }
+  return {calculate,hotel};
+})();
+if(typeof module!=='undefined') module.exports=California;
