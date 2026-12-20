@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-20T11:57:00+01:00",
+  "sprawdzono": "2026-12-20T12:11:25+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -8,7 +8,7 @@
       "cena": 7787.44,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T11:57:00+01:00",
+      "sprawdzono": "2026-12-20T12:08:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i torba pod fotel na osobę. Bez rejestrowanego.",
       "wylot": [
@@ -32,7 +32,7 @@
         ]
       ],
       "uwaga": "SK752 i SK935 przez Kopenhagę. Powrót SK936 i SK2751. Jeden bilet na osobę, podatki i opłaty w cenie.",
-      "url": "https://www.flysas.com/pl-en"
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-05&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     },
     {
       "linia": "Lufthansa",
@@ -40,7 +40,7 @@
       "cena": 8307,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T11:03:00+01:00",
+      "sprawdzono": "2026-12-20T12:09:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i przedmiot osobisty na osobę",
       "wylot": [
@@ -66,12 +66,76 @@
       "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
     },
     {
+      "linia": "KLM i Air France",
+      "taryfa": "Economy Light",
+      "cena": 9191.92,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-20T12:09:00+01:00",
+      "jedenBilet": true,
+      "kabina": "Walizka 55 × 35 × 25 cm i mała torba, razem 12 kg na osobę.",
+      "wylot": [
+        "2027-11-05T06:05",
+        "2027-11-05T12:45",
+        [
+          [
+            "AMS",
+            95
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T15:10",
+        "2027-11-14T16:30",
+        [
+          [
+            "CDG",
+            185
+          ]
+        ]
+      ],
+      "uwaga": "Cena z podatkami i opłatami. Wybrana metoda płatności może powodować dopłatę.",
+      "url": "https://www.klm.pl/"
+    },
+    {
+      "linia": "LOT",
+      "taryfa": "Economy Standard",
+      "cena": 9482.36,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-20T12:10:00+01:00",
+      "jedenBilet": true,
+      "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
+      "wylot": [
+        "2027-11-05T10:45",
+        "2027-11-05T18:54",
+        [
+          [
+            "LAX",
+            135
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T18:50",
+        "2027-11-14T18:55",
+        [
+          [
+            "LAX",
+            105
+          ]
+        ]
+      ],
+      "uwaga": "W Los Angeles na wjeździe do USA zostają 2 godz. 15 min na przesiadkę z kontrolą graniczną. Przy bagażu rejestrowanym trzeba uwzględnić jego odbiór i ponowne nadanie.",
+      "url": "https://www.lot.com/pl/pl"
+    },
+    {
       "linia": "LOT",
       "taryfa": "Economy Standard",
       "cena": 11300.36,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T11:54:00+01:00",
+      "sprawdzono": "2026-12-20T12:10:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
       "wylot": [
@@ -94,25 +158,55 @@
           ]
         ]
       ],
-      "uwaga": "Noc w JFK, zmiana terminali T1 na T5. Na powrocie w LAX przejście z T6 do B. Ewentualny hotel poza ceną.",
+      "uwaga": "Noc w JFK, przejście z T1 do T5 po odprawie granicznej i ponowna kontrola bezpieczeństwa. Na powrocie w LAX przejście z T6 do B. Ewentualny hotel poza ceną.",
       "url": "https://www.lot.com/pl/pl"
     }
   ],
   "kontrole": [
     {
-      "zrodlo": "KAYAK / SAS",
-      "opis": "5.11 od 7612 zł przez pośrednika. W SAS potwierdzono 7787,44 zł. Różnica to 175,44 zł za parę. Warunki sprzedaży pośrednika wymagają sprawdzenia.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=bestflight_a"
+      "zrodlo": "Porównywarki · 5.11",
+      "opis": "Google Flights pokazał pośrednika od 7546 zł za parę, KAYAK i Momondo od 7612 zł. Kwota 7301 zł nie obejmowała walizek kabinowych według KAYAK. U SAS potwierdzono 7787,44 zł za parę z podręcznym.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=price_a"
     },
     {
-      "zrodlo": "LOT",
-      "opis": "5.11 od 9482,36 zł za parę w Economy Standard z podręcznym 8 kg i rejestrowanym 23 kg na osobę. Brak potwierdzenia czasu obu przesiadek.",
-      "url": "https://www.lot.com/pl/pl"
+      "zrodlo": "Porównywarki · 4.11",
+      "opis": "Wylot 20:35 przez Sztokholm i Kopenhagę, 28 godz. 35 min podróży. Google Flights od 8041 zł, KAYAK i Momondo 8118 zł, po przejściu do sprzedawcy 8131 zł. Brak potwierdzenia ochrony na jednym bilecie. Nie znaleziono połączeń bezpośrednich w obu terminach. Skyscanner zablokował sprawdzenie.",
+      "url": "https://www.momondo.pl/flight-search/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=price_a"
     },
     {
-      "zrodlo": "Odrzucony · SAS",
-      "opis": "4.11 o 19:45 od 7619 zł za parę. Przesiadka w Kopenhadze trwa 16 godz. 50 min. Ten sam lot do SFO można złapać wylatując 5.11.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=bestflight_a"
+      "zrodlo": "SAS · 4.11 poza limitem czasu",
+      "opis": "Wylot o 20:40 za 8233,44 zł za parę. Przesiadka w Kopenhadze trwa 15 godz. 45 min przy limicie 10 godz. Wylot 5.11 oszczędza 446 zł.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-04&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "zrodlo": "KLM · 4.11",
+      "opis": "Po 16:00 widoczna była przesiadka trwająca 12 godz. 05 min. Nie potwierdzono ceny całego połączenia na 4-13.11.",
+      "url": "https://www.klm.pl/"
+    },
+    {
+      "zrodlo": "Lufthansa · 4.11",
+      "opis": "Wśród 20 wyników dla tej daty nie było wylotu z Warszawy od godz. 16:00.",
+      "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
+    },
+    {
+      "zrodlo": "Kody i promocje",
+      "opis": "Kod FLASH150 dotyczy lutego 2027. Wygasła promocja LOT na Pepperze obejmowała maj i czerwiec. W SAS, Air France, KLM i British Airways nie potwierdzono zniżki na wskazane daty. Nie udało się sprawdzić ofert United ani dzisiejszego okienka kalendarza LOT.",
+      "url": "https://www.lufthansa.com/de/en/local-page/flash-promotion-dec26"
+    },
+    {
+      "zrodlo": "SWISS · inna data",
+      "opis": "Stawka listopadowa od 4150 zł dotyczy wylotu 3.11. Nie obejmuje sprawdzonej wyceny dla pary na 4 lub 5.11.",
+      "url": "https://www.swiss.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
+    },
+    {
+      "zrodlo": "Fly4free · inna trasa",
+      "opis": "Promocja rodzinna z kanału Kalifornia obejmuje lot z Berlina do Los Angeles przez Dublin. Pomijamy ją w porównaniu Warszawa - San Francisco.",
+      "url": "https://www.fly4free.pl/rodzinny-wypad-do-kalifornii/"
+    },
+    {
+      "zrodlo": "Fora i radary",
+      "opis": "Fly4free, FlyerTalk, HolidayPirates i Travel-Dealz nie wskazały okazji na oba kierunki w naszych terminach. The Flight Deal opisuje lot z San Francisco do Warszawy, czyli odwrotną podróż. Reddit zablokował odczyt.",
+      "url": "https://www.theflightdeal.com/2026/11/13/scandinavian-airlines-san-francisco-warsaw-poland-629-basic-economy-709-regular-economy-roundtrip-including-all-taxes/"
     }
   ],
   "historia": [
