@@ -1,7 +1,7 @@
 {
  "zaktualizowano": "2026-12-20",
- "status": "Stan na 20.12.2026. Sprawdzenie Qatar Airways dla 4-13.11.2027. Kwota 6 510,42 zł za parę dotyczy tylko wylotu. Z powrotem 15 123,12 zł, z Mendozą, dodatkową nocą i taksówkami ok. 17 704-17 730 zł. Stopover wynosi 27 h 45 min, ale powrót do Warszawy wypada dopiero 16.11. Odrzucamy ten wariant.",
- "nastepny": "2026-12-20",
+ "status": "Stan na 20.12.2026. Najtańszy bilet Warszawa - Buenos - Warszawa z dopuszczalnymi godzinami to dziś ok. 9 714 zł za parę (wylot 4.11.2027, KAYAK, bez potwierdzenia u linii), z lotami do Mendozy ok. 11 681 zł. Cena 6 510 zł w Qatar Airways nie obejmuje powrotu: w obie strony to 15 123 zł, a Warszawa dopiero 15-16.11.2027. Limit 9 000 zł za parę pozostaje przekroczony.",
+ "nastepny": "2026-12-21",
  "prog": 4500,
  "cel": 4500,
  "serie": [
@@ -717,9 +717,28 @@
     "opis": "brak zgodnego biletu w tej kontroli"
    },
    "uwaga": "Qatar 15 123,12 zł za parę przed krajowymi. Stopover zachowany, ale Warszawa dopiero 16.11, najszybciej 15.11."
+  },
+  {
+   "data": "2026-12-20",
+   "zrodlo": "raport dzienny",
+   "faza": "Cała podróż: cel 4500 zł/os.",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak pełnego jednego biletu zgodnego z profilem"
+   },
+   "uwaga": "Qatar Airways odrzucony: 15 123 zł za parę w obie strony i powrót do Warszawy po 14.11.2027. Bilet do Buenos z dopuszczalnymi godzinami od ok. 9 714 zł (KAYAK, niepotwierdzony), z krajowymi ok. 11 681 zł. Pełna trasa w KAYAK od 11 302 zł, poza regułami."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-20",
+   "typ": "Taryfa",
+   "kierunek": "neutralnie",
+   "waga": 2,
+   "opis": "Google Flights i KAYAK 20.12, bilet Warszawa - Buenos - Warszawa dla pary z powrotem 13.11.2027. Wylot 4.11.2027 o 16:10 przez Rzym: 9 892 zł (Google, LOT i ITA), 9 600 zł w KAYAK z powrotem o 13:55 (ITA) albo 9 714 zł z powrotem o 17:45 (ITA i Lufthansa). Wylot 5.11.2027: Turkish 10 124 zł, LOT i ITA 10 193 zł, Air France 11 018 zł, KLM 12 075 zł. Ceny niepotwierdzone u linii.",
+   "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
+  },
   {
    "data": "2026-12-20",
    "typ": "Taryfa",
@@ -1439,14 +1458,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-19T12:59:38+01:00",
+  "sprawdzono": "2026-12-20T08:42:46+01:00",
   "stan": "czesciowy",
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1454,7 +1473,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1462,7 +1481,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1470,7 +1489,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1478,7 +1497,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1486,15 +1505,16 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 8,
-    "ok": true
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "The read operation timed out"
    },
    {
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -1502,7 +1522,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1511,23 +1531,24 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 31,
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 27,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 51,
-    "ok": true
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1535,77 +1556,114 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 10,
-    "ok": true
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
    },
    {
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 15,
-    "ok": true
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
    },
    {
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-19T12:59:38+01:00",
-    "wpisy": 20,
-    "ok": true
+    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "wpisy": 0,
+    "ok": false,
+    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+   }
+  ],
+  "trafienia": [
+   {
+    "zrodlo": "Fly4free.com",
+    "tytul": "Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575",
+    "url": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/",
+    "data": "2026-12-19",
+    "opis": "Why settle for one tropical destination when you can explore two? This exotic flight combination lets you discover the beautiful beaches and volcanic landscapes of Cape Verde before heading to Recife, for a taste of South American culture, sunshine and stunning coastline. Flights to both destinations are available for just €575! An unusual combination for an unforgettable tropical escape.",
+    "sila": "slabe",
+    "tryb": "eu",
+    "status": "trop",
+    "kanaly": [
+     "Fly4free.com"
+    ]
+   },
+   {
+    "zrodlo": "Wakacyjni Piraci",
+    "tytul": "Odkryj jedno z najpiękniejszych miasteczek Polski 🌿 Romantyczny Kazimierz Dolny ♥️",
+    "url": "https://www.wakacyjnipiraci.pl/hotele/odkryj-jedno-z-najpiekniejszych-miasteczek-polski-romantyczny-kazimierz-dolny",
+    "data": "2026-12-18",
+    "opis": "Ahoj Piraci! 🏴‍☠️ Latamy po świecie, ale warto sprawdzić również lokalne propozycje. Co powiecie na city break w małym romantycznym miasteczku, wśród renesansowych kamieniczek? \n\nTo nadwiślański Kazimierz Dolny, Wasz apartament znajduje się nieopodal rynku oraz ruin zamku, więc nie grozi Wam nuda!\nKlimatyczne kawiarnie, ale również świetne warunki dla osób kochających trekking i narciarskie szaleń",
+    "sila": "slabe",
+    "tryb": "eu",
+    "status": "trop",
+    "kanaly": [
+     "Wakacyjni Piraci"
+    ]
    }
   ]
  },
  "raport": {
   "data": "2026-12-20",
-  "sprawdzono": "2026-12-20T08:43:49+01:00",
+  "sprawdzono": "2026-12-20T09:10:22+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "Qatar 4.11 odpada. 6 510 zł tylko za wylot. Za parę w obie strony 15 123 zł, powrót po terminie.",
+  "werdykt": "⚪ Jeszcze nie kupujemy. Qatar Airways odpada (cena tylko za wylot, powrót po terminie), pozostałe oferty są ponad limit.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Stan na 20.12.2026. Sprawdzenie Qatar Airways dla 4-13.11.2027. Kwota 6 510,42 zł za parę dotyczy tylko wylotu. Z powrotem 15 123,12 zł, z Mendozą, dodatkową nocą i taksówkami ok. 17 704-17 730 zł. Stopover wynosi 27 h 45 min, ale powrót do Warszawy wypada dopiero 16.11. Odrzucamy ten wariant.",
+  "stan": "Stan na 20.12.2026. Najtańszy bilet Warszawa - Buenos - Warszawa z dopuszczalnymi godzinami to dziś ok. 9 714 zł za parę (wylot 4.11.2027, KAYAK, bez potwierdzenia u linii), z lotami do Mendozy ok. 11 681 zł. Cena 6 510 zł w Qatar Airways nie obejmuje powrotu: w obie strony to 15 123 zł, a Warszawa dopiero 15-16.11.2027. Limit 9 000 zł za parę pozostaje przekroczony.",
   "punkty": [
    [
-    "Qatar Airways 4.11 • cena w obie strony",
-    "Cena 6 510,42 zł obejmuje tylko wylot dwóch dorosłych w Economy Classic. Najtańszy powrót 13.11 w Economy Convenience kosztuje 8 612,70 zł. Razem 15 123,12 zł za parę z opłatami. Qatar pokazał w podsumowaniu 15 123 zł po zaokrągleniu. Wszystkie 11 wylotów 4.11 było przed 16:00. Żaden z 7 powrotów dla wybranego lotu nie docierał do Warszawy do 14.11."
+    "Od wczoraj:",
+    "Wyjaśniono wskazanie Qatar Airways (formularz linii, odczyty o 8:43 i ok. 8:55). 6 510 zł za parę to tylko wylot 4.11.2027 o 14:40 lub 9:00. Najtańszy powrót 13.11.2027 kosztuje 8 613 zł, razem 15 123 zł, a lądowanie w Warszawie wypada 16.11.2027 (najszybciej 15.11.2027). Wylot przed 16:00 i powrót po 14.11.2027 są poza regułami - wariant odrzucony. KLM w Google Flights bez zmian: 12 075 zł."
    ],
    [
-    "Z Mendozą i noclegiem ok. 17 704-17 730 zł",
-    "Bilety główne 15 123,12 zł + Aerolíneas Plus 1 966,60 zł (474,36 USD, odczyt 19.12 o 17:49) = 17 089,72 zł. Szacunkowo z pokojem w Monte Grande 490 zł i dwiema taksówkami 124-150 zł wychodzi 17 704-17 730 zł za parę. Bez opcjonalnych hoteli w trakcie powrotu. Noc 12-13.11 w Buenos jest już w budżecie pobytu. Osobne bilety krajowe bez wspólnej ochrony."
+    "Ceny na nasze daty:",
+    "Bilet do Buenos dla pary: wylot 4.11.2027 o 16:10 przez Rzym od 9 714 zł z powrotem 13.11.2027 o 17:45 (KAYAK, ITA i Lufthansa, niepotwierdzone u linii) albo 9 892 zł w Google Flights. Wylot 5.11.2027 od 10 193 zł. Z krajowymi Aerolíneas za 1 966,60 zł (odczyt 19.12) cała podróż to co najmniej ok. 11 681 zł, czyli 2 681 zł ponad limit 9 000 zł. Różnica dni wylotu: ok. 150-270 zł na osobę, poniżej progu zgłoszenia."
    ],
    [
-    "Wylot przez Dohę i São Paulo",
-    "4.11 QR260 z Warszawy 14:40 do Dohy 22:10. Po 2 h 35 min QR785 o 00:45 do São Paulo 09:50. Po 3 h 10 min QR7259 (LATAM Brasil) o 13:00 do EZE 5.11 o 16:00. Łącznie 29 h 20 min. Wylot o 1 h 20 min za wcześnie. Do AR1426 z EZE 6.11 o 14:15 zostaje 22 h 15 min i dodatkowa noc. Przylot do Mendozy 16:15."
+    "Sprzedaż na nasze daty:",
+    "Google Flights, KAYAK i Qatar Airways pokazują oba wyloty (4 i 5.11.2027) oraz powrót 13.11.2027. Kalendarz Google Flights sięga co najmniej 13.11.2027, więc skan API pozostaje odblokowany. Poranny skan API jeszcze dziś nie sprawdzał cen (licznik dnia 0, w grudniu zużyto 5 z 60 zapytań)."
    ],
    [
-    "Stopover 27 h 45 min • powrót 16.11",
-    "12.11 AR1407 z Mendozy 11:35 do EZE 13:15. W Buenos zostaje 27 h 45 min. 13.11 QR8462 (LATAM Brasil) z EZE 17:00 do São Paulo 19:50. Po 16 h QR786 14.11 o 11:50 do Dohy 15.11 o 07:35. Po 19 h 05 min QR263 16.11 o 02:40 do Warszawy 06:40. Podróż trwa 57 h 40 min. Obie przesiadki przekraczają 10 h."
+    "Przesiadki i ochrona:",
+    "Pełna trasa z Mendozą w KAYAK: wylot 5.11.2027 od 11 816 zł za parę, ale lot z Mendozy ląduje 12.11.2027 o 18:45, a wylot z Buenos jest 13.11.2027 o 17:45, czyli postój trwa 23 h zamiast wymaganych 24 h. Wylot 4.11.2027 od 11 302 zł startuje o 06:05, a wariant za 12 003 zł wraca z Buenos o 13:55. To bilety kilku linii bez potwierdzonej wspólnej ochrony. Żaden nie mieści się w limicie."
    ],
    [
-    "Najszybszy powrót dopiero 15.11",
-    "Najszybszy powrót pokazany za ok. 11 415 zł za parę. Ten sam QR8462 o 17:00, potem 6 h 20 min w São Paulo. QR774 14.11 o 02:10 do Dohy 21:55. Po 4 h 45 min QR263 15.11 o 02:40 do Warszawy 06:40. Podróż trwa 33 h 40 min. Przylot dzień po terminie."
+    "Kampanie i promocje:",
+    "Radar RSS odczytał 8 z 15 kanałów, bez tropu na listopad 2027. Pięć kanałów (HolidayPirates, Infoviajera, Promociones Aéreas, Sir Chandler, Aeroroutes) było niedostępnych w tym przebiegu z powodu blokady sieci po stronie narzędzia, dwa kanały Travel-Dealz nie odpowiedziały. Wyszukiwarka nie wskazała promocji do Argentyny obejmującej listopad 2027. Forów i komentarzy dziś nie czytano."
    ],
    [
-    "Bagaż na osobę",
-    "Qatar na obu kierunkach pokazał na osobę 1 sztukę bagażu podręcznego do 7 kg i 2 sztuki rejestrowanego po 23 kg. Odcinki między São Paulo i Buenos obsługuje LATAM Brasil. Aerolíneas Plus obejmuje 8 kg podręcznego i przedmiot osobisty 3 kg na osobę. Rejestrowany na krajowych za dopłatą. Przy podróży z podręcznym przyjmujemy do 7 kg."
+    "Kursy:",
+    "NBP z 18.12: dolar 4,1458 zł, euro 4,4470 zł. Dolar jest o 0,6% powyżej kursu budżetu (4,12 zł), co daje +110 zł na parę w wariancie polecanym. Bez przeliczania budżetu (próg 3%). Formularzy KLM, Lufthansy, ITA i Aerolíneas dziś nie odświeżano, a ceny lotów krajowych pochodzą z 19.12."
    ]
   ],
   "teraz": [
-   "Szukamy ceny w obie strony z podatkami i bagażem dla dwóch dorosłych. W Qatar Airways dodajemy osobno wycenione kierunki i sprawdzamy sumę przed danymi pasażerów.",
-   "Wylot z EZE 13.11 od 16:00 po minimum 24 h w Buenos. Powrót do Warszawy do 14.11. Sprawdzić LH511 i LH1346 w jednej rezerwacji i ponownie wycenić krajowe."
+   "21.12: potwierdzić w ITA Airways i Lufthansie bilet z wylotem 4.11.2027 o 16:10 przez Rzym i powrotem 13.11.2027 o 17:45 - cenę dla pary, jeden bilet i bagaż kabinowy.",
+   "21.12: ponownie wycenić loty krajowe Aerolíneas 6.11.2027 i 12.11.2027 oraz odświeżyć cenę KLM (ostatni odczyt 19.12 o 16:12).",
+   "Do 4.01.2027: codzienna kontrola obu wylotów do Buenos; zakup dopiero przy całej podróży do 9 000 zł za parę.",
+   "Do 31.08.2027: bez oferty w limicie rezygnujemy z wyjazdu."
   ],
-  "tydzien": null,
+  "tydzien": {
+   "do": "2026-12-20",
+   "tekst": "KLM i Air France Light, wylot 5.11.2027 o 16:55 i powrót 13.11.2027 o 22:40, cena dla pary potwierdzana u linii: 16.12 - 11 920,96 zł (minimum z 30 dni), 17.12 - 12 022,10 zł, 18.12 - 12 078,92 zł, 19.12 - 12 074,38 zł. 20.12 bez nowego odczytu u linii; Google Flights pokazuje 12 075 zł. W tygodniu cena wahała się o ok. 160 zł, bez trendu spadkowego."
+  },
   "zrodla": [
    {
     "label": "Qatar Airways",
@@ -1616,60 +1674,40 @@
     "url": "https://www.qatarairways.com/en/optional-services-and-fees.html"
    },
    {
-    "label": "Lufthansa",
-    "url": "https://www.lufthansa.com/pl/pl/homepage"
+    "label": "Google Flights 4.11.2027",
+    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
    },
    {
-    "label": "EZE - FRA",
-    "url": "https://www.lufthansa.com/lhg/ar/en/o-d/cy-cy/buenos-aires-frankfurt"
+    "label": "Google Flights 5.11.2027",
+    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
    },
    {
-    "label": "FRA - WAW",
-    "url": "https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-warsaw"
+    "label": "KAYAK Buenos 4.11.2027",
+    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-04/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "WAW - FRA",
-    "url": "https://www.lufthansa.com/lhg/pl/en/o-d/cy-cy/warsaw-frankfurt"
+    "label": "KAYAK Buenos 5.11.2027",
+    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-05/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "FRA - EZE",
-    "url": "https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-buenos-aires"
+    "label": "KAYAK cała trasa 5.11.2027",
+    "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Kabinowy Lufthansa",
-    "url": "https://www.lufthansa.com/pl/pl/carry-on-baggage"
-   },
-   {
-    "label": "Aerolíneas",
+    "label": "Aerolíneas (krajowe, 19.12)",
     "url": "https://www.aerolineas.com.ar/en-us"
    },
    {
-    "label": "TAP",
-    "url": "https://www.flytap.com/en-pl/"
+    "label": "Skan okazji i licznik API",
+    "url": "https://raw.githubusercontent.com/6b7kq8bpkr-del/Madeira-interactive/uco-monitor-data/okazje.json"
    },
    {
-    "label": "Monte Grande",
-    "url": "https://www.trivago.pl/pl/lm/ca%C5%82y-dom-apartament-bohemian-dream-monte-grande?currencyCode=PLN&search=100-52596138%3Bdr-20271105-20271106%3Bdrs-40%3Brc-1-2"
-   },
-   {
-    "label": "Z EZE",
-    "url": "https://www.rome2rio.com/s/Ezeiza-Airport-EZE/Monte-Grande"
-   },
-   {
-    "label": "Na EZE",
-    "url": "https://www.rome2rio.com/s/Monte-Grande/Ezeiza-Airport-EZE"
-   },
-   {
-    "label": "Kurs ARS",
-    "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523"
-   },
-   {
-    "label": "Kurs USD",
+    "label": "Kurs NBP",
     "url": "https://api.nbp.pl/api/exchangerates/tables/a/2026-12-18/?format=json"
    }
   ],
   "googleDo": "2027-11-13",
-  "googleSprawdzono": "2026-12-19T16:07:58+01:00"
+  "googleSprawdzono": "2026-12-20T09:10:22+01:00"
  },
  "oferty": [],
  "pokrycie": [
@@ -1710,10 +1748,10 @@
   },
   {
    "id": "kayak",
-   "sprawdzono": "2026-12-18T09:12:31+01:00",
+   "sprawdzono": "2026-12-20T09:10:22+01:00",
    "status": "częściowe",
-   "wynik": "KAYAK za parę z wylotem 4.11 od 7 781 zł, 5.11 od 8 243 zł. Air Canada startuje o 06:05, po trzy przesiadki, podróż 37 h i 60 h 20 min. Powrót za późno do Warszawy. Trzy odcinki za parę od 11 130 zł z wylotem 4.11 o 16:10 lub od 11 786 zł z wylotem 5.11. Oba warianty wracają z Mendozy o 20:00 i ruszają z EZE o 17:45, co daje tylko 21 h 45 min postoju. Ochrona niepotwierdzona. KAYAK za parę bez MDZ-Buenos od 10 796 zł na 4.11 (wylot 06:05) lub 11 616 zł na 5.11 (przylot do MDZ 7.11, zmiana EZE na AEP i powrót do WAW 15.11). KAYAK pokazuje Aerolíneas za 1 154 zł za parę. EZE 6.11 o 14:15 do MDZ 16:15 i MDZ 12.11 o 11:35 do EZE 13:15. Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Opłata za kabinowe nieznana. Brak potwierdzenia u linii i wzajemnej ochrony biletów.",
-   "url": "https://www.kayak.pl/flights/WAW-EZE/2027-11-05/2027-11-13/2adults?sort=price_a"
+   "wynik": "KAYAK za parę do Buenos: 4.11.2027 od 7 773 zł (Air Canada, wylot 06:05, po trzy przesiadki, powrót 60 h 20 min - poza regułami), ITA od 9 600 zł z powrotem o 13:55, ITA i Lufthansa 9 714 zł z powrotem o 17:45. 5.11.2027 od 10 250 zł (ITA, powrót 13:55), Air France 11 018 zł, KLM i Air France 12 075 zł. Trzy odcinki z Mendozą: 5.11.2027 od 11 816 zł (postój w Buenos 23 h), 4.11.2027 od 11 302 zł (wylot 06:05) lub 12 003 zł (powrót 13:55). Bez potwierdzenia u linii i wspólnej ochrony.",
+   "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-04/2027-11-13/2adults?sort=price_a"
   },
   {
    "id": "skyscanner",
@@ -1731,9 +1769,9 @@
   },
   {
    "id": "google",
-   "sprawdzono": "2026-12-19T16:08:04+01:00",
-   "status": "sprawdzone",
-   "wynik": "Google Flights pokazuje oba wyloty z powrotem 13.11.2027. Najniższe ceny za dwie osoby pochodzą z Gotogate. Po odświeżeniu 7 753 zł zamiast 7 757 zł na 4.11 i 8 208 zł zamiast 8 213 zł na 5.11.",
+   "sprawdzono": "2026-12-20T09:10:22+01:00",
+   "status": "częściowe",
+   "wynik": "Google Flights za parę w obie strony: 4.11.2027 od 9 818 zł, LOT i ITA o 16:10 za 9 892 zł, Turkish 10 036 zł, KLM 12 465 zł, Lufthansa 12 731 zł. 5.11.2027 od 10 124 zł (Turkish, przylot 6.11.2027 o 22:25), LOT i ITA 10 193 zł, Air France 11 018 zł, KLM 12 075 zł. Ceny przed wyborem powrotu. Kalendarz pozwala wybrać 13.11.2027.",
    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
   },
   {
@@ -1896,7 +1934,7 @@
   "nastepny": "Cel od 5.12: cała podróż z Mendozą do 9000 zł za parę (4500 zł/os.), z podręcznym. Bilet do Buenos liczymy razem z krajowymi 6 i 12.11, transferami i buforem. Dziś brak oferty w celu."
  },
  "buenos": {
-  "sprawdzono": "2026-12-19T17:52:00+01:00",
+  "sprawdzono": "2026-12-20T09:10:22+01:00",
   "oferty": [
    {
     "id": "bue-klm-20261219-1612",
@@ -2915,6 +2953,13 @@
   ],
   "mendoza": "Aerolíneas Plus za parę w obie strony z podatkami 474,36 USD (ok. 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. 6.11 do Mendozy z EZE 14:15-16:15 (AR1426) lub z AEP 19:05-21:05 (AR1400). W obu wariantach 12.11 AR1407 z Mendozy 11:35 do EZE 13:15. Bez wspólnej ochrony z lotami z Europy.",
   "kontrole": [
+   {
+    "linia": "ITA i Lufthansa 4.11 (KAYAK)",
+    "sprawdzono": "2026-12-20T09:10:22+01:00",
+    "status": "Trop 9 714 zł, niepotwierdzony u linii",
+    "wynik": "KAYAK 20.12: 9 714 zł za parę. WAW 4.11.2027 o 16:10 przez Rzym (4 h 05 min), EZE 5.11.2027 o 08:50. Powrót 13.11.2027 o 17:45 przez Frankfurt i Monachium, Warszawa 14.11.2027 o 22:30. Taryfy „Klasa ekonomiczna + Economy Light”, możliwe osobne bilety. Sam ITA z powrotem o 13:55 kosztuje 9 600 zł (powrót przed 16:00). Przylot 5.11.2027 wymaga dodatkowego noclegu. Z krajowymi z 19.12 ok. 11 681 zł.",
+    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-04/2027-11-13/2adults?sort=price_a"
+   },
    {
     "linia": "Qatar Airways 4.11",
     "sprawdzono": "2026-12-20T08:43:49+01:00",
