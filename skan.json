@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-20T11:53:45+01:00",
+ "sprawdzono": "2026-12-20T13:09:29+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-20",
@@ -73,7 +73,8 @@
   }
  ],
  "ceny": {
-  "opis": "Pierwszy odczyt API dla SFO jest jeszcze przed nami. Ceny u linii sprawdzamy osobno."
+  "opis": "Pierwszy odczyt API dla SFO jest jeszcze przed nami. Ceny u linii sprawdzamy osobno.",
+  "obaTerminyMiesiac": "2026-12"
  },
  "sondy": {},
  "zapytania": {},
