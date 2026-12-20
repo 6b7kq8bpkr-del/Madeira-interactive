@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-19",
- "status": "Stan na 19.12.2026. Qatar Airways pokazał 6 510 zł dla dwóch osób na 4.11. Brakuje potwierdzenia obu kierunków, godzin i kabinowego. Z Mendozą warunkowo od 8 476,60 zł, z dodatkowym noclegiem i taksówkami ok. 9 091-9 117 zł. Lufthansa przez Frankfurt pozwoliłaby na 28 h 30 min w Buenos, ale cena powrotu jest niepotwierdzona.",
+ "zaktualizowano": "2026-12-20",
+ "status": "Stan na 20.12.2026. Sprawdzenie Qatar Airways dla 4-13.11.2027. Kwota 6 510,42 zł za parę dotyczy tylko wylotu. Z powrotem 15 123,12 zł, z Mendozą, dodatkową nocą i taksówkami ok. 17 704-17 730 zł. Stopover wynosi 27 h 45 min, ale powrót do Warszawy wypada dopiero 16.11. Odrzucamy ten wariant.",
  "nastepny": "2026-12-20",
  "prog": 4500,
  "cel": 4500,
@@ -706,15 +706,34 @@
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
    "uwaga": "Air Canada wraca po terminie, KLM z Mendozą przekracza limit, a LOT i ITA bez potwierdzonego powrotu. Qatar 6 510 zł to wskazanie kalendarza 4.11, powrót LH przez Frankfurt sprawdzono oddzielnie w rozkładzie."
+  },
+  {
+   "data": "2026-12-20",
+   "zrodlo": "Qatar Airways • kontrola 4-13.11",
+   "faza": "Cała podróż: cel 4500 zł/os.",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak zgodnego biletu w tej kontroli"
+   },
+   "uwaga": "Qatar 15 123,12 zł za parę przed krajowymi. Stopover zachowany, ale Warszawa dopiero 16.11, najszybciej 15.11."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-20",
+   "typ": "Taryfa",
+   "kierunek": "neutralnie",
+   "waga": 3,
+   "opis": "Cena 6 510,42 zł obejmuje tylko wylot dwóch dorosłych w Economy Classic. Najtańszy powrót 13.11 w Economy Convenience kosztuje 8 612,70 zł. Razem 15 123,12 zł za parę z opłatami. Qatar pokazał w podsumowaniu 15 123 zł po zaokrągleniu. Wszystkie 11 wylotów 4.11 było przed 16:00. Żaden z 7 powrotów dla wybranego lotu nie docierał do Warszawy do 14.11.",
+   "url": "https://www.qatarairways.com/en-pl/homepage.html"
+  },
   {
    "data": "2026-12-19",
    "typ": "Kalendarz",
    "kierunek": "neutralnie",
    "waga": 3,
-   "opis": "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne.",
+   "opis": "Archiwum 19.12. Kalendarz Qatar wskazał 6 510 zł za parę. Kontrola 20.12 wykazała, że to cena samego wylotu.",
    "url": "https://www.qatarairways.com/en-pl/homepage.html"
   },
   {
@@ -1547,43 +1566,43 @@
   ]
  },
  "raport": {
-  "data": "2026-12-19",
-  "sprawdzono": "2026-12-19T18:15:05+01:00",
+  "data": "2026-12-20",
+  "sprawdzono": "2026-12-20T08:43:49+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "Qatar Airways 4.11 od 6 510 zł za parę w kalendarzu. Do sprawdzenia oba kierunki i stopover. Wstrzymujemy zakup.",
+  "werdykt": "Qatar 4.11 odpada. 6 510 zł tylko za wylot. Za parę w obie strony 15 123 zł, powrót po terminie.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Stan na 19.12.2026. Qatar Airways pokazał 6 510 zł dla dwóch osób na 4.11. Brakuje potwierdzenia obu kierunków, godzin i kabinowego. Z Mendozą warunkowo od 8 476,60 zł, z dodatkowym noclegiem i taksówkami ok. 9 091-9 117 zł. Lufthansa przez Frankfurt pozwoliłaby na 28 h 30 min w Buenos, ale cena powrotu jest niepotwierdzona.",
+  "stan": "Stan na 20.12.2026. Sprawdzenie Qatar Airways dla 4-13.11.2027. Kwota 6 510,42 zł za parę dotyczy tylko wylotu. Z powrotem 15 123,12 zł, z Mendozą, dodatkową nocą i taksówkami ok. 17 704-17 730 zł. Stopover wynosi 27 h 45 min, ale powrót do Warszawy wypada dopiero 16.11. Odrzucamy ten wariant.",
   "punkty": [
    [
-    "Qatar Airways 4.11 i 5.11",
-    "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne. Dla sąsiedniej daty 5.11 pokazano 12 334 zł."
+    "Qatar Airways 4.11 • cena w obie strony",
+    "Cena 6 510,42 zł obejmuje tylko wylot dwóch dorosłych w Economy Classic. Najtańszy powrót 13.11 w Economy Convenience kosztuje 8 612,70 zł. Razem 15 123,12 zł za parę z opłatami. Qatar pokazał w podsumowaniu 15 123 zł po zaokrągleniu. Wszystkie 11 wylotów 4.11 było przed 16:00. Żaden z 7 powrotów dla wybranego lotu nie docierał do Warszawy do 14.11."
    ],
    [
-    "Z Mendozą od 8 476,60 zł warunkowo",
-    "Jeśli 6 510 zł obejmuje oba kierunki i kabinowy, z Mendozą byłoby 8 476,60 zł. Z nocą 5-6.11 za ok. 490 zł zostaje 33,40 zł na dojazdy i dopłaty. Z taksówkami ok. 9 091-9 117 zł. Przy autobusie orientacyjnie 8 977-9 001 zł bez dojazdu z przystanku do hotelu. Potrzebne godziny kursów i cena pokoju. Noc 12-13.11 jest w budżecie pobytu."
+    "Z Mendozą i noclegiem ok. 17 704-17 730 zł",
+    "Bilety główne 15 123,12 zł + Aerolíneas Plus 1 966,60 zł (474,36 USD, odczyt 19.12 o 17:49) = 17 089,72 zł. Szacunkowo z pokojem w Monte Grande 490 zł i dwiema taksówkami 124-150 zł wychodzi 17 704-17 730 zł za parę. Bez opcjonalnych hoteli w trakcie powrotu. Noc 12-13.11 w Buenos jest już w budżecie pobytu. Osobne bilety krajowe bez wspólnej ochrony."
    ],
    [
-    "Powrót Lufthansą przez Frankfurt",
-    "Po AR1407 z Mendozy 12.11 o 11:35 do EZE o 13:15 zostaje 28 h 30 min w Buenos. Według rozkładu LH511 13.11 o 17:45 do Frankfurtu o 11:00 następnego dnia, potem 5 h przerwy i LH1346 o 16:00 do Warszawy o 17:40. Spełnia warunki czasowe. Nie potwierdzono miejsc na 13-14.11 ani ceny tego powrotu. Nie łączymy go z ceną Qatar ani LOT i ITA."
+    "Wylot przez Dohę i São Paulo",
+    "4.11 QR260 z Warszawy 14:40 do Dohy 22:10. Po 2 h 35 min QR785 o 00:45 do São Paulo 09:50. Po 3 h 10 min QR7259 (LATAM Brasil) o 13:00 do EZE 5.11 o 16:00. Łącznie 29 h 20 min. Wylot o 1 h 20 min za wcześnie. Do AR1426 z EZE 6.11 o 14:15 zostaje 22 h 15 min i dodatkowa noc. Przylot do Mendozy 16:15."
    ],
    [
-    "Lufthansa 4 i 5.11 z Mendozą",
-    "Wstępne kwoty z odczytu o 17:17 za parę, bez wyboru powrotu. LH1347 z WAW 18:35 do FRA 20:25, po 1 h 40 min LH510 o 22:05 do EZE o 07:55 następnego dnia. Wylot 4.11 za 12 619 zł, z Mendozą, noclegiem i taksówkami ok. 15 200-15 226 zł. Wylot 5.11 za 13 947 zł, z Mendozą ok. 15 914 zł i 6 h 20 min na przesiadkę. Formularz linii zablokowany."
+    "Stopover 27 h 45 min • powrót 16.11",
+    "12.11 AR1407 z Mendozy 11:35 do EZE 13:15. W Buenos zostaje 27 h 45 min. 13.11 QR8462 (LATAM Brasil) z EZE 17:00 do São Paulo 19:50. Po 16 h QR786 14.11 o 11:50 do Dohy 15.11 o 07:35. Po 19 h 05 min QR263 16.11 o 02:40 do Warszawy 06:40. Podróż trwa 57 h 40 min. Obie przesiadki przekraczają 10 h."
    ],
    [
-    "Osobne loty krajowe 6 i 12.11",
-    "Aerolíneas Plus z podatkami 474,36 USD za parę (1 966,60 zł, sprawdzone o 17:49). Po 8 kg kabinowego i 3 kg rzeczy osobistych. AR1426 z EZE 6.11 o 14:15 do MDZ 16:15 wymaga przylotu do 08:15. Przy przylocie 6.11 potrzeba 6-10 h. Alternatywny AR1400 z AEP 19:05-21:05 wymaga zmiany lotniska. Osobne bilety bez wzajemnej ochrony."
+    "Najszybszy powrót dopiero 15.11",
+    "Najszybszy powrót pokazany za ok. 11 415 zł za parę. Ten sam QR8462 o 17:00, potem 6 h 20 min w São Paulo. QR774 14.11 o 02:10 do Dohy 21:55. Po 4 h 45 min QR263 15.11 o 02:40 do Warszawy 06:40. Podróż trwa 33 h 40 min. Przylot dzień po terminie."
    ],
    [
-    "Pozostałe linie",
-    "TAP zablokował wybór 13.11 po obu wylotach. Aerolíneas nie pokazały WAW - EZE w obu terminach. LATAM, Air Europa, KLM i Air France zwróciły błędy. W odczycie o 16:12 KLM i Air France 5.11 kosztowały ok. 14 041 zł z Mendozą. Nie udało się odświeżyć tej ceny."
+    "Bagaż na osobę",
+    "Qatar na obu kierunkach pokazał na osobę 1 sztukę bagażu podręcznego do 7 kg i 2 sztuki rejestrowanego po 23 kg. Odcinki między São Paulo i Buenos obsługuje LATAM Brasil. Aerolíneas Plus obejmuje 8 kg podręcznego i przedmiot osobisty 3 kg na osobę. Rejestrowany na krajowych za dopłatą. Przy podróży z podręcznym przyjmujemy do 7 kg."
    ]
   ],
   "teraz": [
-   "Najpierw potwierdzić w Qatar Airways cenę obu kierunków, wylot 4.11 od 16:00, godziny, ochronę biletu i bagaż u wszystkich przewoźników.",
+   "Szukamy ceny w obie strony z podatkami i bagażem dla dwóch dorosłych. W Qatar Airways dodajemy osobno wycenione kierunki i sprawdzamy sumę przed danymi pasażerów.",
    "Wylot z EZE 13.11 od 16:00 po minimum 24 h w Buenos. Powrót do Warszawy do 14.11. Sprawdzić LH511 i LH1346 w jednej rezerwacji i ponownie wycenić krajowe."
   ],
   "tydzien": null,
@@ -1705,9 +1724,9 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-19T18:12:20+01:00",
+   "sprawdzono": "2026-12-20T08:43:49+01:00",
    "status": "częściowe",
-   "wynik": "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne.",
+   "wynik": "Kontrola tylko Qatar 4-13.11. Cena 6 510,42 zł obejmuje tylko wylot dwóch dorosłych w Economy Classic. Najtańszy powrót 13.11 w Economy Convenience kosztuje 8 612,70 zł. Razem 15 123,12 zł za parę z opłatami. Qatar pokazał w podsumowaniu 15 123 zł po zaokrągleniu. Wszystkie 11 wylotów 4.11 było przed 16:00. Żaden z 7 powrotów dla wybranego lotu nie docierał do Warszawy do 14.11.",
    "url": "https://www.qatarairways.com/en-pl/homepage.html"
   },
   {
@@ -2898,16 +2917,37 @@
   "kontrole": [
    {
     "linia": "Qatar Airways 4.11",
-    "sprawdzono": "2026-12-19T18:11:13+01:00",
-    "status": "6 510 zł w kalendarzu",
-    "wynik": "Kalendarz Qatar Airways 19.12 o 18:11 przy wyszukiwaniu WAW - EZE 4-13.11.2027 pokazał 6 510 zł z opłatami dla dwóch osób. Wybór lotów zakończył się błędem. Nie wiadomo, czy cena obejmuje oba kierunki. Godziny, stopover i taryfa niepotwierdzone. Na rejsach Qatar w Economy zwykle 7 kg (50 × 37 × 25 cm), u partnerów zasady mogą być inne. Jeśli 6 510 zł obejmuje oba kierunki i kabinowy, z Mendozą byłoby 8 476,60 zł. Z nocą 5-6.11 za ok. 490 zł zostaje 33,40 zł na dojazdy i dopłaty. Z taksówkami ok. 9 091-9 117 zł. Przy autobusie orientacyjnie 8 977-9 001 zł bez dojazdu z przystanku do hotelu. Potrzebne godziny kursów i cena pokoju. Noc 12-13.11 jest w budżecie pobytu.",
+    "sprawdzono": "2026-12-20T08:43:49+01:00",
+    "status": "Odrzucony • 15 123 zł w obie strony",
+    "wynik": "Cena 6 510,42 zł obejmuje tylko wylot dwóch dorosłych w Economy Classic. Najtańszy powrót 13.11 w Economy Convenience kosztuje 8 612,70 zł. Razem 15 123,12 zł za parę z opłatami. Qatar pokazał w podsumowaniu 15 123 zł po zaokrągleniu. Wszystkie 11 wylotów 4.11 było przed 16:00. Żaden z 7 powrotów dla wybranego lotu nie docierał do Warszawy do 14.11. Bilety główne 15 123,12 zł + Aerolíneas Plus 1 966,60 zł (474,36 USD, odczyt 19.12 o 17:49) = 17 089,72 zł. Szacunkowo z pokojem w Monte Grande 490 zł i dwiema taksówkami 124-150 zł wychodzi 17 704-17 730 zł za parę. Bez opcjonalnych hoteli w trakcie powrotu. Noc 12-13.11 w Buenos jest już w budżecie pobytu. Osobne bilety krajowe bez wspólnej ochrony.",
+    "url": "https://www.qatarairways.com/en-pl/homepage.html"
+   },
+   {
+    "linia": "Qatar • trasa i stopover",
+    "sprawdzono": "2026-12-20T08:43:49+01:00",
+    "status": "Przylot 16.11",
+    "wynik": "4.11 QR260 z Warszawy 14:40 do Dohy 22:10. Po 2 h 35 min QR785 o 00:45 do São Paulo 09:50. Po 3 h 10 min QR7259 (LATAM Brasil) o 13:00 do EZE 5.11 o 16:00. Łącznie 29 h 20 min. Wylot o 1 h 20 min za wcześnie. Do AR1426 z EZE 6.11 o 14:15 zostaje 22 h 15 min i dodatkowa noc. Przylot do Mendozy 16:15. 12.11 AR1407 z Mendozy 11:35 do EZE 13:15. W Buenos zostaje 27 h 45 min. 13.11 QR8462 (LATAM Brasil) z EZE 17:00 do São Paulo 19:50. Po 16 h QR786 14.11 o 11:50 do Dohy 15.11 o 07:35. Po 19 h 05 min QR263 16.11 o 02:40 do Warszawy 06:40. Podróż trwa 57 h 40 min. Obie przesiadki przekraczają 10 h.",
+    "url": "https://www.qatarairways.com/en-pl/homepage.html"
+   },
+   {
+    "linia": "Qatar • szybsza opcja",
+    "sprawdzono": "2026-12-20T08:43:49+01:00",
+    "status": "Przylot 15.11",
+    "wynik": "Najszybszy powrót pokazany za ok. 11 415 zł za parę. Ten sam QR8462 o 17:00, potem 6 h 20 min w São Paulo. QR774 14.11 o 02:10 do Dohy 21:55. Po 4 h 45 min QR263 15.11 o 02:40 do Warszawy 06:40. Podróż trwa 33 h 40 min. Przylot dzień po terminie.",
+    "url": "https://www.qatarairways.com/en-pl/homepage.html"
+   },
+   {
+    "linia": "Qatar • bagaż",
+    "sprawdzono": "2026-12-20T08:43:49+01:00",
+    "status": "Podręczny 7 kg",
+    "wynik": "Qatar na obu kierunkach pokazał na osobę 1 sztukę bagażu podręcznego do 7 kg i 2 sztuki rejestrowanego po 23 kg. Odcinki między São Paulo i Buenos obsługuje LATAM Brasil. Aerolíneas Plus obejmuje 8 kg podręcznego i przedmiot osobisty 3 kg na osobę. Rejestrowany na krajowych za dopłatą. Przy podróży z podręcznym przyjmujemy do 7 kg.",
     "url": "https://www.qatarairways.com/en-pl/homepage.html"
    },
    {
     "linia": "Qatar Airways 5.11",
     "sprawdzono": "2026-12-19T18:11:13+01:00",
     "status": "Tylko sąsiednia data",
-    "wynik": "Przy 5.11 widniało 12 334 zł na pasku sąsiednich dat w wyszukiwaniu 4-13.11. Przy założeniu ceny w obie strony i zgodnych godzin z Mendozą byłoby to ok. 14 301 zł przed dopłatami. To nie jest osobna wycena na 5-13.11.",
+    "wynik": "W poprzednim wyszukiwaniu 4-13.11 kalendarz wylotów pokazał przy 5.11 kwotę 12 334 zł dla pary. Nie obejmuje potwierdzonego powrotu. Brak odrębnej wyceny 5-13.11.",
     "url": "https://www.qatarairways.com/en-pl/homepage.html"
    },
    {
