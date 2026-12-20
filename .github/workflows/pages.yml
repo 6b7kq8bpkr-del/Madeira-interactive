@@ -27,6 +27,7 @@ jobs:
       - name: Oznacz wersję przesyłaną na Pages
         run: |
           printf '{"sha":"%s","przygotowano":"%s"}\n' "$GITHUB_SHA" "$(date -u +%FT%TZ)" > rocznica-2027/uco/wersja.json
+          cp rocznica-2027/uco/wersja.json rocznica-2027/sfo/wersja.json
       - uses: actions/configure-pages@v5
         with:
           enablement: true

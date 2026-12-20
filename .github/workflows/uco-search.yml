@@ -1,15 +1,8 @@
-name: Valle de Uco - wyszukiwarka okazji
+name: San Francisco - wyszukiwarka okazji
 on:
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/uco-search.yml'
-      - 'rocznica-2027/uco/tools/deal_finder.py'
-      - 'rocznica-2027/uco/tools/promo_rss.py'
-      - 'rocznica-2027/uco-src/data/wyszukiwarka.json'
 permissions:
   contents: write
 concurrency:
@@ -25,12 +18,13 @@ jobs:
         with:
           python-version: '3.12'
       - name: Testy skanera bez dostępu do cen
-        run: python3 -I -B rocznica-2027/uco-src/tests/test_deal_finder.py
+        run: python3 -I -B rocznica-2027/sfo/test_scan.py
       - name: Ostatni publiczny skan
         run: |
-          if git ls-remote --exit-code --heads origin uco-monitor-data > /dev/null; then
-            git fetch origin uco-monitor-data --depth=1
-            git show FETCH_HEAD:okazje.json > rocznica-2027/uco/okazje.json
+          branch=$(git ls-remote --heads origin sfo-monitor-data)
+          if [ -n "$branch" ]; then
+            git fetch origin sfo-monitor-data --depth=1
+            git show FETCH_HEAD:skan.json > rocznica-2027/sfo/skan.json
           fi
       - name: Przywrócenie licznika zapytań
         uses: actions/cache/restore@v4
@@ -38,10 +32,10 @@ jobs:
           path: .uco-private/quota.json
           key: uco-quota-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: uco-quota-
-      - name: Promocje i oszczędny skan Buenos
+      - name: Promocje i oszczędny skan San Francisco
         env:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
-        run: python3 -I -B rocznica-2027/uco/tools/deal_finder.py --state .uco-private/quota.json
+        run: python3 -I -B rocznica-2027/sfo/scan.py --state .uco-private/quota.json
       - name: Zachowanie zużycia także po przerwaniu
         if: always()
         uses: actions/cache/save@v4
@@ -49,16 +43,17 @@ jobs:
           path: .uco-private/quota.json
           key: uco-quota-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Kontrola publicznego wyniku
-        run: python3 -I -B rocznica-2027/uco-src/tests/check_finder_output.py
+        run: python3 -I -B rocznica-2027/sfo/scan.py --check
       - name: Publikacja tylko danych wyszukiwarki
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          blob=$(git hash-object -w rocznica-2027/uco/okazje.json)
-          tree=$(printf '100644 blob %s\tokazje.json\n' "$blob" | git mktree)
+          blob=$(git hash-object -w rocznica-2027/sfo/skan.json)
+          tree=$(printf '100644 blob %s\tskan.json\n' "$blob" | git mktree)
           parent=''
-          if git ls-remote --exit-code --heads origin uco-monitor-data > /dev/null; then
-            git fetch origin uco-monitor-data --depth=1
+          branch=$(git ls-remote --heads origin sfo-monitor-data)
+          if [ -n "$branch" ]; then
+            git fetch origin sfo-monitor-data --depth=1
             parent=$(git rev-parse FETCH_HEAD)
           fi
           if [ -n "$parent" ]; then
@@ -66,4 +61,4 @@ jobs:
           else
             commit=$(git commit-tree "$tree" -m 'Uruchom publiczny skaner okazji lotniczych')
           fi
-          git push origin "$commit:refs/heads/uco-monitor-data"
+          git push origin "$commit:refs/heads/sfo-monitor-data"

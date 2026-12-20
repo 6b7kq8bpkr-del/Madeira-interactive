@@ -1,0 +1,124 @@
+{
+  "profil": "waw-sfo-2027-v1",
+  "sprawdzono": "2026-12-20T11:57:00+01:00",
+  "oferty": [
+    {
+      "linia": "SAS",
+      "taryfa": "Economy Light",
+      "cena": 7787.44,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-20T11:57:00+01:00",
+      "jedenBilet": true,
+      "kabina": "8 kg, 55 × 40 × 23 cm i torba pod fotel na osobę. Bez rejestrowanego.",
+      "wylot": [
+        "2027-11-05T10:15",
+        "2027-11-05T17:10",
+        [
+          [
+            "CPH",
+            140
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T18:05",
+        "2027-11-14T19:05",
+        [
+          [
+            "CPH",
+            250
+          ]
+        ]
+      ],
+      "uwaga": "SK752 i SK935 przez Kopenhagę. Powrót SK936 i SK2751. Jeden bilet na osobę, podatki i opłaty w cenie.",
+      "url": "https://www.flysas.com/pl-en"
+    },
+    {
+      "linia": "Lufthansa",
+      "taryfa": "Economy Light",
+      "cena": 8307,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-20T11:03:00+01:00",
+      "jedenBilet": true,
+      "kabina": "8 kg, 55 × 40 × 23 cm i przedmiot osobisty na osobę",
+      "wylot": [
+        "2027-11-05T06:25",
+        "2027-11-05T13:35",
+        [
+          [
+            "FRA",
+            115
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T19:25",
+        "2027-11-14T18:55",
+        [
+          [
+            "ZRH",
+            90
+          ]
+        ]
+      ],
+      "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
+    },
+    {
+      "linia": "LOT",
+      "taryfa": "Economy Standard",
+      "cena": 11300.36,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-20T11:54:00+01:00",
+      "jedenBilet": true,
+      "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
+      "wylot": [
+        "2027-11-04T16:55",
+        "2027-11-05T09:20",
+        [
+          [
+            "JFK",
+            505
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T18:50",
+        "2027-11-14T18:55",
+        [
+          [
+            "LAX",
+            105
+          ]
+        ]
+      ],
+      "uwaga": "Noc w JFK, zmiana terminali T1 na T5. Na powrocie w LAX przejście z T6 do B. Ewentualny hotel poza ceną.",
+      "url": "https://www.lot.com/pl/pl"
+    }
+  ],
+  "kontrole": [
+    {
+      "zrodlo": "KAYAK / SAS",
+      "opis": "5.11 od 7612 zł przez pośrednika. W SAS potwierdzono 7787,44 zł. Różnica to 175,44 zł za parę. Warunki sprzedaży pośrednika wymagają sprawdzenia.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=bestflight_a"
+    },
+    {
+      "zrodlo": "LOT",
+      "opis": "5.11 od 9482,36 zł za parę w Economy Standard z podręcznym 8 kg i rejestrowanym 23 kg na osobę. Brak potwierdzenia czasu obu przesiadek.",
+      "url": "https://www.lot.com/pl/pl"
+    },
+    {
+      "zrodlo": "Odrzucony · SAS",
+      "opis": "4.11 o 19:45 od 7619 zł za parę. Przesiadka w Kopenhadze trwa 16 godz. 50 min. Ten sam lot do SFO można złapać wylatując 5.11.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=bestflight_a"
+    }
+  ],
+  "historia": [
+    {
+      "data": "2026-12-20",
+      "cena": 7787.44
+    }
+  ]
+}

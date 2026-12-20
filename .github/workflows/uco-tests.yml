@@ -1,7 +1,8 @@
-name: Valle de Uco – testy
+name: Loty i archiwum - testy
 on:
   pull_request:
     paths:
+      - 'rocznica-2027/sfo/**'
       - 'rocznica-2027/uco/**'
       - 'rocznica-2027/uco-src/**'
       - 'api/uco-ankieta.js'
@@ -34,6 +35,9 @@ jobs:
           cache-dependency-path: rocznica-2027/uco-src/tests/package-lock.json
       - name: Reguły ofert i radar (bez sieci)
         run: |
+          python3 -I -B ../sfo/test_scan.py
+          python3 -I -B ../sfo/scan.py --check
+          node --check ../sfo/app.js
           python3 -I tests/test_promo_rss.py
           python3 -I -B tests/test_deal_finder.py
           python3 -I -B tests/check_finder_output.py
@@ -46,7 +50,7 @@ jobs:
         run: npm ci && npx playwright install --with-deps chromium
       - name: Testy w przeglądarce
         working-directory: rocznica-2027/uco-src/tests
-        run: node smoke.mjs
+        run: node sfo.mjs && node smoke.mjs
       - name: Zrzuty ekranu z błędów
         if: failure()
         uses: actions/upload-artifact@v4

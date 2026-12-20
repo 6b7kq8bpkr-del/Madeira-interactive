@@ -1,0 +1,26 @@
+<svg viewBox="0 0 850 260" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b2d8e6"/><stop offset=".76" stop-color="#ffe4ba"/></linearGradient>
+<linearGradient id="fog"><stop stop-color="#e4eef0"/><stop offset=".42" stop-color="#e4eef0" stop-opacity="0"/></linearGradient>
+<pattern id="wire" width="13" height="180" patternUnits="userSpaceOnUse"><path d="M1 0v180" stroke="#b84229" stroke-width="1"/></pattern>
+<g id="tower" fill="#c74425">
+<path d="M0 204 4 2h10l4 202zm34 0L38 2h10l4 202z"/>
+<path d="M10 15h34v12H10zm0 30h34v12H10zm0 36h34v13H10zm0 39h34v14H10zm0 40h34v14H10z"/>
+<path d="M0 204 4 2h4L5 204zm34 0L38 2h4l-3 202z" fill="#ed6a3c"/>
+<path d="M-5 201h62v11H-5" fill="#304e59"/></g></defs>
+<path fill="url(#sky)" d="M0 0h850v260H0z"/>
+<circle cx="630" cy="93" r="48" fill="#fff3cd"/>
+<path fill="#fff" opacity=".48" d="M240 57h150l-64-6-38 2zm391 21h205l-86-8-28 3-37-4zM390 103h151l-66-7z"/>
+<path fill="#99b7be" d="m0 147 187-38 51 24 70-12 38 14 29-8 51 17 95-22 115 30 80-36 59 17 75-38v114H0"/>
+<path fill="#5a8897" d="m0 189 149-31 63 13 59-15 80 13 45-7 117 29 136-25 73-25 32 7 96-36v95H0"/>
+<path fill="#388397" d="M0 195h850v65H0z"/>
+<path stroke="#b4dae0" stroke-width="2" d="M240 218h82m30-13h102m186 8h90m-21 25h125m-440-10h104m120 20h60m-390-5h78m185-10h38"/>
+<path d="M106 173Q253 158 324 81Q449 200 567 15Q684 151 870 140L870 135 106 183" fill="url(#wire)"/>
+<path d="M106 173Q253 158 324 81Q449 200 567 15Q684 151 870 140" fill="none" stroke="#c74425" stroke-width="4"/>
+<path d="M80 179 850 128v13L80 183" fill="#9d3927"/>
+<path stroke="#ed6841" stroke-width="4" d="M80 179 850 128"/>
+<use href="#tower" transform="translate(308 79) scale(.57)"/><use href="#tower" transform="translate(541 12)"/>
+<path fill="#164758" d="m850 151-50 13-38 26-61 8-53 22h202"/>
+<path fill="#fff4dd" d="M422 222h22l-5 5h-13zm11-2v-23l-10 23zm2 0v-16l8 16z"/>
+<path d="M402 46q7-3 10 2 4-6 10-5m33 18q6-3 8 2 5-6 10-4" fill="none" stroke="#305565" stroke-width="2"/>
+<path fill="url(#fog)" d="M0 0h850v260H0z"/></svg>

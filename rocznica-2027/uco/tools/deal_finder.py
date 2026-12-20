@@ -300,6 +300,14 @@ def parameters(query, rules):
            'travel_class': 1, 'stops': 3, 'bags': 2, 'deep_search': 'true', 'show_hidden': 'true', 'sort_by': 2}
     if query.get('linie'):
         out['include_airlines'] = query['linie']
+    if query.get('scenariusz') == 'sfo':
+        out.update(type=1, departure_id=legs[0]['z'], arrival_id=legs[0]['do'],
+                   outbound_date=legs[0]['data'], return_date=legs[1]['data'],
+                   max_duration=rules['max_podroz_h']*60,
+                   layover_duration=f"{rules['minMinuty']},{rules['maxMinuty']}")
+        if legs[0]['od']:
+            out['outbound_times'] = f"{legs[0]['od']},23"
+        return out
     if query.get('scenariusz') == 'buenos':
         wide = rules['szukanie']
         # Noc 5/6.11 jest dopuszczalna. Filtr godzin nie rozróżnia dat przylotu.
@@ -363,6 +371,13 @@ def usable(choice, expected, rules):
         wide = rules.get('szukanie', {})
         if expected['z'] == 'WAW' and expected['data'] == rules['wylotAlternatywny'] and begin.hour < wide.get('wylot4Od', 20):
             return False
+        if 'SFO' in (expected['z'], expected['do']):
+            if begin.hour < expected.get('od', 0) or separate_ticket(choice):
+                return False
+            if end.date() < begin.date() or end.date() > begin.date()+dt.timedelta(days=1):
+                return False
+            if any(separate_ticket(f) for f in legs):
+                return False
         if expected['do'] == 'MDZ' and end.date().isoformat() != rules['mendoza']:
             return False
         if expected['z'] == 'WAW' and expected['do'] in ('EZE', 'AEP', 'BUE'):
@@ -686,10 +701,11 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     Sonda nigdy nie trafia do listy kompletnych wycen ani potwierdzonych ofert.
     """
     limits = config['serpapi']
-    rules = dict(program['loty']['monitoring']['reguly'], **program['loty']['monitoring']['buenos'])
+    scenario = config.get('profilSkanu', 'buenos')
+    rules = dict(program['loty']['monitoring']['reguly'], **program['loty']['monitoring'][scenario])
     state.setdefault('sondy', {})
     migrate_empty_pause(state)
-    plan = [q for q in state['plan'] if q['scenariusz'] == 'buenos']
+    plan = [q for q in state['plan'] if q['scenariusz'] == scenario]
     for q in state['plan']:
         if q not in plan:
             q['manualOnly'] = True
@@ -735,7 +751,7 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     elif not quota.available():
         state['ceny'].update(status='limit', opis='Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.')
     else:
-        state['ceny'].update(status='aktywny', opis='Oszczędny skan Buenos; wynik wymaga potwierdzenia u linii.', ostatniaProba=now.isoformat())
+        state['ceny'].update(status='aktywny', opis='Oszczędny skan lotów; wynik wymaga potwierdzenia u linii.', ostatniaProba=now.isoformat())
         state['ceny'].pop('ponowPo', None)
 
         def checkpoint():
