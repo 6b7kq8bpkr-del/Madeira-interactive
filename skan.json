@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-21T06:34:51+01:00",
+ "sprawdzono": "2026-12-21T16:11:07+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-21",
@@ -65,6 +65,12 @@
   "Fly4free.pl - Kalifornia": true
  },
  "tropy": [
+  {
+   "zrodlo": "Fly4free.com",
+   "tytul": "SUMMER ☀️ 🏄  Cheap flights from Dusseldorf to San Francisco for €391",
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e391/",
+   "data": "2026-12-21"
+  },
   {
    "zrodlo": "Fly4free.pl - Kalifornia",
    "tytul": "Rodzinny wypad do Kalifornii za 2607 PLN 🌤️😎 Loty, 7 noclegów i wynajem auta",
