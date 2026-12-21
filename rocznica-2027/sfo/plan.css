@@ -159,3 +159,28 @@ fieldset input:focus-visible+span{outline:2px solid #ba4b31;outline-offset:2px}
   #days summary,#days p,#days small{font-size:12px;line-height:1.42}
   #days .agenda p{margin-bottom:7px}
 }
+.triple{grid-template-columns:repeat(3,minmax(0,1fr))}
+.triple span{padding:9px 1px;font-size:13px}
+#headroom{color:var(--teal)}
+#headroom.over{color:var(--clay)}
+#balance{margin-top:8px;color:#e3f3ed;font-size:14px}
+#scenarios{margin-top:14px;font-size:13px}
+#scenarios .row{padding:5px 0;gap:4px;flex-wrap:wrap}
+#scenarios .active{color:#ffe3b5;font-weight:650}
+#scenarios b{white-space:nowrap}
+#stays article{min-width:0}
+#stays .row{flex-wrap:wrap;gap:3px}
+#stays .rates{margin-top:12px;font-size:14px}
+.rates select,.rates input{display:block;width:100%;margin:4px 0 8px;padding:8px;border:1px solid #c9d6d5;border-radius:7px;background:white}
+#podroz input:invalid{border-color:var(--clay)}
+@media(max-width:390px){.triple span{font-size:12px}}
+@media print{
+  .rates,.trip-intro a{display:none}
+  #balance,#scenarios .active{color:inherit}
+  #scenarios .row{padding:0}
+}
+@media print{
+  #przed{break-before:auto}
+  #przed h2{break-after:avoid}
+  #scenarios .row{display:flex;justify-content:space-between}
+}
