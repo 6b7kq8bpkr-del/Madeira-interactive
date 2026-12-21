@@ -11,7 +11,7 @@ function routeMap(wine,rain,friendLast){
     '<g class="points">'+stops+'<path class="coast" d="M137 204 Q153 179 110 174 L85 146 99 118'+(friendLast?' L92 88':'')+'"/>'+
     (rain?'<path class="road" d="M137 204L144 185"/>':'<path class="road" d="M137 204 L156 239"/>')+
     '<circle cx="92" cy="88" r="5"/><circle cx="99" cy="118" r="5"/><circle cx="137" cy="204" r="6"/><circle cx="110" cy="174" r="3"/>'+
-    '<text x="83" y="65">San Francisco</text><text x="108" y="124">Millbrae</text><text x="36" y="176" class="minor">Santa Cruz</text><text x="148" y="209">Carmel</text>'+
+    '<text x="83" y="65">San Francisco</text><text x="108" y="124">'+(friendLast?'SFO':'Millbrae')+'</text><text x="36" y="176" class="minor">Santa Cruz</text><text x="148" y="209">Carmel</text>'+
     (rain?'<text x="153" y="186">Monterey</text>':'<text x="167" y="242">Big Sur</text>')+
     '<text class="sea" x="22" y="228">Pacyfik</text></g></svg>';
 }
@@ -46,16 +46,16 @@ function showTrip(profile,best){
       <label><input type="radio" name="coast" value="big" checked><span>Big Sur</span></label>
       <label><input type="radio" name="coast" value="aquarium"><span>Monterey</span></label></fieldset>
     <fieldset><legend>12-13.11 · Ostatnia noc</legend>
-      <label><input type="radio" name="last" value="air" checked><span>Millbrae</span></label>
-      <label><input type="radio" name="last" value="friend"><span>U koleżanki</span></label></fieldset>
-    <p id="lastInfo" class="muted"></p><p id="switchInfo" class="muted"></p><p class="muted">Wybór zmienia trasę, noclegi i budżet do odświeżenia strony.</p>
+      <label><input type="radio" name="last" value="friend" checked><span>U koleżanki</span></label>
+      <label><input type="radio" name="last" value="air"><span>Hotel w Millbrae</span></label></fieldset>
+    <p id="lastInfo" aria-live="polite"></p><p id="switchInfo" class="muted"></p><p class="muted">Wybór zmienia trasę, noclegi i budżet do odświeżenia strony.</p>
     </div></div>
     <div class="anniversary"><p class="label">Środa · 10 listopada</p><h3>20. rocznica nad oceanem</h3><p>Cyprysy w Point Lobos, wino w Carmel i kolacja w Casanovie. Po lunchu już bez samochodu.</p><button id="goAnniversary">Zobacz dzień rocznicy →</button></div>
     </aside></div></section>
     <section id="noclegi"><h2>Noclegi dla dwojga</h2>
-    <p>5-7.11 nocujecie u koleżanki bez opłat. Ceny hoteli dotyczą całego pobytu dla pary. W trivago 21.12.2026 wybrane oferty miały oznaczenie bezpłatnej anulacji. Termin i zasady wymagają potwierdzenia u sprzedawcy. Bez rezerwacji.</p>
+    <p id="stayPlan"></p>
     <div id="stays"></div>
-    <p class="muted">Ceny dotyczą wskazanych sprzedawców. Linki prowadzą do informacji o hotelach. Przed zakupem sprawdźcie końcową sumę z podatkami, opłatami obiektu, terminem anulowania i kategorią pokoju.</p></section>
+    <p class="muted">Ceny z trivago z 21.12.2026 za cały pobyt dla dwojga. Hotele nie są zarezerwowane. Linki prowadzą do stron hoteli. U wskazanego sprzedawcy potwierdźcie kwotę z podatkami i opłatami, kategorię pokoju oraz termin bezpłatnej anulacji.</p></section>
     <section id="budzet"><h2>Budżet na dwie osoby</h2>
     <div class="trip-grid"><div class="ledger"><div id="ledger"></div></div>
     <aside class="budget-settings">
@@ -80,16 +80,16 @@ function showTrip(profile,best){
     </aside></div></section>
     <section id="przed"><h2>Co ustalić przed wyjazdem</h2><div class="prep">
       <article><h3>Samochód od znajomej</h3><p>Odbiór 7.11 rano w San Francisco, <span id="carReturn"></span> Sprawdźcie, czy polisa obejmuje oboje kierowców, szkody i pomoc drogową. Ustalcie rozliczenie paliwa oraz opłat z tablic rejestracyjnych.</p></article>
-      <article><h3>Rezerwacje</h3><p>Najpierw elastyczne noclegi w Carmel i pod Yosemite. Zapiszcie daty bezkosztowej anulacji. Kiedy ruszą rezerwacje na 10.11, poproście o stolik w Casanovie. Przed wylotem sprawdźcie paszporty i ${linkOut('ESTA','https://esta.cbp.dhs.gov/')} lub wizy.</p></article>
+      <article><h3>Rezerwacje</h3><p>Najpierw noclegi z możliwością bezpłatnego odwołania w Carmel i <span id="secondStay"></span>. Zapiszcie daty bezkosztowej anulacji. Kiedy ruszą rezerwacje na 10.11, poproście o stolik w Casanovie. Przed wylotem sprawdźcie paszporty i ${linkOut('ESTA','https://esta.cbp.dhs.gov/')} lub wizy.</p></article>
       <article><h3>Pogoda i drogi</h3><p>Przed terminem anulowania noclegów, dwa dni przed wyjazdem i rano sprawdźcie ${linkOut('Yosemite','https://www.nps.gov/yose/planyourvisit/conditions.htm')} i ${linkOut('Caltrans','https://quickmap.dot.ca.gov/')}. Bez odpowiednich łańcuchów przy ryzyku śniegu wybierzcie Sonomę. Przy zamknięciu CA-1 sprawdźcie też dojazd w okolice SFO.</p></article>
     </div></section>`;
   const selected=name=>root.querySelector('input[name="'+name+'"]:checked').value;
   const amount=val=>money(Math.round(val*100)/100);
-  function simulate(){
+  function simulate(friendLast=selected('last')==='friend'){
     const variant=byId('flightCost').value;
     const flight=variant==='current'&&state.best?state.best.cena:variant==='goal'?profile.cel:profile.limit;
     const input=byId('usd');
-    return California.calculate({wine:selected('mountain')==='so',rain:selected('coast')==='aquarium',friendLast:selected('last')==='friend',
+    return California.calculate({wine:selected('mountain')==='so',rain:selected('coast')==='aquarium',friendLast,
       rate:input.validity.valid&&input.valueAsNumber?input.valueAsNumber:4.2,esta:byId('esta').checked,
       flight,rental:profile.transport.wynajemPLN});
   }
@@ -98,7 +98,11 @@ function showTrip(profile,best){
     select.innerHTML='<option value="limit">Limit · '+money(profile.limit)+'</option><option value="goal">Cel · '+money(profile.cel)+'</option>'+
       (state.best?'<option value="current">U linii · '+money(state.best.cena)+'</option>':'');
     if([...select.options].some(o=>o.value===last)) select.value=last;
-    const {costs,ground,reserve,total}=simulate();
+    const friendLast=selected('last')==='friend';
+    const {costs,ground,reserve,total}=simulate(friendLast);
+    const alternative=simulate(!friendLast);
+    const extra=Math.round((friendLast?1:-1)*(alternative.total-total));
+    byId('lastInfo').textContent=(friendLast?'Hotel w Millbrae':'Wybrany hotel')+' zwiększa budżet o '+money(extra)+' względem noclegu u koleżanki. Różnica uwzględnia przejazdy, śniadanie i rezerwę.';
     const flight=amount(total-ground-reserve);
     byId('bestTop').textContent=state.best?money(state.best.cena)+' ↗':'Zobacz loty';
     byId('roomTotal').textContent=money(costs[0].pln);
@@ -122,11 +126,12 @@ function showTrip(profile,best){
   function draw(){
     const expanded=new Set([...root.querySelectorAll('#days details[open]')].map(x=>x.id));
     if(!byId('day5'))expanded.add('day5');
-    const {days,bases,km}=simulate();
+    const {days,bases,nights,paidNights,km,costs}=simulate();
     const wine=selected('mountain')==='so',rain=selected('coast')==='aquarium';
     const friendLast=selected('last')==='friend';
-    byId('stayLabel').textContent=friendLast?'8 nocy · 5 płatnych':'8 nocy · 6 płatnych';
-    byId('lastInfo').textContent=friendLast?'Potwierdźcie dodatkową noc w SF i piątkowy zwrot auta. Wliczono droższy transfer na lotnisko.':'Dwie pierwsze noce u koleżanki. Na ostatnią noc proponuję hotel przy lotnisku.';
+    byId('stayLabel').textContent=nights+' nocy · '+paidNights+' płatnych';
+    byId('stayPlan').textContent='U koleżanki w San Francisco bez opłat od 5 do 7 listopada'+(friendLast?' i z 12 na 13 listopada.':'. Ostatnią noc spędzacie w hotelu przy lotnisku.')+' Za '+paidNights+' nocy w hotelach zapłacicie łącznie ok. '+money(costs[0].pln)+'.';
+    byId('secondStay').textContent=wine?'w Sonomie':'pod Yosemite';
     byId('carReturn').textContent=friendLast?'zwrot 12.11 po południu w mieście do uzgodnienia.':'zwrot 13.11 w Millbrae do uzgodnienia.';
     byId('routeKm').textContent='ok. '+km.toLocaleString('pl-PL')+' km';
     byId('scheme').innerHTML=routeMap(wine,rain,friendLast);

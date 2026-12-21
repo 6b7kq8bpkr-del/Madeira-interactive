@@ -4,7 +4,7 @@
 const California = (() => {
   const hotel = {
     sf: ['San Francisco','U koleżanki',0,'Nocleg prywatny','Dwie noce. Po przylocie przejazd pod uzgodniony adres. Mapy wskazują tylko miasto. Samochód przyda się od niedzieli rano.',null,'San Francisco, CA'],
-    last: ['San Francisco','U koleżanki',0,'Wariant do uzgodnienia','Dodatkowa noc po powrocie z Carmel. Ustalcie wcześniej, czy możecie zostać także z 12 na 13 listopada i w piątek oddać auto.',null,'San Francisco, CA'],
+    last: ['San Francisco','U koleżanki',0,'Nocleg prywatny','Po powrocie z Carmel planujemy jeszcze jedną noc u koleżanki. Ustalcie godzinę przekazania auta w piątek i dojazd na SFO w sobotę.',null,'San Francisco, CA'],
     yo: ['El Portal','Yosemite View Lodge',1397,'Trip.com','Bez śniadania. Parking i aneks kuchenny pozwolą rano szybko ruszyć do doliny. Pokój nad rzeką wyłącznie po potwierdzeniu kategorii. Sprawdźcie warunki zwrotu u sprzedawcy. Bezpośrednio u hotelu nawet wczesne anulowanie kosztuje 15 USD.','https://yosemiteresorts.com/yosemite-view-lodge/','Yosemite View Lodge, El Portal, CA'],
     so: ['Sonoma','Inn at Sonoma',2070,'Booking.com','Oferta bez śniadania według sprzedawcy. Blisko Sonoma Plaza, na miejscu parking. Sprawdźcie, co obejmuje wybrana taryfa.','https://www.innatsonoma.com/experience','Inn at Sonoma, CA'],
     ca: ['Carmel-by-the-Sea','Coachman’s Inn',3480,'Booking.com','Śniadanie oraz popołudniowe wino i przekąski w cenie. Kameralny hotel w centrum, do restauracji i na plażę pójdziecie pieszo. Parking do wyczerpania miejsc. Poproście o cichy pokój z kominkiem i cenę ewentualnej dopłaty.','https://www.coachmansinn.com/experience/','Coachmans Inn, Carmel-by-the-Sea, CA'],
@@ -79,23 +79,25 @@ const California = (() => {
     tip:'W kalkulacji przyjęto bieżącą cenę 65 USD od osoby. Potwierdźcie godziny i bilety, kiedy otworzy się sprzedaż na listopad 2027.',
     refs:[['Monterey Bay Aquarium','https://www.montereybayaquarium.org/visit/admission-tickets/']]};
   const lastNight=[
-    {...route[7],base:'last',km:200,time:'4-5 godz.',
+    {...route[7],title:'Z Santa Cruz przez Pigeon Point do San Francisco',base:'last',km:200,time:'4-5 godz.',
       path:[hotel.ca[6],'Natural Bridges State Beach','Pigeon Point Light Station State Historic Park','Half Moon Bay, CA',hotel.last[6]],
-      steps:[route[7].steps[0],['11:30','Przystanek przy Pigeon Point i lunch w Half Moon Bay. Sprawdźcie ruch na dojeździe do San Francisco.'],['16:00','Powrót do koleżanki. Po zatankowaniu oddajcie auto, rozliczcie opłaty drogowe i zaplanujcie dojazd na lotnisko.']]},
+      steps:[route[7].steps[0],['11:30','Przystanek przy Pigeon Point i lunch w Half Moon Bay. Przy złej pogodzie omińcie wybrzeże i wróćcie do San Francisco drogą US-101.'],['16:00','Powrót do koleżanki. Zatankujcie i oddajcie auto o uzgodnionej godzinie. Ustalcie rozliczenie opłat drogowych i dojazd na lotnisko.']]},
     {...route[8],km:0,time:'Transfer 45-90 min',food:115,path:[hotel.last[6],'San Francisco International Airport'],
       steps:[['09:00','Śniadanie z koleżanką, krótki spacer w okolicy i pakowanie.'],['12:30','Po wczesnym lunchu zamówcie przejazd na SFO. Sprawdźcie przewidywany czas dojazdu z domu.'],route[8].steps[2]],
-      tip:'Na lot o 15:10 ruszcie około 10:00 lub wcześniej. Na SFO zaplanujcie minimum 3 godz. przed odlotem.'}
+      tip:'Podane godziny dotyczą lotu SAS o 18:05. Przy wcześniejszym wylocie przesuńcie transfer tak, by mieć na SFO co najmniej 3 godziny przed odlotem.'}
   ];
-  function calculate({wine=false,rain=false,friendLast=false,rate=4.2,esta=true,flight,rental=0}){
+  function calculate({wine=false,rain=false,friendLast=true,rate=4.2,esta=true,flight,rental=0}){
     const days=route.map(x=>friendLast&&[12,13].includes(x.d)?lastNight[x.d-12]:wine&&x.d>=7&&x.d<=9?sonoma[x.d-7]:rain&&x.d===11?aquarium:x);
     const bases=[...new Set(days.map(x=>x.base).filter(Boolean))].map(id=>{
       const dates=days.filter(x=>x.base===id).map(x=>x.d);
       const [city,name,price,seller,food,url]=hotel[id];
       return {id,city,name,price,seller,food,url,start:dates[0],end:dates.at(-1)+1,nights:dates.length};
     });
+    const nights=bases.reduce((sum,b)=>sum+b.nights,0);
+    const paidNights=bases.filter(b=>b.price>0).reduce((sum,b)=>sum+b.nights,0);
     const km=days.reduce((a,b)=>a+b.km,0);
     const costs=[
-      ['Noclegi',bases.reduce((a,b)=>a+b.price,0),'PLN',friendLast?'3 noce u koleżanki i 5 płatnych.':'2 noce u koleżanki i 6 płatnych.'],
+      ['Noclegi',bases.reduce((a,b)=>a+b.price,0),'PLN',(nights-paidNights)+' noce u koleżanki i '+paidNights+' płatnych.'],
       ['Wynajem samochodu',rental,'PLN','Zakładamy użyczenie przez znajomą.'],
       ['Paliwo',Math.ceil(km*0.09/3.785*5.5),'USD',km+' km, spalanie 9 l/100 km i 5,50 USD za galon.'],
       ['Parkingi i opłaty drogowe',85,'USD','Zapas na parkingi poza hotelami i opłaty naliczone właścicielce.'],
@@ -110,7 +112,7 @@ const California = (() => {
     ].map(([label,amount,unit,desc])=>({label,amount,unit,desc,pln:Math.round(amount*(unit==='USD'?rate:1))}));
     const ground=costs.reduce((sum,c)=>sum+c.pln,0);
     const reserve=Math.ceil(ground*.1);
-    return {days,bases,km,costs,ground,reserve,total:ground+reserve+flight};
+    return {days,bases,nights,paidNights,km,costs,ground,reserve,total:ground+reserve+flight};
   }
   return {calculate,hotel};
 })();
