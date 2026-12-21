@@ -2621,9 +2621,9 @@
   "_opis": "Limit lotów za osobę to cena okazji. Obejmuje wszystkie odcinki, podręczny, podatki i koszty wymuszone rozbiciem. Bez automatycznego zakupu.",
   "kursy": {
    "EUR": 4.45,
-   "USD": 4.12,
-   "data": "2026-12-04",
-   "zrodlo": "NBP, tabela 236/A/NBP/2026",
+   "USD": 4.15,
+   "data": "2026-12-18",
+   "zrodlo": "NBP, tabela 246/A/NBP/2026",
    "baza_kosztow": 3.7,
    "_opis": "USD to jedyne źródło kursu dla budżetu: noclegi i bus (ceny w USD) oraz koszty na miejscu. Kwoty zł w days[].cost, hotels[].budget.jedzenie/wycieczki_bilety i upgrade.opcje[].zl są zapisane po kursie baza_kosztow – build.py przelicza je na USD przy budowaniu; kwoty w opisach to znaczniki w nawiasach klamrowych (lista w build.py)."
   },

@@ -1,7 +1,7 @@
 {
- "zaktualizowano": "2026-12-20",
- "status": "Stan na 20.12.2026. Najtańszy bilet Warszawa - Buenos - Warszawa z dopuszczalnymi godzinami to dziś ok. 9 714 zł za parę (wylot 4.11.2027, KAYAK, bez potwierdzenia u linii), z lotami do Mendozy ok. 11 681 zł. Cena 6 510 zł w Qatar Airways nie obejmuje powrotu: w obie strony to 15 123 zł, a Warszawa dopiero 15-16.11.2027. Limit 9 000 zł za parę pozostaje przekroczony.",
- "nastepny": "2026-12-21",
+ "zaktualizowano": "2026-12-21",
+ "status": "Stan na 21.12.2026: nie kupujemy. Najtańszy bilet Warszawa - Buenos - Warszawa z dopuszczalnymi godzinami to ok. 9 751 zł za parę (wylot 4.11.2027, KAYAK, bez potwierdzenia u linii), z lotami do Mendozy ok. 11 718 zł. KLM potwierdzony u linii podrożał do 12 286 zł (wylot 5.11.2027), z krajowymi 14 253 zł. Loty krajowe Aerolíneas bez zmian, 474,36 USD za parę. Limit 9 000 zł za parę pozostaje przekroczony, promocji na listopad 2027 nie ma.",
+ "nastepny": "2026-12-22",
  "prog": 4500,
  "cel": 4500,
  "serie": [
@@ -728,9 +728,28 @@
     "opis": "brak pełnego jednego biletu zgodnego z profilem"
    },
    "uwaga": "Qatar Airways odrzucony: 15 123 zł za parę w obie strony i powrót do Warszawy po 14.11.2027. Bilet do Buenos z dopuszczalnymi godzinami od ok. 9 714 zł (KAYAK, niepotwierdzony), z krajowymi ok. 11 681 zł. Pełna trasa w KAYAK od 11 302 zł, poza regułami."
+  },
+  {
+   "data": "2026-12-21",
+   "zrodlo": "raport dzienny",
+   "faza": "Cała podróż: cel 4500 zł/os.",
+   "najtansza": {
+    "id": null,
+    "cena": null,
+    "opis": "brak pełnego jednego biletu zgodnego z profilem"
+   },
+   "uwaga": "KLM u linii 12 286,38 zł za parę (+212 zł wobec 19.12). Bilet do Buenos z dopuszczalnymi godzinami od ok. 9 751 zł (KAYAK, niepotwierdzony), z krajowymi Aerolíneas (474,36 USD, bez zmian) ok. 11 718 zł. Pełna trasa w KAYAK od 11 301 zł, poza regułami."
   }
  ],
  "sygnaly": [
+  {
+   "data": "2026-12-21",
+   "typ": "Taryfa",
+   "kierunek": "neutralnie",
+   "waga": 2,
+   "opis": "Odczyty 21.12 dla pary, bilet Warszawa - Buenos - Warszawa z powrotem 13.11.2027. KLM u linii (wylot 5.11.2027 o 16:55, powrót o 22:40, Light): 12 286,38 zł, o 212 zł więcej niż 19.12. KAYAK przez Rzym z powrotem o 17:45 (ITA i Lufthansa, niepotwierdzone): 9 751 zł z wylotem 4.11.2027 i 10 004 zł z wylotem 5.11.2027. Google Flights: LOT i ITA 9 892 zł (4.11.2027) i 10 194 zł (5.11.2027), Turkish 10 036 i 10 124 zł. Krajowe Aerolíneas 474,36 USD, bez zmian.",
+   "url": "https://www.klm.pl/search/advanced"
+  },
   {
    "data": "2026-12-20",
    "typ": "Taryfa",
@@ -1458,14 +1477,14 @@
  ],
  "skrzynka": [],
  "rss": {
-  "sprawdzono": "2026-12-20T08:42:46+01:00",
-  "stan": "czesciowy",
+  "sprawdzono": "2026-12-21T08:51:55+01:00",
+  "dni": 3,
   "kanaly": [
    {
     "zrodlo": "Fly4free.pl",
     "url": "https://www.fly4free.pl/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1473,7 +1492,7 @@
     "zrodlo": "Fly4free.pl · Argentyna",
     "url": "https://www.fly4free.pl/tag/argentyna/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1481,7 +1500,7 @@
     "zrodlo": "Fly4free.com",
     "url": "https://www.fly4free.com/feed/",
     "grupa": "fly4free.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 50,
     "ok": true
    },
@@ -1489,7 +1508,7 @@
     "zrodlo": "Fly4free.pl · Buenos Aires",
     "url": "https://www.fly4free.pl/tag/buenos-aires/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1497,7 +1516,7 @@
     "zrodlo": "Fly4free.pl · Ameryka Płd.",
     "url": "https://www.fly4free.pl/tag/ameryka-poludniowa/feed/",
     "grupa": "fly4free.pl",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 20,
     "ok": true
    },
@@ -1505,7 +1524,7 @@
     "zrodlo": "Travel-dealz · Argentyna",
     "url": "https://travel-dealz.com/destination/argentina/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "The read operation timed out"
@@ -1514,7 +1533,7 @@
     "zrodlo": "Travel-dealz · Chile",
     "url": "https://travel-dealz.com/destination/chile/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 3,
     "ok": true
    },
@@ -1522,7 +1541,7 @@
     "zrodlo": "Travel-dealz",
     "url": "https://travel-dealz.com/feed/",
     "grupa": "travel-dealz.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 0,
     "ok": false,
     "blad": "niepoprawny RSS/Atom"
@@ -1531,24 +1550,23 @@
     "zrodlo": "Wakacyjni Piraci",
     "url": "https://www.wakacyjnipiraci.pl/feed",
     "grupa": "wakacyjnipiraci.pl",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
-    "wpisy": 27,
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
+    "wpisy": 26,
     "ok": true
    },
    {
     "zrodlo": "HolidayPirates",
     "url": "https://www.holidaypirates.com/feed",
     "grupa": "holidaypirates.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
+    "wpisy": 5,
+    "ok": true
    },
    {
     "zrodlo": "Pepper.pl",
     "url": "https://www.pepper.pl/rss/nowe",
     "grupa": "pepper.pl",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
     "wpisy": 30,
     "ok": true
    },
@@ -1556,40 +1574,49 @@
     "zrodlo": "Infoviajera",
     "url": "https://www.infoviajera.com/feed/",
     "grupa": "infoviajera.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
+    "wpisy": 10,
+    "ok": true
    },
    {
     "zrodlo": "Promociones Aéreas",
     "url": "https://promociones-aereas.com.ar/feed/",
     "grupa": "promociones-aereas.com.ar",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
+    "wpisy": 15,
+    "ok": true
    },
    {
     "zrodlo": "Sir Chandler",
     "url": "https://www.sirchandler.com.ar/feed/",
     "grupa": "sirchandler.com.ar",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
+    "wpisy": 20,
+    "ok": true
    },
    {
     "zrodlo": "Aeroroutes",
     "url": "https://www.aeroroutes.com/eng?format=rss",
     "grupa": "aeroroutes.com",
-    "sprawdzono": "2026-12-20T08:42:46+01:00",
-    "wpisy": 0,
-    "ok": false,
-    "blad": "<urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+    "sprawdzono": "2026-12-21T08:51:55+01:00",
+    "wpisy": 20,
+    "ok": true
    }
   ],
   "trafienia": [
+   {
+    "zrodlo": "Sir Chandler",
+    "tytul": "Volando con KLM de Ámsterdam a San Pablo en el Boeing 777 y en Economy Comfort",
+    "url": "https://www.sirchandler.com.ar/2026/12/klm-amsterdam-san-pablo-boeing-777-economy-comfort/",
+    "data": "2026-12-20",
+    "opis": " Este fue el KL791 de KLM un vuelo diurno que conecta Ámsterdam con San Pablo, con un Boeing 777. Sale por la mañana de Europa y llega al atardecer a Brasil. Tuve que tomar este porque fue mi regreso de los Balcanes previo a la reapertura de la pista «entera» de Ezeiza que había generado... \n La entrada  Volando con KLM de Ámsterdam a San Pablo en el Boeing 777 y en Economy Comfort  se publicó pri",
+    "sila": "slabe",
+    "tryb": "ar",
+    "status": "trop",
+    "kanaly": [
+     "Sir Chandler"
+    ]
+   },
    {
     "zrodlo": "Fly4free.com",
     "tytul": "Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575",
@@ -1604,82 +1631,73 @@
     ]
    },
    {
-    "zrodlo": "Wakacyjni Piraci",
-    "tytul": "Odkryj jedno z najpiękniejszych miasteczek Polski 🌿 Romantyczny Kazimierz Dolny ♥️",
-    "url": "https://www.wakacyjnipiraci.pl/hotele/odkryj-jedno-z-najpiekniejszych-miasteczek-polski-romantyczny-kazimierz-dolny",
+    "zrodlo": "Sir Chandler",
+    "tytul": "El cabotaje sigue sin recuperarse y las restricciones en Ezeiza afectaron el tráfico internacional en noviembre",
+    "url": "https://www.sirchandler.com.ar/2026/12/el-cabotaje-sigue-sin-recuperarse-y-las-restricciones-en-ezeiza-afectaron-el-trafico-internacional-en-noviembre/",
     "data": "2026-12-18",
-    "opis": "Ahoj Piraci! 🏴‍☠️ Latamy po świecie, ale warto sprawdzić również lokalne propozycje. Co powiecie na city break w małym romantycznym miasteczku, wśród renesansowych kamieniczek? \n\nTo nadwiślański Kazimierz Dolny, Wasz apartament znajduje się nieopodal rynku oraz ruin zamku, więc nie grozi Wam nuda!\nKlimatyczne kawiarnie, ale również świetne warunki dla osób kochających trekking i narciarskie szaleń",
+    "opis": " Los números de noviembre que publicó la ANAC muestran una nueva caída en la cantidad de pasajeros transportados en la Argentina, pero con la particularidad de que esta vez bajaron tanto los vuelos de cabotaje como los internacionales. Esto es lo nuevo y raro, pero mucho está asociado a que 11 días del mes Ezeiza... \n La entrada  El cabotaje sigue sin recuperarse y las restricciones en Ezeiza afec",
     "sila": "slabe",
-    "tryb": "eu",
+    "tryb": "ar",
     "status": "trop",
     "kanaly": [
-     "Wakacyjni Piraci"
+     "Sir Chandler"
     ]
    }
-  ]
+  ],
+  "stan": "czesciowy",
+  "uwaga": "RSS to tropy, nie potwierdzone oferty. Fora, komentarze, newslettery i ceny linii wymagają osobnego odczytu. Kanały jednego portalu nie są niezależnymi źródłami."
  },
  "raport": {
-  "data": "2026-12-20",
-  "sprawdzono": "2026-12-20T09:10:22+01:00",
+  "data": "2026-12-21",
+  "sprawdzono": "2026-12-21T08:57:30+01:00",
   "profil": "waw-jeden-podreczny-v1",
-  "werdykt": "⚪ Jeszcze nie kupujemy. Qatar Airways odpada (cena tylko za wylot, powrót po terminie), pozostałe oferty są ponad limit.",
+  "werdykt": "⚪ Jeszcze nie kupujemy. Ceny do Buenos prawie bez zmian, KLM podrożał, cała podróż nadal ponad limit.",
   "calosc": null,
   "ofertaId": null,
   "typCeny": null,
   "szacunek": null,
-  "stan": "Stan na 20.12.2026. Najtańszy bilet Warszawa - Buenos - Warszawa z dopuszczalnymi godzinami to dziś ok. 9 714 zł za parę (wylot 4.11.2027, KAYAK, bez potwierdzenia u linii), z lotami do Mendozy ok. 11 681 zł. Cena 6 510 zł w Qatar Airways nie obejmuje powrotu: w obie strony to 15 123 zł, a Warszawa dopiero 15-16.11.2027. Limit 9 000 zł za parę pozostaje przekroczony.",
+  "stan": "Stan na 21.12.2026. Najtańszy bilet Warszawa - Buenos - Warszawa z dopuszczalnymi godzinami to ok. 9 751 zł za parę (wylot 4.11.2027, KAYAK, bez potwierdzenia u linii), z lotami do Mendozy ok. 11 718 zł. KLM potwierdzony u linii kosztuje 12 286 zł (wylot 5.11.2027), z krajowymi 14 253 zł. Limit 9 000 zł za parę pozostaje przekroczony.",
   "punkty": [
    [
     "Od wczoraj:",
-    "Wyjaśniono wskazanie Qatar Airways (formularz linii, odczyty o 8:43 i ok. 8:55). 6 510 zł za parę to tylko wylot 4.11.2027 o 14:40 lub 9:00. Najtańszy powrót 13.11.2027 kosztuje 8 613 zł, razem 15 123 zł, a lądowanie w Warszawie wypada 16.11.2027 (najszybciej 15.11.2027). Wylot przed 16:00 i powrót po 14.11.2027 są poza regułami - wariant odrzucony. KLM w Google Flights bez zmian: 12 075 zł."
+    "KLM potwierdzony u linii o 8:56: 12 286,38 zł za parę (wylot 5.11.2027 o 16:55, powrót 13.11.2027 o 22:40, taryfa Light z kabinowym) - o 212 zł więcej niż 19.12. Trop przez Rzym z wylotem 4.11.2027 o 16:10 zdrożał w KAYAK z 9 714 do 9 751 zł. Loty krajowe Aerolíneas bez zmian: 474,36 USD za parę. Nadal nic nie mieści się w limicie 9 000 zł za całą podróż."
    ],
    [
     "Ceny na nasze daty:",
-    "Bilet do Buenos dla pary: wylot 4.11.2027 o 16:10 przez Rzym od 9 714 zł z powrotem 13.11.2027 o 17:45 (KAYAK, ITA i Lufthansa, niepotwierdzone u linii) albo 9 892 zł w Google Flights. Wylot 5.11.2027 od 10 193 zł. Z krajowymi Aerolíneas za 1 966,60 zł (odczyt 19.12) cała podróż to co najmniej ok. 11 681 zł, czyli 2 681 zł ponad limit 9 000 zł. Różnica dni wylotu: ok. 150-270 zł na osobę, poniżej progu zgłoszenia."
+    "Najtańszy bilet do Buenos dla pary w dopuszczalnych godzinach: wylot 4.11.2027 o 16:10 przez Rzym, powrót 13.11.2027 o 17:45 - 9 751 zł (KAYAK, ITA i Lufthansa, niepotwierdzone u linii); ten sam układ z wylotem 5.11.2027 kosztuje 10 004 zł. Z krajowymi Aerolíneas za 1 966,60 zł cała podróż to co najmniej ok. 11 718 zł, czyli 2 718 zł ponad limit. Czwartek tańszy o ok. 127 zł na osobę - poniżej progu zgłoszenia."
    ],
    [
     "Sprzedaż na nasze daty:",
-    "Google Flights, KAYAK i Qatar Airways pokazują oba wyloty (4 i 5.11.2027) oraz powrót 13.11.2027. Kalendarz Google Flights sięga co najmniej 13.11.2027, więc skan API pozostaje odblokowany. Poranny skan API jeszcze dziś nie sprawdzał cen (licznik dnia 0, w grudniu zużyto 5 z 60 zapytań)."
+    "Google Flights, KAYAK, KLM i Aerolíneas sprzedają oba wyloty (4 i 5.11.2027), powrót 13.11.2027 oraz loty krajowe 6 i 12.11.2027. Kalendarz Google Flights pozwala wybrać daty do 13.11.2027, więc skan API pozostaje odblokowany. Dzisiejszy skan API jeszcze się nie odbył (ostatni 20.12 o 9:10, w grudniu zużyto 7 z 60 zapytań)."
    ],
    [
     "Przesiadki i ochrona:",
-    "Pełna trasa z Mendozą w KAYAK: wylot 5.11.2027 od 11 816 zł za parę, ale lot z Mendozy ląduje 12.11.2027 o 18:45, a wylot z Buenos jest 13.11.2027 o 17:45, czyli postój trwa 23 h zamiast wymaganych 24 h. Wylot 4.11.2027 od 11 302 zł startuje o 06:05, a wariant za 12 003 zł wraca z Buenos o 13:55. To bilety kilku linii bez potwierdzonej wspólnej ochrony. Żaden nie mieści się w limicie."
+    "Pełna trasa z Mendozą w KAYAK bez zmian: wylot 5.11.2027 od 11 816 zł za parę, ale postój w Buenos trwa 23 h zamiast 24 h (lądowanie 12.11.2027 o 18:45, wylot 13.11.2027 o 17:45). Wylot 4.11.2027 od 11 301 zł startuje o 06:05, a wariant za 12 002 zł wraca z Buenos o 13:55. To bilety kilku linii bez potwierdzonej wspólnej ochrony i ponad limit. Pełnej trasy w formularzach linii dziś nie ponawiano."
    ],
    [
     "Kampanie i promocje:",
-    "Radar RSS odczytał 8 z 15 kanałów, bez tropu na listopad 2027. Pięć kanałów (HolidayPirates, Infoviajera, Promociones Aéreas, Sir Chandler, Aeroroutes) było niedostępnych w tym przebiegu z powodu blokady sieci po stronie narzędzia, dwa kanały Travel-Dealz nie odpowiedziały. Wyszukiwarka nie wskazała promocji do Argentyny obejmującej listopad 2027. Forów i komentarzy dziś nie czytano."
+    "Radar RSS odczytał 13 z 15 kanałów (oba kanały Travel-Dealz nie odpowiedziały); trzy słabe tropy nie dotyczą naszych dat. Wyszukiwarka nie wskazała promocji do Argentyny obejmującej listopad 2027. Forów i komentarzy dziś nie czytano, a tropu ITA i Lufthansy przez Rzym nie potwierdzono u linii - to luki do uzupełnienia jutro."
    ],
    [
     "Kursy:",
-    "NBP z 18.12: dolar 4,1458 zł, euro 4,4470 zł. Dolar jest o 0,6% powyżej kursu budżetu (4,12 zł), co daje +110 zł na parę w wariancie polecanym. Bez przeliczania budżetu (próg 3%). Formularzy KLM, Lufthansy, ITA i Aerolíneas dziś nie odświeżano, a ceny lotów krajowych pochodzą z 19.12."
+    "NBP z 18.12: dolar 4,1458 zł, euro 4,4470 zł. Poniedziałkowa aktualizacja kursu budżetu: dolar 4,15 zł (było 4,12), euro 4,45 zł bez zmian; koszty pobytu w wariancie polecanym rosną o ok. 130 zł na parę. Poprawione na stronie: kurs budżetu i data kontroli kalendarza Google Flights."
    ]
   ],
   "teraz": [
-   "21.12: potwierdzić w ITA Airways i Lufthansie bilet z wylotem 4.11.2027 o 16:10 przez Rzym i powrotem 13.11.2027 o 17:45 - cenę dla pary, jeden bilet i bagaż kabinowy.",
-   "21.12: ponownie wycenić loty krajowe Aerolíneas 6.11.2027 i 12.11.2027 oraz odświeżyć cenę KLM (ostatni odczyt 19.12 o 16:12).",
+   "22.12: potwierdzić w ITA Airways lub Lufthansie bilet przez Rzym z wylotem 4.11.2027 o 16:10 i powrotem 13.11.2027 o 17:45 - cenę dla pary, jeden bilet i bagaż kabinowy.",
+   "22.12: odczytać poranny skan API oraz przeczytać fora i komentarze (Fly4free, Travel-Dealz) pominięte dziś.",
    "Do 4.01.2027: codzienna kontrola obu wylotów do Buenos; zakup dopiero przy całej podróży do 9 000 zł za parę.",
+   "Do 15.01.2027: pary potwierdzają skład i sprawdzają koszty płatności kartą.",
    "Do 31.08.2027: bez oferty w limicie rezygnujemy z wyjazdu."
   ],
   "tydzien": {
-   "do": "2026-12-20",
-   "tekst": "KLM i Air France Light, wylot 5.11.2027 o 16:55 i powrót 13.11.2027 o 22:40, cena dla pary potwierdzana u linii: 16.12 - 11 920,96 zł (minimum z 30 dni), 17.12 - 12 022,10 zł, 18.12 - 12 078,92 zł, 19.12 - 12 074,38 zł. 20.12 bez nowego odczytu u linii; Google Flights pokazuje 12 075 zł. W tygodniu cena wahała się o ok. 160 zł, bez trendu spadkowego."
+   "do": "2026-12-27",
+   "tekst": "KLM i Air France Light, wylot 5.11.2027 o 16:55 i powrót 13.11.2027 o 22:40, cena dla pary potwierdzana u linii: 21.12 - 12 286,38 zł (19.12: 12 074,38 zł)."
   },
   "zrodla": [
    {
-    "label": "Qatar Airways",
-    "url": "https://www.qatarairways.com/en-pl/homepage.html"
-   },
-   {
-    "label": "Kabinowy Qatar",
-    "url": "https://www.qatarairways.com/en/optional-services-and-fees.html"
-   },
-   {
-    "label": "Google Flights 4.11.2027",
-    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
-   },
-   {
-    "label": "Google Flights 5.11.2027",
-    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
+    "label": "KLM (podsumowanie linii)",
+    "url": "https://www.klm.pl/search/advanced"
    },
    {
     "label": "KAYAK Buenos 4.11.2027",
@@ -1694,7 +1712,19 @@
     "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-05/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
    },
    {
-    "label": "Aerolíneas (krajowe, 19.12)",
+    "label": "KAYAK cała trasa 4.11.2027",
+    "url": "https://www.kayak.pl/flights/WAW-MDZ/2027-11-04/MDZ-BUE/2027-11-12/BUE-WAW/2027-11-13/2adults?sort=price_a"
+   },
+   {
+    "label": "Google Flights 4.11.2027",
+    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%204%20November%202027%2013%20November%202027%202%20adults"
+   },
+   {
+    "label": "Google Flights 5.11.2027",
+    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
+   },
+   {
+    "label": "Aerolíneas (krajowe)",
     "url": "https://www.aerolineas.com.ar/en-us"
    },
    {
@@ -1707,7 +1737,7 @@
    }
   ],
   "googleDo": "2027-11-13",
-  "googleSprawdzono": "2026-12-20T09:10:22+01:00"
+  "googleSprawdzono": "2026-12-21T08:55:30+01:00"
  },
  "oferty": [],
  "pokrycie": [
@@ -1748,9 +1778,9 @@
   },
   {
    "id": "kayak",
-   "sprawdzono": "2026-12-20T09:10:22+01:00",
+   "sprawdzono": "2026-12-21T08:54:30+01:00",
    "status": "częściowe",
-   "wynik": "KAYAK za parę do Buenos: 4.11.2027 od 7 773 zł (Air Canada, wylot 06:05, po trzy przesiadki, powrót 60 h 20 min - poza regułami), ITA od 9 600 zł z powrotem o 13:55, ITA i Lufthansa 9 714 zł z powrotem o 17:45. 5.11.2027 od 10 250 zł (ITA, powrót 13:55), Air France 11 018 zł, KLM i Air France 12 075 zł. Trzy odcinki z Mendozą: 5.11.2027 od 11 816 zł (postój w Buenos 23 h), 4.11.2027 od 11 302 zł (wylot 06:05) lub 12 003 zł (powrót 13:55). Bez potwierdzenia u linii i wspólnej ochrony.",
+   "wynik": "KAYAK za parę do Buenos (wyszukiwanie zatrzymane na 75%): 4.11.2027 od 7 778 zł (Air Canada, wylot 06:05, po trzy przesiadki, powrót 60 h 20 min - poza regułami), ITA od 9 560 zł z powrotem o 13:55, ITA i Lufthansa 9 751 zł z powrotem o 17:45. 5.11.2027: Air Canada 8 239 zł (poza regułami), ITA 9 839 zł (powrót 13:55), ITA i Lufthansa 10 004 zł. Trzy odcinki z Mendozą: 5.11.2027 od 11 816 zł (postój w Buenos 23 h), 4.11.2027 od 11 301 zł (wylot 06:05) lub 12 002 zł (powrót 13:55). Bez potwierdzenia u linii i wspólnej ochrony.",
    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-04/2027-11-13/2adults?sort=price_a"
   },
   {
@@ -1762,16 +1792,16 @@
   },
   {
    "id": "linie",
-   "sprawdzono": "2026-12-20T08:43:49+01:00",
+   "sprawdzono": "2026-12-21T08:57:00+01:00",
    "status": "częściowe",
-   "wynik": "Kontrola tylko Qatar 4-13.11. Cena 6 510,42 zł obejmuje tylko wylot dwóch dorosłych w Economy Classic. Najtańszy powrót 13.11 w Economy Convenience kosztuje 8 612,70 zł. Razem 15 123,12 zł za parę z opłatami. Qatar pokazał w podsumowaniu 15 123 zł po zaokrągleniu. Wszystkie 11 wylotów 4.11 było przed 16:00. Żaden z 7 powrotów dla wybranego lotu nie docierał do Warszawy do 14.11.",
-   "url": "https://www.qatarairways.com/en-pl/homepage.html"
+   "wynik": "21.12: KLM, 2 dorosłych, Light, wylot 5.11.2027 o 16:55 i powrót 13.11.2027 o 22:40 - 12 286,38 zł w podsumowaniu linii (19.12: 12 074,38 zł). Aerolíneas, krajowe 6 i 12.11.2027 w taryfie Plus - 474,36 USD za parę, bez zmian. ITA Airways i Lufthansy (trop przez Rzym) oraz pełnej trasy z Mendozą dziś w formularzach linii nie sprawdzano.",
+   "url": "https://www.klm.pl/search/advanced"
   },
   {
    "id": "google",
-   "sprawdzono": "2026-12-20T09:10:22+01:00",
+   "sprawdzono": "2026-12-21T08:55:30+01:00",
    "status": "częściowe",
-   "wynik": "Google Flights za parę w obie strony: 4.11.2027 od 9 818 zł, LOT i ITA o 16:10 za 9 892 zł, Turkish 10 036 zł, KLM 12 465 zł, Lufthansa 12 731 zł. 5.11.2027 od 10 124 zł (Turkish, przylot 6.11.2027 o 22:25), LOT i ITA 10 193 zł, Air France 11 018 zł, KLM 12 075 zł. Ceny przed wyborem powrotu. Kalendarz pozwala wybrać 13.11.2027.",
+   "wynik": "Google Flights za parę w obie strony: 4.11.2027 LOT i ITA o 16:10 za 9 892 zł (w zakładce „Najtaniej” 9 580 zł), Turkish 10 036 zł, Air France 12 288 zł, KLM 12 583 zł, Lufthansa 12 619 zł; najniższa cena 7 757 zł to Lufthansa i Air Canada z wylotem o 06:05 i trzema przesiadkami. 5.11.2027: Turkish 10 124 zł (przylot 6.11.2027 o 22:25), LOT i ITA 10 194 zł, Air France 11 102 zł, KLM 12 287 zł, Lufthansa 13 919 zł. Ceny przed wyborem powrotu. Kalendarz pozwala wybrać 13.11.2027.",
    "url": "https://www.google.com/travel/flights?hl=pl&gl=PL&curr=PLN&q=Warsaw%20WAW%20to%20Buenos%20Aires%20EZE%205%20November%202027%2013%20November%202027%202%20adults"
   },
   {
@@ -1869,7 +1899,7 @@
   ]
  },
  "porownanieRozbic": {
-  "sprawdzono": "2026-12-19T16:12:44+01:00",
+  "sprawdzono": "2026-12-21T08:57:30+01:00",
   "dorosli": 2,
   "uwaga": "Ceny pary z podatkami. Kursy NBP z 18.12.2026 wynoszą 2,8721 zł za CAD i 4,1458 zł za USD. Rozliczenie kartą może się różnić. Osobne bilety nie chronią wzajemnie przesiadek. Starsze porównania zachowują własne daty.",
   "warianty": [
@@ -1888,13 +1918,13 @@
     "id": "bue-return",
     "nazwa": "Warszawa-Buenos-Warszawa + dwa krajowe",
     "trasa": "Bilet A: WAW-EZE 5.11 / EZE-WAW 13.11. Bilet B: BUE-MDZ 6.11 / MDZ-BUE 12.11.2027.",
-    "cenaCzesciPara": 12074.38,
+    "cenaCzesciPara": 12286.38,
     "zakresCeny": "KLM / Air France Light dla pary, z bagażem kabinowym",
     "braki": "Brak potwierdzonego lotu awaryjnego i kosztów ewentualnych dopłat.",
     "wynik": "Aerolíneas Plus w amerykańskim serwisie, 474,36 USD za parę z podatkami (około 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. AR1426 z EZE 6.11 o 14:15 do MDZ o 16:15. AR1407 z MDZ 12.11 o 11:35 do EZE o 13:15.",
     "url": "https://www.klm.pl/search/advanced",
-    "sprawdzono": "2026-12-19T16:12:38+01:00",
-    "podsumowanieKosztu": "Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 040,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte."
+    "sprawdzono": "2026-12-21T08:56:00+01:00",
+    "podsumowanieKosztu": "Z KLM zostaje 6 h 30 min na przesiadkę i 33 h 25 min w Buenos. Łącznie około 14 252,98 zł za loty. Bilety bez wzajemnej ochrony, ewentualne dodatkowe koszty pozostają otwarte."
    },
    {
     "id": "bue-lufthansa",
@@ -1934,17 +1964,17 @@
   "nastepny": "Cel od 5.12: cała podróż z Mendozą do 9000 zł za parę (4500 zł/os.), z podręcznym. Bilet do Buenos liczymy razem z krajowymi 6 i 12.11, transferami i buforem. Dziś brak oferty w celu."
  },
  "buenos": {
-  "sprawdzono": "2026-12-20T09:10:22+01:00",
+  "sprawdzono": "2026-12-21T08:57:30+01:00",
   "oferty": [
    {
-    "id": "bue-klm-20261219-1612",
+    "id": "bue-klm-20261221-0856",
     "profil": "waw-bue-return-podreczny-v1",
     "nazwa": "KLM / Air France · Light",
     "dorosli": 2,
-    "sprawdzono": "2026-12-19T16:12:38+01:00",
+    "sprawdzono": "2026-12-21T08:56:00+01:00",
     "url": "https://www.klm.pl/search/advanced",
     "potwierdzonaULinii": true,
-    "cenaPara": 12074.38,
+    "cenaPara": 12286.38,
     "waluta": "PLN",
     "pelnaCenaBiletu": true,
     "jedenBilet": true,
@@ -1952,7 +1982,7 @@
     "kabinowy": true,
     "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
     "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
-    "opis": "KLM i Air France Light dla dwóch osób z kabinowymi za 12 074,38 zł. WAW 5.11 o 16:55 przez AMS (2 h 50 min), EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. O 4,54 zł mniej niż 18.12 i 153,42 zł powyżej minimum z 16.12. KL1316, KL0701, AF0411, AF1246. Taryfy HGL0KOLA i RGL0SOLA. Przewóz 10 865,96 zł (spadek o 3,76 zł), podatki i opłaty 1 208,42 zł (spadek o 0,78 zł).",
+    "opis": "KLM i Air France Light dla dwóch osób z kabinowymi za 12 286,38 zł w podsumowaniu linii przed danymi pasażerów. WAW 5.11 o 16:55 przez AMS (2 h 50 min), EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. O 212,00 zł więcej niż 19.12 i 365,42 zł powyżej minimum z 16.12. Składniki w formularzu: wylot 7 374 zł, powrót 4 914 zł. Bez Mendozy i bez zakupu.",
     "kierunki": [
      {
       "z": "WAW",
@@ -2949,10 +2979,77 @@
       "zmianaLotniska": false
      }
     ]
+   },
+   {
+    "id": "bue-klm-20261219-1612",
+    "profil": "waw-bue-return-podreczny-v1",
+    "nazwa": "KLM / Air France · Light",
+    "dorosli": 2,
+    "sprawdzono": "2026-12-19T16:12:38+01:00",
+    "url": "https://www.klm.pl/search/advanced",
+    "potwierdzonaULinii": true,
+    "cenaPara": 12074.38,
+    "waluta": "PLN",
+    "pelnaCenaBiletu": true,
+    "jedenBilet": true,
+    "ochronaPotwierdzona": true,
+    "kabinowy": true,
+    "bagaz": "torba 40×30×15 cm i kabinowy 55×35×25 cm, razem 12 kg na osobę",
+    "porownanieId": "klm-af-20271105-1655-20271113-2240-light-2",
+    "opis": "KLM i Air France Light dla dwóch osób z kabinowymi za 12 074,38 zł. WAW 5.11 o 16:55 przez AMS (2 h 50 min), EZE 6.11 o 07:45. Powrót 13.11 o 22:40 przez CDG (4 h 10 min), WAW 14.11 o 22:05. O 4,54 zł mniej niż 18.12 i 153,42 zł powyżej minimum z 16.12. KL1316, KL0701, AF0411, AF1246. Taryfy HGL0KOLA i RGL0SOLA. Przewóz 10 865,96 zł (spadek o 3,76 zł), podatki i opłaty 1 208,42 zł (spadek o 0,78 zł).",
+    "kierunki": [
+     {
+      "z": "WAW",
+      "do": "EZE",
+      "wylot": "2027-11-05T16:55:00+01:00",
+      "przylot": "2027-11-06T07:45:00-03:00",
+      "przesiadki": [
+       {
+        "lotnisko": "AMS",
+        "h": 2.8333333333333335
+       }
+      ],
+      "zmianaLotniska": false
+     },
+     {
+      "z": "EZE",
+      "do": "WAW",
+      "wylot": "2027-11-13T22:40:00-03:00",
+      "przylot": "2027-11-14T22:05:00+01:00",
+      "przesiadki": [
+       {
+        "lotnisko": "CDG",
+        "h": 4.166666666666667
+       }
+      ],
+      "zmianaLotniska": false
+     }
+    ]
    }
   ],
   "mendoza": "Aerolíneas Plus za parę w obie strony z podatkami 474,36 USD (ok. 1 966,60 zł). Na osobę 8 kg kabinowego i 3 kg rzeczy osobistych. 6.11 do Mendozy z EZE 14:15-16:15 (AR1426) lub z AEP 19:05-21:05 (AR1400). W obu wariantach 12.11 AR1407 z Mendozy 11:35 do EZE 13:15. Bez wspólnej ochrony z lotami z Europy.",
   "kontrole": [
+   {
+    "linia": "ITA i Lufthansa 4.11 (KAYAK)",
+    "sprawdzono": "2026-12-21T08:53:00+01:00",
+    "status": "Trop 9 751 zł, niepotwierdzony u linii",
+    "wynik": "KAYAK 21.12: 9 751 zł za parę (20.12: 9 714 zł). WAW 4.11.2027 o 16:10 przez Rzym (4 h 05 min), EZE 5.11.2027 o 08:50. Powrót 13.11.2027 o 17:45 przez Frankfurt, Warszawa 14.11.2027 o 22:30. Taryfy „Klasa ekonomiczna + Economy Light”, możliwe osobne bilety. Sam ITA z powrotem o 13:55 kosztuje 9 560 zł (powrót przed 16:00). Przylot 5.11.2027 wymaga dodatkowego noclegu. Z krajowymi z 21.12 ok. 11 718 zł.",
+    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-04/2027-11-13/2adults?sort=price_a"
+   },
+   {
+    "linia": "ITA i Lufthansa 5.11 (KAYAK)",
+    "sprawdzono": "2026-12-21T08:54:00+01:00",
+    "status": "Trop 10 004 zł, niepotwierdzony u linii",
+    "wynik": "KAYAK 21.12: 10 004 zł za parę. WAW 5.11.2027 o 16:10 przez Rzym (4 h 05 min), EZE 6.11.2027 o 08:50. Powrót 13.11.2027 o 17:45 przez Frankfurt, Warszawa 14.11.2027 o 22:30. Sam ITA z powrotem o 13:55: 9 839 zł (powrót przed 16:00). Air Canada za 8 239 zł startuje o 06:05 z trzema przesiadkami i wraca po 60 h 20 min - poza regułami. Z krajowymi z 21.12 ok. 11 971 zł.",
+    "url": "https://www.kayak.pl/flights/WAW-BUE/2027-11-05/2027-11-13/2adults?sort=price_a"
+   },
+   {
+    "linia": "Aerolíneas krajowe 6 i 12.11",
+    "sprawdzono": "2026-12-21T08:57:00+01:00",
+    "status": "474,36 USD za parę, bez zmian",
+    "wynik": "Formularz amerykański Aerolíneas, 2 dorosłych, taryfa Plus: AR z EZE 6.11.2027 o 14:15 do Mendozy 16:15 i z Mendozy 12.11.2027 o 11:35 do EZE 13:15. Podsumowanie: taryfa 344,00 USD, podatki i opłaty 102,36 USD i 28,00 USD, razem 474,36 USD (ok. 1 966,60 zł po kursie NBP z 18.12). Taryfa Base niedostępna. Bez wspólnej ochrony z lotami z Europy.",
+    "url": "https://www.aerolineas.com.ar/en-us"
+   },
    {
     "linia": "ITA i Lufthansa 4.11 (KAYAK)",
     "sprawdzono": "2026-12-20T09:10:22+01:00",
@@ -3619,7 +3716,7 @@
    "workflow": "https://github.com/6b7kq8bpkr-del/Madeira-interactive/actions/runs/50510028467"
   },
   "krajowePara": 1966.6,
-  "krajoweSprawdzono": "2026-12-19T17:49:00+01:00",
+  "krajoweSprawdzono": "2026-12-21T08:57:00+01:00",
   "krajowe": {
    "dorosli": 2,
    "kabinowy": true,
@@ -3646,7 +3743,7 @@
    ]
   },
   "dojazdy": {
-   "krajoweSprawdzono": "2026-12-19T17:49:00+01:00",
+   "krajoweSprawdzono": "2026-12-21T08:57:00+01:00",
    "arsZaUsd": 1600,
    "kursZrodlo": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-18-diciembre-n6357523",
    "kursData": "2026-12-18",
