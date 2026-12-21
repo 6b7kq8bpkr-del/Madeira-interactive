@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-21T09:02:00+01:00",
+  "sprawdzono": "2026-12-21T09:19:44+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -8,7 +8,7 @@
       "cena": 7787.44,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-21T09:02:00+01:00",
+      "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i torba pod fotel na osobę. Bez rejestrowanego.",
       "wylot": [
@@ -40,7 +40,7 @@
       "cena": 8307,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T12:09:00+01:00",
+      "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i przedmiot osobisty na osobę",
       "wylot": [
@@ -63,47 +63,16 @@
           ]
         ]
       ],
-      "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
-    },
-    {
-      "linia": "KLM i Air France",
-      "taryfa": "Economy Light",
-      "cena": 9191.92,
-      "dorosli": 2,
-      "waluta": "PLN",
-      "sprawdzono": "2026-12-20T12:09:00+01:00",
-      "jedenBilet": true,
-      "kabina": "Walizka 55 × 35 × 25 cm i mała torba, razem 12 kg na osobę.",
-      "wylot": [
-        "2027-11-05T06:05",
-        "2027-11-05T12:45",
-        [
-          [
-            "AMS",
-            95
-          ]
-        ]
-      ],
-      "powrot": [
-        "2027-11-13T15:10",
-        "2027-11-14T16:30",
-        [
-          [
-            "CDG",
-            185
-          ]
-        ]
-      ],
-      "uwaga": "Cena z podatkami i opłatami. Wybrana metoda płatności może powodować dopłatę.",
-      "url": "https://www.klm.pl/"
+      "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco",
+      "uwaga": "LH1349 i LH454 przez Frankfurt. Powrót SWISS LX39 i LX1352 przez Zurych. Na zmianę samolotu w Zurychu zostaje dokładnie 90 min."
     },
     {
       "linia": "LOT",
       "taryfa": "Economy Standard",
-      "cena": 9482.36,
+      "cena": 9402.36,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T12:10:00+01:00",
+      "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
       "wylot": [
@@ -117,25 +86,25 @@
         ]
       ],
       "powrot": [
-        "2027-11-13T18:50",
-        "2027-11-14T18:55",
+        "2027-11-13T13:43",
+        "2027-11-14T13:55",
         [
           [
-            "LAX",
-            105
+            "ORD",
+            90
           ]
         ]
       ],
-      "uwaga": "W Los Angeles na wjeździe do USA zostają 2 godz. 15 min na przesiadkę z kontrolą graniczną. Przy bagażu rejestrowanym trzeba uwzględnić jego odbiór i ponowne nadanie.",
+      "uwaga": "LO21 i AS1462. W Los Angeles 2 godz. 15 min na kontrolę graniczną, odbiór i ponowne nadanie ewentualnego bagażu oraz przesiadkę. Powrót AA3049 i LO4 przez Chicago, 90 min na zmianę samolotu.",
       "url": "https://www.lot.com/pl/pl"
     },
     {
       "linia": "LOT",
       "taryfa": "Economy Standard",
-      "cena": 11300.36,
+      "cena": 11218.36,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T12:10:00+01:00",
+      "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
       "wylot": [
@@ -149,64 +118,79 @@
         ]
       ],
       "powrot": [
-        "2027-11-13T18:50",
-        "2027-11-14T18:55",
+        "2027-11-13T13:43",
+        "2027-11-14T13:55",
         [
           [
-            "LAX",
-            105
+            "ORD",
+            90
           ]
         ]
       ],
-      "uwaga": "Noc w JFK, przejście z T1 do T5 po odprawie granicznej i ponowna kontrola bezpieczeństwa. Na powrocie w LAX przejście z T6 do B. Ewentualny hotel poza ceną.",
+      "uwaga": "LO26 i LO5771 przez JFK. Nocne oczekiwanie 8 godz. 25 min, kontrola graniczna i ponowna kontrola bezpieczeństwa. Hotel poza ceną. Powrót AA3049 i LO4 przez Chicago, tylko 90 min na przesiadkę.",
       "url": "https://www.lot.com/pl/pl"
     }
   ],
   "kontrole": [
     {
-      "zrodlo": "SAS · 5.11",
-      "opis": "21.12 przewoźnik potwierdził 7787,44 zł za parę z podręcznym. Pozostałe oferty linii zachowują datę poprzedniego odczytu. Wstępny wynik porównywarki 7546 zł wymaga potwierdzenia warunków u sprzedawcy.",
-      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-05&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
+      "zrodlo": "Porównywarki · 5.11",
+      "opis": "Kiwi pokazał 7301 zł za parę, ale nie potwierdził obu walizek kabinowych i wspólnej ochrony. Odczyt Google Flights za 7546 zł również wymaga sprawdzenia u sprzedawcy. W SAS z bagażem 7787,44 zł.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=price_a"
     },
     {
       "zrodlo": "Gotogate · 4.11",
-      "opis": "8117,99 zł za parę z podręcznym. Wylot o 20:35, przesiadki 7 godz. 35 min w Sztokholmie i 6 godz. 45 min w Kopenhadze. Lądowanie w SFO o tej samej godzinie co przy starcie 5.11. Ochrony nie potwierdzono u SAS.",
+      "opis": "8117,99 zł za parę z podręcznym po 8 kg. Wylot o 20:35 przez Sztokholm (7 godz. 35 min) i Kopenhagę (6 godz. 45 min). Przylot 5.11 o 17:10, identyczny jak przy starcie z Warszawy 5.11. Ochrony całej trasy nie potwierdzono.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=price_a"
     },
     {
-      "zrodlo": "SAS · 4.11 poza limitem czasu · 20.12",
-      "opis": "Wylot o 20:40 za 8233,44 zł za parę. Przesiadka w Kopenhadze trwa 15 godz. 45 min przy limicie 10 godz. Wylot 5.11 oszczędza 446 zł.",
-      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-04&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
-    },
-    {
-      "zrodlo": "KLM · 4.11 · 20.12",
-      "opis": "Po 16:00 widoczna była przesiadka trwająca 12 godz. 05 min. Nie potwierdzono ceny całego połączenia na 4-13.11.",
-      "url": "https://www.klm.pl/"
-    },
-    {
-      "zrodlo": "Lufthansa · 4.11 · 20.12",
-      "opis": "Wśród 20 wyników dla tej daty nie było wylotu z Warszawy od godz. 16:00.",
+      "zrodlo": "Lufthansa · 4.11",
+      "opis": "Wśród 20 wyników nie było wylotu z Warszawy od 16:00.",
       "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
     },
     {
-      "zrodlo": "Kody i promocje · 20.12",
-      "opis": "Kod FLASH150 dotyczy lutego 2027. Wygasła promocja LOT na Pepperze obejmowała maj i czerwiec. W SAS, Air France, KLM i British Airways nie potwierdzono zniżki na wskazane daty. Nie udało się sprawdzić ofert United ani dzisiejszego okienka kalendarza LOT.",
+      "zrodlo": "LOT · 4.11",
+      "opis": "Wstępnej ceny 8486 zł za wariant LO26 i AS28 nie udało się powtórzyć u przewoźnika. W LOT oba warianty z JFK miały drugi lot obsługiwany przez JetBlue.",
+      "url": "https://www.lot.com/pl/pl"
+    },
+    {
+      "zrodlo": "Gotogate · 5.11",
+      "opis": "Po wyborze lotów SAS u pośrednika 7574,62 zł za parę z podręcznym, o 212,82 zł mniej niż u linii. Brak potwierdzenia ochrony całej podróży u przewoźnika dla oferty pośrednika.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=price_a"
+    },
+    {
+      "zrodlo": "Porównywarki · 4.11",
+      "opis": "Google Flights od 8052 zł przez Sztokholm i Kopenhagę, z nocną przesiadką 9 godz. 45 min. Skyscanner od 8095 zł, KAYAK i Momondo od 8118 zł. Wspólnego biletu nie potwierdzono.",
+      "url": "https://www.google.com/travel/flights"
+    },
+    {
+      "zrodlo": "Fora i promocje",
+      "opis": "Na Fly4free, FlyerTalk, Reddicie i HolidayPirates brak świeżej okazji na oba terminy. Promocja SAS z Fly4free wygasła 1 grudnia i obejmowała loty tylko do maja.",
+      "url": "https://www.fly4free.pl/forum/"
+    },
+    {
+      "zrodlo": "Finnair i British Airways",
+      "opis": "Finnair zwrócił błąd dla obu dat. W British Airways formularz odrzucił Warszawę na 4.11, a 5.11 nie zwrócił wyceny.",
+      "url": "https://www.britishairways.com/"
+    },
+    {
+      "zrodlo": "Kody rabatowe",
+      "opis": "Lufthansa przyjmuje FLASH150 do 23.12, ale tylko na loty od 1 do 28 lutego 2027. Kod nie obniża listopadowej ceny.",
       "url": "https://www.lufthansa.com/de/en/local-page/flash-promotion-dec26"
     },
     {
-      "zrodlo": "SWISS · inna data · 20.12",
-      "opis": "Stawka listopadowa od 4150 zł dotyczy wylotu 3.11. Nie obejmuje sprawdzonej wyceny dla pary na 4 lub 5.11.",
-      "url": "https://www.swiss.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
-    },
-    {
-      "zrodlo": "Fly4free · inna trasa · 20.12",
-      "opis": "Promocja rodzinna z kanału Kalifornia obejmuje lot z Berlina do Los Angeles przez Dublin. Pomijamy ją w porównaniu Warszawa - San Francisco.",
+      "zrodlo": "Fly4free · inna trasa",
+      "opis": "Pakiet za 2607 zł dotyczy wylotu z Berlina do Los Angeles. Nie obejmuje podróży z Warszawy do San Francisco.",
       "url": "https://www.fly4free.pl/rodzinny-wypad-do-kalifornii/"
     },
     {
-      "zrodlo": "Fora i radary · 20.12",
-      "opis": "Fly4free, FlyerTalk, HolidayPirates i Travel-Dealz nie wskazały okazji na oba kierunki w naszych terminach. The Flight Deal opisuje lot z San Francisco do Warszawy, czyli odwrotną podróż. Reddit zablokował odczyt.",
-      "url": "https://www.theflightdeal.com/2026/11/13/scandinavian-airlines-san-francisco-warsaw-poland-629-basic-economy-709-regular-economy-roundtrip-including-all-taxes/"
+      "zrodlo": "KLM i Air France · brak wyceny",
+      "opis": "KLM przyjął obie daty dla pary, ale wyniki nie wczytały się. Podobny problem wystąpił w Air France. Wczorajszej kwoty nie uwzględniamy w dzisiejszym porównaniu.",
+      "url": "https://www.klm.pl/en-pl/flights"
+    },
+    {
+      "zrodlo": "Kampanie linii",
+      "opis": "Brak aktywnej Szalonej Środy na tę trasę. Oferty z Peppera i wyprzedaż British Airways wygasły. W SAS, KLM i Air France nie znaleziono pasującego kodu. Nie udało się odczytać strony promocji United.",
+      "url": "https://www.lot.com/pl/pl/odkrywaj/promocje-i-oferty/szalona-sroda"
     }
   ],
   "historia": [
