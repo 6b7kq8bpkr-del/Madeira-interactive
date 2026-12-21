@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-21T10:39:51+01:00",
+  "sprawdzono": "2026-12-21T10:58:21+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -8,10 +8,10 @@
       "cena": 7787.44,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-21T10:36:00+01:00",
+      "sprawdzono": "2026-12-21T10:55:00+01:00",
       "jedenBilet": true,
       "podreczny": true,
-      "kabina": "8 kg, 55 × 40 × 23 cm i torba pod fotel na osobę. Bez rejestrowanego.",
+      "kabina": "Po jednej walizce kabinowej do 8 kg (55 × 40 × 23 cm) i torbie pod fotel na osobę w obie strony. Bez bagażu rejestrowanego.",
       "wylot": [
         "2027-11-05T10:15",
         "2027-11-05T17:10",
@@ -32,75 +32,70 @@
           ]
         ]
       ],
-      "uwaga": "SK752 i SK935 przez Kopenhagę. Powrót SK936 i SK2751, ostatni odcinek obsługuje CityJet. Jeden bilet na osobę, podatki i opłaty w cenie.",
+      "uwaga": "SK752 i SK935 przez Kopenhagę. Powrót SK936 i SK2751, ostatni odcinek obsługuje CityJet. Jeden bilet na osobę. Kwota 4018,70 zł dotyczy tylko wylotu. Łączna cena obejmuje powrót i opłaty za dwoje.",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-05&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     }
   ],
   "kontrole": [
     {
       "zrodlo": "Google Flights · 5.11",
-      "opis": "Gotogate za 7557 zł za parę po wyborze obu kierunków, o 230,44 zł mniej niż u SAS. Google pokazuje bagaż kabinowy. Nie potwierdzono taryfy i ochrony przesiadek u sprzedawcy. Cena wciąż przekracza limit.",
+      "opis": "Za dwoje w obie strony Gotogate 7564 zł, Mytrip 7567 zł. Wylot 10:15, powrót 13.11 o 18:05. Google pokazuje po jednej kabinówce. Najtańsza oferta jest o 223,44 zł tańsza od SAS, ale wymaga sprawdzenia ochrony przesiadek u sprzedawcy.",
       "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
     },
     {
-      "zrodlo": "KAYAK i Momondo · 5.11",
-      "opis": "Kiwi Saver za 7553 zł bez potwierdzenia kabinówek, KAYAK oznacza ich brak. Momondo pokazało 7608 zł z podręcznym, lecz po przejściu do Booking.com było 7599 zł bez potwierdzonego bagażu.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=price_a"
-    },
-    {
       "zrodlo": "Google Flights · 4.11",
-      "opis": "Gotogate za 8052 zł z podręcznym według porównywarki. Wylot 20:35, Sztokholm 9 godz. 45 min i Kopenhaga 4 godz. 35 min. Przylot 5.11 o 17:10, tak samo jak przy wylocie 5.11. Powrót 13.11 o 18:05 przez Kopenhagę. Niepotwierdzona ochrona przesiadek.",
+      "opis": "Gotogate 8052 zł, Mytrip 8055 zł za parę w obie strony z podręcznym według porównywarki. Wylot 20:35, przesiadki w Sztokholmie i Kopenhadze. Po 28 godz. 35 min przylot 5.11 o 17:10, tak samo jak przy wylocie 5.11. Powrót 13.11 o 18:05. Ochrony nie potwierdzono.",
       "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYIgOagcIARIDV0FXcgcIARIDU0ZPiAFakAHYBBoqEgoyMDI3LTExLTEzKAJgiA5qBwgBEgNTRk9yBwgBEgNXQVeIAVqQAdgEQAFAAUgBagIQAnABmAEB&tfu=EgQIAhAB"
     },
     {
-      "zrodlo": "Gotogate · 4.11",
-      "opis": "Po wyborze obu kierunków 8118 zł za parę z kabinówkami. Inne przesiadki na tej samej trasie, 7 godz. 35 min w Sztokholmie i 6 godz. 45 min w Kopenhadze. Brakuje potwierdzenia wspólnego biletu.",
-      "url": "https://www.momondo.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=price_a"
-    },
-    {
       "zrodlo": "SAS · 4.11 po 16:00",
-      "opis": "Wylot o 20:40 wymaga 15 godz. 45 min w Kopenhadze, a o 17:25 aż 19 godzin. Oba przekraczają limit 10 godzin na przesiadkę.",
+      "opis": "O 20:40 przez Kopenhagę z przesiadką 15 godz. 45 min lub o 17:25 z przesiadką 19 godz. Oba warianty przekraczają limit 10 godzin.",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-04&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "LOT · oba terminy",
-      "opis": "4.11 o 16:55, przylot 5.11 o 09:20. Powrót 13.11 o 13:43, w Warszawie 14.11 o 13:55. Cena za parę w Economy Standard z podręcznym 8 kg wyniosła 11 218,36 zł. Brakuje ponownej weryfikacji czasów przesiadek. Na 5.11 odczytano wylot 10:45, bez końcowej sumy z powrotem.",
-      "url": "https://www.lot.com/pl/pl"
+      "zrodlo": "KLM i Air France · 5.11",
+      "opis": "KAYAK pokazał Flysmarter Light za 8838 zł za dwoje. Wylot 06:05 przez Amsterdam, przylot 12:45. Powrót 13.11 o 14:20 przez Nowy Jork i Paryż, w Warszawie 14.11 o 18:05. Porównywarka wskazuje kabinówki. Formularze linii nie zwróciły cen, limit wagi i wspólna ochrona niepotwierdzone.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults"
     },
     {
-      "zrodlo": "Lot bezpośredni · oba terminy",
-      "opis": "W widocznych wynikach LOT i Skyscannera nie znaleziono połączenia bezpośredniego. W Skyscannerze zabrakło końcowej wyceny po wyborze obu kierunków.",
-      "url": "https://www.skyscanner.pl/transport/loty/waw/sfo/271105/271113/?adultsv2=2"
+      "zrodlo": "KLM i Air France · 4.11",
+      "opis": "Wśród 17 wyników po 16:00 w KAYAK żaden nie spełniał warunków przesiadek. Najtańsza opcja za 9192 zł za parę wymagała 12 godz. 5 min w Amsterdamie.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults"
     },
     {
-      "zrodlo": "Kod FLASH150 · Lufthansa i SWISS",
-      "opis": "Kod można wpisać do 23 grudnia 2026 r., ale dotyczy podróży od 1 do 28 lutego 2027 r. Nie obniża listopadowej ceny. W SAS brak pasującego kodu, sprawdzona wyprzedaż British Airways zakończona.",
-      "url": "https://www.lufthansa.com/de/de/local-page/flash-promotion-dec26"
+      "zrodlo": "Pepper · ponowny odczyt",
+      "opis": "Oferta LOT za 3199 zł od osoby jest oznaczona jako wygasła. Aktywna propozycja obejmująca San Francisco to wyjazd objazdowy z Berlina.",
+      "url": "https://www.pepper.pl/search?q=San+Francisco"
     },
     {
-      "zrodlo": "Fly4free · promocja KLM",
-      "opis": "Loty do Kalifornii od 2306 zł za osobę dotyczą okresu od stycznia do maja. Na Fly4free.com oferta do San Francisco obejmowała kwiecień i maj.",
-      "url": "https://www.fly4free.pl/kalifornia-los-angeles-san-francisco-od-2306pln/"
+      "zrodlo": "Fly4free i kody LOT",
+      "opis": "Na forum promocja LOT do SFO obejmowała tylko 5 maja - 20 czerwca 2027. Znaleziony kod na 10% wygasł w październiku. Nie udało się potwierdzić bieżącej oferty kalendarza LOT i Szalonej Środy.",
+      "url": "https://forum.fly4free.pl/viewtopic.php?p=1845697"
     },
     {
-      "zrodlo": "Forum Fly4free · LOT",
-      "opis": "Oferta za 3199 zł za osobę obejmowała loty od 5 maja do 20 czerwca 2027 r. Nie udało się potwierdzić aktualnej zniżki w kalendarzu LOT ani na Pepperze.",
-      "url": "https://forum.fly4free.pl/viewtopic.php?p=1846646"
+      "zrodlo": "Travel-Dealz · FLASH150",
+      "opis": "Kod obejmuje loty w lutym 2027. Nie dotyczy podróży z Warszawy do San Francisco w listopadzie.",
+      "url": "https://forum.travel-dealz.de/t/lx-lh-promo-gutschein-150-chf-eur/15959"
     },
     {
-      "zrodlo": "Fora i błędy taryfowe",
-      "opis": "Secret Flying, The Flight Deal i HolidayPirates bez trafienia na te daty. Na Reddit i FlyerTalk dostępne były tylko wyniki wyszukiwania. Travel-Dealz wskazał lutowy kod.",
-      "url": "https://www.secretflying.com/error-fares/"
+      "zrodlo": "FlyerTalk i Reddit · dostęp częściowy",
+      "opis": "FlyerTalk nadal blokował bezpośredni odczyt, a Reddit wymagał weryfikacji. W publicznie dostępnych wynikach Mileage Run Deals, Premium Fare Deals, r/Flights i r/TravelHacks brak pasującej okazji.",
+      "url": "https://www.flyertalk.com/forum/mileage-run-deals-372/"
     },
     {
       "zrodlo": "Lufthansa, SWISS i Austrian",
-      "opis": "Formularze zablokowały dostęp przed wyborem dat. Porannej wyceny Lufthansy nie udało się ponownie potwierdzić.",
+      "opis": "Lufthansa po zmianie ustawień pokazała błędną liczbę osób, więc wyszukiwanie odrzucono. SWISS odmówił dostępu do wyników dla pary na 4.11. Austrian zgłosił błąd. Brak potwierdzonej sumy na oba terminy.",
       "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
     },
     {
-      "zrodlo": "Pozostałe linie · brak wyceny",
-      "opis": "KLM, Air France i Finnair zwróciły błędy dla obu dat. Delta zablokowała wyszukiwanie na 5.11. British Airways, United i Air Canada nie pozwoliły wysłać zapytania.",
-      "url": "https://www.klm.pl/en-pl/flights-from-warsaw-to-san-francisco"
+      "zrodlo": "Finnair, British Airways, Iberia, TAP i Turkish",
+      "opis": "Finnair zwrócił błędy dla obu dat, TAP podmienił datę powrotu. British Airways, Iberia i Turkish nie udostępniły formularza. Brak wycen nie przesądza o dostępności miejsc.",
+      "url": "https://www.finnair.com/pl-en"
+    },
+    {
+      "zrodlo": "LOT i linie północnoamerykańskie",
+      "opis": "Po ponowieniu prób nie uzyskano wyceny LOT, United, Air Canada, Delta ani American Airlines. Nie udało się też odświeżyć cen Skyscannera.",
+      "url": "https://www.lot.com/pl/pl"
     }
   ],
   "historia": [
