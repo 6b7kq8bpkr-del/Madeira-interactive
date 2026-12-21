@@ -32,6 +32,14 @@ try {
     const baseline=await price('grand');
     const hotelPrice=await price('roomTotal');
     const minimum=await price('routeKm');
+    assert.equal(await page.locator('#hotel-sf a').count(),0);
+    assert.equal(await page.locator('#hotel-sf .row b').innerText().then(x=>parseInt(x)),0);
+    await page.locator('input[value="friend"]+span').click();
+    assert.equal(await page.locator('#day12 .sleep a').getAttribute('href'),'#hotel-last');
+    assert.equal(await page.locator('#hotel-air').count(),0);
+    assert.ok(await price('roomTotal')<hotelPrice && await price('grand')<baseline);
+    await page.locator('input[value="air"]+span').click();
+    assert.equal(await price('grand'),baseline);
     await page.locator('#goAnniversary').click();
     assert.equal(await page.locator('#day10').getAttribute('open'),'');
     assert.equal(await page.locator('#day10 .sleep a').getAttribute('href'),'#hotel-ca');

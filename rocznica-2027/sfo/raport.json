@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-20T12:11:25+01:00",
+  "sprawdzono": "2026-12-21T09:02:00+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -8,7 +8,7 @@
       "cena": 7787.44,
       "dorosli": 2,
       "waluta": "PLN",
-      "sprawdzono": "2026-12-20T12:08:00+01:00",
+      "sprawdzono": "2026-12-21T09:02:00+01:00",
       "jedenBilet": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i torba pod fotel na osobę. Bez rejestrowanego.",
       "wylot": [
@@ -164,47 +164,47 @@
   ],
   "kontrole": [
     {
-      "zrodlo": "Porównywarki · 5.11",
-      "opis": "Google Flights pokazał pośrednika od 7546 zł za parę, KAYAK i Momondo od 7612 zł. Kwota 7301 zł nie obejmowała walizek kabinowych według KAYAK. U SAS potwierdzono 7787,44 zł za parę z podręcznym.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults?sort=price_a"
+      "zrodlo": "SAS · 5.11",
+      "opis": "21.12 przewoźnik potwierdził 7787,44 zł za parę z podręcznym. Pozostałe oferty linii zachowują datę poprzedniego odczytu. Wstępny wynik porównywarki 7546 zł wymaga potwierdzenia warunków u sprzedawcy.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-05&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "Porównywarki · 4.11",
-      "opis": "Wylot 20:35 przez Sztokholm i Kopenhagę, 28 godz. 35 min podróży. Google Flights od 8041 zł, KAYAK i Momondo 8118 zł, po przejściu do sprzedawcy 8131 zł. Brak potwierdzenia ochrony na jednym bilecie. Nie znaleziono połączeń bezpośrednich w obu terminach. Skyscanner zablokował sprawdzenie.",
-      "url": "https://www.momondo.pl/flight-search/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=price_a"
+      "zrodlo": "Gotogate · 4.11",
+      "opis": "8117,99 zł za parę z podręcznym. Wylot o 20:35, przesiadki 7 godz. 35 min w Sztokholmie i 6 godz. 45 min w Kopenhadze. Lądowanie w SFO o tej samej godzinie co przy starcie 5.11. Ochrony nie potwierdzono u SAS.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults?sort=price_a"
     },
     {
-      "zrodlo": "SAS · 4.11 poza limitem czasu",
+      "zrodlo": "SAS · 4.11 poza limitem czasu · 20.12",
       "opis": "Wylot o 20:40 za 8233,44 zł za parę. Przesiadka w Kopenhadze trwa 15 godz. 45 min przy limicie 10 godz. Wylot 5.11 oszczędza 446 zł.",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-04&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "KLM · 4.11",
+      "zrodlo": "KLM · 4.11 · 20.12",
       "opis": "Po 16:00 widoczna była przesiadka trwająca 12 godz. 05 min. Nie potwierdzono ceny całego połączenia na 4-13.11.",
       "url": "https://www.klm.pl/"
     },
     {
-      "zrodlo": "Lufthansa · 4.11",
+      "zrodlo": "Lufthansa · 4.11 · 20.12",
       "opis": "Wśród 20 wyników dla tej daty nie było wylotu z Warszawy od godz. 16:00.",
       "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
     },
     {
-      "zrodlo": "Kody i promocje",
+      "zrodlo": "Kody i promocje · 20.12",
       "opis": "Kod FLASH150 dotyczy lutego 2027. Wygasła promocja LOT na Pepperze obejmowała maj i czerwiec. W SAS, Air France, KLM i British Airways nie potwierdzono zniżki na wskazane daty. Nie udało się sprawdzić ofert United ani dzisiejszego okienka kalendarza LOT.",
       "url": "https://www.lufthansa.com/de/en/local-page/flash-promotion-dec26"
     },
     {
-      "zrodlo": "SWISS · inna data",
+      "zrodlo": "SWISS · inna data · 20.12",
       "opis": "Stawka listopadowa od 4150 zł dotyczy wylotu 3.11. Nie obejmuje sprawdzonej wyceny dla pary na 4 lub 5.11.",
       "url": "https://www.swiss.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
     },
     {
-      "zrodlo": "Fly4free · inna trasa",
+      "zrodlo": "Fly4free · inna trasa · 20.12",
       "opis": "Promocja rodzinna z kanału Kalifornia obejmuje lot z Berlina do Los Angeles przez Dublin. Pomijamy ją w porównaniu Warszawa - San Francisco.",
       "url": "https://www.fly4free.pl/rodzinny-wypad-do-kalifornii/"
     },
     {
-      "zrodlo": "Fora i radary",
+      "zrodlo": "Fora i radary · 20.12",
       "opis": "Fly4free, FlyerTalk, HolidayPirates i Travel-Dealz nie wskazały okazji na oba kierunki w naszych terminach. The Flight Deal opisuje lot z San Francisco do Warszawy, czyli odwrotną podróż. Reddit zablokował odczyt.",
       "url": "https://www.theflightdeal.com/2026/11/13/scandinavian-airlines-san-francisco-warsaw-poland-629-basic-economy-709-regular-economy-roundtrip-including-all-taxes/"
     }
@@ -212,6 +212,10 @@
   "historia": [
     {
       "data": "2026-12-20",
+      "cena": 7787.44
+    },
+    {
+      "data": "2026-12-21",
       "cena": 7787.44
     }
   ]

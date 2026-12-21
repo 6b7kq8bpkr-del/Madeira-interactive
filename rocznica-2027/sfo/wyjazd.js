@@ -1,27 +1,28 @@
 'use strict';
-// Ceny hoteli z wyszukiwania trivago 20.12.2026 za cały pobyt w pokoju dla pary.
+// Ceny hoteli z wyszukiwania trivago 21.12.2026 za cały pobyt w pokoju dla pary.
 // Przejazdy, posiłki i dodatkowe wydatki to szacunki, kwoty lokalne w USD.
 const California = (() => {
   const hotel = {
-    sf: ['San Francisco','Holiday Inn Express & Suites Fisherman’s Wharf',1954,'eSky','Śniadanie w cenie. Blisko nabrzeża. Auto odbierzcie dopiero w niedzielę, bo parking kosztuje 65 USD za dobę plus podatek.','https://www.ihg.com/holidayinnexpress/hotels/us/en/san-francisco/sfonp/hoteldetail','550 North Point St, San Francisco, CA'],
-    yo: ['El Portal','Yosemite View Lodge',1400,'Trip.com','Bez śniadania. Parking i aneks kuchenny pozwolą rano szybko ruszyć do doliny. Pokój nad rzeką wyłącznie po potwierdzeniu kategorii.','https://yosemiteresorts.com/yosemite-view-lodge/','Yosemite View Lodge, El Portal, CA'],
+    sf: ['San Francisco','U koleżanki',0,'Nocleg prywatny','Dwie noce. Po przylocie przejazd pod uzgodniony adres. Mapy wskazują tylko miasto. Samochód przyda się od niedzieli rano.',null,'San Francisco, CA'],
+    last: ['San Francisco','U koleżanki',0,'Wariant do uzgodnienia','Dodatkowa noc po powrocie z Carmel. Ustalcie wcześniej, czy możecie zostać także z 12 na 13 listopada i w piątek oddać auto.',null,'San Francisco, CA'],
+    yo: ['El Portal','Yosemite View Lodge',1397,'Trip.com','Bez śniadania. Parking i aneks kuchenny pozwolą rano szybko ruszyć do doliny. Pokój nad rzeką wyłącznie po potwierdzeniu kategorii. Sprawdźcie warunki zwrotu u sprzedawcy. Bezpośrednio u hotelu nawet wczesne anulowanie kosztuje 15 USD.','https://yosemiteresorts.com/yosemite-view-lodge/','Yosemite View Lodge, El Portal, CA'],
     so: ['Sonoma','Inn at Sonoma',2070,'Booking.com','Oferta bez śniadania według sprzedawcy. Blisko Sonoma Plaza, na miejscu parking. Sprawdźcie, co obejmuje wybrana taryfa.','https://www.innatsonoma.com/experience','Inn at Sonoma, CA'],
-    ca: ['Carmel-by-the-Sea','Coachman’s Inn',3480,'Booking.com','Śniadanie w cenie. Kameralny hotel w centrum, do restauracji i na plażę pójdziecie pieszo. Parking do wyczerpania miejsc. Poproście o cichy pokój z kominkiem i cenę ewentualnej dopłaty.','https://www.coachmansinn.com/experience/','Coachmans Inn, Carmel-by-the-Sea, CA'],
-    air: ['Millbrae','The Millwood',807,'Trip.com','Śniadanie i parking. Ostatnia noc obok lotniska SFO daje zapas na zwrot auta i odprawę.','https://www.themillwoodsfo.com/overview','The Millwood, Millbrae, CA']
+    ca: ['Carmel-by-the-Sea','Coachman’s Inn',3480,'Booking.com','Śniadanie oraz popołudniowe wino i przekąski w cenie. Kameralny hotel w centrum, do restauracji i na plażę pójdziecie pieszo. Parking do wyczerpania miejsc. Poproście o cichy pokój z kominkiem i cenę ewentualnej dopłaty.','https://www.coachmansinn.com/experience/','Coachmans Inn, Carmel-by-the-Sea, CA'],
+    air: ['Millbrae','The Millwood',806,'Trip.com','Śniadanie i parking. Ostatnia noc obok lotniska SFO daje zapas na zwrot auta i odprawę.','https://www.themillwoodsfo.com/overview','The Millwood, Millbrae, CA']
   };
   const nps='https://www.nps.gov/yose/planyourvisit/';
   const road='https://roads.dot.ca.gov/?roadnumber=1';
   const route=[
-    {d:5, title:'Pierwszy wieczór nad zatoką',base:'sf',km:0,time:'Transfer 40-75 min',food:60,
+    {d:5, title:'Pierwszy wieczór u koleżanki',base:'sf',km:0,time:'Transfer 40-75 min',food:60,
       path:['San Francisco International Airport',hotel.sf[6]],
-      steps:[['10:15','Przykładowy lot SAS z Warszawy. W Kopenhadze 2 godz. 20 min na przesiadkę. Bilety pozostają do kupienia.'],['17:10','Przylot na SFO. Po kontroli granicznej przejazd taksówką do hotelu. Nie odbierajcie jeszcze auta.'],['20:00','Lekka kolacja na Fisherman’s Wharf. Jeśli macie siłę, przespacerujcie się nad zatoką. Przy opóźnieniu od razu do hotelu.']],
-      tip:'Przy wylocie z Polski 4.11 i porannym przylocie 5.11 zostawcie bagaże w hotelu. Dodatkowy czas wykorzystajcie na Ferry Building.'},
-    {d:6,title:'Golden Gate i włoskie North Beach',base:'sf',km:0,time:'Pieszo i komunikacją',food:155,walk:true,
+      steps:[['10:15','Przykładowy lot SAS z Warszawy. W Kopenhadze 2 godz. 20 min na przesiadkę. Bilety pozostają do kupienia.'],['17:10','Przylot na SFO. Po kontroli granicznej przejazd do koleżanki. Czas zależy od adresu i ruchu.'],['20:00','Wspólna kolacja blisko domu i odpoczynek po podróży.']],
+      tip:'Przy wylocie z Polski 4.11 i porannym przylocie 5.11 uzgodnijcie wcześniej pozostawienie bagaży u koleżanki. Dodatkowy czas wykorzystajcie na Ferry Building.'},
+    {d:6,title:'Golden Gate i włoskie North Beach',base:'sf',km:0,time:'Pieszo i komunikacją',food:180,walk:true,
       path:['Presidio Tunnel Tops','Crissy Field East Beach','Fort Point National Historic Site'],
-      steps:[['08:30','Po śniadaniu podjedźcie do Presidio Tunnel Tops. Zejdźcie do Crissy Field i idźcie promenadą w stronę Fort Point. Około 4 km z postojami na zdjęcia.'],['12:30','Przejazd do Ferry Building na lunch. Wróćcie wzdłuż Embarcadero do Pier 39 i poszukajcie lwów morskich.'],['17:00','Przez Washington Square na kolację w North Beach. Wróćcie wcześniej do hotelu, żeby wypocząć przed wyjazdem z miasta.']],
-      tip:'Gdy most znika we mgle, odwróćcie kolejność spacerów. W nocy z 6 na 7 listopada Kalifornia cofa zegarki o godzinę.',
-      refs:[['Promenada w Presidio','https://presidio.gov/explore/attractions/golden-gate-promenade-bay-trail'],['Zmiana czasu','https://www.timeanddate.com/time/change/usa/san-francisco?year=2027']]},
-    {d:7,title:'Wzdłuż rzeki Merced do El Portal',base:'yo',km:325,time:'4 godz. 30 min - 5 godz.',food:135,
+      steps:[['08:30','Po śniadaniu podjedźcie do Presidio Tunnel Tops. Zejdźcie do Crissy Field i idźcie promenadą w stronę Fort Point. Około 4 km z postojami na zdjęcia.'],['12:30','Przejazd do Ferry Building na lunch. Wróćcie wzdłuż Embarcadero do Pier 39 i poszukajcie lwów morskich.'],['17:00','Przez Washington Square na kolację w North Beach. Wróćcie wcześniej do koleżanki, żeby wypocząć przed wyjazdem z miasta.']],
+      tip:'Gdy most znika we mgle, zacznijcie od sobotniego targu w Ferry Building (8-14). W nocy z 6 na 7 listopada Kalifornia cofa zegarki o godzinę.',
+      refs:[['Targ sobotni','https://foodwise.org/markets/ferry-plaza-farmers-market/visitor-info/'],['Muni','https://www.sfmta.com/fares/day-pass'],['Promenada w Presidio','https://presidio.gov/explore/attractions/golden-gate-promenade-bay-trail'],['Zmiana czasu','https://www.timeanddate.com/time/change/usa/san-francisco?year=2027']]},
+    {d:7,title:'Wzdłuż rzeki Merced do El Portal',base:'yo',km:325,time:'4 godz. 30 min - 5 godz.',food:160,
       path:[hotel.sf[6],'Merced, California','Mariposa, California',hotel.yo[6]],
       steps:[['08:00','Umówcie odbiór auta w San Francisco. Sprawdźcie opony, wyposażenie zimowe i stan dróg. Wyjazd około 08:30.'],['11:45','W Merced kupcie prowiant na śniadania i piknik. Przez Mariposę po lunchu jedźcie drogą CA-140 wzdłuż rzeki.'],['15:00','Przyjazd do El Portal jeszcze za dnia. Krótki odpoczynek nad Merced i spokojny wieczór w hotelu.']],
       tip:'Nie planuję przejazdu przez Tioga Pass ani wjazdu na Glacier Point. CA-140 także może wymagać łańcuchów. W razie problemów wybierzcie wariant Sonoma przed terminem bezpłatnej anulacji.',
@@ -60,7 +61,7 @@ const California = (() => {
       tip:'Godziny oparto na sprawdzonym wariancie SAS z 5.11. Po zakupie biletów potwierdźcie rozkład.'}
   ];
   const sonoma=[
-    {d:7,title:'Przez Golden Gate do Sonomy',base:'so',km:95,time:'1 godz. 30 min - 2 godz.',food:135,
+    {d:7,title:'Przez Golden Gate do Sonomy',base:'so',km:95,time:'1 godz. 30 min - 2 godz.',food:160,
       path:[hotel.sf[6],'Sausalito, CA',hotel.so[6]],
       steps:[['08:30','Odbierzcie samochód i przejedźcie przez Golden Gate na północ. Kawa i spacer w Sausalito.'],['12:00','Przejazd do Sonomy. Zostawcie bagaże w hotelu, lunch w okolicy Sonoma Plaza.'],['15:30','Spacer po historycznym centrum, lokalne sklepy i kolacja blisko hotelu.']],
       tip:'Ta zamiana obejmuje dwie noce. Termin rocznicy i wszystkie pozostałe noclegi zostają bez zmian.',refs:[['Sonoma Plaza','https://www.sonomavalley.com/things-to-do/attractions/sonoma-plaza/']]},
@@ -77,8 +78,16 @@ const California = (() => {
     steps:[['09:00','Po śniadaniu pojedźcie na Cannery Row. Wejście do Monterey Bay Aquarium zaplanujcie według godzin na kupionym bilecie.'],['10:00','Około 3 godzin na wydry, podwodny las wodorostów i ekspozycję otwartego oceanu. Później lunch na Cannery Row.'],['14:00','Jeśli przestanie padać, spacer w Pacific Grove przy Lovers Point. Powrót do Carmel przed wieczorem.']],
     tip:'W kalkulacji przyjęto bieżącą cenę 65 USD od osoby. Potwierdźcie godziny i bilety, kiedy otworzy się sprzedaż na listopad 2027.',
     refs:[['Monterey Bay Aquarium','https://www.montereybayaquarium.org/visit/admission-tickets/']]};
-  function calculate({wine=false,rain=false,rate=4.2,esta=true,flight,rental=0}){
-    const days=route.map(x=>wine&&x.d>=7&&x.d<=9?sonoma[x.d-7]:rain&&x.d===11?aquarium:x);
+  const lastNight=[
+    {...route[7],base:'last',km:200,time:'4-5 godz.',
+      path:[hotel.ca[6],'Natural Bridges State Beach','Pigeon Point Light Station State Historic Park','Half Moon Bay, CA',hotel.last[6]],
+      steps:[route[7].steps[0],['11:30','Przystanek przy Pigeon Point i lunch w Half Moon Bay. Sprawdźcie ruch na dojeździe do San Francisco.'],['16:00','Powrót do koleżanki. Po zatankowaniu oddajcie auto, rozliczcie opłaty drogowe i zaplanujcie dojazd na lotnisko.']]},
+    {...route[8],km:0,time:'Transfer 45-90 min',food:115,path:[hotel.last[6],'San Francisco International Airport'],
+      steps:[['09:00','Śniadanie z koleżanką, krótki spacer w okolicy i pakowanie.'],['12:30','Po wczesnym lunchu zamówcie przejazd na SFO. Sprawdźcie przewidywany czas dojazdu z domu.'],route[8].steps[2]],
+      tip:'Na lot o 15:10 ruszcie około 10:00 lub wcześniej. Na SFO zaplanujcie minimum 3 godz. przed odlotem.'}
+  ];
+  function calculate({wine=false,rain=false,friendLast=false,rate=4.2,esta=true,flight,rental=0}){
+    const days=route.map(x=>friendLast&&[12,13].includes(x.d)?lastNight[x.d-12]:wine&&x.d>=7&&x.d<=9?sonoma[x.d-7]:rain&&x.d===11?aquarium:x);
     const bases=[...new Set(days.map(x=>x.base).filter(Boolean))].map(id=>{
       const dates=days.filter(x=>x.base===id).map(x=>x.d);
       const [city,name,price,seller,food,url]=hotel[id];
@@ -86,12 +95,12 @@ const California = (() => {
     });
     const km=days.reduce((a,b)=>a+b.km,0);
     const costs=[
-      ['Noclegi',bases.reduce((a,b)=>a+b.price,0),'PLN','8 nocy, jeden pokój dla dwóch osób.'],
+      ['Noclegi',bases.reduce((a,b)=>a+b.price,0),'PLN',friendLast?'3 noce u koleżanki i 5 płatnych.':'2 noce u koleżanki i 6 płatnych.'],
       ['Wynajem samochodu',rental,'PLN','Zakładamy użyczenie przez znajomą.'],
       ['Paliwo',Math.ceil(km*0.09/3.785*5.5),'USD',km+' km, spalanie 9 l/100 km i 5,50 USD za galon.'],
       ['Parkingi i opłaty drogowe',85,'USD','Zapas na parkingi poza hotelami i opłaty naliczone właścicielce.'],
-      ['Transfery i przejazdy po SF',165,'USD','SFO do hotelu, komunikacja w mieście i powrót na SFO po oddaniu auta.'],
-      ['Posiłki na co dzień',days.reduce((a,b)=>a+b.food,0),'USD','Jedzenie dla pary, z podatkami i napiwkami. Bez rocznicowej kolacji.'],
+      ['Transfery i przejazdy po SF',friendLast?210:165,'USD',friendLast?'Dwa przejazdy między SFO a miastem i komunikacja w SF.':'Dojazd od SFO do koleżanki, komunikacja w SF i powrót na SFO z Millbrae.'],
+      ['Posiłki na co dzień',days.reduce((a,b)=>a+b.food,0),'USD','Z podatkami, napiwkami i zapasem po 25 USD na parę za każde śniadanie w SF. Kolacja rocznicowa osobno.'],
       ['Rocznica w Carmel',320,'USD','Degustacja 80 USD i kolacja 240 USD łącznie dla dwojga.'],
       wine?['Sonoma',190,'USD','Degustacja 2 × 85 USD i 20 USD na park historyczny.']:['Yosemite',235,'USD','35 USD za auto i 2 × 100 USD dla osób spoza USA bez odpowiedniego karnetu.'],
       ['Wybrzeże',20+(rain?130:10),'USD','Point Lobos i Natural Bridges po 10 USD za auto. '+(rain?'Akwarium 2 × 65 USD.':'Pfeiffer Big Sur 10 USD za auto.')],

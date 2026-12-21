@@ -155,7 +155,7 @@ fieldset input:focus-visible+span{outline:2px solid #ba4b31;outline-offset:2px}
   .prep article{padding:15px}
   .prep p{margin-top:5px}
   #przed{break-before:page}
-  #przed:after{content:"Wyceny z 20.12.2026. Rezerwacje i godziny atrakcji wymagają potwierdzenia. Aktualny plan i mapy znajdziecie na 6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/sfo/";display:block;margin-top:22px;color:#415969}
+  #przed:after{content:"Wyceny hoteli z 21.12.2026. Rezerwacje i godziny atrakcji wymagają potwierdzenia. Aktualny plan i mapy znajdziecie na 6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/sfo/";display:block;margin-top:22px;color:#415969}
   #days summary,#days p,#days small{font-size:12px;line-height:1.42}
   #days .agenda p{margin-bottom:7px}
 }
