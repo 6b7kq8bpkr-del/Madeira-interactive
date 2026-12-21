@@ -15,13 +15,18 @@ const California = (() => {
   const route=[
     {d:5, title:'Pierwszy wieczór u koleżanki',base:'sf',km:0,time:'Transfer 40-75 min',food:60,
       path:['San Francisco International Airport',hotel.sf[6]],
-      steps:[['10:15','Przykładowy lot SAS z Warszawy. W Kopenhadze 2 godz. 20 min na przesiadkę. Bilety pozostają do kupienia.'],['17:10','Przylot na SFO. Po kontroli granicznej przejazd do koleżanki. Czas zależy od adresu i ruchu.'],['20:00','Wspólna kolacja blisko domu i odpoczynek po podróży.']],
+      steps:[['10:15','Przykładowy lot SAS z Warszawy. W Kopenhadze 2 godz. 20 min na przesiadkę. Bilety pozostają do kupienia.'],['17:10','Przylot na SFO. Po kontroli granicznej przejazd do koleżanki. Czas zależy od adresu i ruchu.'],['20:00','Lekka kolacja blisko domu. Jeśli będzie okazja, zapytajcie o jedną ciekawą wystawę lub galerię na sobotę. Po długim locie nie planujcie już dojazdów.']],
       tip:'Przy wylocie z Polski 4.11 i porannym przylocie 5.11 uzgodnijcie wcześniej pozostawienie bagaży u koleżanki. Dodatkowy czas wykorzystajcie na Ferry Building.'},
-    {d:6,title:'Golden Gate i włoskie North Beach',base:'sf',km:0,time:'Pieszo i komunikacją',food:180,walk:true,
-      path:['Presidio Tunnel Tops','Crissy Field East Beach','Fort Point National Historic Site'],
-      steps:[['08:30','Po śniadaniu podjedźcie do Presidio Tunnel Tops. Zejdźcie do Crissy Field i idźcie promenadą w stronę Fort Point. Około 4 km z postojami na zdjęcia.'],['12:30','Przejazd do Ferry Building na lunch. Wróćcie wzdłuż Embarcadero do Pier 39 i poszukajcie lwów morskich.'],['17:00','Przez Washington Square na kolację w North Beach. Wróćcie wcześniej do koleżanki, żeby wypocząć przed wyjazdem z miasta.']],
-      tip:'Gdy most znika we mgle, zacznijcie od sobotniego targu w Ferry Building (8-14). W nocy z 6 na 7 listopada Kalifornia cofa zegarki o godzinę.',
-      refs:[['Targ sobotni','https://foodwise.org/markets/ferry-plaza-farmers-market/visitor-info/'],['Muni','https://www.sfmta.com/fares/day-pass'],['Promenada w Presidio','https://presidio.gov/explore/attractions/golden-gate-promenade-bay-trail'],['Zmiana czasu','https://www.timeanddate.com/time/change/usa/san-francisco?year=2027']]},
+    {d:6,title:'Sztuka na nabrzeżu i Golden Gate',base:'sf',km:0,time:'Pieszo i komunikacją',food:180,walk:true,
+      path:['Ferry Building, San Francisco','Exploratorium, Pier 15, San Francisco','Pier 39, San Francisco','Musée Mécanique, San Francisco','Washington Square, San Francisco'],
+      steps:[['08:30','Śniadanie na sobotnim targu przy Ferry Building. Potem idźcie wzdłuż wody do Pier 15.'],
+        ['09:15','Na nabrzeżu Exploratorium zobaczcie, jak plenerowe instalacje pokazują działanie wiatru i pływów. Zostańcie w bezpłatnej części plenerowej. Dalej spacer w stronę Pier 39 i lwów morskich.'],
+        ['11:00','Na Pier 45 zajrzyjcie do Musée Mécanique. Wstęp jest bezpłatny, a za uruchomienie zabytkowych automatów płaci się monetami. Wybierzcie po jednym urządzeniu dla siebie nawzajem.'],
+        ['12:00','Lunch w North Beach przy Washington Square. Do 15:15 zostawcie czas na spotkanie lub wizytę w poleconej galerii. Jeśli wolicie zostać we dwoje, wybierzcie kawiarnię i spacer po bocznych uliczkach.'],
+        ['15:15','Przejazd do Presidio Tunnel Tops. Około 16:00 zejdźcie nad wodę do Crissy Field i idźcie w stronę Fort Point z widokiem na most. Zawróćcie, gdy będziecie mieli dość spaceru.'],
+        ['18:30','Kolacja w Marina District lub blisko noclegu. Wieczorem ustalcie odbiór auta na rano.']],
+      tip:'Przy deszczu po targu wybierzcie dostępne bez biletu przestrzenie SFMOMA zamiast spaceru po nabrzeżu. Godziny otwarcia sprawdźcie przed podróżą. W nocy z 6 na 7 listopada zegarki cofają się o godzinę.',
+      refs:[['Targ sobotni','https://foodwise.org/markets/ferry-plaza-farmers-market/visitor-info/'],['Instalacje na Pier 15','https://www.exploratorium.edu/publicspaces/projects/piers-15-17'],['Musée Mécanique','https://museemecanique.com/visit'],['SFMOMA bez biletu','https://www.sfmoma.org/visit/free-to-see/'],['Muni','https://www.sfmta.com/fares/day-pass'],['Promenada w Presidio','https://presidio.gov/explore/attractions/golden-gate-promenade-bay-trail'],['Spacer przy Golden Gate','https://www.google.com/maps/dir/?api=1&origin=Presidio+Tunnel+Tops&destination=Fort+Point+National+Historic+Site&waypoints=Crissy+Field&travelmode=walking'],['Zmiana czasu','https://www.timeanddate.com/time/change/usa/san-francisco?year=2027']]},
     {d:7,title:'Wzdłuż rzeki Merced do El Portal',base:'yo',km:325,time:'4 godz. 30 min - 5 godz.',food:160,
       path:[hotel.sf[6],'Merced, California','Mariposa, California',hotel.yo[6]],
       steps:[['08:00','Umówcie odbiór auta w San Francisco. Sprawdźcie opony, wyposażenie zimowe i stan dróg. Wyjazd około 08:30.'],['11:45','W Merced kupcie prowiant na śniadania i piknik. Przez Mariposę po lunchu jedźcie drogą CA-140 wzdłuż rzeki.'],['15:00','Przyjazd do El Portal jeszcze za dnia. Krótki odpoczynek nad Merced i spokojny wieczór w hotelu.']],
@@ -81,9 +86,9 @@ const California = (() => {
   const lastNight=[
     {...route[7],title:'Z Santa Cruz przez Pigeon Point do San Francisco',base:'last',km:200,time:'4-5 godz.',
       path:[hotel.ca[6],'Natural Bridges State Beach','Pigeon Point Light Station State Historic Park','Half Moon Bay, CA',hotel.last[6]],
-      steps:[route[7].steps[0],['11:30','Przystanek przy Pigeon Point i lunch w Half Moon Bay. Przy złej pogodzie omińcie wybrzeże i wróćcie do San Francisco drogą US-101.'],['16:00','Powrót do koleżanki. Zatankujcie i oddajcie auto o uzgodnionej godzinie. Ustalcie rozliczenie opłat drogowych i dojazd na lotnisko.']]},
+      steps:[route[7].steps[0],['11:30','Przystanek przy Pigeon Point i lunch w Half Moon Bay. Przy złej pogodzie omińcie wybrzeże i wróćcie do San Francisco drogą US-101.'],['16:00','Powrót do koleżanki. Zatankujcie i oddajcie auto o uzgodnionej godzinie. Ustalcie rozliczenie opłat drogowych i dojazd na lotnisko.'],['18:30','Zostawcie wieczór na spokojną kolację w okolicy. Jeżeli w sobotę zabrakło czasu na spotkanie, to dobry drugi termin. Bez sztywnej rezerwacji po przejeździe z Carmel.']]},
     {...route[8],km:0,time:'Transfer 45-90 min',food:115,path:[hotel.last[6],'San Francisco International Airport'],
-      steps:[['09:00','Śniadanie z koleżanką, krótki spacer w okolicy i pakowanie.'],['12:30','Po wczesnym lunchu zamówcie przejazd na SFO. Sprawdźcie przewidywany czas dojazdu z domu.'],route[8].steps[2]],
+      steps:[['09:00','Jeśli uda się zgrać plany, zjedzcie śniadanie z koleżanką. Potem krótki spacer w okolicy i pakowanie.'],['12:30','Po wczesnym lunchu zamówcie przejazd na SFO. Sprawdźcie przewidywany czas dojazdu z domu.'],route[8].steps[2]],
       tip:'Podane godziny dotyczą lotu SAS o 18:05. Przy wcześniejszym wylocie przesuńcie transfer tak, by mieć na SFO co najmniej 3 godziny przed odlotem.'}
   ];
   function calculate({wine=false,rain=false,friendLast=true,rate=4.2,esta=true,flight,rental=0}){
