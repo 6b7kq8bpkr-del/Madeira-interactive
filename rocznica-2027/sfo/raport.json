@@ -10,6 +10,7 @@
       "waluta": "PLN",
       "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
+      "podreczny": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i torba pod fotel na osobę. Bez rejestrowanego.",
       "wylot": [
         "2027-11-05T10:15",
@@ -42,6 +43,7 @@
       "waluta": "PLN",
       "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
+      "podreczny": true,
       "kabina": "8 kg, 55 × 40 × 23 cm i przedmiot osobisty na osobę",
       "wylot": [
         "2027-11-05T06:25",
@@ -74,6 +76,7 @@
       "waluta": "PLN",
       "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
+      "podreczny": true,
       "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
       "wylot": [
         "2027-11-05T10:45",
@@ -106,6 +109,7 @@
       "waluta": "PLN",
       "sprawdzono": "2026-12-21T09:17:00+01:00",
       "jedenBilet": true,
+      "podreczny": true,
       "kabina": "8 kg i bagaż rejestrowany 23 kg na osobę",
       "wylot": [
         "2027-11-04T16:55",

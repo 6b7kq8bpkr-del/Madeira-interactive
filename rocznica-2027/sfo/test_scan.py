@@ -92,7 +92,7 @@ class Tests(unittest.TestCase):
         days={d['data']:d['od'] for d in cfg['wyloty']}
         waw,sfo=ZoneInfo('Europe/Warsaw'), ZoneInfo('America/Los_Angeles')
         for row in report['oferty']:
-            self.assertTrue(row['jedenBilet'] is True and row['kabina'] and row['cena']>0)
+            self.assertTrue(row['jedenBilet'] is True and row['podreczny'] is True and row['kabina'] and row['cena']>0)
             self.assertEqual((row['dorosli'],row['waluta']),(2,'PLN'))
             self.assertTrue(dt.timedelta() <= stamp-dt.datetime.fromisoformat(row['sprawdzono']) < dt.timedelta(hours=24))
             self.assertGreaterEqual(int(row['wylot'][0][11:13]),days[row['wylot'][0][:10]])

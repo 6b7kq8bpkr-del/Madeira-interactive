@@ -33,7 +33,7 @@ function showTrip(profile,best){
       <a href="#plan"><small>Trasa samochodem</small><b id="routeKm"></b></a>
       <a href="#noclegi"><small id="stayLabel">8 nocy</small><b id="roomTotal"></b></a>
       <a href="#budzet"><small id="budgetLabel">Razem z lotami</small><b id="totalTop"></b></a>
-      <a href="#ceny"><small>Najlepszy lot za parę</small><b id="bestTop"></b></a>
+      <a href="#ceny"><small>Najlepszy lot za parę</small><b id="bestTop"></b><small id="bestRating"></small></a>
     </div>
     <section id="plan"><div class="trip-heading"><h2>Dzień po dniu</h2><div class="actions"><button id="expand">Rozwiń wszystkie</button><button id="printTrip">Drukuj plan</button></div></div>
     <p class="trip-intro">Godziny lokalne według wariantu SAS z 5.11. Czasy jazdy są orientacyjne i nie obejmują przerw.</p><div class="trip-grid"><div id="days"></div>
@@ -87,7 +87,7 @@ function showTrip(profile,best){
   const amount=val=>money(Math.round(val*100)/100);
   function simulate(friendLast=selected('last')==='friend'){
     const variant=byId('flightCost').value;
-    const flight=variant==='current'&&state.best?state.best.cena:variant==='goal'?profile.cel:profile.limit;
+    const flight=variant==='current'&&state.best?state.best.cena:variant==='goal'?profile.cel:variant==='buy'?profile.kup:profile.limit;
     const input=byId('usd');
     return California.calculate({wine:selected('mountain')==='so',rain:selected('coast')==='aquarium',friendLast,
       rate:input.validity.valid&&input.valueAsNumber?input.valueAsNumber:4.2,esta:byId('esta').checked,
@@ -96,6 +96,7 @@ function showTrip(profile,best){
   function budget(){
     const select=byId('flightCost'),last=select.value;
     select.innerHTML='<option value="limit">Limit · '+money(profile.limit)+'</option><option value="goal">Cel · '+money(profile.cel)+'</option>'+
+      '<option value="buy">Próg zakupu · '+money(profile.kup)+'</option>'+
       (state.best?'<option value="current">U linii · '+money(state.best.cena)+'</option>':'');
     if([...select.options].some(o=>o.value===last)) select.value=last;
     const friendLast=selected('last')==='friend';
@@ -105,6 +106,7 @@ function showTrip(profile,best){
     byId('lastInfo').textContent=(friendLast?'Hotel w Millbrae':'Wybrany hotel')+' zwiększa budżet o '+money(extra)+' względem noclegu u koleżanki. Różnica uwzględnia przejazdy, śniadanie i rezerwę.';
     const flight=amount(total-ground-reserve);
     byId('bestTop').textContent=state.best?money(state.best.cena)+' ↗':'Zobacz loty';
+    byId('bestRating').textContent=state.best?Okazje.band(profile,state.best.cena).label:'';
     byId('roomTotal').textContent=money(costs[0].pln);
     byId('budgetLabel').textContent='Razem · loty za '+flight;
     byId('totalTop').textContent=amount(total);
@@ -112,7 +114,7 @@ function showTrip(profile,best){
     byId('grand').textContent=amount(total);
     byId('perHead').textContent=amount(total/2)+' na osobę';
     const line=(name,value,note='')=>'<div class="cost"><div><b>'+name+'</b>'+(note?'<small>'+note+'</small>':'')+'</div><strong>'+value+'</strong></div>';
-    byId('ledger').innerHTML=line('Loty WAW ⇄ SFO',flight,select.selectedIndex===0?'Roboczy limit za parę':select.selectedIndex===1?'Docelowa cena za parę':'Najlepsza świeża cena u linii')+
+    byId('ledger').innerHTML=line('Loty WAW ⇄ SFO',flight,select.value==='limit'?'Limit za parę':select.value==='goal'?'Docelowa cena za parę':select.value==='buy'?'Próg zakupu przy idealnej trasie':'Najlepsza świeża cena u linii')+
       costs.map(c=>line(c.label,money(c.pln),(c.unit==='USD'?c.amount.toLocaleString('pl-PL')+' USD · ':'')+c.desc)).join('')+
       line('Rezerwa 10%',money(reserve),'Od '+money(ground)+' wydatków poza lotami.')+line('Razem',amount(total));
   }

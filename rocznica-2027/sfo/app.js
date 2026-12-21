@@ -13,11 +13,20 @@ function leg([start,end,changes],a,b){
   const at=(d,airport)=>'<div><b>'+airport+' '+d.slice(11,16)+'</b><small>'+day(d)+'</small></div>';
   return '<div class="leg">'+at(start,a)+'<div>'+ (changes.map(([hub,n])=>'<b>'+escapeText(hub)+'</b><small>'+duration(n)+'</small>').join('') || 'Bezpośredni')+'</div>'+at(end,b)+'</div>';
 }
-function card(x,active){
-  const stops=[...x.wylot[2],...x.powrot[2]];
-  const weak=x.wylot[2].length>1||x.powrot[2].length>1||stops.some(([,n])=>n>360);
-  const grade=weak?'Kompromis':stops.every(([,n])=>n>=120&&n<=300)?'Idealna':'Akceptowalna';
-  return '<article class="offer '+(weak?'weak':'')+'"><span class="tag">'+(active?grade:'Archiwalna')+'</span>'+
+function priceGuide(c,best){
+  const rows=Okazje.bands(c).map((b,i,all)=>{
+    const from=i?money(all[i-1].max):'';
+    const range=!i?'Do '+money(b.max):b.max===Infinity?'Powyżej '+from:money(all[i-1].max+0.01)+' - '+money(b.max);
+    const chosen=best&&best.tier.max===b.max;
+    return '<li class="'+b.tone+(chosen?' chosen':'')+'"><div><b>'+b.label+'</b><small>'+range+'</small></div><span>'+b.action+'</span></li>';
+  });
+  return '<h2>Progi dla dwóch osób</h2><div class="box thresholds"><ul>'+rows.join('')+'</ul>'+
+    '<p class="muted">Alert do '+money(c.cel)+' także przy kompromisie. Powyżej tej kwoty do '+money(c.kup)+' tylko przy trasie idealnej. Wymagamy wyceny u linii z ostatnich 24 godzin, jednego biletu i bagażu podręcznego dla obojga.</p></div>';
+}
+function card({offer:x,tier,comfort,weak,action,fresh,buy}){
+  const tone=!fresh?'wait':buy?'buy':tier.tone==='buy'?'consider':tier.tone;
+  return '<article class="offer '+tone+'"><div class="ratings"><span class="price-tag">'+tier.label+' · '+action+'</span>'+
+    '<span class="comfort'+(weak?' weak':'')+'">Trasa · '+comfort+'</span></div>'+
     '<div class="row"><h3>'+escapeText(x.linia)+'</h3><strong>'+money(x.cena)+'</strong></div>'+
     '<small>'+escapeText(x.taryfa)+' · 2 osoby w obie strony</small>'+
     leg(x.wylot,'WAW','SFO')+leg(x.powrot,'SFO','WAW')+
@@ -33,37 +42,42 @@ function trend(history){
     '<svg viewBox="0 0 300 44" role="img" aria-label="Dzienne minima"><polyline stroke="#096872" stroke-width="2" fill="none" points="'+points+'"/></svg>'+
     '<small>'+day(series[0].data)+' - '+day(series.at(-1).data)+' · '+prices.length+' dni z ceną · min. '+money(lo)+'</small>';
 }
-function probe(q,s,offers){
+function probe(q,s,offers,c){
   const p=s.sondy[q.id], date=q.odcinki[0].data;
   const quote=s.wyceny.find(x=>x.zapytanie===q.id&&x.sprawdzono===p?.sprawdzono);
   const match=offers.find(x=>x.wylot[0].startsWith(date));
-  const line=!p?(match?'U linii od '+money(match.cena)+' · '+escapeText(match.linia):'Brak bieżącej ceny u linii.'):(fresh(p.sprawdzono)?'':'Archiwalne · ')+stamp(p.sprawdzono)+' · '+
-    (quote?'Oba kierunki '+money(quote.cenaWyniku)+' do potwierdzenia':p.cenaWstepnaPara?'Wstępnie '+money(p.cenaWstepnaPara)+' · powrót do sprawdzenia':escapeText(p.opis||p.status));
+  const line=!p?(match?'U linii od '+money(match.cena)+' · '+escapeText(match.linia)+' · '+Okazje.band(c,match.cena).label:'Brak bieżącej ceny u linii.'):(fresh(p.sprawdzono)?'':'Archiwalne · ')+stamp(p.sprawdzono)+' · '+
+    (quote?'Oba kierunki '+money(quote.cenaWyniku)+' · '+Okazje.band(c,quote.cenaWyniku).label+' · do potwierdzenia':p.cenaWstepnaPara?'Wstępnie '+money(p.cenaWstepnaPara)+' · powrót do sprawdzenia':escapeText(p.opis||p.status));
   return '<article><b>'+day(date)+' - '+day(q.odcinki[1].data)+'</b><div class="links">'+
     link(p?.url||q.google,'Google Flights')+link('https://www.kayak.pl/flights/WAW-SFO/'+date+'/'+q.odcinki[1].data+'/2adults?sort=bestflight_a','KAYAK')+'</div><p>'+line+'</p></article>';
 }
 function render(c,r,s,live){
   if(c.id!==r.profil||c.id!==s.profil) throw Error('profil');
   byId('termin').textContent='Wylot '+c.wyloty.map(d=>day(d.data)).join(' lub ')+' · Powrót '+day(c.powrot)+' · 2027 · 2 osoby';
-  const ordered=[...r.oferty].sort((a,b)=>a.cena-b.cena);
-  const current=ordered.filter(x=>fresh(x.sprawdzono)), best=current[0];
+  const now=Date.now(),ordered=Okazje.rank(c,r,now);
+  const current=ordered.filter(x=>x.fresh),pick=current.find(x=>x.buy)||current[0],best=pick?.offer;
   showTrip(c,best);
-  const gap=best?.cena-c.limit, ended=c.zakupiono||new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'})>c.koniec;
-  const status=ended?'Zakończono':!best?'Brak świeżej ceny':gap>0?'Czekaj':best.cena<=c.cel?'Superokazja':'W limicie';
+  clearTimeout(render.expiry);
+  if(current.length){
+    const firstExpiry=Math.min(...current.map(x=>Date.parse(x.offer.sprawdzono)+86400000));
+    render.expiry=setTimeout(()=>render(c,r,s,live),firstExpiry-now+1);
+  }
+  const ended=Okazje.closed(c,now);
+  const status=ended?'Zakończono':pick?.action||'Brak wyceny';
   const channels=Object.keys(s.rss),ok=channels.filter(x=>s.rss[x]);
   const box=(label,value,note,cls='')=>'<div><p class="label">'+label+'</p><b class="value '+cls+'">'+value+'</b><small>'+note+'</small></div>';
   const note=best?escapeText(best.linia)+' · '+day(best.wylot[0])+' · 2 osoby w obie strony':'Ostatni raport '+stamp(r.sprawdzono);
-  const detail=best?money(Math.abs(gap))+(gap>0?' ponad limit':' do limitu'):'Wycena u linii ważna w rankingu przez 24 h';
+  const detail=best?pick.tier.label+(best.cena>c.limit?' · '+money(best.cena-c.limit)+' ponad limit':' · '+pick.comfort.toLowerCase()+' trasa'):'Wycena u linii ważna w rankingu przez 24 h';
   byId('panel').innerHTML='<section class="band">'+box('Najlepsza cena u linii',best?money(best.cena):'Brak wyceny',note)+
-    box('Limit za parę'+(c.roboczy?' · roboczy':''),money(c.limit),'Cel '+money(c.cel)+' z podręcznym')+
-    box('Decyzja',status,detail,gap>0?'warn':'good')+'</section>'+
+    box('Próg zakupu',money(c.kup),'Przy idealnej trasie · limit '+money(c.limit))+
+    box('Decyzja',status,detail,pick?.buy?'good':best?.cena>c.limit?'warn':'')+'</section>'+
     '<div class="grid"><div><section id="loty"><h2>Oferty przewoźników</h2><p class="muted" style="margin-bottom:12px">Godziny lokalne · jeden bilet · ceny z formularza linii przed zakupem</p>'+
-    (current.map(x=>card(x,true)).join('')||'<p class="box">Nie ma aktualnej pełnej wyceny. Sprawdź oba terminy poniżej.</p>')+
-    (current.length<ordered.length?'<details><summary>Wcześniejsze wyceny</summary>'+ordered.filter(x=>!fresh(x.sprawdzono)).map(x=>card(x,false)).join('')+'</details>':'')+'</section>'+
+    (current.map(card).join('')||'<p class="box">Nie ma aktualnej pełnej wyceny. Sprawdź oba terminy poniżej.</p>')+
+    (current.length<ordered.length?'<details><summary>Wcześniejsze wyceny</summary>'+ordered.filter(x=>!x.fresh).map(card).join('')+'</details>':'')+'</section>'+
     '<section id="tropy"><h2>Poza rankingiem</h2><div class="box"><p class="muted">Kontrola '+stamp(r.sprawdzono)+' · ceny częściowe, odrzucone połączenia i tropy</p>'+
     r.kontrole.map(x=>'<article>'+link(x.url,x.zrodlo)+'<p>'+escapeText(x.opis)+'</p></article>').join('')+'</div></section></div>'+
-    '<aside><h2>Historia ceny</h2><div class="box">'+trend(r.historia)+'</div>'+
-    '<h2>Sprawdź terminy</h2><div class="box">'+s.plan.map(q=>probe(q,s,current)).join('')+'<p class="muted foot">Wyniki porównywarek wymagają potwierdzenia u linii.</p></div>'+
+    '<aside>'+priceGuide(c,pick)+'<h2>Historia ceny</h2><div class="box">'+trend(r.historia)+'</div>'+
+    '<h2>Sprawdź terminy</h2><div class="box">'+s.plan.map(q=>probe(q,s,current.map(x=>x.offer),c)).join('')+'<p class="muted foot">Wyniki porównywarek wymagają potwierdzenia u linii.</p></div>'+
     '<h2>Warunki podróży</h2><div class="box"><p>Wylot '+day(c.wyloty[0].data)+' od '+c.wyloty[0].od+':00 lub '+day(c.wyloty[1].data)+' przez cały dzień. Z SFO '+day(c.powrot)+', w Warszawie najpóźniej '+day(c.warszawaDo)+'.</p>'+
     '<p>Klasa ekonomiczna, podręczny dla każdego. Do '+c.maxZmian+' przesiadek po '+c.minPrzesiadka+' min - '+c.maxPrzesiadka/60+' h. Do '+c.maxGodzin+' h w jedną stronę. Bez zmiany lotniska.</p>'+
     '<details><summary>Jak oceniamy wygodę?</summary><p>Idealna trasa ma najwyżej jedną przesiadkę 2-5 h w każdą stronę. Krótsza lub do 6 h jest akceptowalna. Dłuższy postój albo dwie przesiadki to kompromis.</p></details></div>'+

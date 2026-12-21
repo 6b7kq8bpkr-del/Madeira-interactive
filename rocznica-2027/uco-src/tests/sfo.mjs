@@ -1,3 +1,4 @@
+import './sfo-alerts.cjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -29,7 +30,14 @@ try {
     assert.equal(await page.locator('.trip-day').count(),10);
     assert.equal(await page.locator('#stays article').count(),4);
     assert.equal(await page.locator('.sleep').count(),8);
+    assert.equal(await page.locator('.thresholds li').count(),6);
+    assert.equal(await page.locator('.offer .price-tag').count(),width===360?0:fixture.oferty.length);
+    assert.equal(await page.locator('.offer .comfort').count(),width===360?0:fixture.oferty.length);
     const baseline=await price('grand');
+    const config=JSON.parse(await fs.readFile(new URL('sfo/profil.json',root)));
+    await page.locator('#flightCost').selectOption('buy');
+    assert.equal(await price('grand'),baseline-config.limit+config.kup);
+    await page.locator('#flightCost').selectOption('limit');
     const hotelPrice=await price('roomTotal');
     const minimum=await price('routeKm');
     assert.equal(await page.locator('#hotel-sf a').count(),0);

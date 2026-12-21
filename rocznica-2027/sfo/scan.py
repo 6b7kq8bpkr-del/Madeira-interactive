@@ -102,7 +102,7 @@ def stopped(cfg, now):
 
 
 def validate(cfg, state):
-    assert cfg['dorosli'] == 2 and 0 < cfg['cel'] <= cfg['limit']
+    assert cfg['dorosli'] == 2 and 0 < cfg['wyjatkowa'] < cfg['cel'] < cfg['kup'] < cfg['limit'] < cfg['przecietna']
     assert state['profil'] == cfg['id'] and state['plan'] == plan(cfg)
     ids = {x['id'] for x in state['plan']}
     assert set(state['sondy']) <= ids and set(state['zapytania']) <= ids
