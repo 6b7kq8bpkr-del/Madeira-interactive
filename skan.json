@@ -1,11 +1,11 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-22T14:56:57+01:00",
+ "sprawdzono": "2026-12-23T00:03:06+01:00",
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-22",
+  "dzien": "2026-12-23",
   "miesiacZapytania": 11,
-  "dzienZapytania": 2
+  "dzienZapytania": 0
  },
  "plan": [
   {
@@ -56,7 +56,7 @@
  "rss": {
   "Fly4free.pl": true,
   "Fly4free.com": true,
-  "Travel-dealz": true,
+  "Travel-dealz": false,
   "Wakacyjni Piraci": true,
   "HolidayPirates": true,
   "Pepper.pl": true,
@@ -66,9 +66,9 @@
  },
  "tropy": [
   {
-   "zrodlo": "Pepper.pl",
-   "tytul": "Klawiatura bezprzewodowa California Access Korero TKL CA1424 RGB za 99 zł w Komputronik (-48% z 189 zł)",
-   "url": "https://www.pepper.pl/promocje/klawiatura-bezprzewodowa-california-access-korero-tkl-ca1424-rgb-za-99-zl-w-komputronik-48-z-189-zl-1420281",
+   "zrodlo": "Fly4free.com",
+   "tytul": "Cheap flights from Spain to San Francisco ☀️ 🏄 from €325",
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/",
    "data": "2026-12-22"
   },
   {
@@ -97,14 +97,12 @@
   }
  ],
  "ceny": {
-  "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
+  "opis": "Kolejna kontrola przy porannym uruchomieniu skanera.",
   "obaTerminyMiesiac": "2026-12",
-  "status": "aktywny",
+  "status": "oczekuje na skan",
   "ostatniaProba": "2026-12-22T14:56:57+01:00",
   "ostatniSukces": "2026-12-22T14:56:57+01:00",
-  "zapytaniaOstatniejProby": 2,
-  "rezerwaNaSkany": 18,
-  "wolneNaWeryfikacje": 31
+  "zapytaniaOstatniejProby": 2
  },
  "sondy": {
   "sfo-2027-11-04": {
