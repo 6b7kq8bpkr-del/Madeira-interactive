@@ -1,11 +1,11 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-23T00:03:06+01:00",
+ "sprawdzono": "2026-12-23T06:57:30+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-23",
-  "miesiacZapytania": 11,
-  "dzienZapytania": 0
+  "miesiacZapytania": 13,
+  "dzienZapytania": 2
  },
  "plan": [
   {
@@ -66,6 +66,12 @@
  },
  "tropy": [
   {
+   "zrodlo": "Wakacyjni Piraci",
+   "tytul": "Od Bałkanów po Hollywood 🌍 Trzy świetne kierunki PLL LOT w jednodniowej promocji 😲",
+   "url": "https://www.wakacyjnipiraci.pl/loty/szalona-sroda-lot-tanie-loty-z-okazji-swiat-do-kalifornii",
+   "data": "2026-12-23"
+  },
+  {
    "zrodlo": "Fly4free.com",
    "tytul": "Cheap flights from Spain to San Francisco ☀️ 🏄 from €325",
    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/",
@@ -97,16 +103,18 @@
   }
  ],
  "ceny": {
-  "opis": "Kolejna kontrola przy porannym uruchomieniu skanera.",
+  "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
   "obaTerminyMiesiac": "2026-12",
-  "status": "oczekuje na skan",
-  "ostatniaProba": "2026-12-22T14:56:57+01:00",
-  "ostatniSukces": "2026-12-22T14:56:57+01:00",
-  "zapytaniaOstatniejProby": 2
+  "status": "aktywny",
+  "ostatniaProba": "2026-12-23T06:57:30+01:00",
+  "ostatniSukces": "2026-12-23T06:57:30+01:00",
+  "zapytaniaOstatniejProby": 2,
+  "rezerwaNaSkany": 16,
+  "wolneNaWeryfikacje": 31
  },
  "sondy": {
   "sfo-2027-11-04": {
-   "sprawdzono": "2026-12-22T14:56:57+01:00",
+   "sprawdzono": "2026-12-23T06:57:30+01:00",
    "trasa": "WAW-SFO-WAW",
    "dorosli": 2,
    "waluta": "PLN",
@@ -117,7 +125,7 @@
    "zgodneWyloty": 4,
    "warianty": [
     {
-     "cenaPara": 8495,
+     "cenaPara": 8527,
      "odcinki": [
       {
        "z": "WAW",
@@ -144,7 +152,7 @@
      ]
     },
     {
-     "cenaPara": 9595,
+     "cenaPara": 9587,
      "odcinki": [
       {
        "z": "WAW",
@@ -181,7 +189,7 @@
      ]
     },
     {
-     "cenaPara": 12401,
+     "cenaPara": 12395,
      "odcinki": [
       {
        "z": "WAW",
@@ -208,7 +216,7 @@
      ]
     },
     {
-     "cenaPara": 43019,
+     "cenaPara": 43013,
      "odcinki": [
       {
        "z": "WAW",
@@ -235,7 +243,7 @@
      ]
     }
    ],
-   "cenaWstepnaPara": 8495,
+   "cenaWstepnaPara": 8527,
    "wylot": [
     {
      "z": "WAW",
@@ -259,15 +267,15 @@
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "sfo-2027-11-05": {
-   "sprawdzono": "2026-12-22T14:56:57+01:00",
+   "sprawdzono": "2026-12-23T06:57:30+01:00",
    "trasa": "WAW-SFO-WAW",
    "dorosli": 2,
    "waluta": "PLN",
    "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB",
    "status": "sonda",
    "zapytania": 1,
-   "wyniki": 42,
-   "zgodneWyloty": 40,
+   "wyniki": 40,
+   "zgodneWyloty": 39,
    "warianty": [
     {
      "cenaPara": 7779,
@@ -297,7 +305,7 @@
      ]
     },
     {
-     "cenaPara": 8132,
+     "cenaPara": 8146,
      "odcinki": [
       {
        "z": "WAW",
@@ -334,7 +342,7 @@
      ]
     },
     {
-     "cenaPara": 8216,
+     "cenaPara": 8209,
      "odcinki": [
       {
        "z": "WAW",
@@ -398,7 +406,7 @@
      ]
     },
     {
-     "cenaPara": 8286,
+     "cenaPara": 8279,
      "odcinki": [
       {
        "z": "WAW",
@@ -499,7 +507,7 @@
      ]
     },
     {
-     "cenaPara": 8394,
+     "cenaPara": 8387,
      "odcinki": [
       {
        "z": "WAW",
@@ -526,7 +534,7 @@
      ]
     },
     {
-     "cenaPara": 8394,
+     "cenaPara": 8387,
      "odcinki": [
       {
        "z": "WAW",
@@ -553,7 +561,7 @@
      ]
     },
     {
-     "cenaPara": 8457,
+     "cenaPara": 8450,
      "odcinki": [
       {
        "z": "WAW",
@@ -580,7 +588,7 @@
      ]
     },
     {
-     "cenaPara": 8503,
+     "cenaPara": 8496,
      "odcinki": [
       {
        "z": "WAW",
@@ -617,7 +625,7 @@
      ]
     },
     {
-     "cenaPara": 8652,
+     "cenaPara": 8645,
      "odcinki": [
       {
        "z": "WAW",
@@ -654,7 +662,7 @@
      ]
     },
     {
-     "cenaPara": 8652,
+     "cenaPara": 8645,
      "odcinki": [
       {
        "z": "WAW",
@@ -691,7 +699,7 @@
      ]
     },
     {
-     "cenaPara": 8652,
+     "cenaPara": 8645,
      "odcinki": [
       {
        "z": "WAW",
@@ -728,7 +736,7 @@
      ]
     },
     {
-     "cenaPara": 8652,
+     "cenaPara": 8645,
      "odcinki": [
       {
        "z": "WAW",
@@ -762,6 +770,60 @@
      "przesiadkiMin": [
       125,
       145
+     ]
+    },
+    {
+     "cenaPara": 8807,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 09:20",
+       "przylotLokalny": "2027-11-05 11:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 1343",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-05 13:30",
+       "przylotLokalny": "2027-11-05 17:05",
+       "linia": "United",
+       "rejs": "UA 59",
+       "minuty": 695
+      }
+     ],
+     "minuty": 945,
+     "przesiadkiMin": [
+      140
+     ]
+    },
+    {
+     "cenaPara": 8807,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 09:20",
+       "przylotLokalny": "2027-11-05 11:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 1343",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-05 17:25",
+       "przylotLokalny": "2027-11-05 21:10",
+       "linia": "United",
+       "rejs": "UA 927",
+       "minuty": 705
+      }
+     ],
+     "minuty": 1190,
+     "przesiadkiMin": [
+      375
      ]
     },
     {
@@ -839,7 +901,7 @@
      ]
     },
     {
-     "cenaPara": 9170,
+     "cenaPara": 9163,
      "odcinki": [
       {
        "z": "WAW",
@@ -866,7 +928,7 @@
      ]
     },
     {
-     "cenaPara": 9216,
+     "cenaPara": 9210,
      "odcinki": [
       {
        "z": "WAW",
@@ -903,7 +965,7 @@
      ]
     },
     {
-     "cenaPara": 9217,
+     "cenaPara": 9210,
      "odcinki": [
       {
        "z": "WAW",
@@ -930,7 +992,7 @@
      ]
     },
     {
-     "cenaPara": 9217,
+     "cenaPara": 9210,
      "odcinki": [
       {
        "z": "WAW",
@@ -957,7 +1019,7 @@
      ]
     },
     {
-     "cenaPara": 9217,
+     "cenaPara": 9210,
      "odcinki": [
       {
        "z": "WAW",
@@ -984,34 +1046,7 @@
      ]
     },
     {
-     "cenaPara": 9315,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 09:20",
-       "przylotLokalny": "2027-11-05 11:10",
-       "linia": "Lufthansa",
-       "rejs": "LH 1343",
-       "minuty": 110
-      },
-      {
-       "z": "FRA",
-       "do": "SFO",
-       "wylotLokalny": "2027-11-05 13:30",
-       "przylotLokalny": "2027-11-05 17:05",
-       "linia": "United",
-       "rejs": "UA 59",
-       "minuty": 695
-      }
-     ],
-     "minuty": 945,
-     "przesiadkiMin": [
-      140
-     ]
-    },
-    {
-     "cenaPara": 9520,
+     "cenaPara": 9513,
      "odcinki": [
       {
        "z": "WAW",
@@ -1048,7 +1083,7 @@
      ]
     },
     {
-     "cenaPara": 9863,
+     "cenaPara": 9856,
      "odcinki": [
       {
        "z": "WAW",
@@ -1075,34 +1110,7 @@
      ]
     },
     {
-     "cenaPara": 10080,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 07:40",
-       "przylotLokalny": "2027-11-05 09:40",
-       "linia": "LOT",
-       "rejs": "LO 381",
-       "minuty": 120
-      },
-      {
-       "z": "FRA",
-       "do": "SFO",
-       "wylotLokalny": "2027-11-05 13:30",
-       "przylotLokalny": "2027-11-05 17:05",
-       "linia": "United",
-       "rejs": "UA 59",
-       "minuty": 695
-      }
-     ],
-     "minuty": 1045,
-     "przesiadkiMin": [
-      230
-     ]
-    },
-    {
-     "cenaPara": 10080,
+     "cenaPara": 10073,
      "odcinki": [
       {
        "z": "WAW",
@@ -1129,7 +1137,34 @@
      ]
     },
     {
-     "cenaPara": 10188,
+     "cenaPara": 10136,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-05 07:40",
+       "przylotLokalny": "2027-11-05 09:40",
+       "linia": "LOT",
+       "rejs": "LO 381",
+       "minuty": 120
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-05 13:30",
+       "przylotLokalny": "2027-11-05 17:05",
+       "linia": "United",
+       "rejs": "UA 59",
+       "minuty": 695
+      }
+     ],
+     "minuty": 1045,
+     "przesiadkiMin": [
+      230
+     ]
+    },
+    {
+     "cenaPara": 10244,
      "odcinki": [
       {
        "z": "WAW",
@@ -1156,7 +1191,44 @@
      ]
     },
     {
-     "cenaPara": 11497,
+     "cenaPara": 10407,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-05 06:05",
+       "przylotLokalny": "2027-11-05 08:15",
+       "linia": "KLM",
+       "rejs": "KL 1310",
+       "minuty": 130
+      },
+      {
+       "z": "AMS",
+       "do": "SEA",
+       "wylotLokalny": "2027-11-05 10:15",
+       "przylotLokalny": "2027-11-05 12:47",
+       "linia": "Delta",
+       "rejs": "DL 143",
+       "minuty": 632
+      },
+      {
+       "z": "SEA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-05 17:40",
+       "przylotLokalny": "2027-11-05 20:00",
+       "linia": "Delta",
+       "rejs": "DL 3991",
+       "minuty": 140
+      }
+     ],
+     "minuty": 1315,
+     "przesiadkiMin": [
+      120,
+      293
+     ]
+    },
+    {
+     "cenaPara": 11488,
      "odcinki": [
       {
        "z": "WAW",
@@ -1193,7 +1265,7 @@
      ]
     },
     {
-     "cenaPara": 12066,
+     "cenaPara": 12059,
      "odcinki": [
       {
        "z": "WAW",
@@ -1220,71 +1292,7 @@
      ]
     },
     {
-     "cenaPara": 12161,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 09:20",
-       "przylotLokalny": "2027-11-05 11:10",
-       "linia": "Lufthansa",
-       "rejs": "LH 1343",
-       "minuty": 110
-      },
-      {
-       "z": "FRA",
-       "do": "SFO",
-       "wylotLokalny": "2027-11-05 17:25",
-       "przylotLokalny": "2027-11-05 21:10",
-       "linia": "United",
-       "rejs": "UA 927",
-       "minuty": 705
-      }
-     ],
-     "minuty": 1190,
-     "przesiadkiMin": [
-      375
-     ]
-    },
-    {
-     "cenaPara": 12387,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "LHR",
-       "wylotLokalny": "2027-11-05 07:35",
-       "przylotLokalny": "2027-11-05 09:35",
-       "linia": "LOT",
-       "rejs": "LO 281",
-       "minuty": 180
-      },
-      {
-       "z": "LHR",
-       "do": "YVR",
-       "wylotLokalny": "2027-11-05 14:30",
-       "przylotLokalny": "2027-11-05 17:20",
-       "linia": "Air Canada",
-       "rejs": "AC 861",
-       "minuty": 590
-      },
-      {
-       "z": "YVR",
-       "do": "SFO",
-       "wylotLokalny": "2027-11-05 20:35",
-       "przylotLokalny": "2027-11-05 23:01",
-       "linia": "Air Canada",
-       "rejs": "AC 572",
-       "minuty": 146
-      }
-     ],
-     "minuty": 1406,
-     "przesiadkiMin": [
-      295,
-      195
-     ]
-    },
-    {
-     "cenaPara": 12401,
+     "cenaPara": 12395,
      "odcinki": [
       {
        "z": "WAW",
@@ -1311,7 +1319,7 @@
      ]
     },
     {
-     "cenaPara": 12565,
+     "cenaPara": 12557,
      "odcinki": [
       {
        "z": "WAW",
@@ -1338,7 +1346,7 @@
      ]
     },
     {
-     "cenaPara": 12565,
+     "cenaPara": 12557,
      "odcinki": [
       {
        "z": "WAW",
@@ -1365,7 +1373,7 @@
      ]
     },
     {
-     "cenaPara": 13076,
+     "cenaPara": 13069,
      "odcinki": [
       {
        "z": "WAW",
@@ -1402,25 +1410,16 @@
      ]
     },
     {
-     "cenaPara": 38114,
+     "cenaPara": 14297,
      "odcinki": [
       {
        "z": "WAW",
-       "do": "MUC",
-       "wylotLokalny": "2027-11-05 06:05",
-       "przylotLokalny": "2027-11-05 07:40",
-       "linia": "Lufthansa",
-       "rejs": "LH 1617",
-       "minuty": 95
-      },
-      {
-       "z": "MUC",
        "do": "FRA",
-       "wylotLokalny": "2027-11-05 11:00",
-       "przylotLokalny": "2027-11-05 12:00",
+       "wylotLokalny": "2027-11-05 06:25",
+       "przylotLokalny": "2027-11-05 08:15",
        "linia": "Lufthansa",
-       "rejs": "LH 99",
-       "minuty": 60
+       "rejs": "LH 1349",
+       "minuty": 110
       },
       {
        "z": "FRA",
@@ -1432,51 +1431,13 @@
        "minuty": 695
       }
      ],
-     "minuty": 1140,
+     "minuty": 1120,
      "przesiadkiMin": [
-      200,
-      90
+      315
      ]
     },
     {
-     "cenaPara": 38114,
-     "odcinki": [
-      {
-       "z": "WAW",
-       "do": "MUC",
-       "wylotLokalny": "2027-11-05 06:05",
-       "przylotLokalny": "2027-11-05 07:40",
-       "linia": "Lufthansa",
-       "rejs": "LH 1617",
-       "minuty": 95
-      },
-      {
-       "z": "MUC",
-       "do": "FRA",
-       "wylotLokalny": "2027-11-05 10:00",
-       "przylotLokalny": "2027-11-05 11:00",
-       "linia": "Lufthansa",
-       "rejs": "LH 97",
-       "minuty": 60
-      },
-      {
-       "z": "FRA",
-       "do": "SFO",
-       "wylotLokalny": "2027-11-05 13:30",
-       "przylotLokalny": "2027-11-05 17:05",
-       "linia": "United",
-       "rejs": "UA 59",
-       "minuty": 695
-      }
-     ],
-     "minuty": 1140,
-     "przesiadkiMin": [
-      140,
-      150
-     ]
-    },
-    {
-     "cenaPara": 41611,
+     "cenaPara": 41605,
      "odcinki": [
       {
        "z": "WAW",
@@ -1503,7 +1464,7 @@
      ]
     },
     {
-     "cenaPara": 55948,
+     "cenaPara": 55940,
      "odcinki": [
       {
        "z": "WAW",
@@ -1556,12 +1517,12 @@
  },
  "zapytania": {
   "sfo-2027-11-04": {
-   "sprawdzono": "2026-12-22T14:56:57+01:00",
+   "sprawdzono": "2026-12-23T06:57:30+01:00",
    "status": "sonda",
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   },
   "sfo-2027-11-05": {
-   "sprawdzono": "2026-12-22T14:56:57+01:00",
+   "sprawdzono": "2026-12-23T06:57:30+01:00",
    "status": "sonda",
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
