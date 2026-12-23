@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-23T06:57:30+01:00",
+ "sprawdzono": "2026-12-23T14:44:17+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-23",
@@ -72,15 +72,15 @@
    "data": "2026-12-23"
   },
   {
+   "zrodlo": "Aeroroutes",
+   "tytul": "Alaska Resumes San Francisco – Newark From July 2027",
+   "url": "https://www.aeroroutes.com/eng/261223-asjul27ewr",
+   "data": "2026-12-23"
+  },
+  {
    "zrodlo": "Fly4free.com",
    "tytul": "Cheap flights from Spain to San Francisco ☀️ 🏄 from €325",
    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/",
-   "data": "2026-12-22"
-  },
-  {
-   "zrodlo": "Aeroroutes",
-   "tytul": "United Adds 222-seater 787-9 San Francisco – Seoul Flights in 1Q27",
-   "url": "https://www.aeroroutes.com/eng/261222-ua1q27sfoicn",
    "data": "2026-12-22"
   },
   {
