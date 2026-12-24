@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-24T14:49:10+01:00",
+ "sprawdzono": "2026-12-24T23:50:44+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-24",
@@ -56,7 +56,7 @@
  "rss": {
   "Fly4free.pl": true,
   "Fly4free.com": true,
-  "Travel-dealz": false,
+  "Travel-dealz": true,
   "Wakacyjni Piraci": true,
   "HolidayPirates": true,
   "Pepper.pl": true,
@@ -67,27 +67,21 @@
  "tropy": [
   {
    "zrodlo": "Aeroroutes",
-   "tytul": "Alaska Resumes San Francisco – Newark From July 2027",
-   "url": "https://www.aeroroutes.com/eng/261223-asjul27ewr",
-   "data": "2026-12-23"
+   "tytul": "Alaska Adds San Francisco Seasonal Routes in NS27",
+   "url": "https://www.aeroroutes.com/eng/261224-asns27sfo",
+   "data": "2026-12-24"
+  },
+  {
+   "zrodlo": "Aeroroutes",
+   "tytul": "United Resumes San Francisco – Idaho Falls in 2Q27",
+   "url": "https://www.aeroroutes.com/eng/261224-ua2q27ida",
+   "data": "2026-12-24"
   },
   {
    "zrodlo": "Fly4free.com",
    "tytul": "Cheap flights from Spain to San Francisco ☀️ 🏄 from €325",
    "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/",
    "data": "2026-12-22"
-  },
-  {
-   "zrodlo": "Fly4free.com",
-   "tytul": "SUMMER ☀️ 🏄  Cheap flights from Dusseldorf to San Francisco for €391",
-   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e391/",
-   "data": "2026-12-21"
-  },
-  {
-   "zrodlo": "Travel-dealz",
-   "tytul": "Ruby Princess: 16-Night Hawaii & Mexico Cruise from San Francisco in Late January 2027 from €1,148 pp",
-   "url": "https://travel-dealz.com/deal/ruby-princess-hawaii/",
-   "data": "2026-12-18"
   },
   {
    "zrodlo": "Fly4free.pl - Kalifornia",
