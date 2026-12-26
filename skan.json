@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-26T13:58:10+01:00",
+ "sprawdzono": "2026-12-26T22:46:47+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-26",
@@ -65,6 +65,12 @@
   "Fly4free.pl - Kalifornia": true
  },
  "tropy": [
+  {
+   "zrodlo": "Fly4free.pl",
+   "tytul": "Wygoda czy przepłacanie? Przetestowałem klasę Premium Economy w LOT na 11,5-godzinnym locie do San Francisco",
+   "url": "https://www.fly4free.pl/przetestowalem-klase-premium-economy-w-lot-recenzja/",
+   "data": "2026-12-26"
+  },
   {
    "zrodlo": "Aeroroutes",
    "tytul": "Alaska Adds San Francisco Seasonal Routes in NS27",
