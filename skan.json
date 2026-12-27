@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-27T06:40:42+01:00",
+ "sprawdzono": "2026-12-27T14:11:27+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-27",
@@ -65,12 +65,6 @@
   "Fly4free.pl - Kalifornia": true
  },
  "tropy": [
-  {
-   "zrodlo": "Pepper.pl",
-   "tytul": "Film Szklana Pułapka | Szklana Pułapka 2 | Szklana Pułapka 3 | Szklana Pułapka 4 | Szklana Pułapka 5 | Amazon Prime Video | Kolekcja 89,99",
-   "url": "https://www.pepper.pl/promocje/film-szklana-pulapka-szklana-pulapka-2-szklana-pulapka-3-szklana-pulapka-4-szklana-pulapka-5-amazon-prime-video-kolekcja-8999-1422321",
-   "data": "2026-12-27"
-  },
   {
    "zrodlo": "Fly4free.pl",
    "tytul": "Wygoda czy przepłacanie? Przetestowałem klasę Premium Economy w LOT na 11,5-godzinnym locie do San Francisco",
