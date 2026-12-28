@@ -38,7 +38,7 @@ const Okazje=(()=>{
     else if(buy&&weak)action='Sprawdź kompromis';
     else if(buy&&x.cena>c.cel)action='Kup';
     else if(!buy&&x.cena<=c.kup)action='Rozważ';
-    return {offer:x,tier,comfort,weak,fresh,buy,action};
+    return {offer:x,tier,comfort,weak,fresh,active,buy,action};
   }
   function rank(c,report,now=Date.now()){
     if(report.profil!==c.id)throw Error('Niezgodny profil');

@@ -3,146 +3,98 @@ import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
-const root = new URL('../../',import.meta.url);
-const fixture=JSON.parse(await fs.readFile(new URL('sfo/raport.json',root)));
+const root=new URL('../../',import.meta.url);
+const read=async file=>JSON.parse(await fs.readFile(new URL('sfo/'+file,root)));
+const fixture=await read('raport.json'), config=await read('profil.json');
+const scan=await read('skan.json');
+const checked='2026-12-28T09:00:00+01:00';
+const base={
+  dorosli:2,waluta:'PLN',jedenBilet:true,podreczny:true,kabina:'8 kg',url:'https://test.invalid/',
+  sprawdzono:checked,taryfa:'Light',wylot:['2027-11-05T10:15','2027-11-05T17:10',[['CPH',140]]],
+  powrot:['2027-11-13T18:05','2027-11-14T19:05',[['CPH',250]]]
+};
+const sample={...fixture,sprawdzono:checked,oferty:[
+  {...base,linia:'A',cena:5150},
+  {...base,linia:'B',cena:4800,wylot:['2027-11-05T04:25','2027-11-05T13:35',[['FRA',115]]],powrot:['2027-11-13T19:25','2027-11-14T18:55',[['ZRH',90]]]},
+  {...base,linia:'C',cena:3100,podreczny:false}],
+  kontrole:[{zrodlo:'SAS · 4.11',opis:'Długi postój',url:'https://test.invalid/'},{zrodlo:'Inna linia',opis:'5.11, przylot 14.11',url:'https://test.invalid/'}],
+  historia:[{data:'2026-12-20',cena:5000},{data:'2026-12-28',cena:4800}]};
 const browser=await chromium.launch();
-try {
-  for(const width of [1366,390,360]){
-    const page=await browser.newPage({viewport:{width,height:900}});
+try{
+  for(const [width,report] of [[1366,fixture],[1024,sample],[390,sample],[360,{...fixture,oferty:[],historia:[]}],[320,fixture]]){
+    const page=await browser.newPage({viewport:{width,height:900},serviceWorkers:'block'});
+    page.setDefaultTimeout(5000);
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
-    await page.clock.setFixedTime(new Date(fixture.sprawdzono));
-    await page.route('**/*',async route=>{
+    await page.clock.setFixedTime(new Date(report.sprawdzono));
+    let broken=false;
+    await page.route('**/*',route=>{
       const url=new URL(route.request().url());
+      if(url.hostname==='raw.githubusercontent.com'&&report===sample)
+        return route.fulfill({json:{...scan,sprawdzono:checked,sondy:{[scan.plan[0].id]:{sprawdzono:checked,cenaWstepnaPara:3500}}}});
       if(url.hostname!=='test.invalid')return route.abort();
       const file=url.pathname.replace(/^\//,'').replace(/\/$/,'/index.html')||'index.html';
-      if(file==='sfo/raport.json' && width===360) return route.fulfill({json:{...fixture,oferty:[],historia:[]}});
-      const path=fileURLToPath(new URL(file,root));
-      return route.fulfill({path});
+      if(file==='sfo/raport.json')return broken?route.abort():route.fulfill({json:report});
+      return route.fulfill({path:fileURLToPath(new URL(file,root))});
     });
+    const at=s=>page.locator(s);
+    const fits=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Szerokość '+width);
     await page.goto('https://test.invalid/'+(width===360?'uco/#loty':''),{waitUntil:'commit'});
     await page.waitForURL('**/sfo/');
-    await page.locator('.band').waitFor({timeout:5000});
-    assert.equal(await page.locator('.offer').count(),width===360?0:fixture.oferty.length);
-    assert.equal(await page.locator('#panel a[href*="kayak.pl/flights/WAW-SFO"]').count()>=2,true);
-    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
-    const price=async id=>Number((await page.locator('#'+id).innerText()).replace(/[^0-9,]/g,'').replace(',','.'));
-    assert.equal(await page.locator('.trip-day').count(),10);
-    assert.equal(await page.locator('#stays article').count(),4);
-    assert.equal(await page.locator('.sleep').count(),8);
-    assert.equal(await page.locator('.thresholds li').count(),6);
-    assert.equal(await page.locator('.offer .price-tag').count(),width===360?0:fixture.oferty.length);
-    assert.equal(await page.locator('.offer .comfort').count(),width===360?0:fixture.oferty.length);
-    const baseline=await price('grand');
-    const config=JSON.parse(await fs.readFile(new URL('sfo/profil.json',root)));
-    const choose=async value=>page.locator('input[value="'+value+'"]+span').click();
-    assert.equal(baseline,21702);
-    assert.equal(await price('headroom'),22500-baseline);
-    await page.locator('#flightCost').selectOption('limit');
-    assert.equal(await price('grand'),baseline+config.limit-config.kup);
-    await page.locator('#flightCost').selectOption('buy');
-    const hotelPrice=await price('roomTotal');
-    const minimum=await price('routeKm');
-    assert.equal(await page.locator('#hotel-sf a').count(),0);
-    assert.equal(await page.locator('#hotel-sf .row b').innerText().then(x=>parseInt(x)),0);
-    assert.equal(await page.locator('input[value="friend"]').isChecked(),true);
-    assert.equal(await page.locator('#day12 .sleep a').getAttribute('href'),'#hotel-last');
-    assert.equal(await page.locator('#hotel-air').count(),0);
-    assert.equal(await page.locator('#hotel-last .row b').innerText().then(x=>parseInt(x)),0);
-    assert.match(await page.locator('#day13').textContent(),/Aviation Museum/);
-    assert.match(await page.locator('#carReturn').textContent(),/12\.11/);
-    assert.match(await page.locator('#stayLabel').textContent(),/5 płatnych/);
-    assert.equal(hotelPrice,4596);
-    await choose('meet');
-    await page.locator('#toVariant').click();
-    assert.equal(await page.locator('#day6[open]').count(),1);
-    assert.equal(await page.locator('#day6 a[href*="google.com/maps"]').count(),2);
-    await choose('indoor');
-    assert.match(await page.locator('#day6 a[href*="google.com/maps"]').first().getAttribute('href'),/SFMOMA/);
-    await choose('pair');
-    assert.equal(await page.locator('#day6 a[href*="travelmode=transit"]').count(),1);
-    assert.equal(await page.locator('#day10 a[href*="travelmode=walking"]').count(),1);
-    assert.equal(await page.locator('#day12 a[href*="Pescadero"]').count(),1);
-    await page.locator('#rate-yo').selectOption('1');
-    await page.locator('#rate-ca').selectOption('2');
-    assert.equal(await price('grand'),22379);
-    await choose('so');
-    assert.equal(await price('roomTotal'),1862+3480);
-    assert.equal(await price('routeKm'),710);
-    assert.match(await page.locator('#ledger').textContent(),/di Rosa/);
-    await choose('yo');
-    assert.equal(await price('grand'),22379);
-    await page.locator('#rate-yo').selectOption('0');
-    await page.locator('#rate-ca').selectOption('own');
-    await page.locator('#own-ca').fill('3000');
-    assert.equal(await price('roomTotal'),4690);
-    await page.locator('#extras').fill('150');
-    await page.locator('#flightCost').selectOption('custom');
-    await page.locator('#customFlight').fill('5321.12');
-    assert.equal(await price('grand'),15245+1525+5321.12);
-    assert.equal(await price('grand'),await price('totalTop'));
-    await choose('asilomar');
-    assert.equal(await price('routeKm'),960);
-    assert.match(await page.locator('#scheme').textContent(),/Asilomar/);
-    await choose('big');
-    assert.equal(await price('grand'),15245+1525+5321.12);
-    await page.locator('#extras').fill('0');
-    await page.locator('#flightCost').selectOption('buy');
-    await page.locator('#rate-ca').selectOption('0');
-    assert.equal(await price('grand'),baseline);
-    const difference=async()=>Number((await page.locator('#lastInfo').textContent()).replace(/[^0-9]/g,''));
-    const saving=await difference();
-    await page.locator('input[value="air"]+span').click();
-    assert.equal(await page.locator('#day12 .sleep a').getAttribute('href'),'#hotel-air');
-    assert.equal(await page.locator('#hotel-last').count(),0);
-    assert.match(await page.locator('#carReturn').textContent(),/13\.11/);
-    assert.match(await page.locator('#stayLabel').textContent(),/6 płatnych/);
-    const extraRoom=await price('roomTotal')-hotelPrice;
-    assert.ok(saving>0 && saving<extraRoom);
-    assert.equal(await price('grand')-baseline,saving);
-    assert.equal(await difference(),saving);
-    await page.locator('#usd').fill('4.50');
-    assert.ok(await difference()<saving);
-    await page.locator('#usd').fill('4.20');
-    await page.locator('input[value="friend"]+span').click();
-    assert.equal(await price('grand'),baseline);
-    await page.locator('#goAnniversary').click();
-    assert.equal(await page.locator('#day10').getAttribute('open'),'');
-    assert.equal(await page.locator('#day10 .sleep a').getAttribute('href'),'#hotel-ca');
-    await page.locator('input[value="so"]+span').click();
-    assert.equal(await page.locator('#day7 .sleep a').getAttribute('href'),'#hotel-so');
-    assert.equal(await page.locator('#hotel-yo').count(),0);
-    assert.ok(await price('roomTotal')!==hotelPrice && await price('routeKm')<minimum);
-    assert.equal(await page.locator('#day10').getAttribute('open'),'');
-    await page.locator('input[value="yo"]+span').click();
-    await page.locator('input[value="aquarium"]+span').click();
-    assert.ok(await price('grand')>baseline);
-    await page.locator('input[value="big"]+span').click();
-    assert.equal(await price('grand'),baseline);
-    await page.locator('#esta').uncheck();
-    assert.ok(await price('grand')<baseline);
-    await page.locator('#esta').check();
-    if(width!==360&&fixture.oferty.length){
-      await page.locator('#flightCost').selectOption('current');
-
-      assert.equal(await price('grand'),baseline-config.kup+Math.min(...fixture.oferty.map(x=>x.cena)));
-      await page.locator('#flightCost').selectOption('limit');
-    }else assert.equal(await page.locator('#flightCost option[value="current"]').count(),0);
-    await page.locator('#expand').click();
-    assert.equal(await page.locator('.trip-day[open]').count(),10);
-    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
-    await page.locator('#expand').click();
-    assert.equal(await page.locator('.trip-day[open]').count(),0);
-    await page.locator('#day5 summary').click();
-    await page.evaluate(()=>window.dispatchEvent(new Event('beforeprint')));
-    assert.equal(await page.locator('.trip-day[open]').count(),10);
-    await page.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
-    assert.equal(await page.locator('.trip-day[open]').count(),1);
-    await page.locator('a[href="#monitoring"]').click();
-    await page.locator('#monitoring summary').click();
-    assert.equal(await page.locator('#monitoring details').getAttribute('open'),'');
+    await at('.band').waitFor();
+    await at('#reload:enabled').waitFor();
+    assert.equal(await at('#plan,#podroz,#transport,#budzet').count(),0);
+    assert.equal(await at('#rules li').count(),6);
+    assert.equal(await at('#compare a[href*="kayak.pl/flights/WAW-SFO"]').count(),config.wyloty.length);
+    assert.equal(await at('#compare a[href*="google.com/travel/flights"]').count(),config.wyloty.length);
+    await fits();
+    if(report===sample){
+      assert.equal(await at('#offers>.offer').count(),2);
+      assert.match(await at('#compare').innerText(),/3500/);
+      assert.match(await at('#decision').innerText(),/4800/);
+      assert.match(await at('#decision strong').innerText(),/5150/);
+      assert.equal(await at('.verdict.buy').count(),1);
+      const carrier=()=>at('#offers>.offer h3').first().innerText();
+      assert.equal(await carrier(),'B');
+      assert.equal(await carrier(),'B');
+      await at('#sort').selectOption('time');
+      assert.equal(await carrier(),'A');
+      await at('#sort').selectOption('arrival');
+      assert.equal(await carrier(),'B');
+      assert.match(await at('#offers>.offer').nth(1).innerText(),/14 h 55 min/);
+      assert.match(await at('#offers>.offer').nth(1).innerText(),/16 h/);
+      await at('.offer summary').first().click();
+      assert.match(await at('.offer details').first().innerText(),/8 kg/);
+      await at('#historia summary').click();
+      assert.equal(await at('#historia tbody tr').count(),2);
+      await fits();
+      await at('[data-date="2027-11-04"]').click();
+      assert.equal(await at('#offers .offer').count(),0);
+      assert.equal(await at('.verdict.buy').count(),0);
+      await at('#why').click();
+      assert.equal(await at('#checks article').count(),1);
+      await at('#query').fill('dlugi');
+      assert.match(await at('#checks').innerText(),/SAS/);
+      await at('[data-date=""]').click();
+      await page.clock.setFixedTime(new Date(Date.parse(checked)+86400000));
+      await at('[data-date="2027-11-05"]').click();
+      assert.equal(await at('#offers>.offer').count(),0);
+      assert.equal(await at('.archive .offer').count(),3);
+      assert.equal(await at('.verdict.buy').count(),0);
+      broken=true;
+      await at('#reload').click();
+      await at('#notice:not(:empty)').waitFor();
+      assert.equal(await at('#panel').isVisible(),true);
+    }else{
+      assert.equal(await at('#offers>.offer').count(),report.oferty.length);
+      assert.equal(await at('.offer .price-tag').count(),report.oferty.length);
+      assert.equal(await at('.offer .comfort').count(),report.oferty.length);
+      if(!report.oferty.length)assert.equal(await at('.verdict').count(),0);
+      await at('#monitoring summary').click();
+      assert.equal(await at('#monitoring details[open]').count(),1);
+      await fits();
+    }
     assert.deepEqual(errors,[]);
-    if(process.env.SFO_PREVIEW)await page.screenshot({path:process.env.SFO_PREVIEW+width+'.png',fullPage:true});
     await page.close();
   }
-} finally { await browser.close(); }
+}finally{await browser.close()}
