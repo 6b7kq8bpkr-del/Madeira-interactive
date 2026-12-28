@@ -56,3 +56,5 @@ const la={data:'2027-11-05',powrot:c.powrot,trasa:'SFO-LAX',cel:'pobyt',dorosli:
 const options=rules.losAngeles(c,{...report(offer(5000)),lax:[la,{...la,lokalne:null},{...la,bezpiecznyTransfer:false}]},now).flatMap(d=>d.options);
 assert.equal(options.length,1);
 assert.equal(options[0].delta,400);
+assert.equal(rules.costLA(la),5400);
+assert.equal(rules.costLA({...la,transfery:null}),null);

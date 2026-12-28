@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T11:18:13+01:00",
+  "sprawdzono": "2026-12-28T15:50:29+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -147,6 +147,11 @@
     }
   ],
   "kontrole": [
+    {
+      "zrodlo": "Alaska · 5.11 - 11.11",
+      "opis": "KAYAK od 1938 zł za parę, Google Flights 1968 zł za parę z podręcznym. Do budżetu przyjęto wyższą kwotę. Przed zakupem sprawdź taryfę i wymiary bagażu u Alaska Airlines.",
+      "url": "https://www.kayak.pl/flights/LAX-SFO/2027-11-05/2027-11-11/2adults"
+    },
     {
       "zrodlo": "LOT · 16.10 - 24.10",
       "opis": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie. Cena za parę o 24,50 zł wyższa niż SAS w listopadzie.",
@@ -329,6 +334,102 @@
     {
       "data": "2026-12-28",
       "cena": 7774.48
+    }
+  ],
+  "zalozeniaLA": "Ceny dla dwóch osób z podręcznym. LOT i Alaska na osobnych biletach. Alaska według Google Flights, bez końcowej weryfikacji u linii. Pokój Queen z podatkami według Booking.com. Transport w LA to budżet na 3 dni kalendarzowe po 5 USD na osobę przy kursie roboczym 4,20 zł. Zakładamy bezpłatny odbiór i zwrot auta przy SFO. Bez wyżywienia, atrakcji i innych wydatków wspólnych dla obu tras. Kwoty orientacyjne poza rankingiem.",
+  "kosztLA": [
+    {
+      "data": "2027-11-05",
+      "powrot": "2027-11-13",
+      "sprawdzono": "2026-12-28T15:50:29+01:00",
+      "tytul": "LA na koniec · 11-13.11",
+      "loty": "LOT Economy Saver · 05.11 LO21 WAW 10:45 - LAX 15:15 · 13.11 LO24 LAX 22:10 - WAW 18:55 następnego dnia. Bezpośrednio, 8 kg i przedmiot osobisty na osobę.",
+      "krajowe": "Alaska Saver · 05.11 AS1308 LAX 21:30 - SFO 22:56 · 11.11 AS247 SFO 10:15 - LAX 11:51.",
+      "bilety": 7230.98,
+      "lokalne": 1968,
+      "noclegi": 1427,
+      "transfery": 126,
+      "opis": "Dunes Inn - Sunset, Hollywood. Na wjeździe 6 h 15 min na odprawę graniczną i zmianę lotu. Późny przylot do SF wymaga uzgodnienia odbioru. Na koniec dwie noce w LA przed lotem do Polski.",
+      "zrodla": [
+        {
+          "nazwa": "Loty główne",
+          "url": "https://www.lot.com/pl/pl"
+        },
+        {
+          "nazwa": "Alaska",
+          "url": "https://www.alaskaair.com/"
+        },
+        {
+          "nazwa": "Dunes Inn - Sunset",
+          "url": "https://www.booking.com/hotel/us/dunes-inn-sunset.pl.html?checkin=2027-11-11&checkout=2027-11-13&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+        },
+        {
+          "nazwa": "Metro",
+          "url": "https://www.metro.net/fares/"
+        }
+      ]
+    },
+    {
+      "data": "2027-11-05",
+      "powrot": "2027-11-13",
+      "sprawdzono": "2026-12-28T15:50:29+01:00",
+      "tytul": "LA na początek · 05-07.11",
+      "loty": "LOT Economy Saver · 05.11 LO21 WAW 10:45 - LAX 15:15 · 13.11 LO24 LAX 22:10 - WAW 18:55 następnego dnia. Bezpośrednio, 8 kg i przedmiot osobisty na osobę.",
+      "krajowe": "Alaska Saver · 07.11 AS436 LAX 09:00 - SFO 10:30 · 13.11 AS440 SFO 12:00 - LAX 13:36.",
+      "bilety": 7230.98,
+      "lokalne": 1968,
+      "noclegi": 1534,
+      "transfery": 126,
+      "opis": "Dunes Inn - Sunset, Hollywood. Jeden pełny dzień w LA. Zapas 8 h 34 min przed powrotem do Warszawy, ale osobne bilety nie gwarantują ochrony.",
+      "zrodla": [
+        {
+          "nazwa": "Loty główne",
+          "url": "https://www.lot.com/pl/pl"
+        },
+        {
+          "nazwa": "Alaska",
+          "url": "https://www.alaskaair.com/"
+        },
+        {
+          "nazwa": "Dunes Inn - Sunset",
+          "url": "https://www.booking.com/hotel/us/dunes-inn-sunset.pl.html?checkin=2027-11-05&checkout=2027-11-07&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+        },
+        {
+          "nazwa": "Metro",
+          "url": "https://www.metro.net/fares/"
+        }
+      ]
+    },
+    {
+      "data": "2027-11-05",
+      "powrot": "2027-11-13",
+      "sprawdzono": "2026-12-28T15:50:29+01:00",
+      "tytul": "Poza kryteriami · przylot SFO, powrót LAX",
+      "loty": "Google Flights · 05.11 Lufthansa LH1349 i LH454 przez Frankfurt 06:25 - 13:35. 13.11 SWISS LX41 i LX1352 przez Zurych 19:30 - 18:55 następnego dnia.",
+      "krajowe": "11.11 Alaska AS247 SFO 10:15 - LAX 11:51.",
+      "bilety": 7946,
+      "lokalne": 984,
+      "noclegi": 1427,
+      "transfery": 126,
+      "opis": "Dwie noce w Dunes Inn - Sunset. Zurych 85 min, poniżej minimum 90 min. Cena główna z porównywarki, do potwierdzenia u linii.",
+      "zrodla": [
+        {
+          "nazwa": "Loty główne",
+          "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+        },
+        {
+          "nazwa": "Alaska",
+          "url": "https://www.alaskaair.com/"
+        },
+        {
+          "nazwa": "Dunes Inn - Sunset",
+          "url": "https://www.booking.com/hotel/us/dunes-inn-sunset.pl.html?checkin=2027-11-11&checkout=2027-11-13&group_adults=2&group_children=0&no_rooms=1&selected_currency=PLN"
+        },
+        {
+          "nazwa": "Metro",
+          "url": "https://www.metro.net/fares/"
+        }
+      ]
     }
   ]
 }

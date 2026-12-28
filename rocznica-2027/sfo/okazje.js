@@ -132,7 +132,12 @@ const Okazje=(()=>{
       return {...d,base,options};
     });
   }
-  return {losAngeles,dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
+  function costLA(x){
+    const amounts=[x.bilety,x.lokalne,x.noclegi,x.transfery];
+    if(!amounts.every(v=>Number.isFinite(v)&&v>=0)||!x.bilety||!x.lokalne||!x.noclegi)return null;
+    return amounts.reduce((sum,n)=>sum+Math.round(n*100),0)/100;
+  }
+  return {costLA,losAngeles,dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
 })();
 if(typeof module!=='undefined'){
   module.exports=Okazje;

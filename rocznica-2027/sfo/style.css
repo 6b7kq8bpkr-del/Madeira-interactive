@@ -281,3 +281,8 @@ footer{padding:25px 0;font-size:13px}
 #la input{width:120px}
 #laLink{margin-top:14px}
 @media(max-width:740px){#laOptions{grid-template-columns:1fr}nav{gap:6px;font-size:12px}#la{padding:14px}#laDate{max-width:52%}}
+#laEstimate article{margin-top:14px;background:var(--bg);padding:16px;border-radius:12px}
+#laEstimate .title{flex-wrap:wrap}
+#laEstimate .title b{font-size:20px;color:var(--blue)}
+#laEstimate small{margin-top:5px}
+#laOptions article:only-child{grid-column:1/-1}

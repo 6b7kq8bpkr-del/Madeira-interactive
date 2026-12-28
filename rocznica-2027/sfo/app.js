@@ -114,7 +114,7 @@ function comfortPanel(c,r,rows){
 }
 function renderLA(c,r){
   const all=Okazje.losAngeles(c,r);
-  const target=selected||$('laDate').value;
+  const target=selected||$('laDate').value||r.kosztLA?.[0]?.data;
   const pair=all.find(d=>d.data===target)||all.find(d=>d.base)||all[0];
   $('laDate').innerHTML=all.map(d=>'<option value="'+d.data+'">'+day(d.data)+' - '+day(d.powrot)+'</option>').join('');
   $('laDate').value=pair.data;
@@ -126,8 +126,21 @@ function updateLA(){
   const paths=['Warszawa - LA - Warszawa','Przylot do SF, powrót z LA','Przylot do LA, powrót z SF'];
   const budget=Math.min(c.limit,pair.base??Infinity);
   $('laBase').textContent=(pair.base?'San Francisco w tym terminie · '+money(pair.base):'Brak pełnej wyceny SFO na ten termin')+' · limit '+money(c.limit)+' za parę';
+  const estimates=(r.kosztLA||[]).filter(x=>x.data===pair.data&&x.powrot===pair.powrot);
+  $('laEstimate').innerHTML=estimates.map(x=>{
+    const total=Okazje.costLA(x);
+    if(total===null)return '';
+    const delta=pair.base?Math.round((total-pair.base)*100)/100:null;
+    return '<article><div class="title"><h3>'+esc(x.tytul)+'</h3><b>ok. '+money(Math.round(total))+'</b></div>'+
+      '<small>'+(fresh(x.sprawdzono)?'Szacunek':'Archiwalny szacunek')+' za parę · '+stamp(x.sprawdzono)+
+      (delta===null||!fresh(x.sprawdzono)?'':' · '+money(Math.abs(delta))+(delta>0?' więcej':' mniej')+' niż SFO')+'</small>'+
+      '<p>'+esc(x.loty)+'</p><p>'+esc(x.krajowe)+'</p>'+
+      '<p>Bilety główne <b>'+money(x.bilety)+'</b> · loty lokalne <b>'+money(x.lokalne)+'</b> · dwie noce <b>'+money(x.noclegi)+'</b> · transport w LA <b>'+money(x.transfery)+'</b></p>'+
+      '<p>'+esc(x.opis)+'</p><p>'+x.zrodla.map(z=>link(z.url,z.nazwa)).join(' · ')+'</p></article>';
+  }).join('')+(estimates.length?'<p class="muted">'+esc(r.zalozeniaLA)+'</p>':'');
   $('laOptions').innerHTML=c.la.cele.map((mode,i)=>{
     const rows=pair.options.filter(o=>o.cel===mode);
+    if(i&&estimates.length&&!rows.length)return '';
     return '<article><h3>'+(i?'Dwa dni w Los Angeles':'LAX jako tańsze lotnisko')+'</h3><p>'+(i?'Zwrot auta w SF, lot do LA, dwie noce i powrót z LAX. Pobyt w ramach tych samych dat.':'W cenie uwzględniamy dojazd do SF i ewentualny powrót do LAX. Auto zostaje w SF.')+'</p>'+
       (rows.map(x=>'<details><summary>'+paths[c.la.trasy.indexOf(x.trasa)]+' · '+money(x.total)+icon('down')+'</summary><p>'+esc(x.opis)+'</p><p>Bilety '+money(x.bilety)+' · lokalne '+money(x.lokalne)+' · transfery '+money(x.transfery)+' · noclegi '+money(x.noclegi)+'</p><p>'+(x.delta===null?'Brak porównania z SF':x.delta===0?'Jak w SF':money(Math.abs(x.delta))+(x.delta>0?' drożej':' taniej')+' niż SF')+' · '+(x.total>c.limit?'ponad limit':'w limicie')+'</p>'+link(x.url,'Źródło')+' · '+stamp(x.sprawdzono)+'</details>').join('')||'<small>Brak pełnej wyceny z ostatnich 24 h.</small>')+'</article>';
   }).join('');
@@ -145,7 +158,7 @@ function showOffers(){
   const active=ranked.filter(x=>x.active);
   const archived=ranked.filter(x=>!x.active&&x.offer.wylot[0].startsWith(selected));
   clearTimeout(expiry);
-  const timestamps=[r.sprawdzono,...(r.lax||[]).map(x=>x.sprawdzono),...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
+  const timestamps=[r.sprawdzono,...(r.kosztLA||[]).map(x=>x.sprawdzono),...(r.lax||[]).map(x=>x.sprawdzono),...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
   const deadlines=timestamps.map(t=>Date.parse(t)+DAY);
   if(!Okazje.closed(c,Date.now())){
     const close=instant(c.koniec+'T23:59','WAW')+60000;
