@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Warszawa ⇄ San Francisco | Radar lotów</title>
-  <link rel="stylesheet" href="style.css?v=flights3">
-  <script defer src="okazje.js?v=flights3"></script>
-  <script defer src="app.js?v=flights3"></script>
+  <link rel="stylesheet" href="style.css?v=flights4">
+  <script defer src="okazje.js?v=flights4"></script>
+  <script defer src="app.js?v=flights4"></script>
 </head>
 <body id="start">
 <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -25,7 +25,7 @@
 </svg>
 <header><div class="wrap bar">
   <a class="brand" href="#start"><i><svg><use href="#plane"/></svg></i>Radar lotów</a>
-  <nav aria-label="Przejdź do sekcji"><a href="#loty">Oferty</a><a href="#historia">Historia cen</a><a href="#tropy">Źródła i promocje</a></nav>
+  <nav aria-label="Przejdź do sekcji"><a href="#loty">Oferty</a><a href="#la">LAX</a><a href="#historia">Historia cen</a><a href="#tropy">Źródła i promocje</a></nav>
   <div class="sync"><span id="time"></span><button id="reload" title="Pobierz opublikowane wyniki bez uruchamiania skanu" aria-label="Odśwież dane"><svg><use href="#refresh"/></svg></button></div>
 </div></header>
 <main class="wrap">
@@ -39,6 +39,14 @@
     <div class="band"><section id="decision"></section><section id="historia" class="box"></section></div>
     <section id="comfort" class="box" aria-label="Cena i wygoda"></section>
     <section id="dates" class="box" aria-label="Porównanie terminów"></section>
+    <section class="box" id="la">
+      <div class="title"><h2>Los Angeles</h2><select id="laDate" aria-label="Termin porównania z Los Angeles"></select></div>
+      <p id="laBase"></p><div id="laOptions"></div>
+      <details><summary>Ile mogą kosztować bilety przez LAX?</summary>
+        <label>Loty lokalne, transfery i dodatkowe noclegi razem (zł) <input type="number" step="0.01" min="0" inputmode="decimal" id="laExtra"></label>
+        <p id="laResult" role="status"></p>
+      </details><p id="laLink"></p>
+    </section>
     <div class="grid">
       <section id="loty">
         <div class="title"><h2>Oferty linii <span id="count"></span></h2>

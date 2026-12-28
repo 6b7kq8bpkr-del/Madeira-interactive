@@ -112,13 +112,40 @@ function comfortPanel(c,r,rows){
   const why=rows.length===1?'Brak drugiej oferty do porównania.':!extra?'Najwygodniejsza trasa jest też najtańsza.':top.offer.cena>c.limit?'Cena przekracza limit o '+money(top.offer.cena-c.limit)+'.':!top.buy?'Cena poza progiem zakupu dla tej trasy.':'Przesiadki: '+[cheap,top].map(({offer:x})=>x.wylot[2].length+x.powrot[2].length).join(' → ')+' · '+cheap.comfort+' → '+top.comfort;
   return '<div class="choices">'+item('Najtańszy lot',cheap)+item('Najwygodniejszy lot',top)+'<div><small>Dopłata za komfort dla dwojga</small><b>'+verdict+(extra?' · '+money(extra):'')+'</b><small>'+why+'</small></div></div>'+info;
 }
+function renderLA(c,r){
+  const all=Okazje.losAngeles(c,r);
+  const target=selected||$('laDate').value;
+  const pair=all.find(d=>d.data===target)||all.find(d=>d.base)||all[0];
+  $('laDate').innerHTML=all.map(d=>'<option value="'+d.data+'">'+day(d.data)+' - '+day(d.powrot)+'</option>').join('');
+  $('laDate').value=pair.data;
+  updateLA();
+}
+function updateLA(){
+  const {c,r}=state;
+  const pair=Okazje.losAngeles(c,r).find(d=>d.data===$('laDate').value);
+  const paths=['Warszawa - LA - Warszawa','Przylot do SF, powrót z LA','Przylot do LA, powrót z SF'];
+  const budget=Math.min(c.limit,pair.base??Infinity);
+  $('laBase').textContent=(pair.base?'San Francisco w tym terminie · '+money(pair.base):'Brak pełnej wyceny SFO na ten termin')+' · limit '+money(c.limit)+' za parę';
+  $('laOptions').innerHTML=c.la.cele.map((mode,i)=>{
+    const rows=pair.options.filter(o=>o.cel===mode);
+    return '<article><h3>'+(i?'Dwa dni w Los Angeles':'LAX jako tańsze lotnisko')+'</h3><p>'+(i?'Zwrot auta w SF, lot do LA, dwie noce i powrót z LAX. Pobyt w ramach tych samych dat.':'W cenie uwzględniamy dojazd do SF i ewentualny powrót do LAX. Auto zostaje w SF.')+'</p>'+
+      (rows.map(x=>'<details><summary>'+paths[c.la.trasy.indexOf(x.trasa)]+' · '+money(x.total)+icon('down')+'</summary><p>'+esc(x.opis)+'</p><p>Bilety '+money(x.bilety)+' · lokalne '+money(x.lokalne)+' · transfery '+money(x.transfery)+' · noclegi '+money(x.noclegi)+'</p><p>'+(x.delta===null?'Brak porównania z SF':x.delta===0?'Jak w SF':money(Math.abs(x.delta))+(x.delta>0?' drożej':' taniej')+' niż SF')+' · '+(x.total>c.limit?'ponad limit':'w limicie')+'</p>'+link(x.url,'Źródło')+' · '+stamp(x.sprawdzono)+'</details>').join('')||'<small>Brak pełnej wyceny z ostatnich 24 h.</small>')+'</article>';
+  }).join('');
+  const input=$('laExtra');
+  const extra=input.valueAsNumber;
+  $('laResult').textContent=!input.validity.valid?'Wpisz poprawną kwotę.':!Number.isFinite(extra)?'Wpisz łączną kwotę za parę, aby obliczyć maksymalną cenę biletów.':extra>=budget?'Dodatki wyczerpują budżet.':'Bilety główne maks. '+money(budget-extra)+(pair.base?' przy zachowaniu limitu i kosztu nie wyższego niż SFO.':' w ramach limitu. Brak ceny SFO do porównania.');
+  $('laLink').innerHTML=link('https://www.kayak.pl/flights/WAW-LAX/'+pair.data+'/'+pair.powrot+'/2adults?sort=bestflight_a','Sprawdź WAW - LAX')+' · '+link('https://www.lot.com/pl/pl','LOT · podróż wieloodcinkowa');
+}
+$('laDate').onchange=updateLA;
+$('laExtra').oninput=updateLA;
 function showOffers(){
   const {c,r}=state;
+  renderLA(c,r);
   const ranked=Okazje.rank(c,r);
   const active=ranked.filter(x=>x.active);
   const archived=ranked.filter(x=>!x.active&&x.offer.wylot[0].startsWith(selected));
   clearTimeout(expiry);
-  const timestamps=[r.sprawdzono,...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
+  const timestamps=[r.sprawdzono,...(r.lax||[]).map(x=>x.sprawdzono),...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
   const deadlines=timestamps.map(t=>Date.parse(t)+DAY);
   if(!Okazje.closed(c,Date.now())){
     const close=instant(c.koniec+'T23:59','WAW')+60000;

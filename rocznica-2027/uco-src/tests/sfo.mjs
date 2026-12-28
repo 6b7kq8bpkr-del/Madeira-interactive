@@ -58,6 +58,11 @@ try{
       await at('#sort').selectOption('comfort');
       assert.equal(await at('.offer h3').first().innerText(),'A');
       await at('#sort').selectOption('price');
+      await at('#la > details summary').click();await at('#laExtra').fill('350');
+      assert.match(await at('#laResult').innerText(),/4450/);
+      await at('#laDate').selectOption('2027-10-20');
+      assert.match(await at('#laLink a').first().getAttribute('href'),/2027-10-20.2027-10-28/);
+      await fits();
       const carrier=()=>at('#offers>.offer h3').first().innerText();
       assert.equal(await carrier(),'B');
       assert.equal(await carrier(),'B');

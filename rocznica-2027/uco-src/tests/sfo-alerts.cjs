@@ -52,3 +52,7 @@ assert.equal(rules.newDirect(c,report(october),prior,now).length,2);
 assert.equal(rules.savings(c,rules.rank(c,report(october,offer(6900)),now)).worth,true);
 assert.equal(rules.savings(c,rules.rank(c,report(october,offer(6899)),now)).worth,false);
 assert.equal(rules.savings(c,rules.rank(c,report(october),now)).diff,null);
+const la={data:'2027-11-05',powrot:c.powrot,trasa:'SFO-LAX',cel:'pobyt',dorosli:2,waluta:'PLN',podreczny:true,potwierdzono:true,jedenBiletGlowny:true,bezpiecznyTransfer:true,opis:'Test',url:base.url,sprawdzono:base.sprawdzono,bilety:4000,lokalne:450,transfery:150,noclegi:800};
+const options=rules.losAngeles(c,{...report(offer(5000)),lax:[la,{...la,lokalne:null},{...la,bezpiecznyTransfer:false}]},now).flatMap(d=>d.options);
+assert.equal(options.length,1);
+assert.equal(options[0].delta,400);

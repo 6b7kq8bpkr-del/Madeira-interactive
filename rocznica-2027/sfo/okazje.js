@@ -113,7 +113,26 @@ const Okazje=(()=>{
     const verdict=live.length===1?'Tylko jedna wycena':!extra?'Bez dopłaty':top.buy&&improves?'Warto dopłacić':'Nie dopłacaj';
     return {cheap,top,extra,verdict};
   }
-  return {dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
+  // Warianty LA zawsze poza rankingiem WAW-SFO. Kwoty w PLN za parę.
+  function losAngeles(c,r,now=Date.now()){
+    const current=rank(c,r,now).filter(o=>o.active);
+    const money=n=>Math.round(n*100)/100;
+    return dates(c).map(d=>{
+      const base=current.find(o=>o.offer.wylot[0].startsWith(d.data))?.offer.cena;
+      const options=(r.lax||[]).filter(x=>x.data===d.data&&x.powrot===d.powrot&&
+        c.la.trasy.includes(x.trasa)&&c.la.cele.includes(x.cel)&&x.dorosli===c.dorosli&&x.waluta==='PLN'&&
+        x.podreczny===true&&x.potwierdzono===true&&x.bezpiecznyTransfer===true&&
+        x.jedenBiletGlowny===true&&x.opis&&/^https:\/\//.test(x.url)&&
+        !closed(c,now)&&now>=Date.parse(x.sprawdzono)&&now-Date.parse(x.sprawdzono)<86400000&&
+        [x.bilety,x.lokalne,x.transfery,x.noclegi].every(n=>Number.isFinite(n)&&n>=0)&&x.bilety>0)
+        .map(x=>{
+          const total=money(x.bilety+x.lokalne+x.transfery+x.noclegi);
+          return {...x,total,delta:base?money(total-base):null};
+        }).sort((a,b)=>a.total-b.total);
+      return {...d,base,options};
+    });
+  }
+  return {losAngeles,dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
 })();
 if(typeof module!=='undefined'){
   module.exports=Okazje;
@@ -123,6 +142,6 @@ if(typeof module!=='undefined'){
     const c=require('./profil.json'),r=require('./raport.json');
     const match=Okazje.compare(Okazje.rank(c,r));
     const summary=match&&{najtaniej:match.cheap.offer.linia,komfort:match.top.offer.linia,doplata:match.extra,ocena:match.verdict};
-    console.log(JSON.stringify({alert:result,nowyLOT:Okazje.newDirect(c,r,previous),porownanie:summary,przesuniecie:Okazje.savings(c,Okazje.rank(c,r))},null,2));
+    console.log(JSON.stringify({alert:result,la:Okazje.losAngeles(c,r).filter(d=>d.options.length),nowyLOT:Okazje.newDirect(c,r,previous),porownanie:summary,przesuniecie:Okazje.savings(c,Okazje.rank(c,r))},null,2));
   }
 }

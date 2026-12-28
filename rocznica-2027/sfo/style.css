@@ -273,3 +273,11 @@ footer{padding:25px 0;font-size:13px}
 .dates button:hover,.dates button[aria-pressed=true]{border-color:var(--blue)}
 #filters button{padding:7px 9px;font-size:13px}
 @media(max-width:850px){.dates{grid-template-columns:repeat(2,1fr)}#dates{padding:14px}.dates button{font-size:13px}.dates b{font-size:15px}}
+#la{margin-top:16px;font-size:14px}
+#laOptions{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:14px 0;padding:14px 0;border-block:1px solid var(--line)}
+#laOptions p,#laBase{color:var(--muted)}
+#laOptions small,#la details,#la label{display:block;margin-top:8px}
+#la summary{display:flex;justify-content:flex-start;gap:8px}
+#la input{width:120px}
+#laLink{margin-top:14px}
+@media(max-width:740px){#laOptions{grid-template-columns:1fr}nav{gap:6px;font-size:12px}#la{padding:14px}#laDate{max-width:52%}}

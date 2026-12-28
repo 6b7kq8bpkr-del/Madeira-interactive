@@ -6,6 +6,7 @@
     {"data":"2027-10-20","od":0,"powrot":"2027-10-28","warszawaDo":"2027-10-29"},
     {"data":"2027-10-28","od":0,"powrot":"2027-11-06","warszawaDo":"2027-11-07"}
   ],
+  "la":{"trasy":["LAX-LAX","SFO-LAX","LAX-SFO"],"cele":["przesiadka","pobyt"]},
   "oszczednosc":1000,
   "powrot":"2027-11-13", "warszawaDo":"2027-11-14",
   "dorosli":2, "wyjatkowa":4000, "cel":4500, "kup":5200, "limit":6000, "przecietna":7000, "koniec":"2027-08-31",
