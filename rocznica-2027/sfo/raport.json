@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T16:24:00+01:00",
+  "sprawdzono": "2026-12-28T16:29:17+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -452,6 +452,21 @@
     }
   ],
   "kontrole": [
+    {
+      "zrodlo": "Łódź przez Dublin · 06.11 - 13.11",
+      "opis": "Ryanair dla pary nie pokazuje wylotu 6.11 ani powrotu do Łodzi 14.11 po nocnym locie z USA. Opublikowany rozkład sięga marca 2027. Sprawdzić ponownie po otwarciu zimy 2027/28.",
+      "url": "https://www.lodz-airport.pl/pl/strefa-pasazera/rozklad-lotow"
+    },
+    {
+      "zrodlo": "Aer Lingus · Dublin - SFO bezpośrednio",
+      "opis": "Ten sam port w Dublinie, ale dwa osobne bilety. Formularz wymaga weryfikacji. Brak ceny na 6-13.11. Przy limicie 6000 zł i założeniu 1000 zł za doloty z podręcznym zostaje 5000 zł dla pary na lot do USA i z powrotem, mniej przy noclegu.",
+      "url": "https://www.aerlingus.com/en-ie/flights-from-dublin-to-san-francisco"
+    },
+    {
+      "zrodlo": "Łódź przez Londyn · 06.11 - 13.11",
+      "opis": "Ryanair nie pokazuje lotów 6 i 14.11 na trasie ze Stansted. Loty do SFO startują z Heathrow. Autokar od 18 GBP za osobę w jedną stronę, czyli od 72 GBP za parę w obie strony. Osobne bilety, ryzyko utraty połączenia.",
+      "url": "https://www.nationalexpress.com/en/airports/heathrow/stansted-to-heathrow"
+    },
     {
       "zrodlo": "Turkish Airlines · taniej, ale poza terminem · 06.11 - 13.11",
       "opis": "7357,96 zł za parę w EcoFly, o 416,52 zł mniej niż SAS. Przez Stambuł 14 h 05 min i 13 h 25 min oczekiwania. Przylot do SF 7.11, powrót do Warszawy dopiero w poniedziałek 15.11 o 08:40. Dodatkowy dzień urlopu.",
