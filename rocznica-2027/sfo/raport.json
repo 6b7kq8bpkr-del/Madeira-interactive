@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T16:11:39+01:00",
+  "sprawdzono": "2026-12-28T16:24:00+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -243,9 +243,305 @@
       ],
       "uwaga": "LO463 i SK935 przez Kopenhagę (10:00 - 12:45). Powrót SK936 i SK2751 przez Kopenhagę (13:35 - 17:45).",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-10-30&inboundDate=2027-11-06&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "linia": "LOT, JetBlue i American",
+      "taryfa": "Economy Standard",
+      "cena": 11191.36,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:19:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Po jednej kabinówce do 8 kg na osobę. Powrót także z bagażem rejestrowanym 23 kg.",
+      "wylot": [
+        "2027-11-06T16:55",
+        "2027-11-07T09:20",
+        [
+          [
+            "JFK",
+            565
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T13:43",
+        "2027-11-14T13:55",
+        [
+          [
+            "ORD",
+            90
+          ]
+        ]
+      ],
+      "uwaga": "LO26 i LO5773 (JetBlue). Nocna przesiadka w Nowym Jorku podczas zmiany czasu. Przylot do SF dopiero 7 listopada. Powrót AA3049 i LO4 przez Chicago, tylko 90 min na przesiadkę.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=06112027&class=E&adults=2&returnDate=13112027"
+    },
+    {
+      "linia": "United",
+      "taryfa": "Basic Economy",
+      "cena": 8338.78,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:21:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Kabinówka na osobę w obu kierunkach.",
+      "wylot": [
+        "2027-11-06T06:30",
+        "2027-11-06T13:35",
+        [
+          [
+            "FRA",
+            110
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T13:50",
+        "2027-11-14T17:50",
+        [
+          [
+            "FRA",
+            375
+          ]
+        ]
+      ],
+      "uwaga": "UA9424 i UA8829 przez Frankfurt. Powrót UA58 i UA8892, postój 6 h 15 min we Frankfurcie.",
+      "url": "https://www.united.com/en/pl/fsr/choose-flights?f=WAW&t=SFO&d=2027-11-06&r=2027-11-13&sc=7%2C7&px=2%2C0%2C0%2C0%2C0%2C0%2C0%2C0&taxng=1&newHP=True&clm=7&hmr=0&st=bestmatches"
+    },
+    {
+      "linia": "KLM i Air France",
+      "taryfa": "Economy Light",
+      "cena": 9161.38,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:21:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę kabinówka 55 × 35 × 25 cm i mała torba, łącznie 12 kg.",
+      "wylot": [
+        "2027-11-06T06:05",
+        "2027-11-06T12:45",
+        [
+          [
+            "AMS",
+            95
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T15:10",
+        "2027-11-14T16:30",
+        [
+          [
+            "CDG",
+            185
+          ]
+        ]
+      ],
+      "uwaga": "KL1310 i KL605 przez Amsterdam. Powrót AF81 i AF1046 przez Paryż. W obu liniach taka sama cena.",
+      "url": "https://www.klm.pl/en-pl/flights-from-warsaw-to-san-francisco"
+    },
+    {
+      "linia": "British Airways",
+      "taryfa": "Economy Basic",
+      "cena": 8178.9,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:19:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Kabinówka i mała torba na osobę w obu kierunkach.",
+      "wylot": [
+        "2027-11-06T07:20",
+        "2027-11-06T15:55",
+        [
+          [
+            "LHR",
+            140
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T20:35",
+        "2027-11-14T21:40",
+        [
+          [
+            "LHR",
+            180
+          ]
+        ]
+      ],
+      "uwaga": "BA851 i BA285 przez Londyn Heathrow. Powrót BA286 i BA850. Podatki i opłaty w cenie.",
+      "url": "https://www.britishairways.com/travel/home/public/en_pl"
+    },
+    {
+      "linia": "Lufthansa i SWISS",
+      "taryfa": "Economy Light",
+      "cena": 8277.94,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:22:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę kabinówka 8 kg (55 × 40 × 23 cm) i przedmiot osobisty.",
+      "wylot": [
+        "2027-11-06T06:30",
+        "2027-11-06T13:35",
+        [
+          [
+            "FRA",
+            110
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T19:25",
+        "2027-11-14T18:55",
+        [
+          [
+            "ZRH",
+            90
+          ]
+        ]
+      ],
+      "uwaga": "LH1349 i LH454 przez Frankfurt. Powrót LX39 i LX1352 przez Zurych. Tylko 90 min w Zurychu. Obie linie potwierdziły tę samą cenę.",
+      "url": "https://www.lufthansa.com/pl/pl/homepage"
+    },
+    {
+      "linia": "Finnair",
+      "taryfa": "Economy Campaign Light",
+      "cena": 8383.2,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:19:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Bagaż podręczny do 8 kg na osobę.",
+      "wylot": [
+        "2027-11-06T19:20",
+        "2027-11-07T14:55",
+        [
+          [
+            "HEL",
+            585
+          ],
+          [
+            "LHR",
+            155
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T07:21",
+        "2027-11-14T12:20",
+        [
+          [
+            "JFK",
+            105
+          ],
+          [
+            "HEL",
+            165
+          ]
+        ]
+      ],
+      "uwaga": "Przez Helsinki i Londyn, nocny postój w Helsinkach 9 h 45 min. Przylot do SF dopiero 7 listopada. Powrót przez Nowy Jork i Helsinki.",
+      "url": "https://www.finnair.com/pl-pl"
     }
   ],
   "kontrole": [
+    {
+      "zrodlo": "Turkish Airlines · taniej, ale poza terminem · 06.11 - 13.11",
+      "opis": "7357,96 zł za parę w EcoFly, o 416,52 zł mniej niż SAS. Przez Stambuł 14 h 05 min i 13 h 25 min oczekiwania. Przylot do SF 7.11, powrót do Warszawy dopiero w poniedziałek 15.11 o 08:40. Dodatkowy dzień urlopu.",
+      "url": "https://www.turkishairlines.com/en-pl/"
+    },
+    {
+      "zrodlo": "British Airways · Heathrow · 06.11 - 13.11",
+      "opis": "8178,90 zł za dwoje. Wygodne przesiadki 2 h 20 min i 3 h, ale 404,42 zł drożej od SAS i łącznie 1 h 40 min dłużej.",
+      "url": "https://www.britishairways.com/travel/home/public/en_pl"
+    },
+    {
+      "zrodlo": "Lufthansa · FLASH150 · 06.11 - 13.11",
+      "opis": "Kod z forum Travel-Dealz wygasł 23 grudnia 2026. Dotyczył tylko wybranych lotów z Niemiec w lutym 2027.",
+      "url": "https://www.lufthansa.com/de/de/local-page/flash-promotion-dec26"
+    },
+    {
+      "zrodlo": "Fly4free · Kalifornia od 2306 zł · 06.11 - 13.11",
+      "opis": "Portal oznaczył ofertę jako zakończoną. Podróż od stycznia do maja.",
+      "url": "https://www.fly4free.pl/kalifornia-los-angeles-san-francisco-od-2306pln/"
+    },
+    {
+      "zrodlo": "Forum Fly4free · SAS · 06.11 - 13.11",
+      "opis": "Promocja z Polski na forum obejmowała loty najpóźniej do 30 kwietnia 2027.",
+      "url": "https://forum.fly4free.pl/z-pl-wiele-kierunkow,232,188886"
+    },
+    {
+      "zrodlo": "LOT · brak bezpośredniego lotu · 06.11 - 13.11",
+      "opis": "11191,36 zł za parę, o 3416,88 zł drożej od SAS. Przez Nowy Jork i Chicago, nocny postój 9 h 25 min i tylko 6 nocy na miejscu.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=06112027&class=E&adults=2&returnDate=13112027"
+    },
+    {
+      "zrodlo": "TAP · za długo · 06.11 - 13.11",
+      "opis": "16759,80 zł z powrotem 15.11. Wariant za 23050,64 zł wraca 14.11 o 20:00, ale wylot przez Lizbonę i Boston trwa 33 h 04 min, w tym 11 h 05 min w Bostonie.",
+      "url": "https://www.flytap.com/pl_pl/loty-z-warszawa-do-san-francisco"
+    },
+    {
+      "zrodlo": "Air Canada · 06.11 - 13.11",
+      "opis": "1905,16 EUR za parę, w przybliżeniu 8448 zł. Dwie przesiadki na kierunek, przez Frankfurt i Toronto, powrót przez Montreal i Monachium. Cena w euro poza rankingiem PLN.",
+      "url": "https://www.aircanada.com/home/ca/en/aco/flights"
+    },
+    {
+      "zrodlo": "United · 06.11 - 13.11",
+      "opis": "8338,78 zł w Basic Economy, przez Frankfurt w obie strony. Postój na powrocie ponad 6 godzin.",
+      "url": "https://www.united.com/en/pl/fsr/choose-flights?f=WAW&t=SFO&d=2027-11-06&r=2027-11-13&sc=7%2C7&px=2%2C0%2C0%2C0%2C0%2C0%2C0%2C0&taxng=1&newHP=True&clm=7&hmr=0&st=bestmatches"
+    },
+    {
+      "zrodlo": "KLM i Air France · 06.11 - 13.11",
+      "opis": "Ta sama oferta za 9161,38 zł u obu przewoźników. Przylot o 12:45, ale wylot o 06:05 i tylko 95 minut w Amsterdamie.",
+      "url": "https://www.klm.pl/en-pl/flights-from-warsaw-to-san-francisco"
+    },
+    {
+      "zrodlo": "Lufthansa i SWISS · 06.11 - 13.11",
+      "opis": "8277,94 zł za parę. W SF 3 h 35 min wcześniej niż SAS, dopłata 503,46 zł i 90 min na przesiadkę w Zurychu.",
+      "url": "https://www.swiss.com/pl/en/homepage"
+    },
+    {
+      "zrodlo": "Finnair i American · 06.11 - 13.11",
+      "opis": "Finnair 8383,20 zł, American 2094,58 USD za tę samą trasę. Po dwie przesiadki na kierunek i utrata jednej nocy w SF.",
+      "url": "https://www.aa.com/booking/find-flights"
+    },
+    {
+      "zrodlo": "Fly4free.com · SAS · 06.11 - 13.11",
+      "opis": "Promocja do USA od 299 EUR dotyczyła podróży od stycznia do kwietnia 2027.",
+      "url": "https://www.fly4free.com/flight-deals/europe/sas-flights-from-europe-to-usa-e299/"
+    },
+    {
+      "zrodlo": "TAP · wyprzedaż · 06.11 - 13.11",
+      "opis": "Zakup do 10 stycznia, loty tylko od 11 stycznia do 31 maja 2027.",
+      "url": "https://www.flytap.com/en_pl/discount-flights"
+    },
+    {
+      "zrodlo": "Travel-Dealz · Lufthansa i SWISS · 06.11 - 13.11",
+      "opis": "Wątek o zniżce 150 EUR lub CHF nie dostarczył kodu na wylot z Warszawy do San Francisco w listopadzie.",
+      "url": "https://forum.travel-dealz.de/t/lx-lh-promo-gutschein-150-chf-eur/15959"
+    },
+    {
+      "zrodlo": "SAS · promocje · 06.11 - 13.11",
+      "opis": "Nie znalazłem publicznego kodu na WAW - SFO dla dwojga w tym terminie. Nie odliczono żadnej zniżki.",
+      "url": "https://www.flysas.com/en/campaign"
+    },
+    {
+      "zrodlo": "The Flight Deal · odwrotna trasa · 06.11 - 13.11",
+      "opis": "Oferta SAS za 720 USD w podstawowej taryfie zaczyna się w San Francisco.",
+      "url": "https://www.theflightdeal.com/author/matt/"
+    },
+    {
+      "zrodlo": "FlyerTalk, Reddit, Pepper i Secret Flying · 06.11 - 13.11",
+      "opis": "W publicznie dostępnych wynikach wyszukiwania nie znalazłem aktualnej oferty ani kodu spełniającego warunki. Dostęp do wpisów był częściowy.",
+      "url": "https://www.secretflying.com/posts/category/routes/warsaw-poland-%E2%86%92-san-francisco-usa/"
+    },
     {
       "zrodlo": "SAS · 06.11 - 13.11",
       "opis": "Potwierdzone 7774,48 zł za parę. Wylot w sobotę oszczędza dzień urlopu względem piątku. Po 2 h 20 min i 4 h 10 min na przesiadki w Kopenhadze.",
@@ -397,19 +693,9 @@
       "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
     },
     {
-      "zrodlo": "TAP · wyprzedaż z Polski",
-      "opis": "Promocja z zakupem do 10 stycznia dotyczy podróży od 11 stycznia do 31 maja 2027. Nie obejmuje listopada.",
-      "url": "https://www.flytap.com/en_pl/discount-flights"
-    },
-    {
       "zrodlo": "LOT · Szalona Środa",
       "opis": "W edycji z 23 grudnia były Los Angeles, Londyn i Sarajewo. Oferta do Los Angeles nie obejmuje wymaganej trasy do San Francisco.",
       "url": "https://www.fly4free.pl/szalona-sroda-w-pll-lot-londyn-sarajewo-los-angeles-od-559pln/"
-    },
-    {
-      "zrodlo": "Kody linii i Travel-Dealz",
-      "opis": "FLASH150 Lufthansy wygasł 23 grudnia i dotyczył lutego. AFTAKEOFF7 dotyczył wylotów z Niemiec do czerwca. Wygasły również promocje SAS na Black Friday i SKYSTART w Turkish. Brak potwierdzonego rabatu na listopad.",
-      "url": "https://forum.travel-dealz.de/t/lx-lh-promo-gutschein-150-chf-eur/15959"
     },
     {
       "zrodlo": "Turkish Airlines Holidays · DEC500",
@@ -427,24 +713,9 @@
       "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYIgOagcIARIDV0FXcgcIARIDU0ZPiAFakAHYBBoqEgoyMDI3LTExLTEzKAJgiA5qBwgBEgNTRk9yBwgBEgNXQVeIAVqQAdgEQAFAAUgBagIQAnABmAEB&tfu=EgQIAhAB"
     },
     {
-      "zrodlo": "Fly4free i forum",
-      "opis": "LOT od 3199 zł za osobę dotyczył lotów w maju i czerwcu 2027, KLM terminów do maja. Wpis o SAS od 1579 zł za osobę pochodzi z września. Brak potwierdzonej oferty na nasz termin.",
-      "url": "https://forum.fly4free.pl/sfo-lax-z-polski-od-1579-pln-rt,232,188731"
-    },
-    {
       "zrodlo": "Secret Flying, Fly4free.com i HolidayPirates",
       "opis": "W aktualizacji Secret Flying z 24 grudnia brak Warszawy. Promocja SAS od 299 euro obejmowała styczeń-kwiecień. HolidayPirates pokazał wylot z Düsseldorfu w maju.",
       "url": "https://www.secretflying.com/posts/european-cities-to-us-cities-from-only-e299-roundtrip/"
-    },
-    {
-      "zrodlo": "The Flight Deal · 27 grudnia",
-      "opis": "Oferta SAS od 720 USD zaczyna się w San Francisco i pomija listopad 2027. Odwrotny kierunek podróży.",
-      "url": "https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-san-francisco-warsaw-poland-720-basic-economy-820-regular-economy-roundtrip-including-all-taxes/"
-    },
-    {
-      "zrodlo": "FlyerTalk i Reddit · częściowy dostęp",
-      "opis": "W publicznych wynikach Mileage Run Deals, Premium Fare Deals, r/flights i r/TravelHacks brak pasującej promocji. Część wpisów i wyszukiwanie wewnętrzne były niedostępne.",
-      "url": "https://www.flyertalk.com/forum/mileage-run-deals-372/"
     }
   ],
   "historia": [
