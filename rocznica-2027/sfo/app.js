@@ -99,6 +99,18 @@ function card({offer:x,tier,comfort,buy,action,active},base){
     '<p>'+esc(x.kabina)+'</p><p>'+esc(x.uwaga||'')+'</p><p class="muted">'+(x.jedenBilet?'Jeden bilet na osobę · ':'')+'Średnio '+money(x.cena/x.dorosli)+' na osobę · Łącznie w podróży '+duration(total(x))+' · Odczyt '+stamp(x.sprawdzono)+'</p></details></article>';
 }
 let selected='',state,expiry;
+function comfortPanel(c,r,rows){
+  const match=Okazje.compare(rows);
+  const direct=Okazje.directLegs(c,r,Date.now());
+  const status=direct.length?'LOT bezpośrednio · '+direct.map(x=>link(x.url,(x.kierunek==='wylot'?'WAW → SFO ':'SFO → WAW ')+day(x.data))).join(' · '):'Bezpośredni LOT · brak aktualnego potwierdzenia';
+  const info='<details><summary>'+(direct.length?'LOT bezpośrednio · sprawdź terminy':status)+icon('down')+'</summary>'+
+    (direct.length?'<p>'+status+'</p>':'')+'<p>Alert dla każdego kierunku niezależnie od ceny. Sam rejs nie gwarantuje pełnej oferty.</p><p>'+Okazje.preferences.join(' → ')+'. Po lotach bezpośrednich liczy się wygoda przesiadek, ich liczba i wylot od 8:00. Przy podobnym rozkładzie decydują linie i cena.</p><p>Dopłatę polecamy tylko przy spełnieniu warunków zakupu i poprawie klasy trasy lub mniejszej liczbie przesiadek.</p></details>';
+  if(!match)return info;
+  const {cheap,top,extra,verdict}=match;
+  const item=(title,{offer:x,comfort})=>'<div><small>'+title+'</small><b>'+esc(x.linia)+' · '+money(x.cena)+'</b><small>'+day(x.wylot[0])+' · '+x.wylot[0].slice(11,16)+' · '+comfort+'</small></div>';
+  const why=rows.length===1?'Brak drugiej oferty do porównania.':!extra?'Najwygodniejsza trasa jest też najtańsza.':top.offer.cena>c.limit?'Cena przekracza limit o '+money(top.offer.cena-c.limit)+'.':!top.buy?'Cena poza progiem zakupu dla tej trasy.':'Przesiadki: '+[cheap,top].map(({offer:x})=>x.wylot[2].length+x.powrot[2].length).join(' → ')+' · '+cheap.comfort+' → '+top.comfort;
+  return '<div class="choices">'+item('Najtańszy lot',cheap)+item('Najwygodniejszy lot',top)+'<div><small>Dopłata za komfort dla dwojga</small><b>'+verdict+(extra?' · '+money(extra):'')+'</b><small>'+why+'</small></div></div>'+info;
+}
 function showOffers(){
   const {c,r}=state;
   const ranked=Okazje.rank(c,r);
@@ -116,8 +128,10 @@ function showOffers(){
   $('time').classList.toggle('old',!fresh(r.sprawdzono));
   const matching=active.filter(x=>x.offer.wylot[0].startsWith(selected));
   $('decision').innerHTML=decision(c,matching);
+  $('comfort').innerHTML=comfortPanel(c,r,matching);
   const rows=matching.slice();
   const order=$('sort').value;
+  if(order==='comfort')rows.sort(Okazje.byComfort);
   if(order==='time')rows.sort((a,b)=>total(a.offer)-total(b.offer));
   if(order==='arrival')rows.sort((a,b)=>a.offer.wylot[1].localeCompare(b.offer.wylot[1]));
   $('count').textContent=rows.length;

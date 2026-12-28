@@ -55,13 +55,67 @@ const Okazje=(()=>{
     }
     return {decyzja:best.action,cena:best.tier.label,trasa:best.comfort,oferta:best.offer};
   }
-  return {bands,band,closed,rank,assess,alert};
+  const preferences=['LOT bezpośrednio','SAS przez Kopenhagę','SWISS przez Zurych','KLM przez Amsterdam','Lufthansa przez Frankfurt'];
+  function directLegs(c,r,now){
+    if(r?.profil!==c.id||closed(c,now))return [];
+    const legs=[];
+    for(const x of r.oferty){
+      if(!/\bLOT\b/i.test(x.linia)||!/^https:\/\//.test(x.url))continue;
+      for(const key of ['wylot','powrot']){
+        const [start,,stops]=x[key];
+        if(!stops.length&&(x.linia==='LOT'||x.linia==='LOT Polish Airlines'||x.operatorLOT?.includes(key)))legs.push({kierunek:key,data:start.slice(0,10),sprawdzono:x.sprawdzono,url:x.url});
+      }
+    }
+    const seen=new Set();
+    return [...legs,...(r.lotBezposredni||[])].filter(x=>{
+      const key=x.kierunek+x.data,age=now-Date.parse(x.sprawdzono);
+      const matches=x.kierunek==='wylot'?c.wyloty.some(d=>d.data===x.data):x.kierunek==='powrot'&&x.data===c.powrot;
+      if(!matches||age<0||!(age<86400000)||!/^https:\/\//.test(x.url)||seen.has(key))return false;
+      seen.add(key);
+      return true;
+    });
+  }
+  function newDirect(c,r,previous,now=Date.now()){
+    const prior=previous?.profil===c.id?directLegs(c,previous,Date.parse(previous.sprawdzono)):[];
+    return directLegs(c,r,now).filter(x=>!prior.some(y=>x.data===y.data&&x.kierunek===y.kierunek));
+  }
+  function priority(row){
+    const x=row.offer;
+    const routes=[[/\bSAS\b|Scandinavian/i,'CPH'],[/SWISS/i,'ZRH'],[/\bKLM\b/i,'AMS'],[/Lufthansa/i,'FRA']];
+    const legs=[x.wylot,x.powrot];
+    const hubs=legs.map(([, ,stops])=>{
+      if(!stops.length)return 0;
+      const i=routes.findIndex(([airline,hub])=>airline.test(x.linia)&&stops.length===1&&stops[0][0]===hub);
+      return i<0?5:i+1;
+    });
+    const direct=hubs.every(n=>n===0);
+    return [direct?(/\bLOT\b/i.test(x.linia)?0:1):2,row.weak?2:row.comfort==='Idealna'?0:1,
+      legs[0][2].length+legs[1][2].length,Number(+x.wylot[0].slice(11,13)<8),hubs[0]+hubs[1]];
+  }
+  function byComfort(a,b){
+    const other=priority(b);
+    return priority(a).map((v,i)=>v-other[i]).find(Boolean)||a.offer.cena-b.offer.cena;
+  }
+  function compare(rows){
+    const live=rows.filter(x=>x.active);
+    if(!live.length)return null;
+    const cheap=live.sort((a,b)=>a.offer.cena-b.offer.cena)[0];
+    const top=live.sort(byComfort)[0];
+    const extra=Math.round((top.offer.cena-cheap.offer.cena)*100)/100;
+    const improves=priority(top)[0]<priority(cheap)[0]||priority(top)[1]<priority(cheap)[1]||priority(top)[2]<priority(cheap)[2];
+    const verdict=live.length===1?'Tylko jedna wycena':!extra?'Bez dopłaty':top.buy&&improves?'Warto dopłacić':'Nie dopłacaj';
+    return {cheap,top,extra,verdict};
+  }
+  return {preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
 })();
 if(typeof module!=='undefined'){
   module.exports=Okazje;
   if(require.main===module){
     const previous=JSON.parse(require('node:fs').readFileSync(0,'utf8'));
     const result=Okazje.alert(require('./profil.json'),require('./raport.json'),previous);
-    console.log(JSON.stringify({alert:result},null,2));
+    const c=require('./profil.json'),r=require('./raport.json');
+    const match=Okazje.compare(Okazje.rank(c,r));
+    const summary=match&&{najtaniej:match.cheap.offer.linia,komfort:match.top.offer.linia,doplata:match.extra,ocena:match.verdict};
+    console.log(JSON.stringify({alert:result,nowyLOT:Okazje.newDirect(c,r,previous),porownanie:summary},null,2));
   }
 }

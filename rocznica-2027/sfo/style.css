@@ -251,3 +251,17 @@ footer{padding:25px 0;font-size:13px}
   .cost strong{font-size:21px}
   .cost .btn{font-size:13px;padding:9px}
 }
+#comfort{margin-top:16px;padding:14px 22px}
+.choices{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:18px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:10px}
+.choices>div+div{border-left:1px solid var(--line);padding-left:20px}
+.choices b{display:block;font-size:17px;margin:2px 0}
+.choices>div:last-child b{color:var(--blue)}
+#comfort summary{justify-content:flex-start;gap:8px;font-size:13px}
+@media(max-width:740px){
+ #comfort{padding:14px}
+ .choices{grid-template-columns:1fr 1fr;gap:10px}
+ .choices b{font-size:14px}
+ .choices small{font-size:12px}
+ .choices>div+div{padding-left:10px}
+ .choices>div:last-child{grid-column:1/-1;border:0;padding:0}
+}

@@ -54,6 +54,10 @@ try{
       assert.match(await at('#decision').innerText(),/4800/);
       assert.match(await at('#decision strong').innerText(),/5150/);
       assert.equal(await at('.verdict.buy').count(),1);
+      assert.match(await at('.choices').innerText(),/Warto dopłacić · 350 zł/);
+      await at('#sort').selectOption('comfort');
+      assert.equal(await at('.offer h3').first().innerText(),'A');
+      await at('#sort').selectOption('price');
       const carrier=()=>at('#offers>.offer h3').first().innerText();
       assert.equal(await carrier(),'B');
       assert.equal(await carrier(),'B');
