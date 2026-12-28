@@ -89,15 +89,16 @@ class Tests(unittest.TestCase):
         self.assertEqual(report['profil'],cfg['id'])
         stamp=dt.datetime.fromisoformat(report['sprawdzono'])
         self.assertIsNotNone(stamp.tzinfo)
-        days={d['data']:d['od'] for d in cfg['wyloty']}
+        days={d['data']:d for d in cfg['wyloty']+cfg['wczesniej']}
         waw,sfo=ZoneInfo('Europe/Warsaw'), ZoneInfo('America/Los_Angeles')
         for row in report['oferty']:
             self.assertTrue(row['jedenBilet'] is True and row['podreczny'] is True and row['kabina'] and row['cena']>0)
             self.assertEqual((row['dorosli'],row['waluta']),(2,'PLN'))
             self.assertTrue(dt.timedelta() <= stamp-dt.datetime.fromisoformat(row['sprawdzono']) < dt.timedelta(hours=24))
-            self.assertGreaterEqual(int(row['wylot'][0][11:13]),days[row['wylot'][0][:10]])
-            self.assertEqual(row['powrot'][0][:10],cfg['powrot'])
-            self.assertLessEqual(row['powrot'][1][:10],cfg['warszawaDo'])
+            self.assertGreaterEqual(int(row['wylot'][0][11:13]),days[row['wylot'][0][:10]]['od'])
+            pair=days[row['wylot'][0][:10]]
+            self.assertEqual(row['powrot'][0][:10],pair.get('powrot',cfg['powrot']))
+            self.assertLessEqual(row['powrot'][1][:10],pair.get('warszawaDo',cfg['warszawaDo']))
             for k,origin,dest in [('wylot',waw,sfo),('powrot',sfo,waw)]:
                 a,b,stops=row[k]
                 duration=dt.datetime.fromisoformat(b).replace(tzinfo=dest)-dt.datetime.fromisoformat(a).replace(tzinfo=origin)

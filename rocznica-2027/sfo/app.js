@@ -31,7 +31,7 @@ const total = x => minutes(x.wylot,'WAW','SFO')+minutes(x.powrot,'SFO','WAW');
 function decision(c,active){
   const best=active[0],pick=active.find(x=>x.buy)||best;
   if(!best){
-    return '<h2>'+(Okazje.closed(c,Date.now())?'Monitoring zakończony':'Brak wyceny'+(selected?' na '+dateLabel(selected):''))+'</h2><p>Do porównania trafiają pełne ceny u linii z ostatnich 24 godzin.</p><a href="#compare">Sprawdź oba terminy →</a>';
+    return '<h2>'+(Okazje.closed(c,Date.now())?'Monitoring zakończony':'Brak wyceny'+(selected?' na '+dateLabel(selected):''))+'</h2><p>Do porównania trafiają pełne ceny u linii z ostatnich 24 godzin.</p><a href="#compare">Sprawdź wszystkie terminy →</a>';
   }
   const x=pick.offer;
   const gap=x.cena-c.limit;
@@ -66,7 +66,7 @@ function chart(history){
   }).join('');
   const gaps=span>(series.length-1)*DAY;
   return '<div class="title">'+title+'<b class="delta '+(delta<0?'lower':'')+'">'+(delta>0?'+':'')+money(delta)+' od '+day(series.at(-2).data)+'</b></div>'+
-    '<p class="muted">Dzienne minima za parę · oba terminy · '+series.length+' '+(series.length<5?'odczyty':'odczytów')+'</p>'+
+    '<p class="muted">Dzienne minima za parę · wszystkie terminy · '+series.length+' '+(series.length<5?'odczyty':'odczytów')+'</p>'+
     '<svg class="plot" viewBox="0 0 505 115" role="img" aria-label="Cena od '+money(first.cena)+' do '+money(last.cena)+'"><g>'+grid+marks+'</g></svg>'+
     '<details><summary>Wszystkie odczyty '+icon('down')+'</summary><div class="scroll"><table><thead><tr><th>Data</th><th>Za parę</th><th>Zmiana</th></tr></thead><tbody>'+
     history.map((d,i)=>'<tr><td>'+day(d.data)+'.'+d.data.slice(0,4)+'</td><td>'+money(d.cena)+'</td><td>'+(i?money(d.cena-history[i-1].cena):'-')+'</td></tr>').reverse().join('')+
@@ -83,7 +83,7 @@ function advantage(x,base){
   const ahead=(instant(base.wylot[1],'SFO')-instant(x.wylot[1],'SFO'))/60000;
   const saved=total(base)-total(x);
   const benefits=[];
-  if(ahead>0)benefits.push('w SFO '+duration(ahead)+' wcześniej');
+  if(ahead>0&&base.wylot[0].slice(0,10)===x.wylot[0].slice(0,10))benefits.push('w SFO '+duration(ahead)+' wcześniej');
   if(saved>0)benefits.push('łącznie '+duration(saved)+' krócej w podróży');
   return benefits.length?'<p class="saving">W porównaniu z '+esc(base.linia)+' · '+benefits.join(' · ')+'</p>':'';
 }
@@ -101,7 +101,8 @@ function card({offer:x,tier,comfort,buy,action,active},base){
 let selected='',state,expiry;
 function comfortPanel(c,r,rows){
   const match=Okazje.compare(rows);
-  const direct=Okazje.directLegs(c,r,Date.now());
+  const pair=Okazje.dates(c).find(d=>d.data===selected);
+  const direct=Okazje.directLegs(c,r,Date.now()).filter(x=>!pair||x.data===(x.kierunek==='wylot'?pair.data:pair.powrot));
   const status=direct.length?'LOT bezpośrednio · '+direct.map(x=>link(x.url,(x.kierunek==='wylot'?'WAW → SFO ':'SFO → WAW ')+day(x.data))).join(' · '):'Bezpośredni LOT · brak aktualnego potwierdzenia';
   const info='<details><summary>'+(direct.length?'LOT bezpośrednio · sprawdź terminy':status)+icon('down')+'</summary>'+
     (direct.length?'<p>'+status+'</p>':'')+'<p>Alert dla każdego kierunku niezależnie od ceny. Sam rejs nie gwarantuje pełnej oferty.</p><p>'+Okazje.preferences.join(' → ')+'. Po lotach bezpośrednich liczy się wygoda przesiadek, ich liczba i wylot od 8:00. Przy podobnym rozkładzie decydują linie i cena.</p><p>Dopłatę polecamy tylko przy spełnieniu warunków zakupu i poprawie klasy trasy lub mniejszej liczbie przesiadek.</p></details>';
@@ -126,6 +127,13 @@ function showOffers(){
   if(deadlines.length)expiry=setTimeout(()=>{showOffers();showScanner()},Math.min(...deadlines)-Date.now()+10);
   $('time').textContent=(fresh(r.sprawdzono)?'Raport ':'Starszy raport ')+stamp(r.sprawdzono);
   $('time').classList.toggle('old',!fresh(r.sprawdzono));
+  const {early,diff,worth}=Okazje.savings(c,active);
+  const message=diff===null?'Do porównania potrzeba pełnej wyceny z obu miesięcy.':diff<0?'Listopad tańszy o '+money(-diff):diff===0?'Ceny są takie same.':'Październik tańszy o '+money(diff)+(worth?' · warto przesunąć wyjazd':early.cena>c.limit?' · nadal powyżej limitu':' · poniżej progu oszczędności');
+  $('dates').innerHTML='<h2>Czy lecieć wcześniej?</h2><p>'+message+'</p><div class="dates">'+Okazje.dates(c).map(d=>{
+    const row=active.find(x=>x.offer.wylot[0].startsWith(d.data));
+    const hint=r.wstepne?.find(x=>x.data===d.data&&x.powrot===d.powrot&&fresh(x.sprawdzono));
+    return '<button data-date="'+d.data+'" aria-pressed="'+(selected===d.data)+'">'+day(d.data)+' - '+day(d.powrot)+'<b>'+(row?money(row.offer.cena):hint?'~ '+money(hint.cena):'Brak wyceny')+'</b><small>'+(row?esc(row.offer.linia)+(!row.offer.wylot[2].length&&!row.offer.powrot[2].length?' · bezpośrednio':''):hint?'Wstępnie · '+esc(hint.zrodlo):d.od?'Od '+d.od+':00':'Sprawdź źródła')+'</small></button>';
+  }).join('')+'</div><small>Próg zmiany terminu · co najmniej '+money(c.oszczednosc)+' oszczędności i cena do '+money(c.limit)+' za parę. Wstępne wyniki nie wpływają na decyzję.</small>';
   const matching=active.filter(x=>x.offer.wylot[0].startsWith(selected));
   $('decision').innerHTML=decision(c,matching);
   $('comfort').innerHTML=comfortPanel(c,r,matching);
@@ -133,7 +141,7 @@ function showOffers(){
   const order=$('sort').value;
   if(order==='comfort')rows.sort(Okazje.byComfort);
   if(order==='time')rows.sort((a,b)=>total(a.offer)-total(b.offer));
-  if(order==='arrival')rows.sort((a,b)=>a.offer.wylot[1].localeCompare(b.offer.wylot[1]));
+  if(order==='arrival')rows.sort((a,b)=>a.offer.wylot[1].slice(11).localeCompare(b.offer.wylot[1].slice(11)));
   $('count').textContent=rows.length;
   $('sort').disabled=rows.length<2;
   for(const button of $('filters').children)button.setAttribute('aria-pressed',String(button.dataset.date===selected));
@@ -174,14 +182,14 @@ function showChecks(expanded=false){
 }
 function showScanner(){
   const {c,scan:s,live}=state;
-  $('compare').innerHTML='<h2>Sprawdź samodzielnie</h2>'+c.wyloty.map(d=>{
-    const q=s?.plan.find(q=>q.odcinki[0].data===d.data&&q.odcinki[1].data===c.powrot);
+  $('compare').innerHTML='<h2>Sprawdź samodzielnie</h2>'+Okazje.dates(c).map(d=>{
+    const q=s?.plan.find(q=>q.odcinki[0].data===d.data&&q.odcinki[1].data===d.powrot);
     const p=q&&s.sondy[q.id];
     const quote=p&&s.wyceny.find(x=>x.zapytanie===q.id&&x.sprawdzono===p.sprawdzono);
     const price=quote?.cenaWyniku||p?.cenaWstepnaPara;
-    const google='https://www.google.com/travel/flights?curr=PLN&hl=pl&q='+encodeURIComponent('Flights from WAW to SFO on '+d.data+' returning '+c.powrot+' for 2 adults economy');
-    return '<article><b>'+day(d.data)+' - '+day(c.powrot)+(d.od?' · wylot od '+d.od+':00':' · dowolna godzina')+'</b>'+
-      '<div>'+link(q?.google||google,'Google Flights')+link('https://www.kayak.pl/flights/WAW-SFO/'+d.data+'/'+c.powrot+'/2adults?sort=bestflight_a','KAYAK')+'</div>'+
+    const google='https://www.google.com/travel/flights?curr=PLN&hl=pl&q='+encodeURIComponent('Flights from WAW to SFO on '+d.data+' returning '+d.powrot+' for 2 adults economy');
+    return '<article><b>'+day(d.data)+' - '+day(d.powrot)+(d.od?' · wylot od '+d.od+':00':' · dowolna godzina')+'</b>'+
+      '<div>'+link(q?.google||google,'Google Flights')+link('https://www.kayak.pl/flights/WAW-SFO/'+d.data+'/'+d.powrot+'/2adults?sort=bestflight_a','KAYAK')+'</div>'+
       (p?'<small>'+(fresh(p.sprawdzono)?'':'Archiwum · ')+(price?'Wstępnie '+money(price)+' za parę':esc(p.opis||p.status))+' · '+stamp(p.sprawdzono)+'</small>':'')+'</article>';
   }).join('')+'<p class="muted">Sprawdź daty, powrót i bagaż dla obu osób. Wyniki porównywarek są poza rankingiem.</p>';
   const when=Okazje.closed(c,Date.now())?'Monitoring zakończony':'Raport codziennie o 9:00 czasu polskiego';
@@ -195,16 +203,22 @@ function showScanner(){
 }
 function render(){
   const {c,r}=state;
-  const dates=c.wyloty.map(d=>dateLabel(d.data)+(d.od?' od '+d.od+':00':''));
-  $('route').innerHTML='<span>'+icon('calendar')+dates.join(' lub ')+' · powrót '+dateLabel(c.powrot)+' '+c.powrot.slice(0,4)+'</span>'+
-    '<span>'+icon('users')+c.dorosli+' osoby</span><span>'+icon('bag')+'Podręczny</span><span>W Warszawie do '+day(c.warszawaDo)+'</span>';
+  $('route').innerHTML='<span>'+icon('calendar')+'Październik i listopad 2027 · 5 terminów</span>'+
+    '<span>'+icon('users')+c.dorosli+' osoby</span><span>'+icon('bag')+'Podręczny</span><span>Jeden bilet na osobę</span>';
   $('historia').innerHTML=chart(r.historia);
-  $('filters').innerHTML='<button data-date="">Oba terminy</button>'+c.wyloty.map(d=>'<button data-date="'+d.data+'">'+dateLabel(d.data)+(d.od?' od '+d.od+':00':'')+'</button>').join('');
+  $('filters').innerHTML='<button data-date="">Wszystkie</button>'+Okazje.dates(c).map(d=>'<button data-date="'+d.data+'">'+day(d.data)+' - '+day(d.powrot)+(d.od?' od '+d.od+':00':'')+'</button>').join('');
   showOffers();
   showChecks();
   showScanner();
   $('panel').hidden=false;
 }
+$('dates').onclick=e=>{
+  const button=e.target.closest('button');
+  if(!button)return;
+  selected=button.dataset.date;
+  showOffers();
+  $('loty').scrollIntoView();
+};
 $('filters').onclick=e=>{
   if(e.target.dataset.date===undefined)return;
   selected=e.target.dataset.date;

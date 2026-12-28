@@ -13,6 +13,13 @@ const Okazje=(()=>{
   }
   const band=(c,price)=>bands(c).find(b=>price<=b.max);
   const closed=(c,now)=>c.zakupiono||new Date(now).toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'})>c.koniec;
+  const dates=c=>[...(c.wczesniej||[]),...c.wyloty.map(d=>({...d,powrot:c.powrot,warszawaDo:c.warszawaDo}))];
+  function savings(c,rows){
+    const lowest=group=>rows.filter(x=>x.active&&group.some(d=>x.offer.wylot[0].startsWith(d.data))).sort((a,b)=>a.offer.cena-b.offer.cena)[0]?.offer;
+    const early=lowest(c.wczesniej||[]),standard=lowest(c.wyloty);
+    const diff=early&&standard?Math.round((standard.cena-early.cena)*100)/100:null;
+    return {early,standard,diff,worth:diff!==null&&diff>=c.oszczednosc&&early.cena<=c.limit};
+  }
   function assess(c,x,now=Date.now()){
     const age=now-Date.parse(x.sprawdzono);
     const fresh=age>=0&&age<86400000;
@@ -22,10 +29,10 @@ const Okazje=(()=>{
     const ideal=!weak&&stops.every(([,m])=>m>=120&&m<=300);
     const comfort=weak?'Kompromis':ideal?'Idealna':'Akceptowalna';
     const tier=band(c,x.cena);
-    const day=c.wyloty.find(d=>x.wylot[0].startsWith(d.data));
+    const day=dates(c).find(d=>x.wylot[0].startsWith(d.data));
     // Długość lotów w strefach lokalnych sprawdza test_scan.py przed wysłaniem raportu.
-    const valid=day&&Number(x.wylot[0].slice(11,13))>=day.od&&x.powrot[0].startsWith(c.powrot)&&
-      x.powrot[1].slice(0,10)<=c.warszawaDo&&count<=c.maxZmian&&
+    const valid=day&&Number(x.wylot[0].slice(11,13))>=day.od&&x.powrot[0].startsWith(day.powrot)&&
+      x.powrot[1].slice(0,10)<=day.warszawaDo&&count<=c.maxZmian&&
       stops.every(([,m])=>m>=c.minPrzesiadka&&m<=c.maxPrzesiadka)&&
       x.dorosli===c.dorosli&&x.waluta==='PLN'&&Number.isFinite(x.cena)&&x.cena>0&&
       x.jedenBilet===true&&x.podreczny===true&&x.kabina?.trim()&&x.url?.startsWith('https://');
@@ -69,7 +76,7 @@ const Okazje=(()=>{
     const seen=new Set();
     return [...legs,...(r.lotBezposredni||[])].filter(x=>{
       const key=x.kierunek+x.data,age=now-Date.parse(x.sprawdzono);
-      const matches=x.kierunek==='wylot'?c.wyloty.some(d=>d.data===x.data):x.kierunek==='powrot'&&x.data===c.powrot;
+      const matches=x.kierunek==='wylot'?dates(c).some(d=>d.data===x.data):x.kierunek==='powrot'&&dates(c).some(d=>d.powrot===x.data);
       if(!matches||age<0||!(age<86400000)||!/^https:\/\//.test(x.url)||seen.has(key))return false;
       seen.add(key);
       return true;
@@ -106,7 +113,7 @@ const Okazje=(()=>{
     const verdict=live.length===1?'Tylko jedna wycena':!extra?'Bez dopłaty':top.buy&&improves?'Warto dopłacić':'Nie dopłacaj';
     return {cheap,top,extra,verdict};
   }
-  return {preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
+  return {dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
 })();
 if(typeof module!=='undefined'){
   module.exports=Okazje;
@@ -116,6 +123,6 @@ if(typeof module!=='undefined'){
     const c=require('./profil.json'),r=require('./raport.json');
     const match=Okazje.compare(Okazje.rank(c,r));
     const summary=match&&{najtaniej:match.cheap.offer.linia,komfort:match.top.offer.linia,doplata:match.extra,ocena:match.verdict};
-    console.log(JSON.stringify({alert:result,nowyLOT:Okazje.newDirect(c,r,previous),porownanie:summary},null,2));
+    console.log(JSON.stringify({alert:result,nowyLOT:Okazje.newDirect(c,r,previous),porownanie:summary,przesuniecie:Okazje.savings(c,Okazje.rank(c,r))},null,2));
   }
 }

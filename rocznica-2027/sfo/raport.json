@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T09:48:08+01:00",
+  "sprawdzono": "2026-12-28T11:18:13+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -67,9 +67,106 @@
       ],
       "uwaga": "LH1349 i LH454 przez Frankfurt. Powrót LX39 i LX1352 przez Zurych, ostatni odcinek obsługuje Helvetic. Jeden bilet na osobę. W Zurychu dokładnie 90 minut na zmianę samolotu. W obu liniach ta sama cena.",
       "url": "https://www.lufthansa.com/lhg/pl/pl/o-d/cy-cy/warszawa-san-francisco"
+    },
+    {
+      "linia": "LOT",
+      "taryfa": "Economy Saver",
+      "cena": 7798.98,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T11:16:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę w obie strony kabinówka do 8 kg i przedmiot osobisty. Bagaż rejestrowany za dopłatą.",
+      "wylot": [
+        "2027-10-16T17:30",
+        "2027-10-16T20:50",
+        []
+      ],
+      "powrot": [
+        "2027-10-24T16:20",
+        "2027-10-25T12:40",
+        []
+      ],
+      "uwaga": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=16102027&class=E&adults=2&returnDate=24102027"
+    },
+    {
+      "linia": "LOT",
+      "taryfa": "Economy Saver",
+      "cena": 7798.98,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T11:16:26+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę w obie strony kabinówka do 8 kg i przedmiot osobisty. Bagaż rejestrowany za dopłatą.",
+      "wylot": [
+        "2027-10-20T17:30",
+        "2027-10-20T20:50",
+        []
+      ],
+      "powrot": [
+        "2027-10-28T16:20",
+        "2027-10-29T12:40",
+        []
+      ],
+      "uwaga": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=20102027&class=E&adults=2&returnDate=28102027"
+    },
+    {
+      "linia": "LOT i Alaska",
+      "taryfa": "Economy Saver / Standard",
+      "cena": 8602.98,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T11:17:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Po jednej kabinówce do 8 kg w obie strony. Na powrocie także bagaż rejestrowany 23 kg.",
+      "wylot": [
+        "2027-10-28T11:00",
+        "2027-10-28T14:20",
+        []
+      ],
+      "powrot": [
+        "2027-11-06T20:00",
+        "2027-11-07T18:55",
+        [
+          [
+            "LAX",
+            95
+          ]
+        ]
+      ],
+      "uwaga": "LO35 bezpośrednio. Powrót AS1409 i LO24 przez Los Angeles. Tylko 95 min na zmianę terminalu z 6 na B.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=28102027&class=E&adults=2&returnDate=06112027",
+      "operatorLOT": [
+        "wylot"
+      ]
     }
   ],
   "kontrole": [
+    {
+      "zrodlo": "LOT · 16.10 - 24.10",
+      "opis": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie. Cena za parę o 24,50 zł wyższa niż SAS w listopadzie.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=16102027&class=E&adults=2&returnDate=24102027"
+    },
+    {
+      "zrodlo": "LOT · 20.10 - 28.10",
+      "opis": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie. Cena za parę o 24,50 zł wyższa niż SAS w listopadzie.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=20102027&class=E&adults=2&returnDate=28102027"
+    },
+    {
+      "zrodlo": "LOT · 28.10 - 06.11",
+      "opis": "LO35 bezpośrednio. Powrót AS1409 i LO24 przez Los Angeles. Tylko 95 min na zmianę terminalu z 6 na B. Wariant za 8520,98 zł przez Chicago odrzucony z powodu 72 minut na przesiadkę.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=28102027&class=E&adults=2&returnDate=06112027"
+    },
+    {
+      "zrodlo": "LOT · 04.11 i 05.11",
+      "opis": "Poranny odczyt z 28.12.2026 w Google Flights i Skyscanner nie pokazał opcji bez przesiadek w listopadzie. Ceny SAS i Lufthansy pochodzą z porannego raportu.",
+      "url": "https://www.lot.com/pl/pl"
+    },
     {
       "zrodlo": "SAS · 5.11 · obie strony",
       "opis": "Po 3887,24 zł na osobę. O 4,30 zł mniej za parę niż w raporcie z 22 grudnia, wciąż 1774,48 zł ponad limitem. Zmiana taryfy powrotnej ze Standard na Light obniżyła kwotę z 8220,48 zł do 7774,48 zł.",
@@ -104,11 +201,6 @@
       "zrodlo": "Google Flights · 4.11",
       "opis": "LOT i Alaska Airlines przez JFK. Kiwi 8285 zł, Gotogate 8765 zł. Wylot 16:55, powrót 13.11 o 06:18 przez JFK (7 godz. 32 min), przylot 14.11 o 12:55. Taryfy i wspólnego biletu nie potwierdzono.",
       "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYIgOagcIARIDV0FXcgcIARIDU0ZPiAFakAHYBBoqEgoyMDI3LTExLTEzKAJgiA5qBwgBEgNTRk9yBwgBEgNXQVeIAVqQAdgEQAFAAUgBagIQAnABmAEB&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "Lot bezpośredni · oba terminy",
-      "opis": "Google Flights i Skyscanner nie pokazały bezpośredniego rejsu w tych terminach. Zapowiadane zwiększenie częstotliwości LOT do pięciu lotów tygodniowo obejmuje okres od 2 czerwca do 27 września 2027.",
-      "url": "https://www.aeroroutes.com/eng/261223-lons27na"
     },
     {
       "zrodlo": "KAYAK i Momondo · 5.11",

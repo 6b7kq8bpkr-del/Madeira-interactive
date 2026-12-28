@@ -45,8 +45,8 @@ try{
     await at('#reload:enabled').waitFor();
     assert.equal(await at('#plan,#podroz,#transport,#budzet').count(),0);
     assert.equal(await at('#rules li').count(),6);
-    assert.equal(await at('#compare a[href*="kayak.pl/flights/WAW-SFO"]').count(),config.wyloty.length);
-    assert.equal(await at('#compare a[href*="google.com/travel/flights"]').count(),config.wyloty.length);
+    assert.equal(await at('#compare a[href*="kayak.pl/flights/WAW-SFO"]').count(),config.wyloty.length+config.wczesniej.length);
+    assert.equal(await at('#compare a[href*="google.com/travel/flights"]').count(),config.wyloty.length+config.wczesniej.length);
     await fits();
     if(report===sample){
       assert.equal(await at('#offers>.offer').count(),2);
@@ -72,16 +72,18 @@ try{
       await at('#historia summary').click();
       assert.equal(await at('#historia tbody tr').count(),2);
       await fits();
-      await at('[data-date="2027-11-04"]').click();
+      await at('#dates [data-date="2027-10-20"]').click();
+      assert.equal(await at('#offers>.offer').count(),0);
+      await at('#filters [data-date="2027-11-04"]').click();
       assert.equal(await at('#offers .offer').count(),0);
       assert.equal(await at('.verdict.buy').count(),0);
       await at('#why').click();
       assert.equal(await at('#checks article').count(),1);
       await at('#query').fill('dlugi');
       assert.match(await at('#checks').innerText(),/SAS/);
-      await at('[data-date=""]').click();
+      await at('#filters [data-date=""]').click();
       await page.clock.setFixedTime(new Date(Date.parse(checked)+86400000));
-      await at('[data-date="2027-11-05"]').click();
+      await at('#filters [data-date="2027-11-05"]').click();
       assert.equal(await at('#offers>.offer').count(),0);
       assert.equal(await at('.archive .offer').count(),3);
       assert.equal(await at('.verdict.buy').count(),0);
