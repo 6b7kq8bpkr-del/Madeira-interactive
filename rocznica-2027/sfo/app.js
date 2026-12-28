@@ -29,9 +29,9 @@ function minutes([start,end],from,to){
 }
 const total = x => minutes(x.wylot,'WAW','SFO')+minutes(x.powrot,'SFO','WAW');
 function decision(c,active){
-  const best=active[0],pick=active.find(x=>x.buy)||best;
+  const best=active[0],pick=Okazje.preferred(active)||best;
   if(!best){
-    return '<h2>'+(Okazje.closed(c,Date.now())?'Monitoring zakończony':'Brak wyceny'+(selected?' na '+dateLabel(selected):''))+'</h2><p>Do porównania trafiają pełne ceny u linii z ostatnich 24 godzin.</p><a href="#compare">Sprawdź wszystkie terminy →</a>';
+    return '<h2>'+(Okazje.closed(c,Date.now())?'Monitoring zakończony':'Brak wyceny'+(selected?' na '+selected.split('/').map(dateLabel).join(' - '):''))+'</h2><p>Do porównania trafiają pełne ceny u linii z ostatnich 24 godzin.</p><a href="#compare">Sprawdź wszystkie terminy →</a>';
   }
   const x=pick.offer;
   const gap=x.cena-c.limit;
@@ -39,7 +39,7 @@ function decision(c,active){
   return '<div class="verdict '+(pick.buy?'buy':'')+'">'+icon('clock')+label+'</div>'+
     '<p>Za 2 osoby w obie strony</p>'+
     '<strong>'+money(x.cena)+'</strong><div>'+esc(x.linia)+' · '+dateLabel(x.wylot[0])+' - '+dateLabel(x.powrot[0])+'</div>'+
-    '<a href="'+(pick!==best?'#loty':'#rules')+'">'+(pick!==best?'Najtańsza za '+money(best.offer.cena)+' ma gorszą trasę':
+    '<a href="'+(pick!==best?'#loty':'#rules')+'">'+(pick!==best?'Najtańsza za '+money(best.offer.cena)+' · inny wariant':
       gap>0?money(gap)+' ponad limit '+money(c.limit):pick.tier.label+' · '+(pick.weak?'kompromis':pick.comfort.toLowerCase()+' trasa'))+' →</a>';
 }
 function chart(history){
@@ -101,7 +101,7 @@ function card({offer:x,tier,comfort,buy,action,active},base){
 let selected='',state,expiry;
 function comfortPanel(c,r,rows){
   const match=Okazje.compare(rows);
-  const pair=Okazje.dates(c).find(d=>d.data===selected);
+  const pair=Okazje.dates(c).find(d=>d.key===selected);
   const direct=Okazje.directLegs(c,r,Date.now()).filter(x=>!pair||x.data===(x.kierunek==='wylot'?pair.data:pair.powrot));
   const status=direct.length?'LOT bezpośrednio · '+direct.map(x=>link(x.url,(x.kierunek==='wylot'?'WAW → SFO ':'SFO → WAW ')+day(x.data))).join(' · '):'Bezpośredni LOT · brak aktualnego potwierdzenia';
   const info='<details><summary>'+(direct.length?'LOT bezpośrednio · sprawdź terminy':status)+icon('down')+'</summary>'+
@@ -115,14 +115,14 @@ function comfortPanel(c,r,rows){
 function renderLA(c,r){
   const all=Okazje.losAngeles(c,r);
   const target=selected||$('laDate').value||r.kosztLA?.[0]?.data;
-  const pair=all.find(d=>d.data===target)||all.find(d=>d.base)||all[0];
-  $('laDate').innerHTML=all.map(d=>'<option value="'+d.data+'">'+day(d.data)+' - '+day(d.powrot)+'</option>').join('');
-  $('laDate').value=pair.data;
+  const pair=all.find(d=>d.key===target)||all.find(d=>d.base)||all[0];
+  $('laDate').innerHTML=all.map(d=>'<option value="'+d.key+'">'+day(d.data)+' - '+day(d.powrot)+'</option>').join('');
+  $('laDate').value=pair.key;
   updateLA();
 }
 function updateLA(){
   const {c,r}=state;
-  const pair=Okazje.losAngeles(c,r).find(d=>d.data===$('laDate').value);
+  const pair=Okazje.losAngeles(c,r).find(d=>d.key===$('laDate').value);
   const paths=['Warszawa - LA - Warszawa','Przylot do SF, powrót z LA','Przylot do LA, powrót z SF'];
   const budget=Math.min(c.limit,pair.base??Infinity);
   $('laBase').textContent=(pair.base?'San Francisco w tym terminie · '+money(pair.base):'Brak pełnej wyceny SFO na ten termin')+' · limit '+money(c.limit)+' za parę';
@@ -156,7 +156,9 @@ function showOffers(){
   renderLA(c,r);
   const ranked=Okazje.rank(c,r);
   const active=ranked.filter(x=>x.active);
-  const archived=ranked.filter(x=>!x.active&&x.offer.wylot[0].startsWith(selected));
+  const currentPair=Okazje.dates(c).find(d=>d.key===selected);
+  const inRange=x=>!currentPair||Okazje.matches(x.offer,currentPair);
+  const archived=ranked.filter(x=>!x.active&&inRange(x));
   clearTimeout(expiry);
   const timestamps=[r.sprawdzono,...(r.kosztLA||[]).map(x=>x.sprawdzono),...(r.lax||[]).map(x=>x.sprawdzono),...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
   const deadlines=timestamps.map(t=>Date.parse(t)+DAY);
@@ -169,12 +171,15 @@ function showOffers(){
   $('time').classList.toggle('old',!fresh(r.sprawdzono));
   const {early,diff,worth}=Okazje.savings(c,active);
   const message=diff===null?'Do porównania potrzeba pełnej wyceny z obu miesięcy.':diff<0?'Listopad tańszy o '+money(-diff):diff===0?'Ceny są takie same.':'Październik tańszy o '+money(diff)+(worth?' · warto przesunąć wyjazd':early.cena>c.limit?' · nadal powyżej limitu':' · poniżej progu oszczędności');
-  $('dates').innerHTML='<h2>Czy lecieć wcześniej?</h2><p>'+message+'</p><div class="dates">'+Okazje.dates(c).map(d=>{
-    const row=active.find(x=>x.offer.wylot[0].startsWith(d.data));
+  $('dates').innerHTML='<h2>Terminy według priorytetu</h2><p>6-13 listopada · urlop 8, 9, 10 i 12 listopada. '+message+'</p><div class="dates">'+Okazje.dates(c).map(d=>{
+    const row=active.find(x=>Okazje.matches(x.offer,d));
     const hint=r.wstepne?.find(x=>x.data===d.data&&x.powrot===d.powrot&&fresh(x.sprawdzono));
-    return '<button data-date="'+d.data+'" aria-pressed="'+(selected===d.data)+'">'+day(d.data)+' - '+day(d.powrot)+'<b>'+(row?money(row.offer.cena):hint?'~ '+money(hint.cena):'Brak wyceny')+'</b><small>'+(row?esc(row.offer.linia)+(!row.offer.wylot[2].length&&!row.offer.powrot[2].length?' · bezpośrednio':''):hint?'Wstępnie · '+esc(hint.zrodlo):d.od?'Od '+d.od+':00':'Sprawdź źródła')+'</small></button>';
-  }).join('')+'</div><small>Próg zmiany terminu · co najmniej '+money(c.oszczednosc)+' oszczędności i cena do '+money(c.limit)+' za parę. Wstępne wyniki nie wpływają na decyzję.</small>';
-  const matching=active.filter(x=>x.offer.wylot[0].startsWith(selected));
+    const info=row?esc(row.offer.linia)+' · '+(!row.offer.wylot[2].length&&!row.offer.powrot[2].length?'bezpośrednio':row.comfort):hint?'Wstępnie · '+esc(hint.zrodlo):'Sprawdź źródła';
+    const arrival=row?.offer.wylot[1].slice(0,10)||hint?.przylot||d.data;
+    const nights=(Date.parse(d.powrot)-Date.parse(arrival))/DAY;
+    return '<button data-date="'+d.key+'" aria-pressed="'+(selected===d.key)+'">'+d.priority+'. '+day(d.data)+' - '+day(d.powrot)+(d.od?' od 16:00':'')+'<small>'+d.leave.length+' dni urlopu · '+nights+' nocy</small><b>'+(row?money(row.offer.cena):hint?'~ '+money(hint.cena):'Brak wyceny')+'</b><small>'+info+'</small></button>';
+  }).join('')+'</div><small>Urlop od poniedziałku do piątku do dnia powrotu do Polski włącznie, bez 1 i 11 listopada. Dla 4.11 liczymy cały dzień. Przy braku godziny przylotu zakładamy przylot w dniu wylotu. Kwoty wstępne są poza rankingiem.</small>';
+  const matching=active.filter(inRange);
   $('decision').innerHTML=decision(c,matching);
   $('comfort').innerHTML=comfortPanel(c,r,matching);
   const rows=matching.slice();
@@ -185,8 +190,8 @@ function showOffers(){
   $('count').textContent=rows.length;
   $('sort').disabled=rows.length<2;
   for(const button of $('filters').children)button.setAttribute('aria-pressed',String(button.dataset.date===selected));
-  const noResults='<div class="box empty"><h3>Brak pełnej wyceny '+(selected?'na '+dateLabel(selected):'u linii')+'</h3><p>Nie potwierdzono aktualnej ceny w obie strony z podręcznym dla dwojga.</p>'+
-    (selected?'<button id="why">Sprawdź wyniki dla '+dateLabel(selected)+' →</button>':'<a href="#compare">Otwórz wyszukiwarki →</a>')+'</div>';
+  const noResults='<div class="box empty"><h3>Brak pełnej wyceny '+(selected?'na '+selected.split('/').map(dateLabel).join(' - '):'u linii')+'</h3><p>Nie potwierdzono aktualnej ceny w obie strony z podręcznym dla dwojga.</p>'+
+    (selected?'<button id="why">Sprawdź wyniki dla '+selected.split('/').map(dateLabel).join(' - ')+' →</button>':'<a href="#compare">Otwórz wyszukiwarki →</a>')+'</div>';
   $('offers').innerHTML=(rows.map(x=>card(x,matching[0].offer)).join('')||noResults)+
     (archived.length?'<details class="archive"><summary>Poza rankingiem · '+archived.length+icon('down')+'</summary>'+archived.map(x=>card(x)).join('')+'</details>':'');
   if($('why'))$('why').onclick=()=>{
@@ -243,10 +248,10 @@ function showScanner(){
 }
 function render(){
   const {c,r}=state;
-  $('route').innerHTML='<span>'+icon('calendar')+'Październik i listopad 2027 · 5 terminów</span>'+
+  $('route').innerHTML='<span>'+icon('calendar')+'Priorytet 6-13 listopada 2027 · 8 terminów</span>'+
     '<span>'+icon('users')+c.dorosli+' osoby</span><span>'+icon('bag')+'Podręczny</span><span>Jeden bilet na osobę</span>';
   $('historia').innerHTML=chart(r.historia);
-  $('filters').innerHTML='<button data-date="">Wszystkie</button>'+Okazje.dates(c).map(d=>'<button data-date="'+d.data+'">'+day(d.data)+' - '+day(d.powrot)+(d.od?' od '+d.od+':00':'')+'</button>').join('');
+  $('filters').innerHTML='<button data-date="">Wszystkie</button>'+Okazje.dates(c).map(d=>'<button data-date="'+d.key+'">'+day(d.data)+' - '+day(d.powrot)+(d.od?' od '+d.od+':00':'')+'</button>').join('');
   showOffers();
   showChecks();
   showScanner();

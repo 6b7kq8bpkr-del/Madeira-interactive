@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T15:50:29+01:00",
+  "sprawdzono": "2026-12-28T16:11:39+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -144,9 +144,148 @@
       "operatorLOT": [
         "wylot"
       ]
+    },
+    {
+      "linia": "SAS",
+      "taryfa": "Economy Light",
+      "cena": 7774.48,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:11:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę w obie strony walizka kabinowa 55 × 40 × 23 cm do 8 kg oraz torba pod fotel 40 × 30 × 15 cm. Bez bagażu rejestrowanego.",
+      "wylot": [
+        "2027-11-06T10:15",
+        "2027-11-06T17:10",
+        [
+          [
+            "CPH",
+            140
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T18:05",
+        "2027-11-14T19:05",
+        [
+          [
+            "CPH",
+            250
+          ]
+        ]
+      ],
+      "uwaga": "SK752 i SK935 przez Kopenhagę (11:40-14:00). Powrót SK936 i SK2751 przez Kopenhagę (13:35-17:45). Ostatni odcinek obsługuje CityJet dla SAS. Jeden bilet na osobę. W cenie 2002,48 zł podatków i opłat za parę. Taryfa bezzwrotna.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "linia": "SAS",
+      "taryfa": "Economy Light",
+      "cena": 7774.48,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:10:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę w obie strony walizka kabinowa 55 × 40 × 23 cm do 8 kg oraz torba pod fotel 40 × 30 × 15 cm. Bez bagażu rejestrowanego.",
+      "wylot": [
+        "2027-11-06T10:15",
+        "2027-11-06T17:10",
+        [
+          [
+            "CPH",
+            140
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-12T18:05",
+        "2027-11-13T19:05",
+        [
+          [
+            "CPH",
+            250
+          ]
+        ]
+      ],
+      "uwaga": "SK752 i SK935 przez Kopenhagę. Powrót SK936 i SK2751, ostatni odcinek obsługuje CityJet. W Warszawie w sobotę 13.11. Tyle samo dni urlopu i noc mniej niż przy powrocie 13.11 z USA.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-12&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "linia": "SAS i LOT",
+      "taryfa": "Economy Standard / Light",
+      "cena": 8220.48,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2026-12-28T16:10:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Na osobę w obie strony walizka kabinowa 55 × 40 × 23 cm do 8 kg oraz torba pod fotel 40 × 30 × 15 cm. Bez bagażu rejestrowanego.",
+      "wylot": [
+        "2027-10-30T08:30",
+        "2027-10-30T14:40",
+        [
+          [
+            "CPH",
+            165
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-06T19:05",
+        "2027-11-07T19:05",
+        [
+          [
+            "CPH",
+            250
+          ]
+        ]
+      ],
+      "uwaga": "LO463 i SK935 przez Kopenhagę (10:00 - 12:45). Powrót SK936 i SK2751 przez Kopenhagę (13:35 - 17:45).",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-10-30&inboundDate=2027-11-06&adults=2&youths=0&children=0&infants=0"
     }
   ],
   "kontrole": [
+    {
+      "zrodlo": "SAS · 06.11 - 13.11",
+      "opis": "Potwierdzone 7774,48 zł za parę. Wylot w sobotę oszczędza dzień urlopu względem piątku. Po 2 h 20 min i 4 h 10 min na przesiadki w Kopenhadze.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "zrodlo": "LOT · 16.10 i 20.10",
+      "opis": "Google Flights po wyborze obu rejsów LO37 i LO36 pokazał po 7799 zł za parę. W rankingu wcześniejsza dokładna kwota z LOT.",
+      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+    },
+    {
+      "zrodlo": "28.10 - 06.11 · JFK",
+      "opis": "Google Flights przez Booking.com 8325 zł. LO35, powrót AS675 i LO27 przez JFK z postojem 5 h 46 min. Do potwierdzenia u sprzedawcy.",
+      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+    },
+    {
+      "zrodlo": "KAYAK · 06.11 - 13.11",
+      "opis": "7494 zł za dwoje. Cena i warunki sprzedawcy do potwierdzenia. W SAS za tę trasę 7774,48 zł.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/2027-11-13/2adults"
+    },
+    {
+      "zrodlo": "SAS · 06.11 - 12.11",
+      "opis": "7774,48 zł u linii. Trip.com w Google Flights 7353 zł, bez potwierdzenia u pośrednika.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-12&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "zrodlo": "SAS i LOT · 30.10 - 06.11",
+      "opis": "8220,48 zł u linii. Gotogate 8013 zł w Google Flights bez potwierdzenia u pośrednika.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-10-30&inboundDate=2027-11-06&adults=2&youths=0&children=0&infants=0"
+    },
+    {
+      "zrodlo": "SAS · 05.11 - 13.11",
+      "opis": "Ponowny odczyt Google Flights 7775 zł u SAS i 7553 zł przez Gotogate. W rankingu dokładna poranna wycena w złotych.",
+      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+    },
+    {
+      "zrodlo": "LOT i Alaska · 04.11 - 13.11",
+      "opis": "Kiwi 8285 zł przez JFK, długie postoje 9 h 25 min i 7 h 32 min. Przylot do SF dopiero 05.11. Niepotwierdzona ochrona przesiadek.",
+      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+    },
     {
       "zrodlo": "Alaska · 5.11 - 11.11",
       "opis": "KAYAK od 1938 zł za parę, Google Flights 1968 zł za parę z podręcznym. Do budżetu przyjęto wyższą kwotę. Przed zakupem sprawdź taryfę i wymiary bagażu u Alaska Airlines.",
@@ -173,11 +312,6 @@
       "url": "https://www.lot.com/pl/pl"
     },
     {
-      "zrodlo": "SAS · 5.11 · obie strony",
-      "opis": "Po 3887,24 zł na osobę. O 4,30 zł mniej za parę niż w raporcie z 22 grudnia, wciąż 1774,48 zł ponad limitem. Zmiana taryfy powrotnej ze Standard na Light obniżyła kwotę z 8220,48 zł do 7774,48 zł.",
-      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-05&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
-    },
-    {
       "zrodlo": "SAS · 4.11 po 16:00",
       "opis": "Wylot 20:40 wymaga 15 godz. 45 min w Kopenhadze. Po wylocie o 17:25 postój wynosi 19 godzin, a cała podróż 31 godz. 45 min. Obie przesiadki przekraczają limit 10 godzin.",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-04&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
@@ -186,11 +320,6 @@
       "zrodlo": "SAS i CityJet · bagaż",
       "opis": "W obie strony SAS pokazał w taryfie Light kabinówkę 8 kg oraz torbę pod fotel. CityJet wykonuje SK2751 w imieniu SAS. Zasady bagażu ustala SAS.",
       "url": "https://www.cityjet.com/links/faq-section/"
-    },
-    {
-      "zrodlo": "Google Flights · 5.11",
-      "opis": "Gotogate pokazał 7536 zł za parę w obie strony. To o 238,48 zł mniej niż u SAS. Ten sam rozkład przez Kopenhagę, ale ostateczna cena i ochrona przesiadek u pośrednika wymagają potwierdzenia.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
     },
     {
       "zrodlo": "Skyscanner · 5.11",
@@ -430,6 +559,16 @@
           "url": "https://www.metro.net/fares/"
         }
       ]
+    }
+  ],
+  "wstepne": [
+    {
+      "data": "2027-11-04",
+      "powrot": "2027-11-13",
+      "cena": 8285,
+      "zrodlo": "Kiwi · JFK · kompromis",
+      "sprawdzono": "2026-12-28T16:10:00+01:00",
+      "przylot": "2027-11-05"
     }
   ]
 }

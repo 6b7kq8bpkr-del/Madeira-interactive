@@ -13,10 +13,23 @@ const Okazje=(()=>{
   }
   const band=(c,price)=>bands(c).find(b=>price<=b.max);
   const closed=(c,now)=>c.zakupiono||new Date(now).toLocaleDateString('sv-SE',{timeZone:'Europe/Warsaw'})>c.koniec;
-  const dates=c=>[...(c.wczesniej||[]),...c.wyloty.map(d=>({...d,powrot:c.powrot,warszawaDo:c.warszawaDo}))];
+  const matches=(x,d)=>x.wylot[0].startsWith(d.data)&&x.powrot[0].startsWith(d.powrot);
+  function dates(c){
+    const pairs=[...c.dodatkowe,...c.wczesniej,...c.wyloty.map(d=>({...d,powrot:c.powrot,warszawaDo:c.warszawaDo}))];
+    return pairs.map(d=>{
+      const priority=c.priorytety.indexOf(d.data+'/'+d.powrot)+1;
+      const key=d.data+(pairs.some(p=>p.data===d.data&&p.powrot!==d.powrot)?'/'+d.powrot:'');
+      const leave=[];
+      for(let ms=Date.parse(d.data);ms<=Date.parse(d.warszawaDo);ms+=86400000){
+        const date=new Date(ms),iso=date.toISOString().slice(0,10);
+        if(date.getUTCDay()%6!==0&&!c.swieta.includes(iso))leave.push(iso);
+      }
+      return {...d,priority,key,leave,nights:(Date.parse(d.powrot)-Date.parse(d.data))/86400000};
+    }).sort((a,b)=>a.priority-b.priority);
+  }
   function savings(c,rows){
-    const lowest=group=>rows.filter(x=>x.active&&group.some(d=>x.offer.wylot[0].startsWith(d.data))).sort((a,b)=>a.offer.cena-b.offer.cena)[0]?.offer;
-    const early=lowest(c.wczesniej||[]),standard=lowest(c.wyloty);
+    const lowest=group=>rows.filter(x=>x.active&&group.some(d=>x.offer.wylot[0].startsWith(d.data))).sort((a,b)=>a.offer.cena-b.offer.cena||a.priority-b.priority)[0]?.offer;
+    const early=lowest(c.wczesniej||[]),standard=lowest(dates(c).filter(d=>d.data.startsWith("2027-11")));
     const diff=early&&standard?Math.round((standard.cena-early.cena)*100)/100:null;
     return {early,standard,diff,worth:diff!==null&&diff>=c.oszczednosc&&early.cena<=c.limit};
   }
@@ -29,14 +42,14 @@ const Okazje=(()=>{
     const ideal=!weak&&stops.every(([,m])=>m>=120&&m<=300);
     const comfort=weak?'Kompromis':ideal?'Idealna':'Akceptowalna';
     const tier=band(c,x.cena);
-    const day=dates(c).find(d=>x.wylot[0].startsWith(d.data));
+    const day=dates(c).find(d=>matches(x,d));
     // Długość lotów w strefach lokalnych sprawdza test_scan.py przed wysłaniem raportu.
     const valid=day&&Number(x.wylot[0].slice(11,13))>=day.od&&x.powrot[0].startsWith(day.powrot)&&
       x.powrot[1].slice(0,10)<=day.warszawaDo&&count<=c.maxZmian&&
       stops.every(([,m])=>m>=c.minPrzesiadka&&m<=c.maxPrzesiadka)&&
       x.dorosli===c.dorosli&&x.waluta==='PLN'&&Number.isFinite(x.cena)&&x.cena>0&&
       x.jedenBilet===true&&x.podreczny===true&&x.kabina?.trim()&&x.url?.startsWith('https://');
-    const active=fresh&&valid&&!closed(c,now);
+    const active=fresh&&Boolean(valid)&&!closed(c,now);
     const buy=Boolean(active&&(x.cena<=c.cel||(ideal&&x.cena<=c.kup)));
     let action=tier.action;
     if(!fresh)action='Archiwalna';
@@ -45,16 +58,19 @@ const Okazje=(()=>{
     else if(buy&&weak)action='Sprawdź kompromis';
     else if(buy&&x.cena>c.cel)action='Kup';
     else if(!buy&&x.cena<=c.kup)action='Rozważ';
-    return {offer:x,tier,comfort,weak,fresh,active,buy,action};
+    return {priority:day?.priority,offer:x,tier,comfort,weak,fresh,active,buy,action};
   }
   function rank(c,report,now=Date.now()){
     if(report.profil!==c.id)throw Error('Niezgodny profil');
-    return report.oferty.map(x=>assess(c,x,now)).sort((a,b)=>a.offer.cena-b.offer.cena);
+    return report.oferty.map(x=>assess(c,x,now)).sort((a,b)=>a.offer.cena-b.offer.cena||a.priority-b.priority);
+  }
+  function preferred(rows){
+    return rows.filter(x=>x.buy).sort((a,b)=>a.priority-b.priority||a.offer.cena-b.offer.cena)[0];
   }
   function alert(c,report,previous,now=Date.now()){
-    const best=rank(c,report,now).find(x=>x.buy);
+    const best=preferred(rank(c,report,now));
     if(!best)return null;
-    const before=previous?.profil===c.id&&rank(c,previous,Date.parse(previous.sprawdzono)).find(x=>x.buy);
+    const before=previous?.profil===c.id&&preferred(rank(c,previous,Date.parse(previous.sprawdzono)));
     if(before){
       const a=best.offer,b=before.offer;
       const same=a.linia===b.linia&&JSON.stringify([a.wylot,a.powrot])===JSON.stringify([b.wylot,b.powrot]);
@@ -106,7 +122,7 @@ const Okazje=(()=>{
   function compare(rows){
     const live=rows.filter(x=>x.active);
     if(!live.length)return null;
-    const cheap=live.sort((a,b)=>a.offer.cena-b.offer.cena)[0];
+    const cheap=live.sort((a,b)=>a.offer.cena-b.offer.cena||a.priority-b.priority)[0];
     const top=live.sort(byComfort)[0];
     const extra=Math.round((top.offer.cena-cheap.offer.cena)*100)/100;
     const improves=priority(top)[0]<priority(cheap)[0]||priority(top)[1]<priority(cheap)[1]||priority(top)[2]<priority(cheap)[2];
@@ -118,7 +134,7 @@ const Okazje=(()=>{
     const current=rank(c,r,now).filter(o=>o.active);
     const money=n=>Math.round(n*100)/100;
     return dates(c).map(d=>{
-      const base=current.find(o=>o.offer.wylot[0].startsWith(d.data))?.offer.cena;
+      const base=current.find(o=>matches(o.offer,d))?.offer.cena;
       const options=(r.lax||[]).filter(x=>x.data===d.data&&x.powrot===d.powrot&&
         c.la.trasy.includes(x.trasa)&&c.la.cele.includes(x.cel)&&x.dorosli===c.dorosli&&x.waluta==='PLN'&&
         x.podreczny===true&&x.potwierdzono===true&&x.bezpiecznyTransfer===true&&
@@ -137,7 +153,7 @@ const Okazje=(()=>{
     if(!amounts.every(v=>Number.isFinite(v)&&v>=0)||!x.bilety||!x.lokalne||!x.noclegi)return null;
     return amounts.reduce((sum,n)=>sum+Math.round(n*100),0)/100;
   }
-  return {costLA,losAngeles,dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
+  return {preferred,matches,costLA,losAngeles,dates,savings,preferences,compare,byComfort,newDirect,directLegs,bands,band,closed,rank,assess,alert};
 })();
 if(typeof module!=='undefined'){
   module.exports=Okazje;

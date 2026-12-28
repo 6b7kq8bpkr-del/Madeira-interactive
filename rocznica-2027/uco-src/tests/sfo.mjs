@@ -45,8 +45,8 @@ try{
     await at('#reload:enabled').waitFor();
     assert.equal(await at('#plan,#podroz,#transport,#budzet').count(),0);
     assert.equal(await at('#rules li').count(),6);
-    assert.equal(await at('#compare a[href*="kayak.pl/flights/WAW-SFO"]').count(),config.wyloty.length+config.wczesniej.length);
-    assert.equal(await at('#compare a[href*="google.com/travel/flights"]').count(),config.wyloty.length+config.wczesniej.length);
+    assert.equal(await at('#compare a[href*="kayak.pl/flights/WAW-SFO"]').count(),config.priorytety.length);
+    assert.equal(await at('#compare a[href*="google.com/travel/flights"]').count(),config.priorytety.length);
     await fits();
     if(report===sample){
       assert.equal(await at('#offers>.offer').count(),2);
