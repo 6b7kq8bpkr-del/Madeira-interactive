@@ -1,11 +1,11 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-28T07:22:25+01:00",
+ "sprawdzono": "2026-12-28T16:35:05+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-28",
-  "miesiacZapytania": 23,
-  "dzienZapytania": 2
+  "miesiacZapytania": 24,
+  "dzienZapytania": 3
  },
  "plan": [
   {
@@ -64,20 +64,7 @@
   "Fly4free.pl - San Francisco": true,
   "Fly4free.pl - Kalifornia": true
  },
- "tropy": [
-  {
-   "zrodlo": "Aeroroutes",
-   "tytul": "Alaska Adds San Francisco Seasonal Routes in NS27",
-   "url": "https://www.aeroroutes.com/eng/261224-asns27sfo",
-   "data": "2026-12-24"
-  },
-  {
-   "zrodlo": "Aeroroutes",
-   "tytul": "United Resumes San Francisco – Idaho Falls in 2Q27",
-   "url": "https://www.aeroroutes.com/eng/261224-ua2q27ida",
-   "data": "2026-12-24"
-  }
- ],
+ "tropy": [],
  "ceny": {
   "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
   "obaTerminyMiesiac": "2026-12",
@@ -1520,5 +1507,10 @@
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
  },
- "wyceny": []
+ "wyceny": [],
+ "dublin": {
+  "sprawdzono": "2026-12-28T16:35:05+01:00",
+  "trasy": [],
+  "blad": "Brak wyników"
+ }
 }
