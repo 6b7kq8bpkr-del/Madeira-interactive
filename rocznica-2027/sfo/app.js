@@ -225,7 +225,24 @@ function showChecks(expanded=false){
   $('more').textContent=expanded?'Pokaż mniej ↑':'Pokaż wszystkie ('+rows.length+') ↓';
   $('more').onclick=()=>{showChecks(!expanded);if(expanded)$('tropy').scrollIntoView()};
 }
+function showDublin(){
+  const q=state.scan?.dublin || state.r.dublin;
+  const feeder=state.r.kontrole.find(x=>x.typ==='lcj-dub');
+  const complete=q?.trasy?.length===2;
+  const price=q?.cena;
+  const fresh=q && Math.abs(Date.now()-Date.parse(q.sprawdzono))<86400000;
+  const leg=x=>esc(x.rejs||x.linia)+' · '+esc(x.z)+' '+esc(x.wylotLokalny)+' → '+esc(x.do)+' '+esc(x.przylotLokalny);
+  $('dublin').innerHTML='<h2>Łódź przez Dublin · 6-13 listopada 2027</h2>'+
+    '<p><strong>Dublin - San Francisco bez przesiadek · '+(price?money(price)+(complete?' za parę w obie strony':' · wstępnie, bez wyboru powrotu'):'brak wyceny')+'</strong></p>'+
+    (q?'<p>'+(fresh?'':'Archiwum · ')+stamp(q.sprawdzono)+' · Google Flights · 2 osoby, filtr 2 bagaży podręcznych. '+
+    (price?'Cena i bagaż do potwierdzenia u linii.':esc(q.blad||'Brak zgodnej oferty')+'. Dostępność do ponownej kontroli.')+'</p>':'')+
+    (q?.trasy||[]).map(x=>'<p>'+leg(x)+'</p>').join('')+
+    (complete&&fresh?'<p>'+(price<state.c.limit?'Na doloty i dodatki zostaje '+money(state.c.limit-price):'Sam lot z Dublina wyczerpuje budżet.')+'</p>':'')+
+    '<p><strong>Łódź - Dublin · 6 i 14 listopada</strong> '+esc(feeder?.opis||'Doloty do sprawdzenia.')+'</p>'+
+    '<p class="muted">Osobne bilety. Do ceny z Dublina dolicz doloty z podręcznym, transfery i ewentualny nocleg. Codzienna kontrola także bez dostępnych dolotów.</p>';
+}
 function showScanner(){
+  showDublin();
   const {c,scan:s,live}=state;
   $('compare').innerHTML='<h2>Sprawdź samodzielnie</h2>'+Okazje.dates(c).map(d=>{
     const q=s?.plan.find(q=>q.odcinki[0].data===d.data&&q.odcinki[1].data===d.powrot);

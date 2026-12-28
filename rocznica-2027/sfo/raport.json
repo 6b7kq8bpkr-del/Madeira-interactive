@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T16:29:17+01:00",
+  "sprawdzono": "2026-12-28T16:36:29+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -454,13 +454,19 @@
   "kontrole": [
     {
       "zrodlo": "Łódź przez Dublin · 06.11 - 13.11",
-      "opis": "Ryanair dla pary nie pokazuje wylotu 6.11 ani powrotu do Łodzi 14.11 po nocnym locie z USA. Opublikowany rozkład sięga marca 2027. Sprawdzić ponownie po otwarciu zimy 2027/28.",
-      "url": "https://www.lodz-airport.pl/pl/strefa-pasazera/rozklad-lotow"
+      "opis": "28.12.2026 Ryanair nie pokazał lotów na 6 i 14.11.2027. Rozkład Łodzi sięga marca 2027. Brak wyceny dolotów.",
+      "url": "https://www.lodz-airport.pl/pl/strefa-pasazera/rozklad-lotow",
+      "typ": "lcj-dub"
     },
     {
       "zrodlo": "Aer Lingus · Dublin - SFO bezpośrednio",
-      "opis": "Ten sam port w Dublinie, ale dwa osobne bilety. Formularz wymaga weryfikacji. Brak ceny na 6-13.11. Przy limicie 6000 zł i założeniu 1000 zł za doloty z podręcznym zostaje 5000 zł dla pary na lot do USA i z powrotem, mniej przy noclegu.",
+      "opis": "6 i 13.11.2027 to soboty. Google Flights przez API na rynku polskim i irlandzkim nie zwrócił ceny dla pary z dwoma bagażami podręcznymi. Sprawdzamy codziennie również bez dolotów.",
       "url": "https://www.aerlingus.com/en-ie/flights-from-dublin-to-san-francisco"
+    },
+    {
+      "zrodlo": "Dublin · rozkład EI61 i EI60",
+      "opis": "Flight.info podaje dni robocze dla obu rejsów w tym okresie. Możliwa przyczyna braku wyceny sobota - sobota. Rozkład wymaga potwierdzenia u linii.",
+      "url": "https://www.flight.info/EI61"
     },
     {
       "zrodlo": "Łódź przez Londyn · 06.11 - 13.11",
@@ -856,5 +862,11 @@
       "sprawdzono": "2026-12-28T16:10:00+01:00",
       "przylot": "2027-11-05"
     }
-  ]
+  ],
+  "dublin": {
+    "sprawdzono": "2026-12-28T16:35:57+01:00",
+    "trasy": [],
+    "rynek": "ie",
+    "blad": "Brak wyników"
+  }
 }

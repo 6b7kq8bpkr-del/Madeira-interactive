@@ -79,10 +79,8 @@ def dublin(cfg, state, now, quota, key, path, factory):
     future = calendar.monthrange(now.year, now.month)[1] - now.day
     previous = state.get('dublin', {})
     same_day = previous.get('sprawdzono','')[:10] == now.date().isoformat()
-    # Jedna próba na rynku wylotu po pustej odpowiedzi rynku polskiego.
-    retry = same_day and previous.get('blad') == 'Brak wyników' and not previous.get('rynek')
     if (not key or now.hour < limits['odGodziny'] or
-            (same_day and not retry) or
+            same_day or
             left < 2*future + 4 or limits['limitDzien'] - quota.state['dzienZapytania'] < 2 or
             limits['limitPrzebieg'] - quota.run < 2):
         return
@@ -90,7 +88,7 @@ def dublin(cfg, state, now, quota, key, path, factory):
         e.atomic(path, dict(limity=quota.state, sprawdzono=now.isoformat()))
     client = factory(key, quota, save)
     result = state['dublin'] = dict(sprawdzono=now.isoformat(), trasy=[])
-    result['rynek'] = 'ie' if retry or previous.get('rynek') == 'ie' else 'pl'
+    result['rynek'] = 'ie'
     params = dict(engine='google_flights', hl='en', gl=result['rynek'], currency='PLN', adults=2,
                   travel_class=1, stops=1, bags=2, deep_search='true', sort_by=2,
                   type=1, departure_id='DUB', arrival_id='SFO',
