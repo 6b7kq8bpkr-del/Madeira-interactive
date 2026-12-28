@@ -76,6 +76,23 @@ class Tests(unittest.TestCase):
         self.scan(state,now+dt.timedelta(days=1))
         self.assertTrue(Fake.requests)
 
+    def test_dublin(self):
+        class Direct(Fake):
+            def search(self, p):
+                reply = super().search(p)
+                item = reply["best_flights"][0]
+                flight = item["flights"][0]
+                flight["arrival_airport" if "departure_token" in p else "departure_airport"]["id"] = "DUB"
+                return reply
+        state = {}
+        quota = s.e.Quota({},cfg["serpapi"],now)
+        for _ in range(2):
+            s.dublin(cfg,state,now,quota,"fake",self.path/"private",Direct)
+        self.assertEqual(len(state["dublin"]["trasy"]),2)
+        self.assertEqual(quota.run,2)
+        self.assertTrue(all(x["bags"]==2 and x["stops"]==1 for x in Fake.requests))
+        self.assertNotIn("token",str(state))
+
     def test_filter(self):
         leg = s.plan(cfg)[0]['odcinki'][0]
         row = route('WAW','SFO','2027-11-04 15:59','2027-11-04 23:20')

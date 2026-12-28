@@ -72,6 +72,43 @@ def feeds(now):
     return stats, list(leads.values())
 
 
+def dublin(cfg, state, now, quota, key, path, factory):
+    import calendar
+    limits = cfg['serpapi']
+    left = limits['limitMiesiac'] - quota.state['miesiacZapytania']
+    future = calendar.monthrange(now.year, now.month)[1] - now.day
+    if (not key or now.hour < limits['odGodziny'] or
+            state.get('dublin', {}).get('sprawdzono','')[:10] == now.date().isoformat() or
+            left < 2*future + 4 or limits['limitDzien'] - quota.state['dzienZapytania'] < 2 or
+            limits['limitPrzebieg'] - quota.run < 2):
+        return
+    def save():
+        e.atomic(path, dict(limity=quota.state, sprawdzono=now.isoformat()))
+    client = factory(key, quota, save)
+    result = state['dublin'] = dict(sprawdzono=now.isoformat(), trasy=[])
+    params = dict(engine='google_flights', hl='en', gl='pl', currency='PLN', adults=2,
+                  travel_class=1, stops=1, bags=2, deep_search='true', sort_by=2,
+                  type=1, departure_id='DUB', arrival_id='SFO',
+                  outbound_date='2027-11-06', return_date='2027-11-13')
+    try:
+        for a,b,date in [('DUB','SFO',params['outbound_date']),('SFO','DUB',params['return_date'])]:
+            reply = client.search(params.copy())
+            echo = reply.get('search_parameters', {})
+            if str(echo.get('adults')) != '2' or echo.get('currency') != 'PLN':
+                break
+            choice = next((x for x in e.choices(reply) if e.usable(x, dict(z=a,do=b,data=date),
+                           dict(rules(cfg),max_przesiadki=0)) and not x['flights'][0].get('stops')), None)
+            if not choice:
+                break
+            result['trasy'].append(e.route_from(choice)[0])
+            result['cena'] = choice['price']
+            if not choice.get('departure_token'):
+                break
+            params['departure_token'] = choice['departure_token']
+    except e.ProviderError as err:
+        result['blad'] = 'Brak wyników' if err.empty_results else 'Niepełny odczyt API'
+
+
 def run(cfg, output, old, now, result, state_path=None, key=None, factory=e.SerpApi):
     limits = dict(cfg['serpapi'], progRozwinieciaPara=cfg['limit'])
     quota = e.Quota(old['limity'], limits, now)
@@ -89,13 +126,19 @@ def run(cfg, output, old, now, result, state_path=None, key=None, factory=e.Serp
                  rss=stats, tropy=sorted({r['url']:r for r in leads}.values(), key=lambda r:r['data'], reverse=True)[:20],
                  ceny=old.get('ceny', {'opis':'Pierwszy odczyt API dla SFO jest jeszcze przed nami. Ceny u linii sprawdzamy osobno.'}),
                  sondy=old.get('sondy', {}), zapytania=old.get('zapytania', {}), wyceny=old.get('wyceny', []))
+    if old.get("dublin"):
+        state["dublin"] = old["dublin"]
     if not state_path or not limits['enabled'] or stopped(cfg, now):
         e.atomic(output, state)
         return state
-    return e.collect_mixed(state, dict(cfg, profilSkanu='sfo', serpapi=limits),
+    e.collect_mixed(state, dict(cfg, profilSkanu='sfo', serpapi=limits),
                            {'loty':{'monitoring':{'reguly':{}, 'sfo':rules(cfg)}}},
                            quota, key, now, output, state_path, factory)
 
+    if state["sondy"]:
+        dublin(cfg, state, now, quota, key, state_path, factory)
+    e.atomic(output, state)
+    return state
 
 def stopped(cfg, now):
     return cfg.get('zakupiono') or now.date().isoformat() > cfg['koniec']
