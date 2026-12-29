@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-28T16:36:29+01:00",
+  "sprawdzono": "2026-12-29T09:19:58+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -453,290 +453,95 @@
   ],
   "kontrole": [
     {
-      "zrodlo": "Łódź przez Dublin · 06.11 - 13.11",
-      "opis": "28.12.2026 Ryanair nie pokazał lotów na 6 i 14.11.2027. Rozkład Łodzi sięga marca 2027. Brak wyceny dolotów.",
-      "url": "https://www.lodz-airport.pl/pl/strefa-pasazera/rozklad-lotow",
-      "typ": "lcj-dub"
+      "zrodlo": "29.12 · porównanie terminów",
+      "opis": "Ostatnie pełne wyceny z 28.12 pozostają przez 24 h. SAS 6-13.11 przez Kopenhagę kosztował 7774,48 zł za parę. Bezpośredni LOT w październiku kosztował o 24,50 zł więcej i wymagał 2 lub 4 dodatkowych dni urlopu. Brak oszczędności za zmianę terminu.",
+      "url": "https://www.flysas.com/"
     },
     {
-      "zrodlo": "Aer Lingus · Dublin - SFO bezpośrednio",
-      "opis": "6 i 13.11.2027 to soboty. Google Flights przez API na rynku polskim i irlandzkim nie zwrócił ceny dla pary z dwoma bagażami podręcznymi. Sprawdzamy codziennie również bez dolotów.",
-      "url": "https://www.aerlingus.com/en-ie/flights-from-dublin-to-san-francisco"
+      "zrodlo": "SAS, United i British Airways · 8 terminów",
+      "opis": "SAS zablokował formularze, United zwrócił błąd połączenia, BA pokazały ekran oczekiwania. Bez nowego potwierdzenia ceny u tych linii.",
+      "url": "https://www.britishairways.com/"
     },
     {
-      "zrodlo": "Dublin · rozkład EI61 i EI60",
-      "opis": "Flight.info podaje dni robocze dla obu rejsów w tym okresie. Możliwa przyczyna braku wyceny sobota - sobota. Rozkład wymaga potwierdzenia u linii.",
-      "url": "https://www.flight.info/EI61"
-    },
-    {
-      "zrodlo": "Łódź przez Londyn · 06.11 - 13.11",
-      "opis": "Ryanair nie pokazuje lotów 6 i 14.11 na trasie ze Stansted. Loty do SFO startują z Heathrow. Autokar od 18 GBP za osobę w jedną stronę, czyli od 72 GBP za parę w obie strony. Osobne bilety, ryzyko utraty połączenia.",
-      "url": "https://www.nationalexpress.com/en/airports/heathrow/stansted-to-heathrow"
-    },
-    {
-      "zrodlo": "Turkish Airlines · taniej, ale poza terminem · 06.11 - 13.11",
-      "opis": "7357,96 zł za parę w EcoFly, o 416,52 zł mniej niż SAS. Przez Stambuł 14 h 05 min i 13 h 25 min oczekiwania. Przylot do SF 7.11, powrót do Warszawy dopiero w poniedziałek 15.11 o 08:40. Dodatkowy dzień urlopu.",
-      "url": "https://www.turkishairlines.com/en-pl/"
-    },
-    {
-      "zrodlo": "British Airways · Heathrow · 06.11 - 13.11",
-      "opis": "8178,90 zł za dwoje. Wygodne przesiadki 2 h 20 min i 3 h, ale 404,42 zł drożej od SAS i łącznie 1 h 40 min dłużej.",
-      "url": "https://www.britishairways.com/travel/home/public/en_pl"
-    },
-    {
-      "zrodlo": "Lufthansa · FLASH150 · 06.11 - 13.11",
-      "opis": "Kod z forum Travel-Dealz wygasł 23 grudnia 2026. Dotyczył tylko wybranych lotów z Niemiec w lutym 2027.",
-      "url": "https://www.lufthansa.com/de/de/local-page/flash-promotion-dec26"
-    },
-    {
-      "zrodlo": "Fly4free · Kalifornia od 2306 zł · 06.11 - 13.11",
-      "opis": "Portal oznaczył ofertę jako zakończoną. Podróż od stycznia do maja.",
-      "url": "https://www.fly4free.pl/kalifornia-los-angeles-san-francisco-od-2306pln/"
-    },
-    {
-      "zrodlo": "Forum Fly4free · SAS · 06.11 - 13.11",
-      "opis": "Promocja z Polski na forum obejmowała loty najpóźniej do 30 kwietnia 2027.",
-      "url": "https://forum.fly4free.pl/z-pl-wiele-kierunkow,232,188886"
-    },
-    {
-      "zrodlo": "LOT · brak bezpośredniego lotu · 06.11 - 13.11",
-      "opis": "11191,36 zł za parę, o 3416,88 zł drożej od SAS. Przez Nowy Jork i Chicago, nocny postój 9 h 25 min i tylko 6 nocy na miejscu.",
-      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=06112027&class=E&adults=2&returnDate=13112027"
-    },
-    {
-      "zrodlo": "TAP · za długo · 06.11 - 13.11",
-      "opis": "16759,80 zł z powrotem 15.11. Wariant za 23050,64 zł wraca 14.11 o 20:00, ale wylot przez Lizbonę i Boston trwa 33 h 04 min, w tym 11 h 05 min w Bostonie.",
-      "url": "https://www.flytap.com/pl_pl/loty-z-warszawa-do-san-francisco"
-    },
-    {
-      "zrodlo": "Air Canada · 06.11 - 13.11",
-      "opis": "1905,16 EUR za parę, w przybliżeniu 8448 zł. Dwie przesiadki na kierunek, przez Frankfurt i Toronto, powrót przez Montreal i Monachium. Cena w euro poza rankingiem PLN.",
-      "url": "https://www.aircanada.com/home/ca/en/aco/flights"
-    },
-    {
-      "zrodlo": "United · 06.11 - 13.11",
-      "opis": "8338,78 zł w Basic Economy, przez Frankfurt w obie strony. Postój na powrocie ponad 6 godzin.",
-      "url": "https://www.united.com/en/pl/fsr/choose-flights?f=WAW&t=SFO&d=2027-11-06&r=2027-11-13&sc=7%2C7&px=2%2C0%2C0%2C0%2C0%2C0%2C0%2C0&taxng=1&newHP=True&clm=7&hmr=0&st=bestmatches"
-    },
-    {
-      "zrodlo": "KLM i Air France · 06.11 - 13.11",
-      "opis": "Ta sama oferta za 9161,38 zł u obu przewoźników. Przylot o 12:45, ale wylot o 06:05 i tylko 95 minut w Amsterdamie.",
-      "url": "https://www.klm.pl/en-pl/flights-from-warsaw-to-san-francisco"
-    },
-    {
-      "zrodlo": "Lufthansa i SWISS · 06.11 - 13.11",
-      "opis": "8277,94 zł za parę. W SF 3 h 35 min wcześniej niż SAS, dopłata 503,46 zł i 90 min na przesiadkę w Zurychu.",
-      "url": "https://www.swiss.com/pl/en/homepage"
-    },
-    {
-      "zrodlo": "Finnair i American · 06.11 - 13.11",
-      "opis": "Finnair 8383,20 zł, American 2094,58 USD za tę samą trasę. Po dwie przesiadki na kierunek i utrata jednej nocy w SF.",
-      "url": "https://www.aa.com/booking/find-flights"
-    },
-    {
-      "zrodlo": "Fly4free.com · SAS · 06.11 - 13.11",
-      "opis": "Promocja do USA od 299 EUR dotyczyła podróży od stycznia do kwietnia 2027.",
-      "url": "https://www.fly4free.com/flight-deals/europe/sas-flights-from-europe-to-usa-e299/"
-    },
-    {
-      "zrodlo": "TAP · wyprzedaż · 06.11 - 13.11",
-      "opis": "Zakup do 10 stycznia, loty tylko od 11 stycznia do 31 maja 2027.",
-      "url": "https://www.flytap.com/en_pl/discount-flights"
-    },
-    {
-      "zrodlo": "Travel-Dealz · Lufthansa i SWISS · 06.11 - 13.11",
-      "opis": "Wątek o zniżce 150 EUR lub CHF nie dostarczył kodu na wylot z Warszawy do San Francisco w listopadzie.",
-      "url": "https://forum.travel-dealz.de/t/lx-lh-promo-gutschein-150-chf-eur/15959"
-    },
-    {
-      "zrodlo": "SAS · promocje · 06.11 - 13.11",
-      "opis": "Nie znalazłem publicznego kodu na WAW - SFO dla dwojga w tym terminie. Nie odliczono żadnej zniżki.",
-      "url": "https://www.flysas.com/en/campaign"
-    },
-    {
-      "zrodlo": "The Flight Deal · odwrotna trasa · 06.11 - 13.11",
-      "opis": "Oferta SAS za 720 USD w podstawowej taryfie zaczyna się w San Francisco.",
-      "url": "https://www.theflightdeal.com/author/matt/"
-    },
-    {
-      "zrodlo": "FlyerTalk, Reddit, Pepper i Secret Flying · 06.11 - 13.11",
-      "opis": "W publicznie dostępnych wynikach wyszukiwania nie znalazłem aktualnej oferty ani kodu spełniającego warunki. Dostęp do wpisów był częściowy.",
-      "url": "https://www.secretflying.com/posts/category/routes/warsaw-poland-%E2%86%92-san-francisco-usa/"
-    },
-    {
-      "zrodlo": "SAS · 06.11 - 13.11",
-      "opis": "Potwierdzone 7774,48 zł za parę. Wylot w sobotę oszczędza dzień urlopu względem piątku. Po 2 h 20 min i 4 h 10 min na przesiadki w Kopenhadze.",
+      "zrodlo": "06.11 - 13.11 · urlop 4 dni",
+      "opis": "28.12 · SAS · 7774,48 zł za parę. Nocy na miejscu: 7. Google Flights dziś od 6791 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "LOT · 16.10 i 20.10",
-      "opis": "Google Flights po wyborze obu rejsów LO37 i LO36 pokazał po 7799 zł za parę. W rankingu wcześniejsza dokładna kwota z LOT.",
-      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+      "zrodlo": "05.11 - 13.11 · urlop 5 dni",
+      "opis": "28.12 · SAS · 7774,48 zł za parę. Nocy na miejscu: 8. Google Flights dziś od 7282 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-05&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "28.10 - 06.11 · JFK",
-      "opis": "Google Flights przez Booking.com 8325 zł. LO35, powrót AS675 i LO27 przez JFK z postojem 5 h 46 min. Do potwierdzenia u sprzedawcy.",
-      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-    },
-    {
-      "zrodlo": "KAYAK · 06.11 - 13.11",
-      "opis": "7494 zł za dwoje. Cena i warunki sprzedawcy do potwierdzenia. W SAS za tę trasę 7774,48 zł.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/2027-11-13/2adults"
-    },
-    {
-      "zrodlo": "SAS · 06.11 - 12.11",
-      "opis": "7774,48 zł u linii. Trip.com w Google Flights 7353 zł, bez potwierdzenia u pośrednika.",
-      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-12&adults=2&youths=0&children=0&infants=0"
-    },
-    {
-      "zrodlo": "SAS i LOT · 30.10 - 06.11",
-      "opis": "8220,48 zł u linii. Gotogate 8013 zł w Google Flights bez potwierdzenia u pośrednika.",
+      "zrodlo": "30.10 - 06.11 · urlop 4 dni",
+      "opis": "28.12 · SAS i LOT · 8220,48 zł za parę. Nocy na miejscu: 7. Google Flights dziś od 7041 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
       "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-10-30&inboundDate=2027-11-06&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "SAS · 05.11 - 13.11",
-      "opis": "Ponowny odczyt Google Flights 7775 zł u SAS i 7553 zł przez Gotogate. W rankingu dokładna poranna wycena w złotych.",
-      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
+      "zrodlo": "06.11 - 12.11 · urlop 4 dni",
+      "opis": "28.12 · SAS · 7774,48 zł za parę. Nocy na miejscu: 6. Google Flights dziś od 6789 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-12&adults=2&youths=0&children=0&infants=0"
     },
     {
-      "zrodlo": "LOT i Alaska · 04.11 - 13.11",
-      "opis": "Kiwi 8285 zł przez JFK, długie postoje 9 h 25 min i 7 h 32 min. Przylot do SF dopiero 05.11. Niepotwierdzona ochrona przesiadek.",
-      "url": "https://www.google.com/travel/flights?hl=pl&curr=PLN"
-    },
-    {
-      "zrodlo": "Alaska · 5.11 - 11.11",
-      "opis": "KAYAK od 1938 zł za parę, Google Flights 1968 zł za parę z podręcznym. Do budżetu przyjęto wyższą kwotę. Przed zakupem sprawdź taryfę i wymiary bagażu u Alaska Airlines.",
-      "url": "https://www.kayak.pl/flights/LAX-SFO/2027-11-05/2027-11-11/2adults"
-    },
-    {
-      "zrodlo": "LOT · 16.10 - 24.10",
-      "opis": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie. Cena za parę o 24,50 zł wyższa niż SAS w listopadzie.",
+      "zrodlo": "16.10 - 24.10 · urlop 6 dni",
+      "opis": "28.12 · LOT · 7798,98 zł za parę. Nocy na miejscu: 8. Google Flights dziś od 6697 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
       "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=16102027&class=E&adults=2&returnDate=24102027"
     },
     {
-      "zrodlo": "LOT · 20.10 - 28.10",
-      "opis": "LO37 do San Francisco i LO36 do Warszawy. Oba rejsy bezpośrednie. Cena za parę o 24,50 zł wyższa niż SAS w listopadzie.",
+      "zrodlo": "20.10 - 28.10 · urlop 8 dni",
+      "opis": "28.12 · LOT · 7798,98 zł za parę. Nocy na miejscu: 8. Google Flights dziś od 7111 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
       "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=20102027&class=E&adults=2&returnDate=28102027"
     },
     {
-      "zrodlo": "LOT · 28.10 - 06.11",
-      "opis": "LO35 bezpośrednio. Powrót AS1409 i LO24 przez Los Angeles. Tylko 95 min na zmianę terminalu z 6 na B. Wariant za 8520,98 zł przez Chicago odrzucony z powodu 72 minut na przesiadkę.",
+      "zrodlo": "04.11 - 13.11 · urlop 6 dni",
+      "opis": "Od 16:00. Google Flights 8766 zł przez JFK, 9 h 25 min oczekiwania. Powrót i taryfa do potwierdzenia. Google Flights dziś od 6748 zł za parę, przed weryfikacją godzin, powrotu i taryfy. Minimum bez ograniczenia godziny wylotu.",
+      "url": "https://www.google.com/travel/flights"
+    },
+    {
+      "zrodlo": "28.10 - 06.11 · urlop 6 dni",
+      "opis": "28.12 · LOT i Alaska · 8602,98 zł za parę. Nocy na miejscu: 9. Google Flights dziś od 7182 zł za parę, przed weryfikacją godzin, powrotu i taryfy.",
       "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=28102027&class=E&adults=2&returnDate=06112027"
     },
     {
-      "zrodlo": "LOT · 04.11 i 05.11",
-      "opis": "Poranny odczyt z 28.12.2026 w Google Flights i Skyscanner nie pokazał opcji bez przesiadek w listopadzie. Ceny SAS i Lufthansy pochodzą z porannego raportu.",
-      "url": "https://www.lot.com/pl/pl"
+      "zrodlo": "06.11 - 13.11 · KAYAK, Momondo i Skyscanner",
+      "opis": "KAYAK i Momondo pokazują SAS Light 7512 zł przez CPH, 10:15-17:10 i 18:05-19:05 następnego dnia, postoje 140 i 250 min. Wspólne źródła, bez niezależnego potwierdzenia kabinówek. Skyscanner bez potwierdzonej okazji.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/2027-11-13/2adults"
     },
     {
-      "zrodlo": "SAS · 4.11 po 16:00",
-      "opis": "Wylot 20:40 wymaga 15 godz. 45 min w Kopenhadze. Po wylocie o 17:25 postój wynosi 19 godzin, a cała podróż 31 godz. 45 min. Obie przesiadki przekraczają limit 10 godzin.",
-      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-04&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
+      "zrodlo": "06.11 · alternatywy z jedną przesiadką",
+      "opis": "KAYAK za parę z filtrem podręcznego. Lufthansa FRA/MUC 8193 zł (110/185 min), KLM AMS 9204 zł (95/310), Lufthansa FRA 9343 zł (110/365), SWISS ZRH 9791 zł (215/90). Brak nowej wyceny u linii.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/2027-11-13/2adults"
     },
     {
-      "zrodlo": "SAS i CityJet · bagaż",
-      "opis": "W obie strony SAS pokazał w taryfie Light kabinówkę 8 kg oraz torbę pod fotel. CityJet wykonuje SK2751 w imieniu SAS. Zasady bagażu ustala SAS.",
-      "url": "https://www.cityjet.com/links/faq-section/"
+      "zrodlo": "LOT · 16.10 i 20.10 bezpośrednio",
+      "opis": "Google Flights pokazuje 7943 zł za parę. Formularze LOT dla ośmiu terminów nie potwierdziły dziś sprzedaży ani nowego rejsu w żadną stronę. Minima Google w październiku niższe o 94 zł niż 6-13.11, nadal powyżej limitu.",
+      "url": "https://www.lot.com/pl/pl/"
     },
     {
-      "zrodlo": "Skyscanner · 5.11",
-      "opis": "Wingie 7556 zł, SAS Light 7775 zł za dwoje. Wylot 10:15, powrót 13.11 o 18:05. Wskazano kabinówkę. Warunków u pośrednika nie potwierdzono.",
-      "url": "https://www.skyscanner.pl/transport/flights/waw/sfo/271105/271113/?adultsv2=2&cabinclass=economy&currency=PLN&fare-attributes=cabin-bag"
+      "zrodlo": "Łódź przez Dublin",
+      "opis": "29.12 Ryanair nie pokazuje dostępnych lotów 6 i 14.11. Google Flights i poranny skan bez bezpośredniej wyceny DUB-SFO 6-13.11. Bez potwierdzenia u Aer Lingus i bez możliwości sprawdzenia buforów.",
+      "url": "https://www.ryanair.com/pl/pl/",
+      "typ": "lcj-dub"
     },
     {
-      "zrodlo": "Skyscanner · 4.11 · kompromis",
-      "opis": "Gotogate 8083 zł za dwoje z kabinówką według porównywarki. LOT i SAS o 20:35 przez Sztokholm (7 godz. 35 min) i Kopenhagę (6 godz. 45 min). Przylot 5.11 o 17:10, jak przy wylocie w piątek. Powrót 13.11 o 18:05 przez Kopenhagę. Jeden bilet do potwierdzenia.",
-      "url": "https://www.skyscanner.pl/transport/flights/waw/sfo/271104/271113/?adultsv2=2&cabinclass=economy&currency=PLN&departure-times=960-1439&fare-attributes=cabin-bag"
+      "zrodlo": "Los Angeles · 05.11 i 06.11 do 13.11",
+      "opis": "KAYAK za parę do LAX od 5192 i 5265 zł. Lokalne Alaska 08.11 i 11.11 po 970 zł z podręcznym. Razem orientacyjnie 7132 i 7205 zł jeszcze przed transferami i noclegami. Loty lokalne w tych dniach skracają pobyt w SF.",
+      "url": "https://www.kayak.pl/flights/WAW-LAX/2027-11-06/2027-11-13/2adults"
     },
     {
-      "zrodlo": "Google Flights · 4.11",
-      "opis": "LOT i Alaska Airlines przez JFK. Kiwi 8285 zł, Gotogate 8765 zł. Wylot 16:55, powrót 13.11 o 06:18 przez JFK (7 godz. 32 min), przylot 14.11 o 12:55. Taryfy i wspólnego biletu nie potwierdzono.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYIgOagcIARIDV0FXcgcIARIDU0ZPiAFakAHYBBoqEgoyMDI3LTExLTEzKAJgiA5qBwgBEgNTRk9yBwgBEgNXQVeIAVqQAdgEQAFAAUgBagIQAnABmAEB&tfu=EgQIAhAB"
+      "zrodlo": "06.11 · Los Angeles na dwie noce",
+      "opis": "SFO-LAX po zwrocie auta od 6720 + 970 = 7690 zł. LAX-SFO od 6584 + 970 = 7554 zł. Bez hotelu i transferów już ponad limit. Brak potwierdzenia taryf, ochrony i LOT. Pozostałe daty bez pełnego porównania.",
+      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/LAX-WAW/2027-11-13/2adults"
     },
     {
-      "zrodlo": "KAYAK i Momondo · 5.11",
-      "opis": "Oba serwisy pokazały ten sam wynik za 7566 zł w taryfie Light z kabinówką na osobę. Po ograniczeniu do sprzedaży przez linie cena wynosiła 7775 zł. Pośrednik nie potwierdził ochrony przesiadek.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults"
+      "zrodlo": "LOT · promocje",
+      "opis": "Szalona Środa i Wielka Promocja na etapie zapowiedzi. Brak potwierdzonego rabatu dla pary.",
+      "url": "https://www.lot.com/pl/pl/odkrywaj/promocje-i-oferty/szalona-sroda"
     },
     {
-      "zrodlo": "Momondo i KAYAK · 4.11",
-      "opis": "W obu porównywarkach 8119 zł za parę z podręcznym przez Sztokholm i Kopenhagę. Powrót jak w wariancie piątkowym. Oferta zniknęła po ograniczeniu do sprzedaży u linii. Obie wyszukiwarki nie pokazały rejsu bezpośredniego w żadnym terminie.",
-      "url": "https://www.momondo.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults"
-    },
-    {
-      "zrodlo": "Przez Nowy Jork i Los Angeles · 4.11",
-      "opis": "Po wybraniu sprzedaży przez linie KAYAK i Momondo pokazały 11 274 zł. Wylot 16:55, w JFK 8 godz. 25 min na nocną przesiadkę i kontrolę, przylot 5.11 o 09:20. Powrót 13.11 o 18:50 z postojem 1 godz. 45 min w LAX, w Warszawie 14.11 o 18:55. Ochrony nie potwierdzono.",
-      "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults"
-    },
-    {
-      "zrodlo": "Turkish i TAP · dlaczego odpadają",
-      "opis": "Skyscanner pokazał na 5.11 ceny za parę od 7145 zł w Turkish i 7382 zł w TAP. Przylot do Warszawy dopiero 15.11 o 08:40 lub 12:10. Turkish przekracza też limit czasu w drodze do USA, a TAP na powrocie.",
-      "url": "https://www.skyscanner.pl/transport/flights/waw/sfo/271105/271113/?adultsv2=2&cabinclass=economy&currency=PLN"
-    },
-    {
-      "zrodlo": "Finnair i American · 5.11",
-      "opis": "Poranny odczyt 8114 zł, w Google Flights 8120 zł z kabinówką przy sprzedaży przez Iberię. Wylot 08:50, przylot 23:40. Helsinki 4 godz. 25 min i Los Angeles 3 godz. 59 min z kontrolą wjazdową. Powrót 07:21 przez JFK (1 godz. 45 min) i Helsinki (2 godz. 45 min), przylot 14.11 o 12:20. Warunki jednego biletu do potwierdzenia.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "Finnair i British Airways · 4.11",
-      "opis": "Od 8686 zł za parę według Google Flights. Wylot 19:20, postój w Helsinkach 9 godz. 45 min i w Londynie 2 godz. 35 min, przylot 5.11 o 15:55. Powrót 13.11 o 07:21 przez JFK i Helsinki. Bez końcowego potwierdzenia u linii.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYIgOagcIARIDV0FXcgcIARIDU0ZPiAFakAHYBBoqEgoyMDI3LTExLTEzKAJgiA5qBwgBEgNTRk9yBwgBEgNXQVeIAVqQAdgEQAFAAUgBagIQAnABmAEB&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "KLM, Air France i Delta · 5.11",
-      "opis": "Od 9162 zł za dwoje według Google Flights. Wylot 06:05 przez Amsterdam (95 min), przylot 12:45. Powrót 15:10 przez Paryż (185 min), przylot 14.11 o 16:30. Z powrotem przez Amsterdam 9202 zł. Brak pełnego potwierdzenia u linii.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "Inne linie · 5.11",
-      "opis": "Google Flights pokazał SAS i Deltę przez Kopenhagę i Los Angeles za 8305 zł oraz British Airways przez Londyn za 12 580 zł. Icelandair i Virgin Atlantic bez zgodnej wyceny dla obu dat. Ceny pośrednie wymagają weryfikacji.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "SWISS · ta sama trasa co Lufthansa",
-      "opis": "SWISS potwierdził 8277,94 zł za dwoje. To ta sama podróż przez Frankfurt i Zurych. Przylot do San Francisco 3 godz. 35 min wcześniej niż SAS za dopłatą 503,46 zł.",
-      "url": "https://www.swiss.com/lhg/pl/en/o-d/cy-cy/warsaw-san-francisco"
-    },
-    {
-      "zrodlo": "United i Austrian · 5.11",
-      "opis": "United wycenił te same loty Lufthansy i SWISS na 8777,94 zł za dwoje w Basic Economy. Limit kabinówki do potwierdzenia. Cena kalendarzowa Austrian dotyczy innej długości pobytu.",
-      "url": "https://www.united.com/en/us/book-flight/united-reservations"
-    },
-    {
-      "zrodlo": "American Airlines · 5.11",
-      "opis": "American pokazał 2012,58 USD za dwoje w Basic Economy przez Helsinki i Los Angeles z powrotem przez JFK i Helsinki. Google Flights wskazał 8346 zł i kabinówki. Bez potwierdzenia kwoty w złotych u linii.",
-      "url": "https://www.aa.com/booking/search/find-flights"
-    },
-    {
-      "zrodlo": "Air Canada i LOT · 5.11",
-      "opis": "Gotogate pokazał 10 620 zł za parę. Wylot 07:35 przez Londyn i Toronto, powrót o 08:25 przez Montreal i Brukselę. Kabinówki według Google Flights. Brak potwierdzenia wspólnego biletu.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA1KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "LOT · Szalona Środa",
-      "opis": "W edycji z 23 grudnia były Los Angeles, Londyn i Sarajewo. Oferta do Los Angeles nie obejmuje wymaganej trasy do San Francisco.",
-      "url": "https://www.fly4free.pl/szalona-sroda-w-pll-lot-londyn-sarajewo-los-angeles-od-559pln/"
-    },
-    {
-      "zrodlo": "Turkish Airlines Holidays · DEC500",
-      "opis": "Zniżka 500 zł przy zakupie od 4800 zł dotyczy pakietu z hotelem. Nie obniża wyceny samych biletów.",
-      "url": "https://holidays.turkishairlines.com/en-PL/merch/ENDOFYEARDEALS"
-    },
-    {
-      "zrodlo": "eSky i Pepper",
-      "opis": "APP30 w aplikacji eSky daje 30 zł rabatu na rezerwację. Nie sprawdzono zastosowania do tej trasy w koszyku. W publicznym indeksie Pepper brak pasującego wpisu, dostęp do wyszukiwarki ograniczony.",
-      "url": "https://www.esky.pl/kody-rabatowe"
-    },
-    {
-      "zrodlo": "Loty przez USA · 4.11",
-      "opis": "Poranny odczyt wskazał LOT i Alaska Airlines od 8765 zł za parę. LO26 o 16:55, Nowy Jork JFK 21:35-07:00, następnie AS28 do SFO o 10:20. Nocna przesiadka 9 godz. 25 min obejmuje kontrolę wjazdową. Sam odczyt nie potwierdza pełnej ceny, bagażu ani ochrony.",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhouEgoyMDI3LTExLTA0KAJAEEgXYIgOagcIARIDV0FXcgcIARIDU0ZPiAFakAHYBBoqEgoyMDI3LTExLTEzKAJgiA5qBwgBEgNTRk9yBwgBEgNXQVeIAVqQAdgEQAFAAUgBagIQAnABmAEB&tfu=EgQIAhAB"
-    },
-    {
-      "zrodlo": "Secret Flying, Fly4free.com i HolidayPirates",
-      "opis": "W aktualizacji Secret Flying z 24 grudnia brak Warszawy. Promocja SAS od 299 euro obejmowała styczeń-kwiecień. HolidayPirates pokazał wylot z Düsseldorfu w maju.",
-      "url": "https://www.secretflying.com/posts/european-cities-to-us-cities-from-only-e299-roundtrip/"
+      "zrodlo": "Fly4free, Pepper, Travel-Dealz i fora",
+      "opis": "Promocje SAS wygasły, oferta 522 EUR dotyczyła 2025 r., oferty niemieckiego radaru mają inne porty wylotu. Fora sprawdzone częściowo przez wyszukiwarkę. Brak zweryfikowanego kodu.",
+      "url": "https://travel-dealz.de/reiseziel/san-francisco/"
     }
   ],
   "historia": [
@@ -754,6 +559,10 @@
     },
     {
       "data": "2026-12-28",
+      "cena": 7774.48
+    },
+    {
+      "data": "2026-12-29",
       "cena": 7774.48
     }
   ],
@@ -857,16 +666,33 @@
     {
       "data": "2027-11-04",
       "powrot": "2027-11-13",
-      "cena": 8285,
-      "zrodlo": "Kiwi · JFK · kompromis",
-      "sprawdzono": "2026-12-28T16:10:00+01:00",
+      "cena": 8766,
+      "zrodlo": "LOT + Alaska przez JFK",
+      "sprawdzono": "2026-12-29T08:01:36+01:00",
       "przylot": "2027-11-05"
+    },
+    {
+      "data": "2027-11-05",
+      "powrot": "2027-11-13",
+      "cena": 7775,
+      "zrodlo": "Scandinavian Airlines + Scandinavian Airlines przez CPH",
+      "sprawdzono": "2026-12-29T08:01:36+01:00",
+      "przylot": "2027-11-05"
+    },
+    {
+      "data": "2027-11-06",
+      "powrot": "2027-11-13",
+      "cena": 7512,
+      "zrodlo": "KAYAK · SAS przez CPH 140/250 min",
+      "sprawdzono": "2026-12-29T09:19:00+01:00"
     }
   ],
   "dublin": {
-    "sprawdzono": "2026-12-28T16:35:57+01:00",
+    "sprawdzono": "2026-12-29T08:01:36+01:00",
     "trasy": [],
     "rynek": "ie",
     "blad": "Brak wyników"
-  }
+  },
+  "lax": [],
+  "lotBezposredni": []
 }
