@@ -23,7 +23,10 @@ def read(path):
 
 def plan(cfg):
     rows = []
-    for day in cfg['wyloty']:
+    primary = cfg['priorytety'][0]
+    days = cfg['wyloty'] + [d for d in cfg['dodatkowe'] if d['data']+'/'+d['powrot']==primary]
+    for item in sorted(days, key=lambda d: cfg['priorytety'].index(d['data']+'/'+cfg['powrot'])):
+        day = dict(data=item['data'], od=item['od'])
         date = day['data']
         search = f"Flights from Warsaw WAW to San Francisco SFO on {date} returning {cfg['powrot']} for 2 adults economy"
         rows.append(dict(id='sfo-' + date, scenariusz='sfo', trasa='WAW-SFO-WAW', nazwa='San Francisco ' + date,
@@ -134,12 +137,24 @@ def run(cfg, output, old, now, result, state_path=None, key=None, factory=e.Serp
     if not state_path or not limits['enabled'] or stopped(cfg, now):
         e.atomic(output, state)
         return state
+    # Uzupełnij brakujący priorytet po zmianie planu bez powtarzania starych sond.
+    today = quota.state['dzien']
+    done = [p for p in state['sondy'].values() if p['sprawdzono'][:10] == today]
+    dub = state.get('dublin', {})
+    if dub.get('sprawdzono','')[:10] == today:
+        state['inneZapytania'] = dub.get('zapytania', 1 if not dub['trasy'] else 2)
+    if (len(done) == 2 and state['sondy'].get(state['plan'][0]['id'],{}).get('sprawdzono','')[:10] != today
+            and limits['limitMiesiac'] - quota.state['miesiacZapytania'] > 2):
+        limits['terminyDziennie'] = 3
     e.collect_mixed(state, dict(cfg, profilSkanu='sfo', serpapi=limits),
                            {'loty':{'monitoring':{'reguly':{}, 'sfo':rules(cfg)}}},
                            quota, key, now, output, state_path, factory)
 
     if state["sondy"]:
+        before = quota.run
         dublin(cfg, state, now, quota, key, state_path, factory)
+        if quota.run > before:
+            state['dublin']['zapytania'] = quota.run - before
     e.atomic(output, state)
     return state
 

@@ -9,17 +9,17 @@
  },
  "plan": [
   {
-   "id": "sfo-2027-11-04",
+   "id": "sfo-2027-11-06",
    "scenariusz": "sfo",
    "trasa": "WAW-SFO-WAW",
-   "nazwa": "San Francisco 2027-11-04",
-   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-04+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
+   "nazwa": "San Francisco 2027-11-06",
+   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-06+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
    "odcinki": [
     {
      "z": "WAW",
      "do": "SFO",
-     "data": "2027-11-04",
-     "od": 16
+     "data": "2027-11-06",
+     "od": 0
     },
     {
      "z": "SFO",
@@ -42,6 +42,28 @@
      "do": "SFO",
      "data": "2027-11-05",
      "od": 0
+    },
+    {
+     "z": "SFO",
+     "do": "WAW",
+     "data": "2027-11-13"
+    }
+   ],
+   "braki": [],
+   "wspolnaOferta": true
+  },
+  {
+   "id": "sfo-2027-11-04",
+   "scenariusz": "sfo",
+   "trasa": "WAW-SFO-WAW",
+   "nazwa": "San Francisco 2027-11-04",
+   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-04+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
+   "odcinki": [
+    {
+     "z": "WAW",
+     "do": "SFO",
+     "data": "2027-11-04",
+     "od": 16
     },
     {
      "z": "SFO",

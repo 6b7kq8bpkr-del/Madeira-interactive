@@ -721,12 +721,16 @@ def collect_mixed(state, config, program, quota, key, now, output, state_path, c
     done = {q['id']: state['sondy'][q['id']] for q in permitted if checked_today(state['sondy'].get(q['id'], {}))}
     # Nie ponawiaj po przerwanym zapisie, gdy licznik wyprzedza opublikowane wyniki.
     accounted = sum(p['zapytania'] for p in done.values())
+    if scenario == 'sfo':
+        accounted += state.get('inneZapytania', 0)
     prior = state['ceny'].get('porownanieFiltrow', {})
     if str(prior.get('poprzedniSkan', '')).startswith(quota.state['dzien']):
         accounted += prior['zapytaniaPrzedTestem']
     unknown = accounted != quota.state['dzienZapytania'] or (last and last.astimezone(WARSAW).date() >= now.date() and not done)
     pending = sorted((q for q in permitted if q['id'] not in done),
                      key=lambda q: state['zapytania'].get(q['id'], {}).get('sprawdzono', ''))
+    if scenario == 'sfo':
+        pending.sort(key=lambda q: q['id'] != permitted[0]['id'])
     # Jednorazowe porównanie wymaga dokładnego znacznika poprzedniego skanu,
     # zgodności licznika i miejsca ponad rezerwę. Nie resetuje zużycia.
     compare = (not unknown and len(done) == today == 2 and accounted == 2 and last is not None

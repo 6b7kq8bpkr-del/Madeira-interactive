@@ -63,7 +63,7 @@ class Tests(unittest.TestCase):
         for i,p in enumerate(Fake.requests[:2]):
             self.assertEqual((p['departure_id'],p['arrival_id'],p['return_date'],p['adults'],p['bags'],p['type']),
                              ('WAW','SFO','2027-11-13',2,2,1))
-            self.assertEqual(p.get('outbound_times'),None if i else '16,23')
+            self.assertEqual(p['outbound_date'], '2027-11-06' if i == 0 else '2027-11-05')
         self.scan(state)
         self.assertEqual(len(Fake.requests),6)
 
@@ -93,8 +93,17 @@ class Tests(unittest.TestCase):
         self.assertTrue(all(x["bags"]==2 and x["stops"]==1 for x in Fake.requests))
         self.assertNotIn("token",str(state))
 
+    def test_priority_after_morning_run(self):
+        old = dict(profil=cfg['id'],limity=dict(miesiac='2026-12',dzien='2026-12-21',
+                   dzienZapytania=3,miesiacZapytania=10),dublin=dict(sprawdzono=now.isoformat(),trasy=[]),
+                   sondy={'sfo-2027-11-0'+day:dict(sprawdzono=now.isoformat(),zapytania=1,
+                          status='sonda',opis='test') for day in '45'})
+        state = self.scan(old)
+        self.scan(state)
+        self.assertEqual([x['outbound_date'] for x in Fake.requests if 'departure_token' not in x and 'booking_token' not in x],['2027-11-06'])
+
     def test_filter(self):
-        leg = s.plan(cfg)[0]['odcinki'][0]
+        leg = s.plan(cfg)[-1]['odcinki'][0]
         row = route('WAW','SFO','2027-11-04 15:59','2027-11-04 23:20')
         self.assertFalse(s.e.usable(row,leg,s.rules(cfg)))
         row['flights'][0]['departure_airport']['time']='2027-11-04 16:00'
