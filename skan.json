@@ -1,25 +1,25 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-30T07:17:56+01:00",
+ "sprawdzono": "2026-12-30T11:06:52+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-30",
-  "miesiacZapytania": 31,
-  "dzienZapytania": 3
+  "miesiacZapytania": 32,
+  "dzienZapytania": 4
  },
  "plan": [
   {
-   "id": "sfo-2027-11-04",
+   "id": "sfo-2027-11-06",
    "scenariusz": "sfo",
    "trasa": "WAW-SFO-WAW",
-   "nazwa": "San Francisco 2027-11-04",
-   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-04+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
+   "nazwa": "San Francisco 2027-11-06",
+   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-06+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
    "odcinki": [
     {
      "z": "WAW",
      "do": "SFO",
-     "data": "2027-11-04",
-     "od": 16
+     "data": "2027-11-06",
+     "od": 0
     },
     {
      "z": "SFO",
@@ -51,6 +51,28 @@
    ],
    "braki": [],
    "wspolnaOferta": true
+  },
+  {
+   "id": "sfo-2027-11-04",
+   "scenariusz": "sfo",
+   "trasa": "WAW-SFO-WAW",
+   "nazwa": "San Francisco 2027-11-04",
+   "google": "https://www.google.com/travel/flights?q=Flights+from+Warsaw+WAW+to+San+Francisco+SFO+on+2027-11-04+returning+2027-11-13+for+2+adults+economy&curr=PLN&hl=pl",
+   "odcinki": [
+    {
+     "z": "WAW",
+     "do": "SFO",
+     "data": "2027-11-04",
+     "od": 16
+    },
+    {
+     "z": "SFO",
+     "do": "WAW",
+     "data": "2027-11-13"
+    }
+   ],
+   "braki": [],
+   "wspolnaOferta": true
   }
  ],
  "rss": {
@@ -69,11 +91,11 @@
   "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
   "obaTerminyMiesiac": "2026-12",
   "status": "aktywny",
-  "ostatniaProba": "2026-12-30T07:17:56+01:00",
-  "ostatniSukces": "2026-12-30T07:17:56+01:00",
-  "zapytaniaOstatniejProby": 2,
-  "rezerwaNaSkany": 2,
-  "wolneNaWeryfikacje": 28
+  "ostatniaProba": "2026-12-30T11:06:52+01:00",
+  "ostatniSukces": "2026-12-30T11:06:52+01:00",
+  "zapytaniaOstatniejProby": 1,
+  "rezerwaNaSkany": 27,
+  "wolneNaWeryfikacje": 1
  },
  "sondy": {
   "sfo-2027-11-04": {
@@ -1604,6 +1626,1062 @@
     }
    ],
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
+  },
+  "sfo-2027-11-06": {
+   "sprawdzono": "2026-12-30T11:06:52+01:00",
+   "trasa": "WAW-SFO-WAW",
+   "dorosli": 2,
+   "waluta": "PLN",
+   "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhoqEgoyMDI3LTExLTA2KAJgiA5qBwgBEgNXQVdyBwgBEgNTRk-IAVqQAdgEGioSCjIwMjctMTEtMTMoAmCIDmoHCAESA1NGT3IHCAESA1dBV4gBWpAB2ARAAUABSAFqAhACcAGYAQE&tfu=EgQIAhAB",
+   "status": "sonda",
+   "zapytania": 1,
+   "wyniki": 34,
+   "zgodneWyloty": 33,
+   "warianty": [
+    {
+     "cenaPara": 7778,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "CPH",
+       "wylotLokalny": "2027-11-06 10:15",
+       "przylotLokalny": "2027-11-06 11:40",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 752",
+       "minuty": 85
+      },
+      {
+       "z": "CPH",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 14:00",
+       "przylotLokalny": "2027-11-06 17:10",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 935",
+       "minuty": 670
+      }
+     ],
+     "minuty": 895,
+     "przesiadkiMin": [
+      140
+     ]
+    },
+    {
+     "cenaPara": 8221,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "CPH",
+       "wylotLokalny": "2027-11-06 08:00",
+       "przylotLokalny": "2027-11-06 09:35",
+       "linia": "LOT",
+       "rejs": "LO 463",
+       "minuty": 95
+      },
+      {
+       "z": "CPH",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 14:00",
+       "przylotLokalny": "2027-11-06 17:10",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 935",
+       "minuty": 670
+      }
+     ],
+     "minuty": 1030,
+     "przesiadkiMin": [
+      265
+     ]
+    },
+    {
+     "cenaPara": 8284,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 10:10",
+       "przylotLokalny": "2027-11-06 13:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 454",
+       "minuty": 685
+      }
+     ],
+     "minuty": 905,
+     "przesiadkiMin": [
+      110
+     ]
+    },
+    {
+     "cenaPara": 8305,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "CPH",
+       "wylotLokalny": "2027-11-06 10:15",
+       "przylotLokalny": "2027-11-06 11:40",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 752",
+       "minuty": 85
+      },
+      {
+       "z": "CPH",
+       "do": "BOS",
+       "wylotLokalny": "2027-11-06 13:15",
+       "przylotLokalny": "2027-11-06 16:40",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 927",
+       "minuty": 505
+      },
+      {
+       "z": "BOS",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 20:55",
+       "przylotLokalny": "2027-11-07 00:52",
+       "linia": "Delta",
+       "rejs": "DL 2919",
+       "minuty": 417
+      }
+     ],
+     "minuty": 1357,
+     "przesiadkiMin": [
+      95,
+      255
+     ]
+    },
+    {
+     "cenaPara": 8346,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 13:30",
+       "przylotLokalny": "2027-11-06 17:05",
+       "linia": "United",
+       "rejs": "UA 59",
+       "minuty": 695
+      }
+     ],
+     "minuty": 1115,
+     "przesiadkiMin": [
+      310
+     ]
+    },
+    {
+     "cenaPara": 8346,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 17:25",
+       "przylotLokalny": "2027-11-06 21:10",
+       "linia": "United",
+       "rejs": "UA 927",
+       "minuty": 705
+      }
+     ],
+     "minuty": 1360,
+     "przesiadkiMin": [
+      545
+     ]
+    },
+    {
+     "cenaPara": 8346,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 09:20",
+       "przylotLokalny": "2027-11-06 11:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 1343",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 13:30",
+       "przylotLokalny": "2027-11-06 17:05",
+       "linia": "United",
+       "rejs": "UA 59",
+       "minuty": 695
+      }
+     ],
+     "minuty": 945,
+     "przesiadkiMin": [
+      140
+     ]
+    },
+    {
+     "cenaPara": 8392,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 06:05",
+       "przylotLokalny": "2027-11-06 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1350,
+     "przesiadkiMin": [
+      535
+     ]
+    },
+    {
+     "cenaPara": 8392,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 13:20",
+       "przylotLokalny": "2027-11-06 14:55",
+       "linia": "Lufthansa",
+       "rejs": "LH 1613",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 915,
+     "przesiadkiMin": [
+      100
+     ]
+    },
+    {
+     "cenaPara": 8393,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "LAX",
+       "wylotLokalny": "2027-11-06 10:25",
+       "przylotLokalny": "2027-11-06 14:05",
+       "linia": "Lufthansa",
+       "rejs": "LH 456",
+       "minuty": 700
+      },
+      {
+       "z": "LAX",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:30",
+       "przylotLokalny": "2027-11-06 18:02",
+       "linia": "United",
+       "rejs": "UA 1210",
+       "minuty": 92
+      }
+     ],
+     "minuty": 1172,
+     "przesiadkiMin": [
+      125,
+      145
+     ]
+    },
+    {
+     "cenaPara": 8454,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 06:05",
+       "przylotLokalny": "2027-11-06 07:40",
+       "linia": "Lufthansa",
+       "rejs": "LH 1617",
+       "minuty": 95
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 11:50",
+       "przylotLokalny": "2027-11-06 15:50",
+       "linia": "United",
+       "rejs": "UA 195",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1065,
+     "przesiadkiMin": [
+      250
+     ]
+    },
+    {
+     "cenaPara": 8484,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "HEL",
+       "wylotLokalny": "2027-11-06 19:20",
+       "przylotLokalny": "2027-11-06 22:05",
+       "linia": "Finnair",
+       "rejs": "AY 1146",
+       "minuty": 105
+      },
+      {
+       "z": "HEL",
+       "do": "LHR",
+       "wylotLokalny": "2027-11-07 07:50",
+       "przylotLokalny": "2027-11-07 09:10",
+       "linia": "Finnair",
+       "rejs": "AY 1331",
+       "minuty": 200
+      },
+      {
+       "z": "LHR",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-07 11:45",
+       "przylotLokalny": "2027-11-07 14:55",
+       "linia": "British Airways",
+       "rejs": "BA 285",
+       "minuty": 670
+      }
+     ],
+     "minuty": 1715,
+     "przesiadkiMin": [
+      585,
+      155
+     ]
+    },
+    {
+     "cenaPara": 8650,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 12:15",
+       "przylotLokalny": "2027-11-06 13:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 106",
+       "minuty": 55
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1325,
+     "przesiadkiMin": [
+      235,
+      205
+     ]
+    },
+    {
+     "cenaPara": 8650,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 13:15",
+       "przylotLokalny": "2027-11-06 14:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 108",
+       "minuty": 55
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1325,
+     "przesiadkiMin": [
+      295,
+      145
+     ]
+    },
+    {
+     "cenaPara": 8650,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 06:30",
+       "przylotLokalny": "2027-11-06 08:20",
+       "linia": "Lufthansa",
+       "rejs": "LH 1349",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 10:15",
+       "przylotLokalny": "2027-11-06 11:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 102",
+       "minuty": 55
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1325,
+     "przesiadkiMin": [
+      115,
+      325
+     ]
+    },
+    {
+     "cenaPara": 8650,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 09:20",
+       "przylotLokalny": "2027-11-06 11:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 1343",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 13:15",
+       "przylotLokalny": "2027-11-06 14:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 108",
+       "minuty": 55
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1155,
+     "przesiadkiMin": [
+      125,
+      145
+     ]
+    },
+    {
+     "cenaPara": 8846,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 09:20",
+       "przylotLokalny": "2027-11-06 11:10",
+       "linia": "Lufthansa",
+       "rejs": "LH 1343",
+       "minuty": 110
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 17:25",
+       "przylotLokalny": "2027-11-06 21:10",
+       "linia": "United",
+       "rejs": "UA 927",
+       "minuty": 705
+      }
+     ],
+     "minuty": 1190,
+     "przesiadkiMin": [
+      375
+     ]
+    },
+    {
+     "cenaPara": 8971,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "CPH",
+       "wylotLokalny": "2027-11-06 08:00",
+       "przylotLokalny": "2027-11-06 09:35",
+       "linia": "LOT",
+       "rejs": "LO 463",
+       "minuty": 95
+      },
+      {
+       "z": "CPH",
+       "do": "LAX",
+       "wylotLokalny": "2027-11-06 14:15",
+       "przylotLokalny": "2027-11-06 17:55",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 931",
+       "minuty": 700
+      },
+      {
+       "z": "LAX",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 19:55",
+       "przylotLokalny": "2027-11-06 21:19",
+       "linia": "Delta",
+       "rejs": "DL 1991",
+       "minuty": 84
+      }
+     ],
+     "minuty": 1279,
+     "przesiadkiMin": [
+      280,
+      120
+     ]
+    },
+    {
+     "cenaPara": 8971,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "CPH",
+       "wylotLokalny": "2027-11-06 10:15",
+       "przylotLokalny": "2027-11-06 11:40",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 752",
+       "minuty": 85
+      },
+      {
+       "z": "CPH",
+       "do": "LAX",
+       "wylotLokalny": "2027-11-06 14:15",
+       "przylotLokalny": "2027-11-06 17:55",
+       "linia": "Scandinavian Airlines",
+       "rejs": "SK 931",
+       "minuty": 700
+      },
+      {
+       "z": "LAX",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 19:55",
+       "przylotLokalny": "2027-11-06 21:19",
+       "linia": "Delta",
+       "rejs": "DL 1991",
+       "minuty": 84
+      }
+     ],
+     "minuty": 1144,
+     "przesiadkiMin": [
+      155,
+      120
+     ]
+    },
+    {
+     "cenaPara": 9168,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-06 06:05",
+       "przylotLokalny": "2027-11-06 08:15",
+       "linia": "KLM",
+       "rejs": "KL 1310",
+       "minuty": 130
+      },
+      {
+       "z": "AMS",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 09:50",
+       "przylotLokalny": "2027-11-06 12:45",
+       "linia": "KLM",
+       "rejs": "KL 605",
+       "minuty": 655
+      }
+     ],
+     "minuty": 880,
+     "przesiadkiMin": [
+      95
+     ]
+    },
+    {
+     "cenaPara": 9208,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "LAX",
+       "wylotLokalny": "2027-11-06 16:40",
+       "przylotLokalny": "2027-11-06 21:10",
+       "linia": "LOT",
+       "rejs": "LO 23",
+       "minuty": 750
+      },
+      {
+       "z": "LAX",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-07 06:00",
+       "przylotLokalny": "2027-11-07 07:30",
+       "linia": "Alaska",
+       "rejs": "AS 3272",
+       "minuty": 90
+      }
+     ],
+     "minuty": 1430,
+     "przesiadkiMin": [
+      590
+     ]
+    },
+    {
+     "cenaPara": 10140,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "FRA",
+       "wylotLokalny": "2027-11-06 07:40",
+       "przylotLokalny": "2027-11-06 09:40",
+       "linia": "LOT",
+       "rejs": "LO 381",
+       "minuty": 120
+      },
+      {
+       "z": "FRA",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 13:30",
+       "przylotLokalny": "2027-11-06 17:05",
+       "linia": "United",
+       "rejs": "UA 59",
+       "minuty": 695
+      }
+     ],
+     "minuty": 1045,
+     "przesiadkiMin": [
+      230
+     ]
+    },
+    {
+     "cenaPara": 10632,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 07:15",
+       "przylotLokalny": "2027-11-06 08:55",
+       "linia": "LOT",
+       "rejs": "LO 351",
+       "minuty": 100
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 11:50",
+       "przylotLokalny": "2027-11-06 15:50",
+       "linia": "United",
+       "rejs": "UA 195",
+       "minuty": 720
+      }
+     ],
+     "minuty": 995,
+     "przesiadkiMin": [
+      175
+     ]
+    },
+    {
+     "cenaPara": 10918,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "LHR",
+       "wylotLokalny": "2027-11-06 07:20",
+       "przylotLokalny": "2027-11-06 09:25",
+       "linia": "British Airways",
+       "rejs": "BA 851",
+       "minuty": 185
+      },
+      {
+       "z": "LHR",
+       "do": "LAX",
+       "wylotLokalny": "2027-11-06 11:55",
+       "przylotLokalny": "2027-11-06 16:10",
+       "linia": "American",
+       "rejs": "AA 137",
+       "minuty": 675
+      },
+      {
+       "z": "LAX",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 18:45",
+       "przylotLokalny": "2027-11-06 20:21",
+       "linia": "American",
+       "rejs": "AA 6260",
+       "minuty": 96
+      }
+     ],
+     "minuty": 1261,
+     "przesiadkiMin": [
+      150,
+      155
+     ]
+    },
+    {
+     "cenaPara": 11488,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-06 06:05",
+       "przylotLokalny": "2027-11-06 08:15",
+       "linia": "KLM",
+       "rejs": "KL 1310",
+       "minuty": 130
+      },
+      {
+       "z": "AMS",
+       "do": "MSP",
+       "wylotLokalny": "2027-11-06 10:25",
+       "przylotLokalny": "2027-11-06 13:37",
+       "linia": "Delta",
+       "rejs": "DL 161",
+       "minuty": 552
+      },
+      {
+       "z": "MSP",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 18:05",
+       "przylotLokalny": "2027-11-06 20:21",
+       "linia": "Delta",
+       "rejs": "DL 2809",
+       "minuty": 256
+      }
+     ],
+     "minuty": 1336,
+     "przesiadkiMin": [
+      130,
+      268
+     ]
+    },
+    {
+     "cenaPara": 11671,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "LHR",
+       "wylotLokalny": "2027-11-06 07:20",
+       "przylotLokalny": "2027-11-06 09:25",
+       "linia": "British Airways",
+       "rejs": "BA 851",
+       "minuty": 185
+      },
+      {
+       "z": "LHR",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 11:45",
+       "przylotLokalny": "2027-11-06 15:55",
+       "linia": "British Airways",
+       "rejs": "BA 285",
+       "minuty": 670
+      }
+     ],
+     "minuty": 995,
+     "przesiadkiMin": [
+      140
+     ]
+    },
+    {
+     "cenaPara": 11671,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "LHR",
+       "wylotLokalny": "2027-11-06 07:20",
+       "przylotLokalny": "2027-11-06 09:25",
+       "linia": "British Airways",
+       "rejs": "BA 851",
+       "minuty": 185
+      },
+      {
+       "z": "LHR",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 15:20",
+       "przylotLokalny": "2027-11-06 19:45",
+       "linia": "British Airways",
+       "rejs": "BA 287",
+       "minuty": 685
+      }
+     ],
+     "minuty": 1225,
+     "przesiadkiMin": [
+      355
+     ]
+    },
+    {
+     "cenaPara": 12065,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "ZRH",
+       "wylotLokalny": "2027-11-06 07:30",
+       "przylotLokalny": "2027-11-06 09:35",
+       "linia": "LOT",
+       "rejs": "LO 411",
+       "minuty": 125
+      },
+      {
+       "z": "ZRH",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 13:10",
+       "przylotLokalny": "2027-11-06 17:25",
+       "linia": "SWISS",
+       "rejs": "LX 38",
+       "minuty": 735
+      }
+     ],
+     "minuty": 1075,
+     "przesiadkiMin": [
+      215
+     ]
+    },
+    {
+     "cenaPara": 13067,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "ZRH",
+       "wylotLokalny": "2027-11-06 19:45",
+       "przylotLokalny": "2027-11-06 21:50",
+       "linia": "SWISS",
+       "rejs": "LX 1353",
+       "minuty": 125
+      },
+      {
+       "z": "ZRH",
+       "do": "LHR",
+       "wylotLokalny": "2027-11-07 07:05",
+       "przylotLokalny": "2027-11-07 08:05",
+       "linia": "SWISS",
+       "rejs": "LX 316",
+       "minuty": 120
+      },
+      {
+       "z": "LHR",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-07 10:05",
+       "przylotLokalny": "2027-11-07 13:20",
+       "linia": "United",
+       "rejs": "UA 900",
+       "minuty": 675
+      }
+     ],
+     "minuty": 1595,
+     "przesiadkiMin": [
+      555,
+      120
+     ]
+    },
+    {
+     "cenaPara": 13095,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "JFK",
+       "wylotLokalny": "2027-11-06 16:55",
+       "przylotLokalny": "2027-11-06 21:35",
+       "linia": "LOT",
+       "rejs": "LO 26",
+       "minuty": 580
+      },
+      {
+       "z": "JFK",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-07 06:00",
+       "przylotLokalny": "2027-11-07 09:20",
+       "linia": "JetBlue",
+       "rejs": "B6 115",
+       "minuty": 380
+      }
+     ],
+     "minuty": 1525,
+     "przesiadkiMin": [
+      565
+     ]
+    },
+    {
+     "cenaPara": 14738,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "AMS",
+       "wylotLokalny": "2027-11-06 06:05",
+       "przylotLokalny": "2027-11-06 08:15",
+       "linia": "KLM",
+       "rejs": "KL 1310",
+       "minuty": 130
+      },
+      {
+       "z": "AMS",
+       "do": "MSP",
+       "wylotLokalny": "2027-11-06 12:50",
+       "przylotLokalny": "2027-11-06 16:00",
+       "linia": "Delta",
+       "rejs": "DL 163",
+       "minuty": 550
+      },
+      {
+       "z": "MSP",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 18:05",
+       "przylotLokalny": "2027-11-06 20:21",
+       "linia": "Delta",
+       "rejs": "DL 2809",
+       "minuty": 256
+      }
+     ],
+     "minuty": 1336,
+     "przesiadkiMin": [
+      275,
+      125
+     ]
+    },
+    {
+     "cenaPara": 56121,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "LHR",
+       "wylotLokalny": "2027-11-06 07:35",
+       "przylotLokalny": "2027-11-06 09:35",
+       "linia": "LOT",
+       "rejs": "LO 281",
+       "minuty": 180
+      },
+      {
+       "z": "LHR",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 13:45",
+       "przylotLokalny": "2027-11-06 17:55",
+       "linia": "United",
+       "rejs": "UA 949",
+       "minuty": 670
+      }
+     ],
+     "minuty": 1100,
+     "przesiadkiMin": [
+      250
+     ]
+    },
+    {
+     "cenaPara": 66277,
+     "odcinki": [
+      {
+       "z": "WAW",
+       "do": "MUC",
+       "wylotLokalny": "2027-11-06 07:15",
+       "przylotLokalny": "2027-11-06 08:55",
+       "linia": "LOT",
+       "rejs": "LO 351",
+       "minuty": 100
+      },
+      {
+       "z": "MUC",
+       "do": "SFO",
+       "wylotLokalny": "2027-11-06 16:35",
+       "przylotLokalny": "2027-11-06 20:35",
+       "linia": "Lufthansa",
+       "rejs": "LH 458",
+       "minuty": 720
+      }
+     ],
+     "minuty": 1280,
+     "przesiadkiMin": [
+      460
+     ]
+    }
+   ],
+   "cenaWstepnaPara": 7778,
+   "wylot": [
+    {
+     "z": "WAW",
+     "do": "CPH",
+     "wylotLokalny": "2027-11-06 10:15",
+     "przylotLokalny": "2027-11-06 11:40",
+     "linia": "Scandinavian Airlines",
+     "rejs": "SK 752",
+     "minuty": 85
+    },
+    {
+     "z": "CPH",
+     "do": "SFO",
+     "wylotLokalny": "2027-11-06 14:00",
+     "przylotLokalny": "2027-11-06 17:10",
+     "linia": "Scandinavian Airlines",
+     "rejs": "SK 935",
+     "minuty": 670
+    }
+   ],
+   "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
  },
  "zapytania": {
@@ -1616,6 +2694,11 @@
    "sprawdzono": "2026-12-30T07:17:56+01:00",
    "status": "sonda",
    "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
+  },
+  "sfo-2027-11-06": {
+   "sprawdzono": "2026-12-30T11:06:52+01:00",
+   "status": "sonda",
+   "opis": "Wstępna cena. Powrót, cena końcowa i bagaż wymagają potwierdzenia."
   }
  },
  "wyceny": [],
@@ -1624,5 +2707,6 @@
   "trasy": [],
   "rynek": "ie",
   "blad": "Brak wyników"
- }
+ },
+ "inneZapytania": 1
 }
