@@ -288,3 +288,6 @@ footer{padding:25px 0;font-size:13px}
 #laOptions article:only-child{grid-column:1/-1}
 
 .dates button:first-child{border-color:var(--blue);background:#e8efff}
+#november{margin-top:16px}
+#november article{background:var(--bg);border-radius:10px;padding:12px;overflow-wrap:anywhere}
+#november small{display:block;color:var(--muted)}

@@ -1,6 +1,6 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-30T11:11:51+01:00",
+  "sprawdzono": "2026-12-30T13:20:57+01:00",
   "oferty": [
     {
       "linia": "SAS",
@@ -270,9 +270,9 @@
     {
       "data": "2027-11-06",
       "powrot": "2027-11-12",
-      "cena": 7570,
-      "zrodlo": "SAS · Skyscanner",
-      "sprawdzono": "2026-12-30T11:10:00+01:00"
+      "cena": 7778,
+      "zrodlo": "Scandinavian Airlines · Google Flights",
+      "sprawdzono": "2026-12-30T13:16:09+01:00"
     }
   ],
   "dublin": {
@@ -282,5 +282,665 @@
     "blad": "Brak wyników"
   },
   "lax": [],
-  "lotBezposredni": []
+  "lotBezposredni": [],
+  "listopad": {
+    "date": "30.12.2026",
+    "rows": [
+      {
+        "data": "2027-11-06",
+        "powrot": "2027-11-12",
+        "cena": 7778,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-06 10:15",
+            "przylotLokalny": "2027-11-06 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-06 14:00",
+            "przylotLokalny": "2027-11-06 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-07",
+        "powrot": "2027-11-13",
+        "cena": 7778,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-07 10:15",
+            "przylotLokalny": "2027-11-07 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-07 14:00",
+            "przylotLokalny": "2027-11-07 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-05",
+        "powrot": "2027-11-12",
+        "cena": 7778,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-05 10:15",
+            "przylotLokalny": "2027-11-05 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-05 14:00",
+            "przylotLokalny": "2027-11-05 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-04",
+        "powrot": "2027-11-11",
+        "cena": 7778,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-04 10:15",
+            "przylotLokalny": "2027-11-04 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-04 14:00",
+            "przylotLokalny": "2027-11-04 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-07",
+        "powrot": "2027-11-14",
+        "cena": 7527,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-07 10:15",
+            "przylotLokalny": "2027-11-07 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-07 14:00",
+            "przylotLokalny": "2027-11-07 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ],
+        "razem": 7527,
+        "powrotLot": [
+          {
+            "z": "SFO",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-14 18:05",
+            "przylotLokalny": "2027-11-15 13:35",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 936",
+            "minuty": 630
+          },
+          {
+            "z": "CPH",
+            "do": "WAW",
+            "wylotLokalny": "2027-11-15 17:45",
+            "przylotLokalny": "2027-11-15 19:05",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 2751",
+            "minuty": 80
+          }
+        ]
+      },
+      {
+        "data": "2027-11-08",
+        "powrot": "2027-11-15",
+        "cena": 7556,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-08 10:15",
+            "przylotLokalny": "2027-11-08 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-08 14:00",
+            "przylotLokalny": "2027-11-08 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-09",
+        "powrot": "2027-11-16",
+        "cena": 8117,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "HEL",
+            "wylotLokalny": "2027-11-09 08:50",
+            "przylotLokalny": "2027-11-09 11:35",
+            "linia": "Finnair",
+            "rejs": "AY 1142",
+            "minuty": 105
+          },
+          {
+            "z": "HEL",
+            "do": "LAX",
+            "wylotLokalny": "2027-11-09 16:00",
+            "przylotLokalny": "2027-11-09 17:05",
+            "linia": "Finnair",
+            "rejs": "AY 1",
+            "minuty": 665
+          },
+          {
+            "z": "LAX",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-09 22:04",
+            "przylotLokalny": "2027-11-09 23:40",
+            "linia": "American",
+            "rejs": "AA 3176",
+            "minuty": 96
+          }
+        ]
+      },
+      {
+        "data": "2027-11-10",
+        "powrot": "2027-11-17",
+        "cena": 7478,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-10 10:15",
+            "przylotLokalny": "2027-11-10 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-10 14:00",
+            "przylotLokalny": "2027-11-10 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ],
+        "razem": 7475,
+        "powrotLot": [
+          {
+            "z": "SFO",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-17 18:05",
+            "przylotLokalny": "2027-11-18 13:35",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 936",
+            "minuty": 630
+          },
+          {
+            "z": "CPH",
+            "do": "WAW",
+            "wylotLokalny": "2027-11-18 17:45",
+            "przylotLokalny": "2027-11-18 19:05",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 2751",
+            "minuty": 80
+          }
+        ]
+      },
+      {
+        "data": "2027-11-11",
+        "powrot": "2027-11-18",
+        "cena": 7475,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-11 10:15",
+            "przylotLokalny": "2027-11-11 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-11 14:00",
+            "przylotLokalny": "2027-11-11 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ],
+        "razem": 7475,
+        "powrotLot": [
+          {
+            "z": "SFO",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-18 18:05",
+            "przylotLokalny": "2027-11-19 13:35",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 936",
+            "minuty": 630
+          },
+          {
+            "z": "CPH",
+            "do": "WAW",
+            "wylotLokalny": "2027-11-19 17:45",
+            "przylotLokalny": "2027-11-19 19:05",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 2751",
+            "minuty": 80
+          }
+        ]
+      },
+      {
+        "data": "2027-11-01",
+        "powrot": "2027-11-08",
+        "cena": 7688,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-01 10:15",
+            "przylotLokalny": "2027-11-01 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-01 14:00",
+            "przylotLokalny": "2027-11-01 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-02",
+        "powrot": "2027-11-09",
+        "cena": 8345,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "FRA",
+            "wylotLokalny": "2027-11-02 06:30",
+            "przylotLokalny": "2027-11-02 08:20",
+            "linia": "Lufthansa",
+            "rejs": "LH 1349",
+            "minuty": 110
+          },
+          {
+            "z": "FRA",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-02 10:10",
+            "przylotLokalny": "2027-11-02 13:35",
+            "linia": "Lufthansa",
+            "rejs": "LH 454",
+            "minuty": 685
+          }
+        ]
+      },
+      {
+        "data": "2027-11-03",
+        "powrot": "2027-11-10",
+        "cena": 7528,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-03 10:15",
+            "przylotLokalny": "2027-11-03 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-03 14:00",
+            "przylotLokalny": "2027-11-03 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-12",
+        "powrot": "2027-11-19",
+        "cena": 8088,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-12 10:15",
+            "przylotLokalny": "2027-11-12 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-12 14:00",
+            "przylotLokalny": "2027-11-12 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-13",
+        "powrot": "2027-11-20",
+        "cena": 7901,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-13 10:15",
+            "przylotLokalny": "2027-11-13 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-13 14:00",
+            "przylotLokalny": "2027-11-13 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-14",
+        "powrot": "2027-11-21",
+        "cena": 7901,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-14 10:15",
+            "przylotLokalny": "2027-11-14 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-14 14:00",
+            "przylotLokalny": "2027-11-14 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-15",
+        "powrot": "2027-11-22",
+        "cena": 7901,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-15 10:15",
+            "przylotLokalny": "2027-11-15 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-15 14:00",
+            "przylotLokalny": "2027-11-15 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-16",
+        "powrot": "2027-11-23",
+        "cena": 8284,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "FRA",
+            "wylotLokalny": "2027-11-16 06:30",
+            "przylotLokalny": "2027-11-16 08:20",
+            "linia": "Lufthansa",
+            "rejs": "LH 1349",
+            "minuty": 110
+          },
+          {
+            "z": "FRA",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-16 10:10",
+            "przylotLokalny": "2027-11-16 12:35",
+            "linia": "Lufthansa",
+            "rejs": "LH 454",
+            "minuty": 685
+          }
+        ]
+      },
+      {
+        "data": "2027-11-17",
+        "powrot": "2027-11-24",
+        "cena": 8088,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-17 10:15",
+            "przylotLokalny": "2027-11-17 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-17 14:00",
+            "przylotLokalny": "2027-11-17 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-18",
+        "powrot": "2027-11-25",
+        "cena": 8088,
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-18 10:15",
+            "przylotLokalny": "2027-11-18 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-18 14:00",
+            "przylotLokalny": "2027-11-18 16:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ]
+      },
+      {
+        "data": "2027-11-19",
+        "powrot": "2027-11-26",
+        "blad": "Brak wyników"
+      },
+      {
+        "data": "2027-11-20",
+        "powrot": "2027-11-27",
+        "blad": "Brak wyników"
+      },
+      {
+        "data": "2027-11-21",
+        "powrot": "2027-11-28",
+        "blad": "Brak wyników"
+      },
+      {
+        "data": "2027-11-22",
+        "powrot": "2027-11-29",
+        "blad": "Brak wyników"
+      },
+      {
+        "data": "2027-11-23",
+        "powrot": "2027-11-30",
+        "blad": "Brak wyników"
+      },
+      {
+        "data": "2027-11-24",
+        "powrot": "2027-11-30",
+        "blad": "Brak wyników"
+      },
+      {
+        "data": "2027-11-04",
+        "powrot": "2027-11-13",
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "JFK",
+            "wylotLokalny": "2027-11-04 16:55",
+            "przylotLokalny": "2027-11-04 21:35",
+            "linia": "LOT",
+            "rejs": "LO 26",
+            "minuty": 580
+          },
+          {
+            "z": "JFK",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-05 07:00",
+            "przylotLokalny": "2027-11-05 10:20",
+            "linia": "Alaska",
+            "rejs": "AS 28",
+            "minuty": 380
+          }
+        ],
+        "cena": 8770,
+        "od": 16
+      },
+      {
+        "data": "2027-11-05",
+        "powrot": "2027-11-13",
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-05 10:15",
+            "przylotLokalny": "2027-11-05 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-05 14:00",
+            "przylotLokalny": "2027-11-05 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ],
+        "cena": 7778,
+        "od": 0
+      },
+      {
+        "data": "2027-11-06",
+        "powrot": "2027-11-13",
+        "wylot": [
+          {
+            "z": "WAW",
+            "do": "CPH",
+            "wylotLokalny": "2027-11-06 10:15",
+            "przylotLokalny": "2027-11-06 11:40",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 752",
+            "minuty": 85
+          },
+          {
+            "z": "CPH",
+            "do": "SFO",
+            "wylotLokalny": "2027-11-06 14:00",
+            "przylotLokalny": "2027-11-06 17:10",
+            "linia": "Scandinavian Airlines",
+            "rejs": "SK 935",
+            "minuty": 670
+          }
+        ],
+        "cena": 7778,
+        "od": 0
+      }
+    ]
+  }
 }

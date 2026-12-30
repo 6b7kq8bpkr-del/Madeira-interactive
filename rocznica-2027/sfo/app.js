@@ -276,7 +276,27 @@ function showScanner(){
     (s.tropy.map(t=>'<p>'+day(t.data)+' · '+link(t.url,t.tytul)+'</p>').join('')||'<p>Brak pasujących wpisów.</p>')+
     '<p class="muted">Wykorzystanie limitu z dnia '+day(s.sprawdzono)+' · '+s.limity.miesiacZapytania+' z '+c.serpapi.limitMiesiac+' zapytań w miesiącu.</p></details>':'<p>Brak danych skanera. Spróbuj odświeżyć stronę.</p>');
 }
+function showNovember(){
+  const {c,r}=state, batch=r.listopad, panel=$('november');
+  panel.hidden=!batch?.rows?.length;
+  if(panel.hidden)return;
+  const rows=batch.rows;
+  const cost=x=>x.oferta?.cena||x.razem||x.cena;
+  const ordered=[...rows].sort((a,b)=>(cost(a)||Infinity)-(cost(b)||Infinity));
+  const lead=ordered[0];
+  const period=x=>day(x.data)+' - '+day(x.powrot);
+  const airport=legs=>legs?.length===1?'bezpośrednio':legs?.slice(0,-1).map(l=>l.do).join(', ');
+  const hours=legs=>legs&&legs[0].wylotLokalny.slice(11,16)+' - '+legs.at(-1).przylotLokalny.slice(11,16)+(legs[0].wylotLokalny.slice(0,10)!==legs.at(-1).przylotLokalny.slice(0,10)?' (+1)':'');
+  const card=x=>{
+    const warszawaDo=x.powrotLot?.at(-1)?.przylotLokalny.slice(0,10)||new Date(Date.parse(x.powrot)+86400000).toISOString().slice(0,10);
+    const d=Okazje.dates({...c,dodatkowe:[{...x,warszawaDo}],wyloty:[],wczesniej:[]})[0];
+    const url='https://www.google.com/travel/flights?hl=pl&curr=PLN&q='+encodeURIComponent('Flights from WAW to SFO on '+x.data+' returning '+x.powrot+' for 2 adults economy');
+    return '<article><a href="'+url+'" target="_blank" rel="noopener">'+period(x)+' ↗</a><b>'+(cost(x)?money(cost(x)):'Brak wyceny')+'</b><small>'+d.leave.length+' dni urlopu'+(x.od?' · od 16:00':'')+'</small><small>'+esc(x.blad||[x.wylot[0].linia,airport(x.wylot)].filter(Boolean).join(' · '))+'</small>'+(x.wylot?'<small>Wylot '+hours(x.wylot)+'</small>':'')+(x.powrotLot?'<small>Powrót '+hours(x.powrotLot)+' · '+esc(airport(x.powrotLot))+'</small>':'')+'<small>'+(x.oferta?'Oferta w Google Flights':x.razem?'Sprawdzono oba kierunki':x.cena?'Powrót do sprawdzenia':'')+'</small></article>';
+  };
+  panel.innerHTML='<details><summary>Listopad 2027 · '+rows.length+' terminów'+(cost(lead)?' · od '+money(cost(lead))+' za parę ('+period(lead)+')':'')+'</summary><p>Jednorazowy przegląd z '+esc(batch.date)+'. Kwoty wstępne za dwie osoby w obie strony. Filtr dwóch bagaży podręcznych. Urlop zakłada powrót do Polski następnego dnia. Przed zakupem sprawdź taryfę u linii.</p><div class="dates">'+ordered.map(card).join('')+'</div></details>';
+}
 function render(){
+  showNovember();
   const {c,r}=state;
   $('route').innerHTML='<span>'+icon('calendar')+'Priorytet 6-13 listopada 2027 · 8 terminów</span>'+
     '<span>'+icon('users')+c.dorosli+' osoby</span><span>'+icon('bag')+'Podręczny</span><span>Jeden bilet na osobę</span>';
