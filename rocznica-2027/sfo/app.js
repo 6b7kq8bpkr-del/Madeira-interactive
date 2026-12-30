@@ -28,9 +28,22 @@ function minutes([start,end],from,to){
   return (instant(end,to)-instant(start,from))/60000;
 }
 const total = x => minutes(x.wylot,'WAW','SFO')+minutes(x.powrot,'SFO','WAW');
+function preliminary(d){
+  const report=state.r.wstepne?.find(x=>x.data===d.data&&x.powrot===d.powrot&&fresh(x.sprawdzono));
+  const scan=state.scan;
+  const query=scan?.plan.find(q=>q.odcinki[0].data===d.data&&q.odcinki[1].data===d.powrot);
+  const probe=query&&scan.sondy[query.id];
+  if(!probe?.cenaWstepnaPara||!fresh(probe.sprawdzono)||report&&Date.parse(report.sprawdzono)>=Date.parse(probe.sprawdzono))return report;
+  const legs=probe.warianty?.[0]?.odcinki||[];
+  return {cena:probe.cenaWstepnaPara,zrodlo:legs[0]?.linia||'Google Flights',przylot:legs.at(-1)?.przylotLokalny?.slice(0,10),sprawdzono:probe.sprawdzono};
+}
 function decision(c,active){
   const best=active[0],pick=Okazje.preferred(active)||best;
   if(!best){
+    const dates=Okazje.dates(c);
+    const d=dates.find(row=>row.key===selected)||dates[0];
+    const hint=preliminary(d);
+    if(hint&&!Okazje.closed(c,Date.now()))return '<h2>Wstępnie '+money(hint.cena)+' za parę</h2><p>'+day(d.data)+' - '+day(d.powrot)+' · '+esc(hint.zrodlo)+' · '+stamp(hint.sprawdzono)+'</p><p>Do potwierdzenia u linii pozostają powrót, bagaż i cena końcowa.</p><a href="#compare">Sprawdź połączenie →</a>';
     return '<h2>'+(Okazje.closed(c,Date.now())?'Monitoring zakończony':'Brak wyceny'+(selected?' na '+selected.split('/').map(dateLabel).join(' - '):''))+'</h2><p>Do porównania trafiają pełne ceny u linii z ostatnich 24 godzin.</p><a href="#compare">Sprawdź wszystkie terminy →</a>';
   }
   const x=pick.offer;
@@ -160,7 +173,7 @@ function showOffers(){
   const inRange=x=>!currentPair||Okazje.matches(x.offer,currentPair);
   const archived=ranked.filter(x=>!x.active&&inRange(x));
   clearTimeout(expiry);
-  const timestamps=[r.sprawdzono,...(r.kosztLA||[]).map(x=>x.sprawdzono),...(r.lax||[]).map(x=>x.sprawdzono),...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
+  const timestamps=[...Okazje.dates(c).map(d=>preliminary(d)?.sprawdzono),r.sprawdzono,...(r.kosztLA||[]).map(x=>x.sprawdzono),...(r.lax||[]).map(x=>x.sprawdzono),...active.map(x=>x.offer.sprawdzono),state.scan?.sprawdzono].filter(fresh);
   const deadlines=timestamps.map(t=>Date.parse(t)+DAY);
   if(!Okazje.closed(c,Date.now())){
     const close=instant(c.koniec+'T23:59','WAW')+60000;
@@ -173,7 +186,7 @@ function showOffers(){
   const message=diff===null?'Do porównania potrzeba pełnej wyceny z obu miesięcy.':diff<0?'Listopad tańszy o '+money(-diff):diff===0?'Ceny są takie same.':'Październik tańszy o '+money(diff)+(worth?' · warto przesunąć wyjazd':early.cena>c.limit?' · nadal powyżej limitu':' · poniżej progu oszczędności');
   $('dates').innerHTML='<h2>Terminy według priorytetu</h2><p>6-13 listopada · urlop 8, 9, 10 i 12 listopada. '+message+'</p><div class="dates">'+Okazje.dates(c).map(d=>{
     const row=active.find(x=>Okazje.matches(x.offer,d));
-    const hint=r.wstepne?.find(x=>x.data===d.data&&x.powrot===d.powrot&&fresh(x.sprawdzono));
+    const hint=preliminary(d);
     const info=row?esc(row.offer.linia)+' · '+(!row.offer.wylot[2].length&&!row.offer.powrot[2].length?'bezpośrednio':row.comfort):hint?'Wstępnie · '+esc(hint.zrodlo):'Sprawdź źródła';
     const arrival=row?.offer.wylot[1].slice(0,10)||hint?.przylot||d.data;
     const nights=(Date.parse(d.powrot)-Date.parse(arrival))/DAY;
@@ -312,6 +325,7 @@ async function refresh(){
       if(usable(latest,c)&&(!state.scan||Date.parse(latest.sprawdzono)>=Date.parse(state.scan.sprawdzono))){
         state.scan=latest;
         state.live=true;
+        showOffers();
         showScanner();
       }
     }catch{ /* Zostaje podpisany odczyt z lokalnego pliku. */ }
