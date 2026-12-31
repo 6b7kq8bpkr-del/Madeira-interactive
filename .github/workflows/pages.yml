@@ -28,6 +28,11 @@ jobs:
         run: |
           printf '{"sha":"%s","przygotowano":"%s"}\n' "$GITHUB_SHA" "$(date -u +%FT%TZ)" > rocznica-2027/uco/wersja.json
           cp rocznica-2027/uco/wersja.json rocznica-2027/sfo/wersja.json
+      - name: Opublikuj sanfrancisco i zachowaj poprzedni adres
+        run: |
+          mkdir sanfrancisco
+          cp rocznica-2027/sfo/{index.html,app.js,okazje.js,style.css,*.svg,*.json} sanfrancisco/
+          cp rocznica-2027/sfo/redirect.html rocznica-2027/sfo/index.html
       - uses: actions/configure-pages@v5
         with:
           enablement: true

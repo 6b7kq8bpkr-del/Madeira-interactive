@@ -10,7 +10,7 @@ import time as clock
 
 ZONE = ZoneInfo("Europe/Warsaw")
 ROOT = Path(__file__).resolve().parents[2] / "sfo"
-URL = "https://6b7kq8bpkr-del.github.io/Madeira-interactive/rocznica-2027/sfo/"
+URL = "https://6b7kq8bpkr-del.github.io/Madeira-interactive/sanfrancisco/"
 PROFILE = json.loads((ROOT / "profil.json").read_bytes())
 END = date.fromisoformat(PROFILE["koniec"])
 
