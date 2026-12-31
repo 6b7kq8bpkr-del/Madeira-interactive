@@ -1,6 +1,6 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-31T07:15:00+01:00",
+ "sprawdzono": "2026-12-31T15:35:33+01:00",
  "limity": {
   "miesiac": "2026-12",
   "dzien": "2026-12-31",
@@ -86,7 +86,14 @@
   "Fly4free.pl - San Francisco": true,
   "Fly4free.pl - Kalifornia": true
  },
- "tropy": [],
+ "tropy": [
+  {
+   "zrodlo": "Fly4free.com",
+   "tytul": "SUMMER ☀️ 🏄  Cheap flights from Germany to California from €376",
+   "url": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/",
+   "data": "2026-12-31"
+  }
+ ],
  "ceny": {
   "opis": "Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.",
   "obaTerminyMiesiac": "2026-12",
