@@ -1,11 +1,11 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-30T20:28:46+01:00",
+ "sprawdzono": "2026-12-31T07:15:00+01:00",
  "limity": {
   "miesiac": "2026-12",
-  "dzien": "2026-12-30",
+  "dzien": "2026-12-31",
   "miesiacZapytania": 60,
-  "dzienZapytania": 32
+  "dzienZapytania": 0
  },
  "plan": [
   {
@@ -88,9 +88,9 @@
  },
  "tropy": [],
  "ceny": {
-  "opis": "Sprawdzono oba terminy. Wyniki dla każdego wylotu znajdziesz poniżej.",
+  "opis": "Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.",
   "obaTerminyMiesiac": "2026-12",
-  "status": "aktywny",
+  "status": "limit",
   "ostatniaProba": "2026-12-30T11:06:52+01:00",
   "ostatniSukces": "2026-12-30T11:06:52+01:00",
   "zapytaniaOstatniejProby": 1,
@@ -2707,6 +2707,5 @@
   "trasy": [],
   "rynek": "ie",
   "blad": "Brak wyników"
- },
- "inneZapytania": 1
+ }
 }
