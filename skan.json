@@ -1,10 +1,10 @@
 {
  "profil": "waw-sfo-2027-v1",
- "sprawdzono": "2026-12-31T15:35:33+01:00",
+ "sprawdzono": "2027-01-01T00:33:52+01:00",
  "limity": {
-  "miesiac": "2026-12",
-  "dzien": "2026-12-31",
-  "miesiacZapytania": 60,
+  "miesiac": "2027-01",
+  "dzien": "2027-01-01",
+  "miesiacZapytania": 0,
   "dzienZapytania": 0
  },
  "plan": [
@@ -95,14 +95,12 @@
   }
  ],
  "ceny": {
-  "opis": "Osiągnięto limit API. Kontrole u linii i RSS pozostają aktywne.",
+  "opis": "Kolejna kontrola przy porannym uruchomieniu skanera.",
   "obaTerminyMiesiac": "2026-12",
-  "status": "limit",
+  "status": "oczekuje na skan",
   "ostatniaProba": "2026-12-30T11:06:52+01:00",
   "ostatniSukces": "2026-12-30T11:06:52+01:00",
-  "zapytaniaOstatniejProby": 1,
-  "rezerwaNaSkany": 27,
-  "wolneNaWeryfikacje": 1
+  "zapytaniaOstatniejProby": 1
  },
  "sondy": {
   "sfo-2027-11-04": {
