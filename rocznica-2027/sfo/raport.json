@@ -1,88 +1,191 @@
 {
   "profil": "waw-sfo-2027-v1",
-  "sprawdzono": "2026-12-31T09:59:56+01:00",
-  "oferty": [],
-  "kontrole": [
+  "sprawdzono": "2027-01-02T12:17:27+01:00",
+  "oferty": [
     {
-      "zrodlo": "06.11 - 13.11 · SAS",
-      "opis": "Economy Light 2007,48 zł za osobę w jedną stronę z kabinówką 8 kg. WAW 10:15, Kopenhaga 2 h 20 min, SFO 17:10. Brak nowej sumy za oba kierunki. Ostatnie potwierdzenie 30.12 wynosiło 7777,38 zł za parę.",
-      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-13&adults=2&youths=0&children=0&infants=0"
+      "linia": "KLM i Air France",
+      "taryfa": "Light",
+      "cena": 9194.06,
+      "dorosli": 2,
+      "waluta": "PLN",
+      "sprawdzono": "2027-01-02T12:13:00+01:00",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Walizka 55 × 35 × 25 cm i mała torba, razem do 12 kg na osobę.",
+      "wylot": [
+        "2027-11-06T06:05",
+        "2027-11-06T12:45",
+        [
+          [
+            "AMS",
+            95
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T15:10",
+        "2027-11-14T16:30",
+        [
+          [
+            "CDG",
+            185
+          ]
+        ]
+      ],
+      "uwaga": "Oba kierunki w jednej ofercie KLM. Godziny lokalne.",
+      "url": "https://www.klm.pl/en/search/landing?pax=2%3A0%3A0%3A0&cabinClass=ECONOMY&connections=WAW%3AA%3A20271106%3ESFO%3AA-SFO%3AA%3A20271113%3EWAW%3AA"
     },
     {
-      "zrodlo": "Październik czy listopad",
-      "opis": "Bezpośredni LOT w porównywarkach o 12 zł taniej od SAS przez CPH. Wymaga 2 lub 4 dni urlopu więcej. Pozostań przy 06.11. Minima Google poniżej podano przed sprawdzeniem obu kierunków, godzin i taryf.",
+      "dorosli": 2,
+      "waluta": "PLN",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Walizka kabinowa do 8 kg na osobę w obie strony.",
+      "linia": "SAS",
+      "taryfa": "Economy Light",
+      "cena": 7799.26,
+      "sprawdzono": "2027-01-02T12:13:39+01:00",
+      "wylot": [
+        "2027-11-06T10:15",
+        "2027-11-06T17:10",
+        [
+          [
+            "CPH",
+            140
+          ]
+        ]
+      ],
+      "powrot": [
+        "2027-11-13T18:05",
+        "2027-11-14T19:05",
+        [
+          [
+            "CPH",
+            250
+          ]
+        ]
+      ],
+      "uwaga": "SK752 i SK935 przez Kopenhagę. Powrót do Warszawy w niedzielę.",
+      "url": "https://www.flysas.com/pl-en/book-new/revenue/flights?origin=WAW&destination=SFO&outboundDate=2027-11-06&inboundDate=2027-11-13&adults=2"
+    },
+    {
+      "dorosli": 2,
+      "waluta": "PLN",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Walizka kabinowa do 8 kg na osobę w obie strony.",
+      "linia": "LOT",
+      "taryfa": "Economy Saver",
+      "cena": 7829.92,
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "wylot": [
+        "2027-10-16T17:30",
+        "2027-10-16T20:50",
+        []
+      ],
+      "powrot": [
+        "2027-10-24T16:20",
+        "2027-10-25T12:40",
+        []
+      ],
+      "uwaga": "LO37 i LO36 bezpośrednio w obie strony. Odczyt około 11:50.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=16102027&class=E&adults=2&returnDate=24102027"
+    },
+    {
+      "dorosli": 2,
+      "waluta": "PLN",
+      "jedenBilet": true,
+      "podreczny": true,
+      "kabina": "Walizka kabinowa do 8 kg na osobę w obie strony.",
+      "linia": "LOT",
+      "taryfa": "Economy Saver",
+      "cena": 7829.92,
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "wylot": [
+        "2027-10-20T17:30",
+        "2027-10-20T20:50",
+        []
+      ],
+      "powrot": [
+        "2027-10-28T16:20",
+        "2027-10-29T12:40",
+        []
+      ],
+      "uwaga": "LO37 i LO36 bezpośrednio w obie strony. Odczyt około 11:50.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=20102027&class=E&adults=2&returnDate=28102027"
+    }
+  ],
+  "kontrole": [
+    {
+      "zrodlo": "06.11 · porównanie terminów",
+      "opis": "U linii LOT bezpośrednio kosztuje o 30,66 zł więcej niż SAS przez Kopenhagę. Październik wymaga 2 lub 4 dni urlopu więcej. Przy krótkim wyjeździe pozostań przy 06.11. Oba warianty ponad limitem. Minima Google przed sprawdzeniem godzin i powrotu.",
       "url": "https://www.google.com/travel/flights"
     },
     {
       "zrodlo": "06.11 - 13.11 · KAYAK, Momondo i Skyscanner",
-      "opis": "SAS CPH 140/250 min · 7572 zł za parę. Nocy w SF 7, dni urlopu 4. Minimum Google Flights 7292 zł.",
+      "opis": "SAS przez CPH · 7625 zł za parę. Nocy w SF 7, dni urlopu 4. Minimum Google Flights 6800 zł.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/2027-11-13/2adults"
     },
     {
       "zrodlo": "05.11 - 13.11 · KAYAK, Momondo i Skyscanner",
-      "opis": "SAS CPH 140/250 min · 7572 zł za parę. Nocy w SF 8, dni urlopu 5. Minimum Google Flights 7292 zł.",
+      "opis": "SAS przez CPH · 7582 zł za parę. Nocy w SF 8, dni urlopu 5. Minimum Google Flights 6847 zł.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-05/2027-11-13/2adults"
     },
     {
       "zrodlo": "30.10 - 06.11 · KAYAK, Momondo i Skyscanner",
-      "opis": "CPH 165/250 min · 8094 zł za parę. Nocy w SF 7, dni urlopu 4. Minimum Google Flights 7064 zł. Tańszy wariant z przesiadką 65 min odrzucony.",
+      "opis": "CPH 165/250 min · 8113 zł za parę. Nocy w SF 7, dni urlopu 4. Minimum Google Flights 7748 zł. Tańszy wariant z przesiadką 65 min odrzucony.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-10-30/2027-11-06/2adults"
     },
     {
       "zrodlo": "06.11 - 12.11 · KAYAK, Momondo i Skyscanner",
-      "opis": "SAS CPH 140/250 min · 7572 zł za parę. Nocy w SF 6, dni urlopu 4. Minimum Google Flights 7118 zł.",
+      "opis": "SAS przez CPH · 7581 zł za parę. Nocy w SF 6, dni urlopu 4. Minimum Google Flights 6844 zł.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-06/2027-11-12/2adults"
     },
     {
       "zrodlo": "16.10 - 24.10 · KAYAK, Momondo i Skyscanner",
-      "opis": "LOT bezpośrednio · 7560 zł za parę. Nocy w SF 8, dni urlopu 6. Minimum Google Flights 6680 zł.",
+      "opis": "LOT bezpośrednio · 7581 zł za parę. Nocy w SF 8, dni urlopu 6. Minimum Google Flights 6676 zł.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-10-16/2027-10-24/2adults"
     },
     {
       "zrodlo": "20.10 - 28.10 · KAYAK, Momondo i Skyscanner",
-      "opis": "LOT bezpośrednio · 7560 zł za parę. Nocy w SF 8, dni urlopu 8. Minimum Google Flights 7085 zł.",
+      "opis": "LOT bezpośrednio · 7581 zł za parę. Nocy w SF 8, dni urlopu 8. Minimum Google Flights 7022 zł.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-10-20/2027-10-28/2adults"
     },
     {
       "zrodlo": "04.11 - 13.11 · KAYAK, Momondo i Skyscanner",
-      "opis": "SAS 20:40 przez CPH, postój 15 h 45 min poza limitem · 8088 zł za parę. Nocy w SF 8, dni urlopu 6. Minimum Google Flights 7004 zł.",
+      "opis": "SAS 19:45 przez CPH, postój 16 h 50 min poza limitem · 7627 zł za parę. Nocy w SF 8, dni urlopu 6. Minimum Google Flights 6853 zł.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-11-04/2027-11-13/2adults"
     },
     {
       "zrodlo": "28.10 - 06.11 · KAYAK, Momondo i Skyscanner",
-      "opis": "CPH 165/250 min · 8029 zł za parę. Nocy w SF 9, dni urlopu 6. Minimum Google Flights 7197 zł. Tańszy wariant z przesiadką 65 min odrzucony.",
+      "opis": "CPH 165/250 min · 8069 zł za parę. Nocy w SF 9, dni urlopu 6. Minimum Google Flights 7192 zł. Tańszy wariant z przesiadką 65 min odrzucony.",
       "url": "https://www.kayak.pl/flights/WAW-SFO/2027-10-28/2027-11-06/2adults"
     },
     {
-      "zrodlo": "LOT · 04.11, 05.11 i 06.11",
-      "opis": "LOT pokazał tylko loty z przesiadką w obu kierunkach, również dla powrotu 12.11. Brak potwierdzenia połączeń październikowych u linii.",
-      "url": "https://www.lot.com/pl/pl/"
-    },
-    {
-      "zrodlo": "06.11 · alternatywy",
-      "opis": "Turkish 7118 zł, postoje ponad 13 godzin. KLM i Lufthansa bez pełnej wyceny, SWISS i pierwsza próba SAS z blokadą. United i British Airways bez wyniku formularzy.",
-      "url": "https://www.klm.pl/en-pl/flights-from-warsaw-to-san-francisco"
-    },
-    {
-      "zrodlo": "Łódź przez Dublin",
-      "opis": "31.12 Ryanair bez dostępnych dolotów 6 i 14.11. Aer Lingus dla 6-13.11 pokazał wyłącznie loty z przesiadką w każdym kierunku. Bez ceny całości.",
-      "url": "https://www.ryanair.com/pl/pl/",
-      "typ": "lcj-dub"
-    },
-    {
-      "zrodlo": "06.11 · LAX w obie strony",
-      "opis": "British Airways 5353 zł lub LOT 6864 zł. Po dwóch lotach Alaska po 980 zł i nocach buforowych po 472 zł wychodzi 8257 lub 9768 zł. Z dwiema nocami pobytu w LA 8729 lub 10240 zł przed transferami.",
-      "url": "https://www.kayak.pl/flights/WAW-LAX/2027-11-06/2027-11-13/2adults"
-    },
-    {
-      "zrodlo": "06.11 · SFO-LAX i LAX-SFO",
-      "opis": "Obie trasy BA od 6780 zł, z lokalnym lotem i nocą 8232 zł lub 8704 zł z dwiema nocami. Dolicz transfery, auto oddaj w SF. Pozostałe terminy bez pełnej kalkulacji.",
-      "url": "https://www.flylax.com/flyaway-bus"
+      "zrodlo": "06.11 i 04.11 · skaner",
+      "opis": "06.11 SAS 7800 zł za parę przez CPH, 04.11 po 16:00 LOT i Alaska przez JFK 8985 zł. Ceny z porannego odczytu bez potwierdzenia powrotu. United i British Airways bez wyniku formularzy. SWISS i Lufthansa bez pełnej wyceny.",
+      "url": "https://www.google.com/travel/flights"
     },
     {
       "zrodlo": "Promocje i fora",
-      "opis": "TAP do maja. Kupon Lufthansa z Grouponu bez potwierdzenia dat. SAS z The Flight Deal z odwrotnym kierunkiem. Fly4free, FlyerTalk i Reddit bez potwierdzonej okazji dla pary.",
-      "url": "https://forum.fly4free.pl/szalona-sroda-i-inne-promocje,232,92368"
+      "opis": "LOT zapowiada Wielką Promocję bez warunków na nasze daty. W źródłach polskich, niemieckich i angielskich brak potwierdzonego kodu. Forum Fly4free wymaga weryfikacji.",
+      "url": "https://www.lot.com/pl/pl/odkrywaj/promocje-i-oferty/wielka-promocja"
+    },
+    {
+      "zrodlo": "Łódź przez Dublin",
+      "opis": "Aer Lingus 997,60 EUR za parę z podręcznym po 10 kg. EI61 06.11 12:30-16:35, EI60 13.11 17:20-11:30 następnego dnia. Ryanair bez dostępnych lotów z Łodzi 06.11 i do Łodzi 14.11. Przy osobnych biletach planuj przylot przed 08:30 i odlot po 15:30. Koszt całości nieznany.",
+      "url": "https://www.aerlingus.com/en-ie/flights-from-dublin-to-san-francisco",
+      "typ": "lcj-dub"
+    },
+    {
+      "zrodlo": "Los Angeles · 06.11 - 13.11",
+      "opis": "Szacunki dla pary z lotami lokalnymi po 988 zł i noclegami. BA przez LAX w obie strony 8299 zł, LOT 9799 zł. Trasy otwarte w obu kierunkach 8265 zł. Dwie noce w LA podnoszą te kwoty do 8773, 10273 i 8739 zł. Dolicz transfery, FlyAway 60 USD za parę w obie strony. Auto zwróć w SF. Pozostałe terminy bez pełnego porównania.",
+      "url": "https://www.kayak.pl/flights/WAW-LAX/2027-11-06/2027-11-13/2adults"
+    },
+    {
+      "zrodlo": "LOT 28.10 - 06.11",
+      "opis": "LO35 bezpośrednio 11:00-14:20, powrót z przesiadką. Cena 8603,92 zł za parę, operatorzy powrotu do sprawdzenia. 30.10 przesiadki w obie strony. Brak potwierdzenia u LOT dla listopadowych wylotów.",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=28102027&class=E&adults=2&returnDate=06112027"
     }
   ],
   "historia": [
@@ -109,6 +212,10 @@
     {
       "data": "2026-12-30",
       "cena": 7777.38
+    },
+    {
+      "data": "2027-01-02",
+      "cena": 7799.26
     }
   ],
   "zalozeniaLA": "Ceny dla dwóch osób z podręcznym. LOT i Alaska na osobnych biletach. Alaska według Google Flights, bez końcowej weryfikacji u linii. Pokój Queen z podatkami według Booking.com. Transport w LA to budżet na 3 dni kalendarzowe po 5 USD na osobę przy kursie roboczym 4,20 zł. Zakładamy bezpłatny odbiór i zwrot auta przy SFO. Bez wyżywienia, atrakcji i innych wydatków wspólnych dla obu tras. Kwoty orientacyjne poza rankingiem.",
@@ -211,51 +318,51 @@
     {
       "data": "2027-11-06",
       "powrot": "2027-11-13",
-      "cena": 7572,
-      "zrodlo": "Porównywarki · SAS CPH 140/250 min",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "cena": 7625,
+      "zrodlo": "Porównywarki · SAS przez CPH",
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     },
     {
       "data": "2027-11-05",
       "powrot": "2027-11-13",
-      "cena": 7572,
-      "zrodlo": "Porównywarki · SAS CPH 140/250 min",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "cena": 7582,
+      "zrodlo": "Porównywarki · SAS przez CPH",
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     },
     {
       "data": "2027-10-30",
       "powrot": "2027-11-06",
-      "cena": 8094,
+      "cena": 8113,
       "zrodlo": "Porównywarki · CPH 165/250 min",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     },
     {
       "data": "2027-11-06",
       "powrot": "2027-11-12",
-      "cena": 7572,
-      "zrodlo": "Porównywarki · SAS CPH 140/250 min",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "cena": 7581,
+      "zrodlo": "Porównywarki · SAS przez CPH",
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     },
     {
       "data": "2027-10-16",
       "powrot": "2027-10-24",
-      "cena": 7560,
+      "cena": 7581,
       "zrodlo": "Porównywarki · LOT bezpośrednio",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     },
     {
       "data": "2027-10-20",
       "powrot": "2027-10-28",
-      "cena": 7560,
+      "cena": 7581,
       "zrodlo": "Porównywarki · LOT bezpośrednio",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     },
     {
       "data": "2027-10-28",
       "powrot": "2027-11-06",
-      "cena": 8029,
+      "cena": 8069,
       "zrodlo": "Porównywarki · CPH 165/250 min",
-      "sprawdzono": "2026-12-31T09:59:56+01:00"
+      "sprawdzono": "2027-01-02T12:10:00+01:00"
     }
   ],
   "dublin": {
@@ -265,7 +372,48 @@
     "blad": "Brak wyników"
   },
   "lax": [],
-  "lotBezposredni": [],
+  "lotBezposredni": [
+    {
+      "kierunek": "wylot",
+      "data": "2027-10-16",
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=16102027&class=E&adults=2&returnDate=24102027",
+      "rejs": "LO37",
+      "godziny": "17:30-20:50"
+    },
+    {
+      "kierunek": "powrot",
+      "data": "2027-10-24",
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=16102027&class=E&adults=2&returnDate=24102027",
+      "rejs": "LO36",
+      "godziny": "16:20-12:40 (+1)"
+    },
+    {
+      "kierunek": "wylot",
+      "data": "2027-10-20",
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=20102027&class=E&adults=2&returnDate=28102027",
+      "rejs": "LO37",
+      "godziny": "17:30-20:50"
+    },
+    {
+      "kierunek": "powrot",
+      "data": "2027-10-28",
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=20102027&class=E&adults=2&returnDate=28102027",
+      "rejs": "LO36",
+      "godziny": "16:20-12:40 (+1)"
+    },
+    {
+      "kierunek": "wylot",
+      "data": "2027-10-28",
+      "sprawdzono": "2027-01-02T11:50:00+01:00",
+      "url": "https://www.lot.com/pl/pl/loty/loty-do-ameryki-polnocnej/loty-do-usa/loty-do-kalifornii/loty-do-san-francisco/loty-z-warszawy-do-san-francisco?departureAirport=WAW&destinationAirport=SFO&departureDate=28102027&class=E&adults=2&returnDate=06112027",
+      "rejs": "LO35",
+      "godziny": "11:00-14:20"
+    }
+  ],
   "listopad": {
     "date": "30.12.2026",
     "rows": [
